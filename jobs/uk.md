@@ -1,8 +1,8 @@
 # 🇬🇧 United Kingdom
 
-[← All regions](../README.md) · **221** open roles
+[← All regions](../README.md) · **235** open roles
 
-## Software Engineering (97)
+## Software Engineering (102)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -28,6 +28,11 @@
 | **Leonardo** | Summer Placement Software Engineer 🆕 | Basildon, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4479914088) | today |
 | **Leonardo** | Industrial Placement Test Software Engineer 🆕 | Edinburgh, Scotland, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4479911294) | today |
 | **targetjobs UK** | Technology Graduate Programme 🆕 | Leeds, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487676384) | today |
+| **Softwire** | Graduate Consultant Software Engineer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4392902408) | today |
+| **Searchability®** | Junior Developer 🆕 | Bridgnorth, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489100106) | today |
+| **targetjobs UK** | Software Engineering Graduate 🆕 | Farnborough, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487920483) | today |
+| **targetjobs UK** | Client Data and Engineering Group Summer Internship Programme 2027 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4487903826) | today |
+| **Leonardo** | Industrial Placement Software Engineer 🆕 | Luton, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4480253105) | today |
 | **targetjobs UK** | Software Development Engineering Intern - 2027 - London - Copy 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4486552698) | 1d ago |
 | **LSEG** | Intern - Software Engineer 🆕 | City Of London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4478472749) | 1d ago |
 | **DV Trading LLC** | Software Engineer Intern - Summer 2027 (DV Commodities) 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4451612522) | 1d ago |
@@ -104,7 +109,7 @@
 | **EY** | Technology Risk Graduate Programme - August 2027 intake 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4471486240) | 1d ago |
 | **EY** | Technology Risk Graduate Programme - September 2027 intake 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4471486259) | 1d ago |
 
-## AI & Machine Learning (42)
+## AI & Machine Learning (46)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -112,6 +117,10 @@
 | **Alpha Bank London** | Graduate AI Transformation Intern 🆕 | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4487134820) | today |
 | **JPMorganChase** | Applied AI Engineer, Markets Operations - Associate 🆕 | Greater London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4444981527) | today |
 | **Pinpoint Partners** | Chief AI Tech Officer (Graduate) 🆕 | Greater London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488742500) | today |
+| **targetjobs UK** | AI Engineer Internship 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4487925393) | today |
+| **targetjobs UK** | Summer 2027 AI Engineering Internship 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4487908674) | today |
+| **Faversham House** | Data & AI Automation Trainee 🆕 | East Grinstead, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4488876232) | today |
+| **Palladium: Make It Possible** | Associate, Data & AI, GISI Ignite 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488894986) | today |
 | **Palantir Technologies** | Software Engineer, Internship - Sovereign AI Systems 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4486940157) | 1d ago |
 | **Playdemic** | Client/AI Software Engineer Intern 🆕 | England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4477713158) | 1d ago |
 | **PA Consulting** | 2027 Summer Internship - Software & AI Systems – Cambridge 🆕 | Melbourn, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4478856779) | 1d ago |
@@ -185,13 +194,15 @@
 | **THG Ingenuity** | Junior People Data Analyst 🆕 | Manchester, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4485815789) | 1d ago |
 | **Stantec** | Graduate Transport Planner (Data Analyst) - Taunton - 2027 🆕 | Taunton, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4486368844) | 1d ago |
 
-## Data Engineering (9)
+## Data Engineering (11)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Confidential** | Data Engineering Intern 🆕 | United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4487168104) | today |
 | **Michael Page** | Junior Data Engineer 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488859119) | today |
 | **Aplos Data** | Associate Data Engineer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488822921) | today |
+| **ValStream Ltd** | Junior Data Engineer 🆕 | Reading, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487280818) | today |
+| **Haystack** | Junior Data Engineer 🆕 | Edinburgh, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487182073) | today |
 | **BAE Systems** | Summer Intern Data Engineer 🆕 | Gloucester, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4486875160) | 1d ago |
 | **Qube Research & Technologies** | 2027 - Internship, Data Engineering 🆕 | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4465074687) | 1d ago |
 | **Lendable** | Junior Data Engineer 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4466194454) | 1d ago |
@@ -199,12 +210,14 @@
 | **Elio.** | Associate Data & Analytics Engineer 🆕 | Greater London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4486446054) | 1d ago |
 | **Yunex Traffic** | Graduate Production Data Engineer 🆕 | Christchurch, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488192494) | 1d ago |
 
-## DevOps, Cloud & Networks (20)
+## DevOps, Cloud & Networks (22)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Sinara** | Infrastructure and DevOps Engineer (Junior/Graduate) 🆕 | Greater London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488853925) | today |
 | **LDMS** | Junior Infrastructure Engineer 🆕 | Cardiff, Wales, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488852032) | today |
+| **Fortray Global Service Limited** | Junior DevOps Engineer (Entry-Level) 🆕 | England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487945378) | today |
+| **Corpay** | Junior Network Engineer 🆕 | Walsall, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487949365) | today |
 | **Reply** | Graduate Cloud and AI Engineer 🆕 | Manchester Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4452245340) | 1d ago |
 | **Reply** | Graduate AI & Cloud Engineer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4484662380) | 1d ago |
 | **Symphony** | Placement, Site Reliability Engineering SRE 🆕 | Belfast, Northern Ireland, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4463348801) | 1d ago |
@@ -224,7 +237,7 @@
 | **TLScontact** | Junior Site Reliability Engineer 🆕 | England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488133923) | 1d ago |
 | **Graphcore** | Graduate Infrastructure Solutions Engineer 2027 🆕 | Bristol, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4485897901) | 1d ago |
 
-## Cybersecurity (24)
+## Cybersecurity (25)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -234,6 +247,7 @@
 | **National Grid** | Graduate System & Cyber, Interconnectors, Kent 🆕 | Sellindge, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487154540) | today |
 | **Tetra Tech Europe** | Graduate Security Consultant 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4471672787) | today |
 | **targetjobs UK** | Graduate Security Engineer 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487671598) | today |
+| **targetjobs UK** | Summer Internship Program 2027 - Cybersecurity Engineering Intern 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4487910713) | today |
 | **TTP plc** | Summer Internship - Cyber / AI Consultant - 2027 🆕 | Melbourn, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4473343595) | 1d ago |
 | **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) 🆕 | United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4433230351) | 1d ago |
 | **DV Trading LLC** | Security Engineer Intern - Summer 2027 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4469020513) | 1d ago |

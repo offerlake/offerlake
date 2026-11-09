@@ -2,16 +2,16 @@
 
 **Every offer, one lake.** Final-year internships and entry-level jobs in software, data, AI, DevOps and security across the UK, Europe, Africa, the Middle East and Asia, refreshed every day.
 
-**1530** open roles · updated 09 November 2026
+**1701** open roles · updated 09 November 2026
 
 | Region | Open roles |
 |---|--:|
-| [🇬🇧 United Kingdom](jobs/uk.md) | 221 |
-| [🇫🇷 France](jobs/france.md) | 246 |
-| [🇩🇪 Germany](jobs/germany.md) | 179 |
-| [🇪🇺 Rest of Europe](jobs/europe.md) | 486 |
-| [🌍 Africa & Middle East](jobs/africa-mena.md) | 67 |
-| [🌏 Asia](jobs/asia.md) | 331 |
+| [🇬🇧 United Kingdom](jobs/uk.md) | 235 |
+| [🇫🇷 France](jobs/france.md) | 295 |
+| [🇩🇪 Germany](jobs/germany.md) | 204 |
+| [🇪🇺 Rest of Europe](jobs/europe.md) | 528 |
+| [🌍 Africa & Middle East](jobs/africa-mena.md) | 96 |
+| [🌏 Asia](jobs/asia.md) | 343 |
 
 🎓 PFE, end-of-studies or thesis internship · 🆕 added today or yesterday
 
@@ -27,6 +27,22 @@
 | **Equancy \| Groupe EDG** | Stage Data Engineering (Pipelines/Data) – Paris/IDF – Gratification 1 500€ \| M2 - 6 mois 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488837550) | today |
 | **Endress+Hauser Group** | Thesis (w/m/d): Entwicklung einer Cloud-basierten Web-Applikation für ind. Analysatoren-Systeme 🎓 🆕 | Gerlingen, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4444940732) | today |
 | **Scania Group** | Master Thesis Student - Security Contracts for Compositional Assurance 🎓 🆕 | Södertälje, Stockholm County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4488835801) | today |
+| **Natixis Corporate & Investment Banking** | Stage - 6 mois - Développeur FullStack F/H 🎓 🆕 | Charenton-Le-Pont, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4462207369) | today |
+| **Alstom** | Stage - 6 mois - IA & Automatisation appliquées à la Trésorerie H/F 🎓 🆕 | Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487174336) | today |
+| **SAGEMCOM** | Stage de fin d'études - Ingénieur.e R&D en Intelligence Artificielle H/F 🎓 🆕 | Bois-Colombes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487908813) | today |
+| **LKAB** | Thesis work - Context Engineering for AI Agents in Enterprise Analytics 🎓 🆕 | Gällivare, Norrbotten County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4480990544) | today |
+| **LKAB** | Thesis work - Context Engineering for AI Agents in Enterprise Analytics 🎓 🆕 | Kiruna, Norrbotten County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4480994506) | today |
+| **Ericsson** | Bachelor Thesis: AI-Assisted Rx Selection for 6G MIMO 🎓 🆕 | Stockholm, Stockholm County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4487940396) | today |
+| **Scania Group** | Master's Thesis - AI-Assisted Automation of EMS Test Developmentcable 🎓 🆕 | Södertälje, Stockholm County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4488877764) | today |
+| **Saab** | Master Thesis 30 HP: Self-Improving AI for Automated AI Development 🎓 🆕 | Karlskoga, Örebro County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4488879588) | today |
+| **KPMG Tunisia** | Stagiaire PFE - Data : Data Quality augmentée par l’IA F/H 🎓 🆕 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4487185516) | today |
+| **KPMG Tunisia** | Stagiaire PFE - D365 F&O : Optimisation et automatisation du processus de clôture comptable avec D365 F&O : Apport des agents IA F/H 🎓 🆕 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4487191145) | today |
+| **KPMG Tunisia** | Stagiaire PFE - D365 F&O : Implémentation de la gestion des entrepôts dans le secteur automobile F/H 🎓 🆕 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4487176744) | today |
+| **KPMG Tunisia** | Stagiaire PFE - Client & Market : Optimisation du site web comme levier de Business Development et de génération d’opportunités commerciales F/H 🎓 🆕 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4487194033) | today |
+| **Societe Generale** | Stage PFE - R&D Software Engineer 🎓 🆕 | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4489107237) | today |
+| **Societe Generale** | Stage PFE - Software Engineer 🎓 🆕 | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4489112094) | today |
+| **Societe Generale** | Stage PFE - Quant Developer 🎓 🆕 | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4489108240) | today |
+| **Societe Generale** | Stage PFE – Initial Margin & Equities (Python) 🎓 🆕 | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4489107238) | today |
 | **Natixis Corporate & Investment Banking** | Stage - 6 mois - Développeur Java Microservice F/H 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4476432491) | 1d ago |
 | **Natixis Corporate & Investment Banking** | Stage - 6 mois - Développeur Big Data/Fullstack F/H 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4476434464) | 1d ago |
 | **SAGEMCOM** | Stage de fin d'études - Ingénieur.e Développement Informatique H/F 🎓 🆕 | Bois-Colombes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4485452684) | 1d ago |

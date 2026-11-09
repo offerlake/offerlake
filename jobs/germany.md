@@ -1,8 +1,8 @@
 # 🇩🇪 Germany
 
-[← All regions](../README.md) · **179** open roles
+[← All regions](../README.md) · **204** open roles
 
-## Software Engineering (55)
+## Software Engineering (58)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -20,6 +20,9 @@
 | **Rhenus Logistics** | (Junior) Automation Developer RPA 🆕 | Hilden, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487696337) | today |
 | **Würth Deutschland** | Praktikum Forschung und Entwicklung - System- und Plattformengineering für Elektrowerkzeuge (m/w/d) 🆕 | Künzelsau, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479391205) | today |
 | **Element Six** | Schülerpraktikum Fachinformatiker M/W/D 🆕 | Burghaun, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4350402045) | today |
+| **The Exploration Company** | Software Intern- Mission Control Center 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487929564) | today |
+| **MIO** | Internship- E-Commerce Web & Systems Intern (Erasmus+ Traineeship)) 🆕 | Magdeburg, Saxony-Anhalt, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487110762) | today |
+| **Scheidt & Bachmann** | Junior Software Developer (m/w/d) C++ mit Projekterfahrung 🆕 | Mönchengladbach, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487172753) | today |
 | **Agile Robots SE** | Full-Stack Developer Intern (m/f/d) Robotics Data Collection 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4485836251) | 1d ago |
 | **Arteus Energy** | Software Engineering Intern - Renewable Energy Scaleup 🆕 | Karlsruhe, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4485511480) | 1d ago |
 | **KUKA** | Praktikum im Bereich Software Engineering Applications (m/w/d) 🆕 | Augsburg, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4484452071) | 1d ago |
@@ -62,7 +65,7 @@
 | **Mercedes-Benz AG** | Praktikant*in Controlling & Testautomatisierung Antriebssoftware-Entwicklung 🆕 | Sindelfingen, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4485547718) | 1d ago |
 | **conet** | Junior Consultant für Informationssicherheit (m/w/d) 🆕 | Bonn, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4485461982) | 1d ago |
 
-## AI & Machine Learning (39)
+## AI & Machine Learning (46)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -73,6 +76,13 @@
 | **BCG Platinion** | AI Associate (all genders) - BCG Platinion 🆕 | Cologne, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4435540994) | today |
 | **BCG Platinion** | AI Associate (all genders) - BCG Platinion 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4435548722) | today |
 | **FUTRUE** | Trainee Digital Transformation & AI 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4457283924) | today |
+| **Munich Re** | Intern LLM Access and agent platform 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4488874837) | today |
+| **BMW Group** | Intern Agentic AI and Industrial Foundation Models (f/m/x) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487186258) | today |
+| **SQLI** | Trainee AI Consultant (m/w/d) 🆕 | Dortmund, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4489114301) | today |
+| **Celonis** | Associate Applied (AI) Value Engineer (DACH) - Orbit Program 🆕 | Munich, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487178605) | today |
+| **TRUMPF** | Junior AI Applied Consultant (w/m/d) 🆕 | Ditzingen, Baden-Württemberg, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487943359) | today |
+| **BMW Group** | Praktikant Qualitätsmanagement Fahrzeugdistribution KI und Analytics (w/m/x) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487168907) | today |
+| **BCG Platinion** | AI Associate (all genders) - BCG Platinion 🆕 | Stuttgart, Baden-Württemberg, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4435555464) | today |
 | **TRUSTEQ GmbH** | AI Developer Intern (m/w/d) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4485841126) | 1d ago |
 | **Huawei** | Intern - Software Engineer, Spatial AI Agent Platform 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4486558716) | 1d ago |
 | **Apple** | Internship - Software Engineering - AI-Augmented Static Code Analysis 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4486973546) | 1d ago |
@@ -106,7 +116,7 @@
 | **Deutsche Apotheker- und Ärztebank - apoBank** | Trainee KI Anwendungen IT (Start 01.04.2027) (m/w/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487285622) | 1d ago |
 | **Delta Capacity** | Intern AI and Automation 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4488128938) | 1d ago |
 
-## Data Science & Analytics (33)
+## Data Science & Analytics (37)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -115,6 +125,10 @@
 | **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Hamburg, Hamburg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487913439) | today |
 | **Swiss Life Deutschland** | (Junior) Data Analyst (m/w/d) (befristet) 🆕 | Hannover, Lower Saxony, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487145502) | today |
 | **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Frankfurt, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487903680) | today |
+| **BASF** | Internship Management Consulting - Data Science/Data Analytics (m/f/d) 🆕 | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4482529362) | today |
+| **PwC Deutschland** | Praktikum Forensic - Data Analytics (w/m/d) 🆕 | Frankfurt, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479364079) | today |
+| **PwC Deutschland** | Praktikum Forensic - Data Analytics (w/m/d) 🆕 | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479351513) | today |
+| **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487918461) | today |
 | **Simon-Kucher** | Praktikum Associate Consultant Healthcare & Life Sciences – Data Science (m/w/d) 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4459298464) | 1d ago |
 | **Simon-Kucher** | Praktikum Associate Consultant Healthcare & Life Sciences – Data Science (m/w/d) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4459292746) | 1d ago |
 | **EY** | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) 🆕 | Eschborn, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4320249074) | 1d ago |
@@ -144,13 +158,14 @@
 | **IBM** | Associate Data Scientist (m/w/d) 🆕 | Magdeburg, Saxony-Anhalt, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4485090080) | 1d ago |
 | **IBM** | Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x) 🆕 | Ehningen, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4477367652) | 1d ago |
 
-## Data Engineering (15)
+## Data Engineering (16)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **BRL BOEGE ROHDE LUEBBEHUESEN** | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4488833511) | today |
 | **Vesterling AG** | Junior Consultant BI \| OLAP, Controlling, SQL, ETL \| bis 50% Home-Office möglich (mwd) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/3826412208) | today |
 | **Vesterling AG** | Junior Consultant BI \| OLAP, Controlling, SQL, ETL \| bis 50% Home-Office möglich (mwd) 🆕 | Wiesbaden, Hesse, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/3826410291) | today |
+| **Grainset Data** | Junior Data Engineer 🆕 | Hamburg, Hamburg, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487955040) | today |
 | **Deutsche Bundesbank** | Praktikum im Bereich Data Engineering/Data Science des Generaldirektorats Finanzstabilität 🆕 | Frankfurt Am Main, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4485590305) | 1d ago |
 | **Novo AI** | Data Engineer Intern (Mandatory/Pflichtpraktikum) (w/m/d) 🆕 | Hannover, Lower Saxony, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4484629670) | 1d ago |
 | **Deloitte** | Praktikant AI & Data Engineering (m/w/d) in Stuttgart 🆕 | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4461536537) | 1d ago |
@@ -164,12 +179,13 @@
 | **Deloitte** | Praktikant AI & Data Engineering (m/w/d) 🆕 | Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4461547295) | 1d ago |
 | **Deloitte** | Praktikant AI & Data Engineering (m/w/d) in Hamburg 🆕 | Hamburg, Hamburg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4461530665) | 1d ago |
 
-## DevOps, Cloud & Networks (22)
+## DevOps, Cloud & Networks (23)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Vesterling AG** | Junior OpenShift Berater \| Kubernetes, Docker Swarm, DevOps, Orchestrierung \| Remote (mwd) 🆕 | Munich, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4417498041) | today |
 | **Endress+Hauser Group** | Thesis (w/m/d): Entwicklung einer Cloud-basierten Web-Applikation für ind. Analysatoren-Systeme 🎓 🆕 | Gerlingen, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4444940732) | today |
+| **SAP** | SAP Technology Associate Consultant, RISE and Sovereign Cloud (f/m/d) 🆕 | Garching, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487169805) | today |
 | **Joyson Safety Systems Hungary** | Praktikum (all genders) für den Bereich AI Infrastructure(1079) 🆕 | Aschaffenburg, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487281292) | 1d ago |
 | **Almedia** | Junior Engineer (Typescript / Python / DevOps / AI) 🆕 | Berlin, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4479059846) | 1d ago |
 | **DYMATRIX** | (Junior) Cloud Data Engineer (all genders) 🆕 | Hamburg, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4474031316) | 1d ago |
@@ -191,13 +207,22 @@
 | **adesso SE** | (Associate) (DevOps) Azure Administrator/Engineer (all genders) 🆕 | Leipzig, Saxony, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4486975633) | 1d ago |
 | **adesso SE** | (Associate) (DevOps) Azure Administrator/Engineer (all genders) 🆕 | Stralsund, Mecklenburg-West Pomerania, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4486975632) | 1d ago |
 
-## Cybersecurity (15)
+## Cybersecurity (24)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Hyundai AutoEver Europe GmbH** | (Junior) Security EDR Engineer 🆕 | Offenbach Am Main, Hesse, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487162538) | today |
 | **Wavestone** | Associate Consultant Cyber Security (all genders) 🆕 | Ulm, Baden-Württemberg, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4476027099) | today |
 | **McDermott Will & Schulte** | Associate (m/w/d) mit zwei bis vier Jahren Berufserfahrung im Bereich Cybersecurity, AI & Privacy 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4434629643) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487925275) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Hamburg, Hamburg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487916406) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487914486) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Frankfurt, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487904668) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487905620) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Hannover, Lower Saxony, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487902824) | today |
+| **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487917383) | today |
+| **PwC Deutschland** | Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479365047) | today |
+| **PwC Deutschland** | Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479358290) | today |
 | **BRL BOEGE ROHDE LUEBBEHUESEN** | Praktikant (m/w/d) im Bereich Cyber Security 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4488816106) | 1d ago |
 | **Murrelektronik** | Praktikum im Bereich Information Security - ISMS & Projektmanagement (m/w/d) 🆕 | Oppenweiler, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487268818) | 1d ago |
 | **Würth Deutschland** | Praktikum Forschung und Entwicklung - Embedded Systems Security (m/w/d) 🆕 | Künzelsau, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479378657) | 1d ago |

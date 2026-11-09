@@ -1,8 +1,8 @@
 # 🌏 Asia
 
-[← All regions](../README.md) · **331** open roles
+[← All regions](../README.md) · **343** open roles
 
-## Software Engineering (94)
+## Software Engineering (99)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -28,6 +28,11 @@
 | **JAC Recruitment** | 【Open to Fresh Graduates】Junior System Engineer/Software Engineer｜日本語力を活かして活躍 🆕 | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | Entry level | [Apply](https://www.linkedin.com/jobs/view/4483723512) | today |
 | **FDM Group** | Software Engineering Graduate Programme (Jan Start Date) 🆕 | Hong Kong, Hong Kong | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487690057) | today |
 | **FDM Group** | IT Production Engineering Graduate Programme (Jan Start Date) 🆕 | Hong Kong, Hong Kong | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487675867) | today |
+| **Kaleris** | Associate Software Engineer Intern - YMS 🆕 | Chennai, Tamil Nadu, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4471322071) | today |
+| **Nike** | Software Engineer I, ITC 🆕 | Karnataka, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4488888905) | today |
+| **Aftershoot** | Backend Engineer - SDE 1 🆕 | Delhi, Delhi, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489110432) | today |
+| **Tower Research Capital** | Software Engineer, C++ - 6 Month Internship Opportunity 🆕 | Singapore | Internship | [Apply](https://www.linkedin.com/jobs/view/4480938154) | today |
+| **Motorola Solutions** | Software Developer Intern 🆕 | Taman Pulau Pinang, Penang, Malaysia | Internship | [Apply](https://www.linkedin.com/jobs/view/4480947501) | today |
 | **GeminiSoft Technologies Pvt. Ltd** | Software Engineer Intern 🆕 | Bengaluru East, Karnataka, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4486378372) | 1d ago |
 | **ProductNova** | Full Stack Development Internship in Bangalore 🆕 | Bengaluru, Karnataka, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4486480518) | 1d ago |
 | **Tammina Infotech Pvt.Ltd** | Intern – Software Development 🆕 | Visakhapatnam, Andhra Pradesh, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4485014304) | 1d ago |
@@ -101,7 +106,7 @@
 | **Bybit** | Software Development Engineer in Test (SDET) Intern 🆕 | Hong Kong, Hong Kong | Internship | [Apply](https://www.linkedin.com/jobs/view/4487611014) | 1d ago |
 | **Data Intellect** | Graduate STEM Developer 🆕 | Hong Kong, Hong Kong | Entry level | [Apply](https://www.linkedin.com/jobs/view/4486173393) | 1d ago |
 
-## AI & Machine Learning (90)
+## AI & Machine Learning (92)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -118,6 +123,8 @@
 | **Ericsson** | LLM Post-Train Eng. Early Career Program 🆕 | Yokohama, Kanagawa, Japan | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487683117) | today |
 | **TikTok** | AI Evaluation & Enablement Specialist Intern (TikTok ADSO) - 2027 Start 🆕 | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | Internship | [Apply](https://www.linkedin.com/jobs/view/4479964916) | today |
 | **TikTok** | AI Evaluation & Enablement Specialist Graduate (TikTok ADSO) - 2027 Start 🆕 | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | Entry level | [Apply](https://www.linkedin.com/jobs/view/4479969819) | today |
+| **Product Manager Accelerator** | AI Engineer Intern - AI/ML/GenAI Design & Development 🆕 | India | Internship | [Apply](https://www.linkedin.com/jobs/view/4489114587) | today |
+| **Enverus** | Technical Product Intern – GenAI - 26383 🆕 | Bengaluru, Karnataka, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4487932349) | today |
 | **TAXOSMART** | Artificial Intelligence (AI) Internship in Mumbai 🆕 | Mumbai Metropolitan Region, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4487578287) | 1d ago |
 | **Dexter's Tech** | Machine Learning Intern 🆕 | India | Internship | [Apply](https://www.linkedin.com/jobs/view/4488768709) | 1d ago |
 | **ThinkNovaa** | Machine Learning Intern 🆕 | India | Internship | [Apply](https://www.linkedin.com/jobs/view/4487643808) | 1d ago |
@@ -196,7 +203,7 @@
 | **JCAP** | Intern - Risk Performance & AI Automation 🆕 | Hong Kong, Hong Kong | Internship | [Apply](https://www.linkedin.com/jobs/view/4479765340) | 1d ago |
 | **Point72** | 2027 MI Data Research & AI Intern 🆕 | Hong Kong | Internship | [Apply](https://www.linkedin.com/jobs/view/4488401367) | 1d ago |
 
-## Data Science & Analytics (62)
+## Data Science & Analytics (65)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -206,6 +213,9 @@
 | **OCBC** | Internship: Global Markets, Business Management Unit/System Solution Analytics [Jan - Jun 2027] 🆕 | Singapore, Singapore | Internship | [Apply](https://www.linkedin.com/jobs/view/4472014988) | today |
 | **MSD** | Intern, D&L Trade Compliance Data Analyst 🆕 | Singapore, Singapore | Internship | [Apply](https://www.linkedin.com/jobs/view/4427927574) | today |
 | **Doo Group** | Junior BI Analyst 🆕 | Greater Kuala Lumpur, Malaysia | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487654857) | today |
+| **Deutsche Bank** | Xtrackers Product Specialist (Associate) – Indexing, Portfolio Analytics & Investment Intelligence 🆕 | Mumbai, Maharashtra, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489137082) | today |
+| **PwC Acceleration Center India** | BI Engineer- Associate- Analytics as Service - Operate 🆕 | Bengaluru East, Karnataka, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4450805509) | today |
+| **Tencent** | Data Science Intern 🆕 | Singapore, Singapore | Internship | [Apply](https://www.linkedin.com/jobs/view/4480996103) | today |
 | **Dexter's Tech** | Data Science Intern 🆕 | India | Internship | [Apply](https://www.linkedin.com/jobs/view/4488778021) | 1d ago |
 | **Vortenza Systems** | Data Science Intern 🆕 | India | Internship | [Apply](https://www.linkedin.com/jobs/view/4488774223) | 1d ago |
 | **ThinkNovaa** | Data Science Intern 🆕 | India | Internship | [Apply](https://www.linkedin.com/jobs/view/4487633926) | 1d ago |
@@ -321,7 +331,7 @@
 | **Hilti Asia IT Services** | Internship - IT Infrastructure 🆕 | Petaling Jaya, Selangor, Malaysia | Internship | [Apply](https://www.linkedin.com/jobs/view/4484624685) | 1d ago |
 | **Peoplebank Asia** | Cloud DevOps Engineer I Financial Services 🆕 | Tsuen Wan District, Hong Kong | Entry level | [Apply](https://www.linkedin.com/jobs/view/4486971318) | 1d ago |
 
-## Cybersecurity (37)
+## Cybersecurity (39)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -332,6 +342,8 @@
 | **Alvarez & Marsal** | Associate, Security Global Risk and Compliance - Global Capability Center 🆕 | Gurugram, Haryana, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4480964492) | today |
 | **Crossbow Cybersecurity** | Associate - Security Engineer 🆕 | Bengaluru, Karnataka, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487902463) | today |
 | **PwC Singapore** | Risk Services - Cybersecurity Associate (July 2027 Intake) 🆕 | Singapore | Entry level | [Apply](https://www.linkedin.com/jobs/view/4434368188) | today |
+| **Northern Trust** | Associate, Cyber Sec Eng 🆕 | Pune Division, Maharashtra, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4478268127) | today |
+| **Horizontal Talent** | Junior Cyber Threat & Vulnerability Analyst 🆕 | Petaling Jaya, Selangor, Malaysia | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489104469) | today |
 | **PwC Acceleration Center India** | Cyber R&R - ER&CS - Data Analytics - Associate - HYD/BLR/KOL/MUM 🆕 | Bengaluru East, Karnataka, India | Entry level | [Apply](https://www.linkedin.com/jobs/view/4462808267) | 1d ago |
 | **Irdeto** | SOC Intern 🆕 | Noida, Uttar Pradesh, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4488194751) | 1d ago |
 | **ZANSKAR RESEARCH** | Cyber Security Intern 🆕 | Greater Bengaluru Area, India | Internship | [Apply](https://www.linkedin.com/jobs/view/4485814877) | 1d ago |

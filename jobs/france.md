@@ -1,8 +1,8 @@
 # 🇫🇷 France
 
-[← All regions](../README.md) · **246** open roles
+[← All regions](../README.md) · **295** open roles
 
-## Software Engineering (60)
+## Software Engineering (76)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -27,6 +27,22 @@
 | **Renault Group** | CS27 BAC+4 - Stage - Chargé d'automatisation informatique au sein du process Emboutissage (H/F) 🆕 | Guyancourt, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487686783) | today |
 | **Thales** | STAGE - Développeur Boot sécurisé F/H 🆕 | Gennevilliers, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480522898) | today |
 | **MBDA** | Stage Logiciel : Conception d'une IHM d'identification F/H 🆕 | Le Plessis-Robinson, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4472020512) | today |
+| **Stellantis** | Stage : Développeur full stack TypeScript (dominanteback-end) 🆕 | Versailles, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4470808994) | today |
+| **Natixis Corporate & Investment Banking** | Stage - 6 mois - Développeur FullStack F/H 🎓 🆕 | Charenton-Le-Pont, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4462207369) | today |
+| **Thales** | STAGE - Ingénieur Développement Logiciel et Optimisation de Performances - F/H 🆕 | Bordeaux, Nouvelle-Aquitaine, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480971697) | today |
+| **Réseau de Transport d'Électricité** | Stage - Développeur d'outils informatiques et numériques F/H 🆕 | Marseille, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487912733) | today |
+| **Sopra Steria** | Stage - Développeur(se) Java/Angular - Services Publics - Toulouse 🆕 | Colomiers, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488880937) | today |
+| **Bosch France** | Stagiaire Développeur Full Stack F/H 🆕 | Vénissieux, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489104480) | today |
+| **AXA en France** | Software engineer (F/H) - stage 🆕 | Wasquehal, Hauts-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487190375) | today |
+| **Toyota Motor Manufacturing France** | STAGE - Ingénieur Développement - F/H 🆕 | Onnaing, Hauts-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487911922) | today |
+| **Edvance** | Stage - Ingénieur Développement d'Outils F/H 🆕 | Montrouge, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487926216) | today |
+| **Atos** | Stage radio logicielle mode interception d'un open-source cellulaire 5G H/F 🆕 | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487179164) | today |
+| **Sopra Steria** | Stage - Développeur(se) Java Fullstack – Services Financiers – Le Mans 🆕 | Le Mans, Pays De La Loire, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488890664) | today |
+| **STMicroelectronics France** | STAGE - Développement d'une application Android NFC wallet F/H 🆕 | Biot, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489119597) | today |
+| **CS GROUP** | Stage - Développeur(se) Intégrateur(se) .NET / C# / C++ - Transport - Aix-en-Provence 🆕 | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488881956) | today |
+| **Sopra Steria** | Stage - Développeur(se) Data & Java - Aeroline - Toulouse 🆕 | Colomiers, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488886827) | today |
+| **STMicroelectronics France** | STAGE - Automatisation des tests unitaires pour le développement logiciel embarqué - F/H 🆕 | Le Bourget-Du-Lac, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489123516) | today |
+| **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Brest 🆕 | Guipavas, Brittany, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488881926) | today |
 | **Natixis Corporate & Investment Banking** | Stage - 6 mois - Développeur Java Microservice F/H 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4476432491) | 1d ago |
 | **Skynopy** | Software Engineer Internship 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487392932) | 1d ago |
 | **Back Market** | Software Engineer Intern 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488461182) | 1d ago |
@@ -67,7 +83,7 @@
 | **Thales** | STAGE - Développeur SysOps – H/F 🆕 | Vélizy-Villacoublay, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480542079) | 1d ago |
 | **BPCE Solutions informatiques** | STAGE - Développeur Solutions Technologiques du SI (F/H) - BORDEAUX 🆕 | Bruges, Nouvelle-Aquitaine, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4485517506) | 1d ago |
 
-## AI & Machine Learning (58)
+## AI & Machine Learning (74)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -94,6 +110,22 @@
 | **SERMA Safety and Security** | Stagiaire Méthodes formelles / IA 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487132728) | today |
 | **Atos** | Stage - Market Intelligence & AI 🆕 | Puteaux, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4478243946) | today |
 | **Atos** | Stage - Market Intelligence & AI 🆕 | Bezons, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4478251645) | today |
+| **Siemens Digital Industries Software** | Stage - Optimisation de performances logicielles C++ assistée par IA f/h - Strategic Student Program 🆕 | Villeurbanne, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487928674) | today |
+| **Siemens Digital Industries Software** | Stage - AI-Assisted Performance Optimization of Simcenter Amesim GUI f/m - Strategic Student Program 🆕 | Villeurbanne, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487934501) | today |
+| **Dassault Systèmes** | STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H) 🆕 | Vélizy-Villacoublay, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4464301072) | today |
+| **Renault Group** | CS27 Bac+5 - Stage Ingénieur Data/IA - Machine Learning pour la validation ADAS (H/F) 🆕 | Aubevoye, Normandy, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487933296) | today |
+| **Stellantis** | Stage : Traitement par IA de données multimodales pour l'analyse de causes racines 🆕 | Poissy, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487176737) | today |
+| **Thales** | STAGE - Ingénieur IA - Inversion des mesures satellitaires de CO₂ - F/H 🆕 | Toulouse, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480968749) | today |
+| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – IA pour le médical (F/H) 🆕 | Valbonne, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4464093122) | today |
+| **Orange** | Stage Data Analyst spécialisé outils LLM F/H 🆕 | Arcueil, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487909863) | today |
+| **Thales** | STAGE - Agents d'IA et données synthétiques pour le renseignement - F/H 🆕 | Vélizy-Villacoublay, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480968747) | today |
+| **Alstom** | Stage - 6 mois - IA & Automatisation appliquées à la Trésorerie H/F 🎓 🆕 | Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487174336) | today |
+| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Deep learning et 3D (F/H) 🆕 | Vélizy-Villacoublay, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4464096105) | today |
+| **SAGEMCOM** | Stage de fin d'études - Ingénieur.e R&D en Intelligence Artificielle H/F 🎓 🆕 | Bois-Colombes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487908813) | today |
+| **DEEP** | Stage - Ingénieur IA agentique (H/F) 🆕 | Levallois-Perret, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487157672) | today |
+| **Thales** | STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H 🆕 | Bordeaux, Nouvelle-Aquitaine, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480975582) | today |
+| **TotalEnergies** | Stage - IA et automatisation appliquées à l'ingénierie H/F 🆕 | Courbevoie, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489116192) | today |
+| **Quandela** | AI for Quantum Intern (H1/2027) 🆕 | Massy, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487906963) | today |
 | **Sia** | Final year internship - Data Scientist & AI Consultant 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4486119935) | 1d ago |
 | **CHANEL** | STAGE - DATA SCIENCE ET IA APPLIQUÉES À LA R&D H/F 🆕 | Pantin, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4479364840) | 1d ago |
 | **Safran.AI (ex Preligens)** | Stage - Deep Learning Scientist (H/F) 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4488081589) | 1d ago |
@@ -130,7 +162,7 @@
 | **SAGEMCOM** | Stage de fin d'études - Ingénieur.e Développement IA H/F 🎓 🆕 | Bois-Colombes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4485450748) | 1d ago |
 | **BASSETTI Group** | Stage - Ingénieur Data Science Ml H/F 🆕 | Grenoble, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4473247454) | 1d ago |
 
-## Data Science & Analytics (56)
+## Data Science & Analytics (67)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -148,6 +180,17 @@
 | **SAGEMCOM** | Stage de fin d'études - Ingénieur.e Systèmes d'Information Data & Business Intelligence H/F 🎓 🆕 | Bois-Colombes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487681466) | today |
 | **Coty** | Internship/Media Analytics assistant 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4470324015) | today |
 | **Extia** | Consultant BI / Consultant en IT décisionnelle junior (H/F) 🆕 | Rouen, Normandy, France | Entry level | [Apply](https://www.linkedin.com/jobs/view/4034046965) | today |
+| **Bel** | STAGE - Data Scientist (H/F/X) - Janvier 2027 🆕 | Suresnes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487177491) | today |
+| **AXA en France** | Data scientist Actuaire (F/H) - stage 🆕 | Marseille, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487175935) | today |
+| **Infotel** | Data Scientist Junior (H/F) 🆕 | Toulouse, Occitanie, France | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487195170) | today |
+| **TRANSATEL (an NTT company)** | Stage - Data Analytics & Revenue Assurance H/F 🆕 | Courbevoie, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487165998) | today |
+| **Sodebo** | Stage Data Analyst H/F 🆕 | Montaigu-Vendée, Pays De La Loire, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487161994) | today |
+| **HomeExchange** | Data Analyst - Stage 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487928634) | today |
+| **Thales** | STAGE Data Analyst - F/H 🆕 | Vélizy-Villacoublay, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489120430) | today |
+| **AXA en France** | Data analyst - Lutte contre la fraude (F/H) - stage 🆕 | Nanterre, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487196128) | today |
+| **Crossbeam** | Data Analyst, Revenue Operations Intern (M/F/X) 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487934849) | today |
+| **Louis Vuitton** | Stage - Business Intelligence(F/H) 🆕 | Malissard, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489110727) | today |
+| **STMicroelectronics France** | STAGE - Qualité des fournisseurs et des équipement - Data Analyst F/H 🆕 | Rousset, Provence-Alpes-Côte D'Azur, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489136037) | today |
 | **Vusion** | Data Scientist - stage 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487113162) | 1d ago |
 | **Abeille Assurances** | Data Scientist (F/H) - Stage 🆕 | Bois-Colombes, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487021814) | 1d ago |
 | **CHANEL** | STAGE - Data science, modélisation prédictive & analyse d’images 🆕 | Pantin, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4485743548) | 1d ago |
@@ -214,12 +257,16 @@
 | **TRANSITIONS** | Stage Data Engineer/Analyst Approvisionnement responsable (H/F) 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4474821194) | 1d ago |
 | **CGI** | Stage : Data Engineer F/H 🆕 | Greater Montpellier Metropolitan Area, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4486404359) | 1d ago |
 
-## DevOps, Cloud & Networks (25)
+## DevOps, Cloud & Networks (29)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Réseau de Transport d'Électricité** | Stage - Appui aux études géomatiques sur le réseau électrique F/H 🆕 | Paris-L’Hôpital, Bourgogne-Franche-Comté, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487901071) | today |
 | **Parthena Consultant** | Stagiaire Administrateur Systèmes et Réseaux (F/H) 🆕 | Boulogne-Billancourt, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4482504204) | today |
+| **Worldline** | Stagiaire - Modélisation et Monitoring de l'impact du Cloud (F/H) 🆕 | Seclin, Hauts-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489102961) | today |
+| **Siemens** | Stage - Ingénieur DevOps / CI-CD (F/H) 🆕 | Châtillon, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487935492) | today |
+| **Thales** | STAGE- Ingénieur DevOps/ IA - Conception d'une plateforme de gestion projets logiciels - F/H 🆕 | Toulouse, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480979327) | today |
+| **Thales** | STAGE - Ingénieur DevOps/ Cloud - Étude et intégration d’un socle d’échange de données aéronautiques SWIM - F/H 🆕 | Toulouse, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480963940) | today |
 | **Thales** | STAGE – Ingénieur Fullstack Mobile & Réseau - F/H 🆕 | Meudon, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487573905) | 1d ago |
 | **Thales** | STAGE DevOps Chaîne CI/CD – F/H 🆕 | Vélizy-Villacoublay, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4486489497) | 1d ago |
 | **Thales** | STAGE -  DevOps : Modernisation d’un environnement CI/CD - F/H 🆕 | Gennevilliers, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4479517255) | 1d ago |
@@ -244,12 +291,14 @@
 | **Bull** | Stage - Simulation de BMC et cluster pour l'administration d'infrastructures HPC et IA R&D (H/F) 🆕 | Échirolles, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4486181148) | 1d ago |
 | **Thales** | STAGE - Ingénieur Cloud DevOps & IA Agentique F/H 🆕 | Rennes, Brittany, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4486159668) | 1d ago |
 
-## Cybersecurity (29)
+## Cybersecurity (31)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Thales** | Stage Bac+5 - Développement d’une plateforme de virtualisation Cyber – F/H 🆕 | Gennevilliers, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4480534596) | today |
 | **French cyber command** | Stage - Gestion de projet en cyberprotection 🆕 | Saint-Jacques-De-La-Lande, Brittany, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487143708) | today |
+| **Orange Business** | STAGE Ingénieur(e) Cybersécurité spécialisé(e) en PKI, CLM, et DLP H/F 🆕 | Nanterre, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4489103843) | today |
+| **Crédit Agricole Technologies et Services** | Stage - Assistant.e Chef de projet Cybersécurité (F/H) 🆕 | Lyon, Auvergne-Rhône-Alpes, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487167643) | today |
 | **Alan** | Security Associate - Internship 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487242975) | 1d ago |
 | **Thales** | STAGE - Analyse et remédiations de cybersécurité des environnements de test - F/H 🆕 | Limours, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4487039347) | 1d ago |
 | **Telespazio** | Stage - Ingénieur Cybersécurité - Benchmark de pares-feux (F/H) 🆕 | Toulouse, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4474048748) | 1d ago |
