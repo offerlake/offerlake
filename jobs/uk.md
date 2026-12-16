@@ -1,8 +1,8 @@
 # 🇬🇧 United Kingdom
 
-[← All regions](../README.md) · **828** open roles
+[← All regions](../README.md) · **862** open roles
 
-## Software Engineering (348)
+## Software Engineering (361)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -19,6 +19,19 @@
 | **Elite Talent Consultants** | Junior Software Engineer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4500739043) | today |
 | **Fenics Market Data** | Junior Developer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501483073) | today |
 | **Quant Capital** | Research Developer - Graduate 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4440437904) | today |
+| **Samsara** | Software Engineering Internship - London 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503068344) | today |
+| **targetjobs UK** | Internship - Software Engineer 🆕 | Oxford, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4502148107) | today |
+| **Roku** | Software Engineering Internship Program (Summer 2027) 🆕 | Cambridge, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503076686) | today |
+| **Roku** | Software Engineering Internship Program (Summer 2027) 🆕 | Manchester, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503073820) | today |
+| **targetjobs UK** | Graduate Software Engineer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501874350) | today |
+| **QinetiQ** | Embedded Software Engineering Graduate - UKI 2027 🆕 | Great Malvern, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502112829) | today |
+| **Quell** | Graduate R&D Software Engineer 🆕 | Cambridge, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4449868298) | today |
+| **Concurrent** | Graduate Embedded Software Engineer 🆕 | Theale, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503065747) | today |
+| **Manchester University NHS Foundation Trust** | Junior RPA Developer 🆕 | Manchester, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503088618) | today |
+| **Samsara** | Software Engineering Internship - London 🆕 | Colchester, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503071215) | today |
+| **_nology** | Junior Technology Consultant Opportunities \| Newcastle \| Software Engineering 🆕 | Newcastle Upon Tyne, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4497190733) | today |
+| **Samsara** | Software Engineering Internship - London 🆕 | Bolton, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503071216) | today |
+| **Samsara** | Software Engineering Internship - London 🆕 | Leeds, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503055824) | today |
 | **The Ad Spend** | Software Engineering Intern | Greater London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501258297) | 2d ago |
 | **Siemens Healthineers** | R&D Electronics & Software Engineering Intern | Oxford, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4499591403) | 2d ago |
 | **Manchester Digital** | Student Placement Junior Software Developer - HM Land Registry - EO | Manchester, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4500974875) | 2d ago |
@@ -193,27 +206,23 @@
 | **Aon** | Aon Summer Internship Programme 2027 - Actuarial Consulting - Pensions (Regional Locations) | St Albans, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4478702955) | 20d ago |
 | **Aon** | Aon Industrial Placement Programme 2027 - Actuarial Consulting - Pensions | Epsom, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4478719311) | 20d ago |
 | **targetjobs UK** | 2027 Technology Industrial Placement Programme | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4495027563) | 20d ago |
-| **G-Research** | Software Engineer Intern | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4493425662) | 21d ago |
-| **Vivacity Tech PBC** | Software Development Intern | Northern Ireland, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4494712763) | 21d ago |
-| **Siemens** | Mobile Communications Intern (12 months) | Poole, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4478196878) | 21d ago |
-| **targetjobs UK** | Graduate - Software Engineering | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4494932066) | 21d ago |
-| **Konecranes** | Junior Software Engineer | Doncaster, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4493428313) | 21d ago |
-| **M J QUINN INTEGRATED SERVICES LIMITED** | JUNIOR SOFTWARE DEVELOPER | Lancashire, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4494748503) | 21d ago |
-| **FDM Group** | Software Engineer - Graduate Programme - Edinburgh | Edinburgh, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4493414002) | 21d ago |
-| **Synechron** | Junior Java/Scala Developer | Glasgow, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4493402979) | 21d ago |
-| **Motorola Solutions** | Junior Full Stack Engineer | Edinburgh, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4494152716) | 21d ago |
-| **MJ Quinn** | Junior Software Engineer | Lancaster, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4493091977) | 21d ago |
-| **Plexus Tech** | Software Developer Junior | Milton Keynes, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4493427445) | 21d ago |
-| **targetjobs UK** | Electronics/Software Placement Student | Newtownabbey, Northern Ireland, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4494924292) | 21d ago |
-| **Aon** | Aon Industrial Placement Programme 2027 - Actuarial Consulting - Pensions | Leeds, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4478722175) | 21d ago |
 
-## AI & Machine Learning (162)
+## AI & Machine Learning (171)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **targetjobs UK** | Graduate - Enterprise Leadership Programme - Technology & AI 🆕 | Edinburgh, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501495225) | today |
 | **Vela Software** | M&A AI Analyst (Recent Graduates) 🆕 | City Of Bristol, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502748084) | today |
 | **Myn** | Junior Machine Learning Software Engineer 🆕 | United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502656547) | today |
+| **Reply** | Graduate AI & Software Engineer 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501163358) | today |
+| **WSP in the UK & Ireland** | Junior AI Engineer 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503085135) | today |
+| **Microsoft** | Applied Scientist Intern - Robust Multi-Person Detection 🆕 | Cambridge, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503207719) | today |
+| **Microsoft** | Applied Scientist Intern - Conversational Agents 🆕 | Cambridge, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503218339) | today |
+| **Roku** | AI Engineering Internship Program (Summer 2027) 🆕 | Manchester, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503086170) | today |
+| **WSP in the UK & Ireland** | Junior AI Engineer 🆕 | Birmingham, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503082256) | today |
+| **WSP in the UK & Ireland** | Junior AI Engineer 🆕 | Didcot, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503073750) | today |
+| **Roku** | AI Engineering Internship Program (Summer 2027) 🆕 | Cambridge, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4503082324) | today |
+| **WSP in the UK & Ireland** | Junior AI Engineer 🆕 | Bristol, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503084199) | today |
 | **Sompo** | AI Solutions Developer Trainee | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501260207) | 2d ago |
 | **targetjobs UK** | Graduate AI Analyst | Swansea, Wales, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501241232) | 2d ago |
 | **McLaren Automotive Ltd** | People & Culture Industrial Placement 2027: People Analytics & AI | Woking, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4500301217) | 2d ago |
@@ -374,7 +383,7 @@
 | **Brunel University of London** | KTP Associate - AI Software Developer - 17133 | Uxbridge, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490293868) | 30d ago |
 | **targetjobs UK** | UK Summer Internship 2027 - Solutions AI LAB | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4490258246) | 30d ago |
 
-## Data Science & Analytics (118)
+## Data Science & Analytics (124)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -382,6 +391,12 @@
 | **National Physical Laboratory (NPL)** | Graduate Data Scientist 🆕 | Glasgow, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501490658) | today |
 | **CRU** | Data Science Associate 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4500737957) | today |
 | **RedRock Resourcing** | Junior Data Analyst/Engineer - SQL/Python - Bristol - New Role 🆕 | City Of Bristol, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501451765) | today |
+| **Barclays** | 2027 Customer and Digital - Data Science Summer Internship Programme London 🆕 | London, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501111707) | today |
+| **WSP in the UK & Ireland** | Junior Data Scientist 🆕 | Manchester, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503081257) | today |
+| **WSP in the UK & Ireland** | Junior Data Scientist 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503083151) | today |
+| **QinetiQ** | Data Science Graduate, Farnborough or Malvern - UKI 2027 🆕 | Farnborough, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502124342) | today |
+| **WSP in the UK & Ireland** | Junior Data Scientist 🆕 | Glasgow, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503067867) | today |
+| **WSP in the UK & Ireland** | Junior Data Scientist 🆕 | Cardiff, Wales, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503071687) | today |
 | **Newmark UK** | Real Estate Data Analyst - Internship Programme 2027 | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4499982334) | 2d ago |
 | **Ededge Learning** | Data Analyst Intern | United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4500947737) | 2d ago |
 | **Point72** | Macro Data Analyst Internship | London Area, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501994761) | 2d ago |
@@ -497,12 +512,13 @@
 | **targetjobs UK** | 2027 Quantitative Analytics Associate Graduate Programme | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490247886) | 30d ago |
 | **EOS IT Solutions** | Graduate BI Developer | Banbridge, Northern Ireland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489761418) | 30d ago |
 
-## Data Engineering (44)
+## Data Engineering (45)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **CNH** | Data Engineer/Data Analyst Intern 🆕 | Basildon, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4502759629) | today |
 | **Haystack** | Junior Data Engineer 🆕 | Edinburgh, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4487182073) | today |
+| **Confidential** | Data Engineering Intern 🆕 | United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501167621) | today |
 | **McLaren Automotive Ltd** | Data Engineering Industrial Placement 2027 | Woking, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4499994828) | 2d ago |
 | **Quantium** | Graduate Data Engineer (UK) | Manchester, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501356429) | 5d ago |
 | **targetjobs UK** | Data Engineering Graduate | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4499637896) | 6d ago |
@@ -546,11 +562,14 @@
 | **targetjobs UK** | Graduate Data Engineer | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489774255) | 29d ago |
 | **Saragossa** | Junior Data Engineer - Energy Trading - up to £65,000 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489758318) | 30d ago |
 
-## DevOps, Cloud & Networks (49)
+## DevOps, Cloud & Networks (52)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **targetjobs UK** | National Grid Network Resilience Summer Internship 🆕 | Warwick, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501484399) | today |
+| **Reply** | Graduate Cloud and AI Engineer 🆕 | Manchester Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4452245340) | today |
+| **Reply** | Graduate Cloud Consultant 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4476002317) | today |
+| **Beyond Co** | Associate DevOps Engineer 🆕 | Newmarket, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503081092) | today |
 | **targetjobs UK** | Cloud Operations & Infrastructure Graduate | Cambridge, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4500930130) | 3d ago |
 | **Visa** | Associate Infrastructure Engineer | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501395793) | 5d ago |
 | **targetjobs UK** | Platform Engineer - Graduate Software Engineering Programme 2027 | Telford, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4499635835) | 6d ago |
@@ -600,7 +619,7 @@
 | **SEFE Marketing & Trading Ltd** | Graduate - IT Infrastructure (m/f/d) | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4491502498) | 30d ago |
 | **targetjobs UK** | IT Networks Graduate Officer | Pontypridd, Wales, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490255296) | 30d ago |
 
-## Cybersecurity (107)
+## Cybersecurity (109)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -612,6 +631,8 @@
 | **NP Group** | Junior Cyber Security Engineer - Crypto 🆕 | Glasgow, Scotland, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501488561) | today |
 | **Techary** | Associate Cyber Consultant 🆕 | London, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501456668) | today |
 | **targetjobs UK** | Security Cleared Government & Public Sector (GPS) - Operations, Industry & Domain Solutions - Full Time Graduate - Manchester 🆕 | Manchester, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501871099) | today |
+| **SR2** | Software Engineer (Early Career) \| AI CyberSecurity 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501144823) | today |
+| **targetjobs UK** | Security Cleared Government & Public Sector (GPS) - Operations, Industry & Domain Solutions - Full Time Graduate - London 🆕 | London Area, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501871262) | today |
 | **targetjobs UK** | Junior SOC Analyst Internship | Coventry, England, United Kingdom | Internship | [Apply](https://www.linkedin.com/jobs/view/4501243214) | 2d ago |
 | **UK Ministry of Defence** | Security Graduate Scheme | Filton, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4500967870) | 2d ago |
 | **Defence Infrastructure Organisation (DIO)** | Security Graduate Scheme | Filton, England, United Kingdom | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501959293) | 2d ago |

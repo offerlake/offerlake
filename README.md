@@ -2,16 +2,16 @@
 
 **Every offer, one lake.** Final-year internships and entry-level jobs in software, data, AI, DevOps and security across the UK, Europe, Africa, the Middle East and Asia, refreshed every day.
 
-**6700** open roles · updated 16 December 2026
+**6900** open roles · updated 16 December 2026
 
 | Region | Open roles |
 |---|--:|
-| [🇬🇧 United Kingdom](jobs/uk.md) | 828 |
-| [🇫🇷 France](jobs/france.md) | 1214 |
-| [🇩🇪 Germany](jobs/germany.md) | 755 |
-| [🇪🇺 Rest of Europe](jobs/europe.md) | 1768 |
-| [🌍 Africa & Middle East](jobs/africa-mena.md) | 403 |
-| [🌏 Asia](jobs/asia.md) | 1732 |
+| [🇬🇧 United Kingdom](jobs/uk.md) | 862 |
+| [🇫🇷 France](jobs/france.md) | 1247 |
+| [🇩🇪 Germany](jobs/germany.md) | 775 |
+| [🇪🇺 Rest of Europe](jobs/europe.md) | 1812 |
+| [🌍 Africa & Middle East](jobs/africa-mena.md) | 416 |
+| [🌏 Asia](jobs/asia.md) | 1788 |
 
 🎓 PFE, end-of-studies or thesis internship · 🆕 added today or yesterday
 
@@ -29,6 +29,15 @@
 | **Epitome Advisory** | Stage PFE – Développeur Full Stack React / Spring Boot 🎓 🆕 | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4501445949) | today |
 | **COLAS DIGITAL SOLUTIONS** | Stagiaire PFE  -  Equipe de développement SuccessFactors 🎓 🆕 | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4500700828) | today |
 | **Stellantis Middle East & Africa** | PFE Internship – Data & Artificial Intelligence 🎓 🆕 | Casablanca Metropolitan Area, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4500704628) | today |
+| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo HealthTech 🎓 🆕 | Greater Paris Metropolitan Region, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4461579670) | today |
+| **Ateme** | Stage de fin d'études - Ingénieur(e) Backend (Go/Helm) 🎓 🆕 | Rennes, Brittany, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4482854551) | today |
+| **Natixis Investment Managers** | Stage - 6 mois - Data Analyst F/H - NIM 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4493424281) | today |
+| **Nūmi®** | Full-stack Data Intern - 6-month end-of-studies internship 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4503068536) | today |
+| **Theodo** | SRE / DevOps - Stage de fin d'études Paris -  Theodo Cloud 🎓 🆕 | Greater Paris Metropolitan Region, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4445960960) | today |
+| **Wavestone** | Comment faire du Cloud un levier de transformation du système d'information ? (Stage de fin d'études) 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4501132875) | today |
+| **Wavestone** | Comment moderniser les infrastructures cloud face aux défis technologiques et organisationnels ? (Stage de fin d'études) 🎓 🆕 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4501147218) | today |
+| **Hitachi Energy** | Thesis project - Operational data analysis of a multi-source power system using a combined knowledge of LLM and agentic AI 🎓 🆕 | Ludvika, Dalarna County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4503081344) | today |
+| **TWMed** | un(e) stagiaire PFE : Développement d'un site web 🎓 🆕 | Sfax, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501146318) | today |
 | **La Centrale** | Stage - Développeur(se) Fullstack (6 mois) F/H 🎓 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4501265300) | 2d ago |
 | **FFR - Fédération Française de Rugby** | Stage 6 mois - Assistant Data et IA (H/F) 🎓 | Marcoussis, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4501953746) | 2d ago |
 | **GIXALOC** | STAGE & CDD (6 mois + 12 mois) – Industrialisation d’une IA classifiant les signatures Micro-Doppler connues et inconnues 🎓 | Beauzelle, Occitanie, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4500308998) | 2d ago |
@@ -110,15 +119,6 @@
 | **I-TRACING** | Analyste SOC - Stage PFE - F/H/X 🎓 | Courbevoie, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4498834435) | 11d ago |
 | **MTU Aero Engines** | Masterarbeit Physics-Informed Machine Learning 🎓 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4498206943) | 11d ago |
 | **Volkswagen Group** | Internship / Thesis Electric Drive Systems Cybersecurity (f/m/d) 🎓 | Gaimersheim, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4497511838) | 11d ago |
-| **Volkswagen Algérie** | Internship / Thesis Electric Drive Systems Cybersecurity (f/m/d) 🎓 | Gaimersheim, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4498524473) | 11d ago |
-| **Volkswagen Group** | Praktikum / Abschlussarbeit Cybersicherheit elektrischer Antriebssysteme (w/m/d) 🎓 | Gaimersheim, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4497527164) | 11d ago |
-| **Philips** | Internship: AI Tool Development (non-thesis) 🎓 | Eindhoven, North Brabant, Netherlands | Internship | [Apply](https://www.linkedin.com/jobs/view/4497548726) | 11d ago |
-| **Roche** | AI Patient Simulation Internship (6 months as of March 2027 in Basel) 🎓 | Basel, Basel, Switzerland | Internship | [Apply](https://www.linkedin.com/jobs/view/4498570536) | 11d ago |
-| **Cytiva** | Master Thesis Project  - Edge AI 🎓 | Uppsala, Uppsala County, Sweden | Internship | [Apply](https://www.linkedin.com/jobs/view/4496114853) | 11d ago |
-| **Auto Sans Risque** | Stage PFE–Ingénierie des systèmes embarqués& intelligence artificielle 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4498828183) | 11d ago |
-| **ANEXT Bank** | Risk Analytics Intern (3-6 months) 🎓 | Singapore, Singapore | Internship | [Apply](https://www.linkedin.com/jobs/view/4497514042) | 11d ago |
-| **Bouygues Bâtiment Centre Sud-Ouest** | Stage 6 mois Data Analyst F/H (33) 🎓 | Bordeaux, Nouvelle-Aquitaine, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4495708395) | 12d ago |
-| **Samsung Electronics France** | AI Engineer (IA Générative & Agents IA sur Google Cloud) - Stage 6 mois 🎓 | Paris, Île-De-France, France | Internship | [Apply](https://www.linkedin.com/jobs/view/4498205957) | 12d ago |
 
 ## 🆕 Latest roles
 

@@ -1,8 +1,8 @@
 # 🇩🇪 Germany
 
-[← All regions](../README.md) · **755** open roles
+[← All regions](../README.md) · **775** open roles
 
-## Software Engineering (207)
+## Software Engineering (215)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -15,6 +15,14 @@
 | **T.CON GmbH & Co. KG** | Junior MES Entwickler (m/w/d) 🆕 | Stadt Passau, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501811182) | today |
 | **Bosch** | Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung 🆕 | Reutlingen, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501803780) | today |
 | **Airbus** | Praktikum "Verbesserung von Plotauswertungen der internen Entwicklungsumgebung" (d/m/w) 🆕 | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4500783019) | today |
+| **Deutsche Bahn** | Praktikum Agile Softwareentwicklung (w/m/d) 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4503043242) | today |
+| **NVIDIA** | Software Engineering Intern - 2027 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501893301) | today |
+| **nextAudit** | Praktikum/Praxissemester (w/m/d) Softwareentwickler - Vue.js 🆕 | Aachen, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4500383199) | today |
+| **European Tech Recruit** | Graduate Software Developer - STEM / Physics / Mathematics 🆕 | Munich, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503209530) | today |
+| **Haeger Consulting GmbH** | Junior Consultant Softwareentwicklung – Java, Spring* 🆕 | Bonn, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501152108) | today |
+| **T.CON GmbH & Co. KG** | Junior MES Entwickler (m/w/d) 🆕 | Plattling, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502104894) | today |
+| **Haeger Consulting GmbH** | Trainee Softwareentwicklung – Java, Spring* 🆕 | Bonn, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501151149) | today |
+| **Deutsche Bahn** | Praktikum Agile Softwareentwicklung (w/m/d) 🆕 | Augsburg, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4503040353) | today |
 | **Bosch** | Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501250830) | 2d ago |
 | **Bosch** | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501249801) | 2d ago |
 | **Porsche AG** | Praktikum Motorsport Software & Applikation | Weissach, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4499974288) | 2d ago |
@@ -198,16 +206,8 @@
 | **Schaeffler** | Praktikum - Softwareentwicklung Automatisierte Mobilität (d/m/w) | Karlsruhe, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4456727502) | 29d ago |
 | **BMW Group** | Praktikant Entwicklung und Absicherung von Tools für die E/E-Erprobungsdatenerfassung (w/m/x) | Dingolfing, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4473652858) | 29d ago |
 | **Liebherr Mobile and Crawler Cranes** | Praktikum im Bereich TSY Systementwicklung Technologie und Infrastruktur (m/w/d) | Ehingen, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4474254934) | 29d ago |
-| **FERCHAU** | Junior Softwareentwickler (m/w/d) | Bremen, Bremen, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4438579581) | 29d ago |
-| **Jobgether** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490198936) | 29d ago |
-| **CHECK24** | (Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International | Munich, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4484031567) | 29d ago |
-| **CHECK24** | (Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International | Munich, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4484049183) | 29d ago |
-| **Grainset Data** | Associate SQL Developer | Berlin, Berlin, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490430316) | 29d ago |
-| **Arteus Energy** | Praktikum Software Engineering – Erneuerbare Energien Scale-up | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491270613) | 30d ago |
-| **Arteus Energy** | Praktikum Software Engineering – Erneuerbare Energien Scale-up | Karlsruhe, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491285007) | 30d ago |
-| **targetjobs UK** | Mandatory Internship in Software Testing & Test Automation | Waldkirch, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4490200279) | 30d ago |
 
-## AI & Machine Learning (259)
+## AI & Machine Learning (265)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -232,6 +232,12 @@
 | **Bosch** | Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI 🆕 | Abstatt, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501819179) | today |
 | **BMW Group** | Praktikant Digitalisierung und KI im Qualitätsmanagement (w/m/x) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4500714215) | today |
 | **Infineon Technologies** | Praktikum - AI Applications for Engineering Project Management (w/m/div) 🆕 | Regensburg, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4502656115) | today |
+| **TRUSTEQ GmbH** | AI Engineer Intern (m/w/d) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501157728) | today |
+| **Pace Payments** | AI Engineering Intern (m/w/d) - München 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4503210093) | today |
+| **Schwarz Digits** | Praktikum Data Science - AI Forecasting (m/w/d) 🆕 | Bad Friedrichshall, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4502148418) | today |
+| **AUMOVIO** | Internship - Digital Business Transformation (AI & Analytics) 🆕 | Frankfurt, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4503070576) | today |
+| **Fraunhofer IPK** | Pflichtpraktikum im Bereich KI und Semantische Technologien 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4503070843) | today |
+| **TOOLPLACE GmbH** | Praktikant / Masterand - AI-Automation & Internal Operations (m/w/d) 🆕 | Leipzig, Saxony, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4500315193) | today |
 | **AUDI AG** | Praktikum – Softwareentwicklung im Bereich KI für Produktion (w/m/d) | Neckarsulm, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4500301797) | 2d ago |
 | **1KOMMA5°** | Praktikant:in (m/w/d) AI & Automation – Operations | Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4499951929) | 2d ago |
 | **Dassault Systèmes** | Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option) 🎓 | Hamburg, Hamburg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4486159581) | 2d ago |
@@ -405,14 +411,8 @@
 | **BMW Group** | Intern AI and Machine Learning at Rolls-Royce Motor Cars (f/m/x) | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491940727) | 25d ago |
 | **AUDI AG** | Praktikum – KI-Methoden in der digitalen Produktentwicklung (CAD & CAE) (w/m/d) | Ingolstadt, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491937628) | 25d ago |
 | **Dassault Systèmes** | Intern (m/f/d) – AI-Driven Optimization & Generative 3D MODSIM (Master's Thesis Option) 🎓 | Karlsruhe, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4485339248) | 25d ago |
-| **Capgemini Invent** | (Associate) Consultant Data Science & AI (m/w/d) | Berlin, Berlin, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4491995679) | 25d ago |
-| **sewts** | Physical AI Padawan Wanted (m/f/d) – Robotics Internship \| Munich | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491952273) | 25d ago |
-| **AUDI AG** | Praktikum - KI-gestützte Datenanalyse und Visualisierung in der Entwicklung der Fahrzeugvernetzung / Fahrzeugnetzwerkarchitektur (w/m/d) | Ingolstadt, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491929888) | 25d ago |
-| **AUDI AG** | Internship - Artificial Intelligence (AI) in Technical Development (all genders welcome) | Neckarsulm, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491938556) | 25d ago |
-| **AUDI AG** | Praktikum - Künstliche Intelligenz (KI) in der Technischen Entwicklung (w/m/d) | Neckarsulm, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4491930920) | 25d ago |
-| **BCG X** | Visiting Forward Deployed AI Engineer, Internship, Germany - BCG X | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4390747937) | 26d ago |
 
-## Data Science & Analytics (106)
+## Data Science & Analytics (110)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -423,6 +423,10 @@
 | **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487912466) | today |
 | **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Frankfurt, Hesse, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487903680) | today |
 | **Knorr-Bremse AG** | Praktikanten (m/w/d) Business Intelligence & Analytics 🆕 | Aldersbach, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4448783699) | today |
+| **Deutsche Apotheker- und Ärztebank - apoBank** | Junior Data & BI Specialist (m/w/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503201982) | today |
+| **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487918461) | today |
+| **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) 🆕 | Cologne, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487920379) | today |
+| **PwC Deutschland** | Praktikum Forensic - Data Analytics (w/m/d) 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479349610) | today |
 | **Roche** | Workforce Optimization / Strategies (Data Science) Intern | Penzberg, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501994870) | 2d ago |
 | **Roche** | Workforce Optimization / Strategies (Data Science) Intern | Mannheim, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4502213158) | 2d ago |
 | **Ededge Learning** | Data Analyst Intern | Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4500950687) | 2d ago |
@@ -523,13 +527,14 @@
 | **Amazon** | Business Intelligence Engineer Intern Germany | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4474794699) | 30d ago |
 | **Amazon** | Business Intelligence Engineer Intern Germany | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4474789913) | 30d ago |
 
-## Data Engineering (39)
+## Data Engineering (40)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **PIMCO Prime Real Estate** | Intern - Software and Data Engineering (m/f/d) 🆕 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4502739423) | today |
 | **Mercedes-AMG GmbH** | AMG Praktikanten Big Data in der BEV Antriebsentwicklung ab März 2027 (d/m/w/x) 🆕 | Stuttgart, Baden-Württemberg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4502649507) | today |
 | **Hyra** | Junior Data Engineer 🆕 | Mainz, Rhineland-Palatinate, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502637408) | today |
+| **Gerolsteiner Brunnen** | (Junior) IT Data & Analytics Engineer (m/w/d) 🆕 | Gerolstein, Rhineland-Palatinate, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501190147) | today |
 | **KnowWay** | AI / Data Engineering Intern (m/w/d) | Hamburg, Hamburg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4499560563) | 4d ago |
 | **Simon-Kucher** | Praktikum Data Engineer im Bereich Advanced Analytics (m/w/d) | Hamburg, Hamburg, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4405124719) | 4d ago |
 | **StrategyBridgeAI** | Data Engineer Intern - Fintech - 2027 | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501369699) | 5d ago |
@@ -648,7 +653,7 @@
 | **Grainset Data** | Junior Data Platform Engineer | Munich, Bavaria, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489747507) | 30d ago |
 | **Vesterling AG** | Kubernetes Junior Berater \| Openshift, Docker, DevOps, Orchestrierung \| bis 100% Home Office (mwd) | Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4474766699) | 30d ago |
 
-## Cybersecurity (68)
+## Cybersecurity (69)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -659,6 +664,7 @@
 | **PwC Deutschland** | Praktikum Cyber Security & IT Risk Management (w/m/d) 🆕 | Düsseldorf, North Rhine-Westphalia, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4487905620) | today |
 | **Materna** | Junior Information Security Officer (m/w/d) 🆕 | Frankfurt Rhine-Main Metropolitan Area, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502688796) | today |
 | **BRANDMAUER IT GmbH** | Junior Cybersecurity Consultant (m/w/d) 🆕 | Bellheim, Rhineland-Palatinate, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502687426) | today |
+| **PwC Deutschland** | Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) 🆕 | Berlin, Berlin, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4479365047) | today |
 | **BECK Stellenmarkt** | Associate (m/w/d) mit zwei bis vier Jahren Berufserfahrung im Bereich Cybersecurity, AI & Privacy | Düsseldorf, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501762927) | 3d ago |
 | **Reply** | Junior IAM & AI Security Engineer (m/w/d) | Düsseldorf, North Rhine-Westphalia, Germany | Entry level | [Apply](https://www.linkedin.com/jobs/view/4499173392) | 5d ago |
 | **BRL BOEGE ROHDE LUEBBEHUESEN** | Praktikant (m/w/d) im Bereich Cyber Security | Munich, Bavaria, Germany | Internship | [Apply](https://www.linkedin.com/jobs/view/4501527491) | 5d ago |

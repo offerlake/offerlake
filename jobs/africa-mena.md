@@ -1,8 +1,8 @@
 # 🌍 Africa & Middle East
 
-[← All regions](../README.md) · **403** open roles
+[← All regions](../README.md) · **416** open roles
 
-## Software Engineering (153)
+## Software Engineering (156)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -12,6 +12,9 @@
 | **Renault Group** | Stagiaire Genie Industriel/ Informatique 🆕 | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4501480050) | today |
 | **NADIA** | Junior Data Automation Developer 🆕 | Dubai, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4500373867) | today |
 | **ClearGrid** | QA Automation Engineer I 🆕 | Dubai, Dubai, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501838477) | today |
+| **TWMed** | un(e) stagiaire PFE : Développement d'un site web 🎓 🆕 | Sfax, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501146318) | today |
+| **Renault Canteleu** | Stagiaire Genie Industriel/ Informatique 🆕 | Tangier Metropolitan Area, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4503202920) | today |
+| **noon** | Software Developement Engineer 1 (Backend) 🆕 | Cairo, Egypt | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503095693) | today |
 | **Deloitte** | Stage PFE - Conception et développement d’un outil de gouvernance des données 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501259077) | 2d ago |
 | **Deloitte** | Stage PFE - Développement d’une méthodologie intégrée d’AMOA, d’optimisation des parcours utilisateurs et d’assurance qualité des solutions digitales 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501246605) | 2d ago |
 | **Deloitte** | Stage PFE - Modélisation ECL/ IFRS9 et développement d'un SNI) 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501240749) | 2d ago |
@@ -160,12 +163,15 @@
 | **ESTIDAMA UAE** | Software - Fresh Graduate | Abu Dhabi Emirate, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489737652) | 30d ago |
 | **Revolut** | Internship Programme 2027: Product Owner (Technical) | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4418835490) | 30d ago |
 
-## AI & Machine Learning (98)
+## AI & Machine Learning (101)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **Stellantis Middle East & Africa** | PFE Internship – Data & Artificial Intelligence 🎓 🆕 | Casablanca Metropolitan Area, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4500704628) | today |
 | **Parsons Corporation** | AI Associate (UAE National) 🆕 | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4502725599) | today |
+| **Brevan Howard** | 2027 Summer Internship Program - AI & Quantitative Analyst, Abu Dhabi 🆕 | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4469922500) | today |
+| **CFTE - Centre for Finance, Technology and Entrepreneurship** | Artificial Intelligence Intern 🆕 | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4501148232) | today |
+| **New York University Abu Dhabi** | Junior Research Scientist in the Center for Interdisciplinary Data Science and Artificial Intelligence (CIDSAI) - Dr. Pierre Youssef 🆕 | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4442079356) | today |
 | **Deloitte** | Stage PFE - Optimisation de programmes de réassurance à l’aide de l’IA générative 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501250509) | 2d ago |
 | **Deloitte** | Stage PFE - Conception d’un modèle d’évaluation de la maturité digitale, des systèmes d’information et de la préparation à l’intelligence artificielle dans le secteur de l’éducation 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501251441) | 2d ago |
 | **Deloitte** | Stage PFE - Stratégie d’adoption de l’IA dans les banques 🎓 | Tunis, Tunis, Tunisia | Internship | [Apply](https://www.linkedin.com/jobs/view/4501256178) | 2d ago |
@@ -263,7 +269,7 @@
 | **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X | Dubai, Dubai, United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4455453875) | 30d ago |
 | **TALENTMATE** | AI Full-Stack Engineer Graduate Corporate Service System - Frontend - 2027 Start | Dubai, Dubai, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4491280391) | 30d ago |
 
-## Data Science & Analytics (68)
+## Data Science & Analytics (73)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
@@ -271,6 +277,11 @@
 | **TALENTMATE** | Business Analytics and PMO Intern 🆕 | Dubai, Dubai, United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4502674483) | today |
 | **MedTourEasy Ghaziabad** | Data Analyst Trainee 🆕 | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4500719857) | today |
 | **Why Hiring** | Junior Data Scientist 🆕 | United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4500373993) | today |
+| **Famous Brands** | Data Analytics Graduate Programme 🆕 | Midrand, Gauteng, South Africa | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503206025) | today |
+| **Mdtresy Medical Travel Pvt Ltd** | Data Analyst Trainee 🆕 | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4502123812) | today |
+| **MedTourEasy Jaipur** | Data Analytics Trainee 🆕 | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4502115183) | today |
+| **MedTourEasy Ghaziabad** | Data Analysis Trainee 🆕 | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4501119404) | today |
+| **MedTourEasy Abu Dhabi** | Data Analyst Trainee 🆕 | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4497939633) | today |
 | **Innovations for Poverty Action** | Data Scientist I | Nigeria | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501252401) | 2d ago |
 | **Innovations for Poverty Action** | Data Scientist I | Kenya | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501250450) | 2d ago |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4501278280) | 2d ago |
@@ -350,11 +361,12 @@
 | **PwC Brasil** | ETIC, Data Engineer, Associate | Cairo, Cairo, Egypt | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490939404) | 29d ago |
 | **PwC Brasil** | ETIC, Azure Data Engineer, Associate | Cairo, Cairo, Egypt | Entry level | [Apply](https://www.linkedin.com/jobs/view/4490939493) | 29d ago |
 
-## DevOps, Cloud & Networks (33)
+## DevOps, Cloud & Networks (34)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
 | **TAT IT Technolgies** | Junior Cloud DevSecOps Engineer-CI/CD & Mobile Release Automation 🆕 | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501447161) | today |
+| **noon** | DevOps Engineer 1 🆕 | New Cairo, Cairo, Egypt | Entry level | [Apply](https://www.linkedin.com/jobs/view/4503208061) | today |
 | **Sofrecom Maroc** | Stage PFE 2027 – IA, Développement, Tests, Cloud (F/H) 🎓 | Rabat, Rabat-Salé-Kénitra, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4500023340) | 8d ago |
 | **iConnect IT Business Solutions DMCC** | Junior Penetration Tester (Web, Mobile & Cloud) - Immediate Joiner | Dubai, Dubai, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4497453086) | 8d ago |
 | **Forterro** | Full stack Developer & DevOps Engineer Intern | Casablanca, Casablanca-Settat, Morocco | Internship | [Apply](https://www.linkedin.com/jobs/view/4499244224) | 9d ago |
@@ -388,10 +400,11 @@
 | **Amazon** | Cloud Support Associate Internship - April 2027 start, Support Engineering | Cape Town, Western Cape, South Africa | Internship | [Apply](https://www.linkedin.com/jobs/view/4475000444) | 30d ago |
 | **Sukoon Insurance** | Associate, Medical Claims-Network Operations | Dubai, United Arab Emirates | Entry level | [Apply](https://www.linkedin.com/jobs/view/4489723282) | 30d ago |
 
-## Cybersecurity (42)
+## Cybersecurity (43)
 
 | Company | Role | Location | Level | Apply | Added |
 |---|---|---|---|:-:|--:|
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) 🆕 | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4433233279) | today |
 | **IT Security C&T** | Junior Cyber Threat Intelligence Analyst-- Saudi National | Al Khobar, Eastern, Saudi Arabia | Entry level | [Apply](https://www.linkedin.com/jobs/view/4501956319) | 2d ago |
 | **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) | United Arab Emirates | Internship | [Apply](https://www.linkedin.com/jobs/view/4500159553) | 5d ago |
 | **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity Business Continuity & Resilience - Associate | Cairo, Cairo, Egypt | Entry level | [Apply](https://www.linkedin.com/jobs/view/4498754926) | 6d ago |
