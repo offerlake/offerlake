@@ -2,7 +2,7 @@
 
 771 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-kingdom-8.md)   ·   9 / 9
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-8.md)   ·   9 / 9
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -58,4 +58,4 @@
 | **Cisco** | Graduate Site Reliability Engineer · Entry level | London, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836674) |
 | **targetjobs UK** | Junior Cyber Security Engineer - Manchester · Entry level | Manchester, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495362022) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-kingdom-8.md)   ·   9 / 9
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-8.md)   ·   9 / 9

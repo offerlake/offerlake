@@ -2,7 +2,7 @@
 
 233 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 3   ·   [Next](spain-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](spain-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Signify** | Digitalization, Data &amp; AI Intern – Quality &amp; Operations · Internship | Valladolid, Castilla And Leon, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504801227) |
 | **Excelia** | Backend Junior - Node.js, Python, .NET · Entry level | Pozuelo De Alarcón, Community Of Madrid, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486278015) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 3   ·   [Next](spain-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](spain-2.md)

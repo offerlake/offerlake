@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-20.md)   ·   21 / 31   ·   [Next](entry-level-22.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-20.md)   ·   21 / 31   ·   [Next](entry-level-22.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **PwC** | ETIC, Cybersecurity Business Continuity &amp; Resilience - Associate · Entry level | Cairo, Cairo, Egypt | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500877932) |
 | **Locate2u** | Junior Software Engineer · Entry level | City Of Cape Town, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500638288) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-20.md)   ·   21 / 31   ·   [Next](entry-level-22.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-20.md)   ·   21 / 31   ·   [Next](entry-level-22.md)

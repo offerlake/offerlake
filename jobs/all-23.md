@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-22.md)   ·   23 / 83   ·   [Next](all-24.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-22.md)   ·   23 / 83   ·   [Next](all-24.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Vena Group** | Associate, CoE Analytics · Entry level | Greater Bengaluru Area, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418727837) |
 | **College KakshA** | Data Analyst Intern \| Python \| SQL \| Data Visualization · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505507750) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-22.md)   ·   23 / 83   ·   [Next](all-24.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-22.md)   ·   23 / 83   ·   [Next](all-24.md)

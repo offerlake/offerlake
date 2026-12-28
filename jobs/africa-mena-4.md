@@ -2,7 +2,7 @@
 
 339 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](africa-mena-3.md)   ·   4 / 4
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-3.md)   ·   4 / 4
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -76,4 +76,4 @@
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Undergraduate Internship Programme, Jan - March 2027 · Internship | Molo, Nakuru, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495098977) |
 | **New York University Abu Dhabi** | Junior Research Scientist in the Division of Science (Computer Science) - Dr. Sarah Nadi · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486756833) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](africa-mena-3.md)   ·   4 / 4
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-3.md)   ·   4 / 4

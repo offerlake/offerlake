@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-7.md)   ·   8 / 21   ·   [Next](software-engineering-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-7.md)   ·   8 / 21   ·   [Next](software-engineering-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Emirates** | IT Graduate Programme - Emiratisation · Graduate program | Dubai, Dubai, United Arab Emirates | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4240423636) |
 | **JustSoftware** | Full Stack Software Engineer (Intern) · Internship | Mohali District, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501815747) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-7.md)   ·   8 / 21   ·   [Next](software-engineering-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-7.md)   ·   8 / 21   ·   [Next](software-engineering-9.md)

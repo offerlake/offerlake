@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-45.md)   ·   46 / 83   ·   [Next](all-47.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-45.md)   ·   46 / 83   ·   [Next](all-47.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **STIHL** | Praktikum Embedded Software &amp; Machine Learning · Internship | Waiblingen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502763263) |
 | **Epic Brands** | (Junior) Software Developer (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500740623) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-45.md)   ·   46 / 83   ·   [Next](all-47.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-45.md)   ·   46 / 83   ·   [Next](all-47.md)

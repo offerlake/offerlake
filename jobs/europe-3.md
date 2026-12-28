@@ -2,7 +2,7 @@
 
 1,642 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-2.md)   ·   3 / 19   ·   [Next](europe-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-2.md)   ·   3 / 19   ·   [Next](europe-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Lucid Motors** | Indirect Procurement Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007) |
 | **Lucid Motors** | Integrated Content &amp; Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-2.md)   ·   3 / 19   ·   [Next](europe-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-2.md)   ·   3 / 19   ·   [Next](europe-4.md)

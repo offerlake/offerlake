@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-34.md)   ·   35 / 48   ·   [Next](internship-36.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-34.md)   ·   35 / 48   ·   [Next](internship-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499018514) |
 | **Esker** | Stage Data Engineer / Business Intelligence F/H - 3 à 6 mois · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499378419) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-34.md)   ·   35 / 48   ·   [Next](internship-36.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-34.md)   ·   35 / 48   ·   [Next](internship-36.md)

@@ -2,7 +2,7 @@
 
 339 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](africa-mena-2.md)   ·   3 / 4   ·   [Next](africa-mena-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-2.md)   ·   3 / 4   ·   [Next](africa-mena-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Software Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497368917) |
 | **UN Environment Programme** | INFORMATION TECHNOLOGY SUPPORT ASSOCIATE · Entry level | Nairobi, Nairobi County, Kenya | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497122111) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](africa-mena-2.md)   ·   3 / 4   ·   [Next](africa-mena-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-2.md)   ·   3 / 4   ·   [Next](africa-mena-4.md)

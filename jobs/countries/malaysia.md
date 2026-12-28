@@ -2,7 +2,7 @@
 
 181 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 3   ·   [Next](malaysia-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](malaysia-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Alibaba Cloud** | Data Center Infrastructure Operations Engineer (Graduate Program)-Malaysia · Graduate program | Greater Johor Bahru, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411700012) |
 | **EA SPORTS** | Software Engineer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502503782) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 3   ·   [Next](malaysia-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](malaysia-2.md)

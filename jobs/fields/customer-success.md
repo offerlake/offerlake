@@ -2,7 +2,7 @@
 
 63 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -70,4 +70,4 @@
 | **Schneider Electric** | Prácticas de Data Scientist – Customer Experience STP27 · Internship | Barcelona, Catalonia, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502325441) |
 | **targetjobs UK** | Customer Experience and AI (Multiple Roles) Industrial Placement · Internship | London Area, United Kingdom | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495390707) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

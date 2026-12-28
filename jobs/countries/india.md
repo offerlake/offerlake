@@ -2,7 +2,7 @@
 
 944 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 11   ·   [Next](india-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **College KakshA** | Data Science Intern – Machine Learning &amp; Predictive Analytics · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505240761) |
 | **JLL** | Intern - Tech &amp; AI Automation · Internship | Gurgaon, Haryana, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506350578) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 11   ·   [Next](india-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)

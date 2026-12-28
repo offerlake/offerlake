@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-25.md)   ·   26 / 31   ·   [Next](entry-level-27.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-25.md)   ·   26 / 31   ·   [Next](entry-level-27.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **YASH Technologies Middle East** | Associate Data Engineer - MDM Job · Entry level | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497374473) |
 | **Dun &amp; Bradstreet** | Data Engineer I (R-19281) · Entry level | Hyderabad, Telangana, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498144973) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-25.md)   ·   26 / 31   ·   [Next](entry-level-27.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-25.md)   ·   26 / 31   ·   [Next](entry-level-27.md)

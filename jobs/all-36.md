@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-35.md)   ·   36 / 83   ·   [Next](all-37.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-35.md)   ·   36 / 83   ·   [Next](all-37.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **College KakshA** | Junior Data Analyst Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503685004) |
 | **Jobs4PanIndia** | Data Analyst Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503685092) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-35.md)   ·   36 / 83   ·   [Next](all-37.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-35.md)   ·   36 / 83   ·   [Next](all-37.md)

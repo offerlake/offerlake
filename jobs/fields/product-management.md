@@ -2,7 +2,7 @@
 
 35 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -42,4 +42,4 @@
 | **Stellantis** | STAGE : Data &amp; AI Product Analyst – Pro One Next · Internship | Poissy, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473671360) |
 | **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | United Arab Emirates | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825734) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

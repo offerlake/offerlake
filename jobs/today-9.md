@@ -2,7 +2,7 @@
 
 1,965 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-8.md)   ·   9 / 22   ·   [Next](today-10.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-8.md)   ·   9 / 22   ·   [Next](today-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **MAZARS** | Actuaire Junior - 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167841949) |
 | **MAZARS** | Collaborateur Comptable Junior - Nantes- 2026 H/F · Entry level | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649449) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-8.md)   ·   9 / 22   ·   [Next](today-10.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-8.md)   ·   9 / 22   ·   [Next](today-10.md)

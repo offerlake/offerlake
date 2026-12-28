@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-69.md)   ·   70 / 83   ·   [Next](all-71.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-69.md)   ·   70 / 83   ·   [Next](all-71.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Esker** | Stage - Ingénieure IA / Ingénieur IA - SLM &amp; Infrastructure agentique · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497315279) |
 | **Meta** | Research Scientist Intern, AI Core Machine Learning (MSc) · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495185373) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-69.md)   ·   70 / 83   ·   [Next](all-71.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-69.md)   ·   70 / 83   ·   [Next](all-71.md)

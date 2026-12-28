@@ -2,7 +2,7 @@
 
 1,002 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-7.md)   ·   8 / 12   ·   [Next](germany-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-7.md)   ·   8 / 12   ·   [Next](germany-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Intel** | Research Scientist Intern - Graphics, ML (m/f/d) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500153936) |
 | **Diehl Defence** | Praktikant (m/w/d) im Bereich Business Intelligence · Internship | Röthenbach An Der Pegnitz, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500163760) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-7.md)   ·   8 / 12   ·   [Next](germany-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-7.md)   ·   8 / 12   ·   [Next](germany-9.md)

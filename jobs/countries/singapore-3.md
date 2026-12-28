@@ -2,7 +2,7 @@
 
 362 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](singapore-2.md)   ·   3 / 5   ·   [Next](singapore-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](singapore-2.md)   ·   3 / 5   ·   [Next](singapore-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Capgemini** | DevOps &amp; GCC AWS Engineer (Graduate Hire) · Entry level | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500268805) |
 | **Capgemini** | DevOps &amp; GCC AWS Engineer (Graduate Hire) · Entry level | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499304984) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](singapore-2.md)   ·   3 / 5   ·   [Next](singapore-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](singapore-2.md)   ·   3 / 5   ·   [Next](singapore-4.md)

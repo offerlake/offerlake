@@ -2,7 +2,7 @@
 
 666 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](americas-3.md)   ·   4 / 8   ·   [Next](americas-5.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-3.md)   ·   4 / 8   ·   [Next](americas-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
 | **Red Bull** | Sales Trainee · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](americas-3.md)   ·   4 / 8   ·   [Next](americas-5.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-3.md)   ·   4 / 8   ·   [Next](americas-5.md)

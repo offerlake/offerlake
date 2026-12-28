@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-9.md)   ·   10 / 83   ·   [Next](all-11.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-9.md)   ·   10 / 83   ·   [Next](all-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Match Group** | Product Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) |
 | **Match Group** | Social Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-9.md)   ·   10 / 83   ·   [Next](all-11.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-9.md)   ·   10 / 83   ·   [Next](all-11.md)

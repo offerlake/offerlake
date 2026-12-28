@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-19.md)   ·   20 / 31   ·   [Next](entry-level-21.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-19.md)   ·   20 / 31   ·   [Next](entry-level-21.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **NHOA Energy** | Junior Software &amp; SCADA Developer · Entry level | Cosio Valtellino, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500115713) |
 | **Randstad Inhouse** | Ingegnere Informatico Junior · Entry level | Turin, Piedmont, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170060) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-19.md)   ·   20 / 31   ·   [Next](entry-level-21.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-19.md)   ·   20 / 31   ·   [Next](entry-level-21.md)

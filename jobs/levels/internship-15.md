@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-14.md)   ·   15 / 48   ·   [Next](internship-16.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-14.md)   ·   15 / 48   ·   [Next](internship-16.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **College KakshA** | Prompt Engineering Intern – AI Agent Development &amp; Smart Automation · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505239791) |
 | **College KakshA** | DevOps Intern – Cloud Deployment &amp; CI/CD Automation · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505235961) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-14.md)   ·   15 / 48   ·   [Next](internship-16.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-14.md)   ·   15 / 48   ·   [Next](internship-16.md)

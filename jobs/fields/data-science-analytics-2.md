@@ -2,7 +2,7 @@
 
 831 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](data-science-analytics.md)   ·   2 / 10   ·   [Next](data-science-analytics-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics.md)   ·   2 / 10   ·   [Next](data-science-analytics-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Natixis Investment Managers** | Data Scientist Junior - CDD H/F · Entry level | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474058620) |
 | **Outsight** | Data Analyst Intern · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505122388) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](data-science-analytics.md)   ·   2 / 10   ·   [Next](data-science-analytics-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics.md)   ·   2 / 10   ·   [Next](data-science-analytics-3.md)

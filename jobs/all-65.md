@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-64.md)   ·   65 / 83   ·   [Next](all-66.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-64.md)   ·   65 / 83   ·   [Next](all-66.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **EY** | EY Ireland - Technology Consulting Summer Internship Programme 2027 · Internship | Dublin, County Dublin, Ireland | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498493005) |
 | **EY** | EY Ireland - Technology Risk Summer Internship Programme 2027 · Internship | Dublin, County Dublin, Ireland | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498410665) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-64.md)   ·   65 / 83   ·   [Next](all-66.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-64.md)   ·   65 / 83   ·   [Next](all-66.md)

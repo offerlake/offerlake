@@ -2,7 +2,7 @@
 
 1,965 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-5.md)   ·   6 / 22   ·   [Next](today-7.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-5.md)   ·   6 / 22   ·   [Next](today-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Talan** | Stage de fin d'études - Consultant IT - Transports &amp; Mobilités (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682405) |
 | **Talan** | Stage de fin d'études - Consultant IT– Assurance &amp; Santé (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682030) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-5.md)   ·   6 / 22   ·   [Next](today-7.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-5.md)   ·   6 / 22   ·   [Next](today-7.md)

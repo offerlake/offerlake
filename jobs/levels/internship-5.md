@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-4.md)   ·   5 / 48   ·   [Next](internship-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 48   ·   [Next](internship-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **MAZARS** | Alternant Auditeur Financier - Rennes- Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168188710) |
 | **MAZARS** | Alternant Auditeur Financier - Nantes - Septembre 2027 H/F · Internship | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649249) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-4.md)   ·   5 / 48   ·   [Next](internship-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 48   ·   [Next](internship-6.md)

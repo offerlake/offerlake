@@ -2,7 +2,7 @@
 
 91 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](ireland-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](ireland-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Meta** | Network Production Engineer (University Grad) · Entry level | Dublin, County Dublin, Ireland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470551526) |
 | **Bending Spoons** | Graduate software engineer · Entry level | Ireland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495329665) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](ireland-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](ireland-2.md)

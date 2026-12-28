@@ -2,7 +2,7 @@
 
 164 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](apprenticeship.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](apprenticeship.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -81,4 +81,4 @@
 | **multimerx GmbH** | Ausbildung / Kauffrau (m/w/d) für eCommerce · Apprenticeship | Herten | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/multimerx-gmbh/ausbildung-kauffrau-fur-ecommerce-herten-275584) |
 | **SOTEFI SELECTA** | Apprentis Conducteurs Machine de Production · Apprenticeship | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250612/apprentis-conducteurs-machine-de-production) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](apprenticeship.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](apprenticeship.md)   ·   2 / 2

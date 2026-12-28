@@ -2,7 +2,7 @@
 
 367 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](consulting-strategy.md)   ·   2 / 5   ·   [Next](consulting-strategy-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy.md)   ·   2 / 5   ·   [Next](consulting-strategy-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Wavestone** | Consultant·e stratégie, gouvernance et sécurité de l’IA en entreprise (H/F) - CDI ou Stage · Internship | Puteaux, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504112297) |
 | **Forvis Mazars en France** | Consultant(e) Junior Cybersécurité - Nantes - 2026 H/F · Entry level | Nantes, Pays De La Loire, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4422890893) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](consulting-strategy.md)   ·   2 / 5   ·   [Next](consulting-strategy-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy.md)   ·   2 / 5   ·   [Next](consulting-strategy-3.md)

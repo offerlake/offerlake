@@ -2,7 +2,7 @@
 
 944 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](india-6.md)   ·   7 / 11   ·   [Next](india-8.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-6.md)   ·   7 / 11   ·   [Next](india-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **EkamApps** | AI Engineer Intern · Internship | India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498620840) |
 | **Disaster Care Capital** | Junior AI &amp; Automation Specialist · Entry level | India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499848783) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](india-6.md)   ·   7 / 11   ·   [Next](india-8.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-6.md)   ·   7 / 11   ·   [Next](india-8.md)

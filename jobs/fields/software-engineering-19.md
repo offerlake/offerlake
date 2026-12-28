@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-18.md)   ·   19 / 21   ·   [Next](software-engineering-20.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-18.md)   ·   19 / 21   ·   [Next](software-engineering-20.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **PulseMediaNL** | Junior Software Developer (Frontend) – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496301808) |
 | **PulseMediaNL** | Junior Vue.js Developer – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496319024) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-18.md)   ·   19 / 21   ·   [Next](software-engineering-20.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-18.md)   ·   19 / 21   ·   [Next](software-engineering-20.md)

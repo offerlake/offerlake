@@ -2,7 +2,7 @@
 
 35 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -42,4 +42,4 @@
 | **SIHAMCO** | Junior Software Developer · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496085084) |
 | **SIHAMCO** | Junior Software Developer · Entry level | Jiddah, Makkah, Saudi Arabia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496081230) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

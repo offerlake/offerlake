@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-30.md)   ·   31 / 83   ·   [Next](all-32.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-30.md)   ·   31 / 83   ·   [Next](all-32.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **TVL MEDIA** | Full Stack Development Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504658222) |
 | **India's Future Investors - Money Entertainment Reality Show** | Junior Software Engineer · Entry level | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504630887) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-30.md)   ·   31 / 83   ·   [Next](all-32.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-30.md)   ·   31 / 83   ·   [Next](all-32.md)

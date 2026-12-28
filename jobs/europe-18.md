@@ -2,7 +2,7 @@
 
 1,642 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-17.md)   ·   18 / 19   ·   [Next](europe-19.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-17.md)   ·   18 / 19   ·   [Next](europe-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **ING Belgium** | Intern IT Risk &amp; Application Security Analyst · Internship | Brussels, Brussels Region, Belgium | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495354727) |
 | **UBS** | Internship Software Engineer · Internship | Wrocław, Dolnośląskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495309873) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-17.md)   ·   18 / 19   ·   [Next](europe-19.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-17.md)   ·   18 / 19   ·   [Next](europe-19.md)

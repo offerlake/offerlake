@@ -2,7 +2,7 @@
 
 133 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](finance-accounting-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](finance-accounting-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Waymo** | 2027 Summer Intern, MBA, Strategic Finance · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8197014) |
 | **Avery Dennison** | Internship: Financial Controlling · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167822689) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](finance-accounting-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](finance-accounting-2.md)

@@ -2,7 +2,7 @@
 
 1,276 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-2.md)   ·   3 / 15   ·   [Next](france-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-2.md)   ·   3 / 15   ·   [Next](france-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Veolia** | Stage - Marketing opérationnel &amp; communication (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167880659) |
 | **Veolia** | Stagiaire marketing stratégique &amp; communication commerciale (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167852979) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-2.md)   ·   3 / 15   ·   [Next](france-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-2.md)   ·   3 / 15   ·   [Next](france-4.md)

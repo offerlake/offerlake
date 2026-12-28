@@ -2,7 +2,7 @@
 
 1,652 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-14.md)   ·   15 / 19   ·   [Next](asia-16.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-14.md)   ·   15 / 19   ·   [Next](asia-16.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **ANEXT Bank** | Risk Analytics Intern (3-6 months) · Internship | Singapore, Singapore | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497514042) |
 | **Abnormal AI** | Machine Learning Engineer 1 · Entry level | Singapore, Singapore | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498812009) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-14.md)   ·   15 / 19   ·   [Next](asia-16.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-14.md)   ·   15 / 19   ·   [Next](asia-16.md)

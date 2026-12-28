@@ -2,7 +2,7 @@
 
 113 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](global.md)   ·   2 / 2
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](global.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -30,4 +30,4 @@
 | **Edelman BV** | Stage Styling · Internship | Reeuwijk, Zuid-Holland, Nederland | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/edelman-bv/stage-styling-reeuwijk-481180) |
 | **My Jewellery** | Stage Sales Backoffice · Internship | 's-Hertogenbosch, Noord-Brabant, Nederland | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-sales-backoffice-s-hertogenbosch-296533) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](global.md)   ·   2 / 2
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](global.md)   ·   2 / 2

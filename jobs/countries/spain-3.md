@@ -2,7 +2,7 @@
 
 233 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](spain-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](spain-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -60,4 +60,4 @@
 | **Procter &amp; Gamble** | Data Engineer Internship (m/f/x) · Internship | Jijona, Valencian Community, Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495821958) |
 | **Mática Partners** | Data Engineer Jr · Entry level | Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493886157) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](spain-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](spain-2.md)   ·   3 / 3

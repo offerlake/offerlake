@@ -2,7 +2,7 @@
 
 1,276 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-7.md)   ·   8 / 15   ·   [Next](france-9.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-7.md)   ·   8 / 15   ·   [Next](france-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Renault Group** | CS27 BAC+5 - Stage - Ingénieur : IA &amp; automatisation des tests du cockpit digital – Software Defined Vehicle (SDV) (H/F) · Internship | Toulouse, Occitanie, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501464653) |
 | **Renault Canteleu** | CS27 BAC+5 - Stage - Ingénieur : IA &amp; automatisation des tests du cockpit digital – Software Defined Vehicle (SDV) (H/F) · Internship | Toulouse, Occitanie, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502700191) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-7.md)   ·   8 / 15   ·   [Next](france-9.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-7.md)   ·   8 / 15   ·   [Next](france-9.md)

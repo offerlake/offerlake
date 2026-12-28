@@ -2,7 +2,7 @@
 
 831 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](data-science-analytics-7.md)   ·   8 / 10   ·   [Next](data-science-analytics-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-7.md)   ·   8 / 10   ·   [Next](data-science-analytics-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Compare the Market** | Data Science Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496775060) |
 | **Frontier Economics** | 2027 Junior Data Scientist - London · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496228376) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](data-science-analytics-7.md)   ·   8 / 10   ·   [Next](data-science-analytics-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-7.md)   ·   8 / 10   ·   [Next](data-science-analytics-9.md)

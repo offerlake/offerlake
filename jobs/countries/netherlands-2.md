@@ -2,7 +2,7 @@
 
 327 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](netherlands.md)   ·   2 / 4   ·   [Next](netherlands-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](netherlands.md)   ·   2 / 4   ·   [Next](netherlands-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **RGM Consulting** | Data Analyst Intern (Amsterdam, Jan/Feb 2027 Start) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496109534) |
 | **Trengo** | Junior Data Analyst · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502202679) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](netherlands.md)   ·   2 / 4   ·   [Next](netherlands-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](netherlands.md)   ·   2 / 4   ·   [Next](netherlands-3.md)

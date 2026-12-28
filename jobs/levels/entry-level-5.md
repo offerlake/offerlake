@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-4.md)   ·   5 / 31   ·   [Next](entry-level-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-4.md)   ·   5 / 31   ·   [Next](entry-level-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **KOSTAL Group** | Técnico/a Junior de Mejora Continua (All genders) · Entry level | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162021790) |
 | **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Lisbon, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-4.md)   ·   5 / 31   ·   [Next](entry-level-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-4.md)   ·   5 / 31   ·   [Next](entry-level-6.md)

@@ -2,7 +2,7 @@
 
 32 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -39,4 +39,4 @@
 | **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

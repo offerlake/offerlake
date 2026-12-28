@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 83   ·   [Next](all-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 83   ·   [Next](all-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Pinterest** | Machine Learning Intern 2027 (Zurich) · Internship | Zurich, CH | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214757) |
 | **Lombard Odier Group** | Internship - Network Engineer - Network, Observability and Security · Internship | Geneva, Switzerland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488943042) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 83   ·   [Next](all-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 83   ·   [Next](all-2.md)

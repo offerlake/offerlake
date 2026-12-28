@@ -2,7 +2,7 @@
 
 17 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -24,4 +24,4 @@
 | **KOSTAL Group** | PRACTICANTE LEAN MANUFACTURING - TPM (Mantenimiento Productivo Total) · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156047599) |
 | **SGS** | Mensajero/ Ayudante en general · Internship | Naucalpan de Juárez, Méx., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167279395) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

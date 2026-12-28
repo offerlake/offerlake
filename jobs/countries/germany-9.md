@@ -2,7 +2,7 @@
 
 1,002 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-8.md)   ·   9 / 12   ·   [Next](germany-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-8.md)   ·   9 / 12   ·   [Next](germany-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Brenntag** | Trainee AI in Commercial (m/w/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499246163) |
 | **AUDI AG** | Praktikum - Beschaffungscontrolling, Nachkalkulation, Materialeinzelkosten Serie/ -Programme (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496483651) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-8.md)   ·   9 / 12   ·   [Next](germany-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-8.md)   ·   9 / 12   ·   [Next](germany-10.md)

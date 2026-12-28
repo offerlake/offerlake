@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-8.md)   ·   9 / 31   ·   [Next](entry-level-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-8.md)   ·   9 / 31   ·   [Next](entry-level-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **PwC Acceleration Center India** | Convo &amp; Agentic AI Developer-Associate-Bangalore · Entry level | Bengaluru East, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494845159) |
 | **Alcon** | Associate I, Product Development, Security &amp; Operations (DevSecOps Engineer) · Entry level | Bengaluru, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506156931) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-8.md)   ·   9 / 31   ·   [Next](entry-level-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-8.md)   ·   9 / 31   ·   [Next](entry-level-10.md)

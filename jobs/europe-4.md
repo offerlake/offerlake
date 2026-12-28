@@ -2,7 +2,7 @@
 
 1,642 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-3.md)   ·   4 / 19   ·   [Next](europe-5.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-3.md)   ·   4 / 19   ·   [Next](europe-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **SACMI** | Tirocinio curriculare - Observability intelligente in ambienti cloud e on-premise · Internship | Imola, Emilia-Romagna, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245427) |
 | **DXC Technology** | Graduate Academy – Full Stack &amp; AI Assisted Development · Entry level | Rome, Latium, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480488466) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-3.md)   ·   4 / 19   ·   [Next](europe-5.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-3.md)   ·   4 / 19   ·   [Next](europe-5.md)

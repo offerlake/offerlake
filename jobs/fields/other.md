@@ -2,7 +2,7 @@
 
 437 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 5   ·   [Next](other-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 5   ·   [Next](other-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **AccorHotel** | Apprentice I - Culinary Unrestricted (Full-time) · Apprenticeship | Victoria, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169047199) |
 | **AccorHotel** | Junior Florist · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168897889) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 5   ·   [Next](other-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 5   ·   [Next](other-2.md)

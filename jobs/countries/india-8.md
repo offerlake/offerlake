@@ -2,7 +2,7 @@
 
 944 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](india-7.md)   ·   8 / 11   ·   [Next](india-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-7.md)   ·   8 / 11   ·   [Next](india-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Calix** | Associate Software Test Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498822302) |
 | **Bluvin Solutions Private Limited** | Laravel Developer Intern · Internship | India | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497520093) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](india-7.md)   ·   8 / 11   ·   [Next](india-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-7.md)   ·   8 / 11   ·   [Next](india-9.md)

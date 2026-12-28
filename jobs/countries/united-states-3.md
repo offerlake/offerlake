@@ -2,7 +2,7 @@
 
 547 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091081) |
 | **Red Bull** | 2027 Internship, Summer - Box Office · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091189) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)

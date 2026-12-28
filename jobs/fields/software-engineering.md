@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 21   ·   [Next](software-engineering-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 21   ·   [Next](software-engineering-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Stripe** | High School Internship, Software Engineering (Summer 2027) · Internship | Seattle, San Francisco | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8241260) |
 | **Stripe** | Software Engineer, Early Career — Immediate Start · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8212517) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 21   ·   [Next](software-engineering-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 21   ·   [Next](software-engineering-2.md)

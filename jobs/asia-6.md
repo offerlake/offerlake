@@ -2,7 +2,7 @@
 
 1,652 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-5.md)   ·   6 / 19   ·   [Next](asia-7.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-5.md)   ·   6 / 19   ·   [Next](asia-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Jobs4PanIndia** | Data Analyst Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503685092) |
 | **ETS** | Internship - Talent Acquisition Analytics · Internship | Gurugram, Haryana, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504589404) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-5.md)   ·   6 / 19   ·   [Next](asia-7.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-5.md)   ·   6 / 19   ·   [Next](asia-7.md)

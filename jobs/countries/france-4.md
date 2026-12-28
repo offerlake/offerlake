@@ -2,7 +2,7 @@
 
 1,276 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **CEA** | STAGE Ingénieur(e) Génie Logiciel / Analyse de Données H/F · Internship | Lille, Hauts-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480273491) |
 | **Thales** | STAGE – Ingénieur IA appliquée à l'exploitation Cloud – F / H · Internship | Toulouse, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482091548) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)

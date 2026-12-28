@@ -2,7 +2,7 @@
 
 1,312 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Airbus Defence and Space** | intern (d/f/m) AI-Driven Aerodynamic Simulations · Internship | Manching, Bavaria, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496879441) |
 | **Concept Reply GmbH** | Praktikant (m/w/d) Multi-Agent Orchestration &amp; AI Engineering · Internship | Munich, Bavaria, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497421387) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)

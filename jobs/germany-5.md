@@ -2,7 +2,7 @@
 
 1,002 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-4.md)   ·   5 / 12   ·   [Next](germany-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-4.md)   ·   5 / 12   ·   [Next](germany-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Capgemini Invent** | (Associate) Consultant Customer Data Science &amp; AI Strategy (w/m/d) · Entry level | Berlin, Berlin, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503126574) |
 | **Universal Music Deutschland** | (Junior) AI Business Enablement &amp; AI Solution Builder (all genders) – Universal Music International x AAA – Universal Music GmbH · Entry level | Berlin, Berlin, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503185589) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-4.md)   ·   5 / 12   ·   [Next](germany-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-4.md)   ·   5 / 12   ·   [Next](germany-6.md)

@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-36.md)   ·   37 / 83   ·   [Next](all-38.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-36.md)   ·   37 / 83   ·   [Next](all-38.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Universia España** | Technology Risk - Junior Data &amp; IA · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500751006) |
 | **Meta** | Research Scientist Intern, Cross-Form-Factor Wearable Health &amp; Physiological AI · Internship | Zurich, Zurich, Switzerland | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502806047) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-36.md)   ·   37 / 83   ·   [Next](all-38.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-36.md)   ·   37 / 83   ·   [Next](all-38.md)

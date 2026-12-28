@@ -2,7 +2,7 @@
 
 91 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](belgium-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](belgium-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **HELHa social Mons - ISSHA** | Développeur logiciel junior C / MATLAB-Simulink · Entry level | Charleroi, Walloon Region, Belgium | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496329988) |
 | **AI-D** | AI Engineer (Stage) · Internship | Hasselt, Flemish Region, Belgium | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494268706) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](belgium-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](belgium-2.md)

@@ -2,7 +2,7 @@
 
 181 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](malaysia.md)   ·   2 / 3   ·   [Next](malaysia-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](malaysia.md)   ·   2 / 3   ·   [Next](malaysia-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Universal Robina Corporation** | Information Technology Intern · Internship | Klang, Selangor, Malaysia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495679075) |
 | **Randstad Malaysia** | Mid-Junior Full Stack Software Engineer (Node.js/React.js) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496059592) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](malaysia.md)   ·   2 / 3   ·   [Next](malaysia-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](malaysia.md)   ·   2 / 3   ·   [Next](malaysia-3.md)

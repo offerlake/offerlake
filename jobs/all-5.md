@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-4.md)   ·   5 / 83   ·   [Next](all-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-4.md)   ·   5 / 83   ·   [Next](all-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **SIXT** | Management Trainee · Graduate program | San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338219) |
 | **SIXT** | Management Trainee · Graduate program | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165258139) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-4.md)   ·   5 / 83   ·   [Next](all-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-4.md)   ·   5 / 83   ·   [Next](all-6.md)

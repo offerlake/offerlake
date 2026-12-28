@@ -2,7 +2,7 @@
 
 77 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -84,4 +84,4 @@
 | **Securespherelabs** | Growth Intern — SecureSphere LabsBusiness Development Executive · Internship | Kochi, Kerala, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496427774) |
 | **LiveTicketGroup** | AI Automation Intern, Product &amp; Growth · Internship | Amsterdam, North Holland, Netherlands | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496593962) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-17.md)   ·   18 / 21   ·   [Next](software-engineering-19.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-17.md)   ·   18 / 21   ·   [Next](software-engineering-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Huawei** | Internship in Operating Systems, Kernels and Systems Software · Internship | Dresden, Saxony, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496223713) |
 | **Kuka Systems GMBH Branch Office Paris** | Praktikum im Bereich Software Engineering Mobile Robotik (m/w/d) · Internship | Augsburg, Bavaria, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494864570) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-17.md)   ·   18 / 21   ·   [Next](software-engineering-19.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-17.md)   ·   18 / 21   ·   [Next](software-engineering-19.md)

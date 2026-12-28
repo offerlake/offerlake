@@ -2,7 +2,7 @@
 
 1,312 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning.md)   ·   2 / 15   ·   [Next](ai-machine-learning-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning.md)   ·   2 / 15   ·   [Next](ai-machine-learning-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Sopra Steria** | Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502641480) |
 | **Dassault Systèmes** | STAGE - Ingénieur Développement C++/IA - CATIA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464303060) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning.md)   ·   2 / 15   ·   [Next](ai-machine-learning-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning.md)   ·   2 / 15   ·   [Next](ai-machine-learning-3.md)

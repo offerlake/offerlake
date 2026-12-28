@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-10.md)   ·   11 / 21   ·   [Next](software-engineering-12.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-10.md)   ·   11 / 21   ·   [Next](software-engineering-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Rapsys Tech Solutions** | Junior Core Services Developer · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502148152) |
 | **Smilepayz** | Junior Java Backend Engineer · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502109095) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-10.md)   ·   11 / 21   ·   [Next](software-engineering-12.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-10.md)   ·   11 / 21   ·   [Next](software-engineering-12.md)

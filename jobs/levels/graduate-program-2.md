@@ -2,7 +2,7 @@
 
 126 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](graduate-program.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](graduate-program.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -43,4 +43,4 @@
 | **Revolut** | Graduate Programme 2027: Technology Services Specialist (IT Systems Engineer) · Graduate program | Poland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461942402) |
 | **targetjobs UK** | Quantitative Trader/Researcher Graduate Programme 2027 · Graduate program | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495339941) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](graduate-program.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](graduate-program.md)   ·   2 / 2

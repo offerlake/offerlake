@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-27.md)   ·   28 / 83   ·   [Next](all-29.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 83   ·   [Next](all-29.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Kingfisher plc** | Prácticas en Data &amp; Cloud · Internship | El Prat De Llobregat, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504699461) |
 | **Brico Depôt Iberia (Grupo Kingfisher)** | Prácticas en Data &amp; Cloud · Internship | El Prat De Llobregat, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504915336) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-27.md)   ·   28 / 83   ·   [Next](all-29.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 83   ·   [Next](all-29.md)

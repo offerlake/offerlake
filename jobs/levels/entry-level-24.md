@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-23.md)   ·   24 / 31   ·   [Next](entry-level-25.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-23.md)   ·   24 / 31   ·   [Next](entry-level-25.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Tieto** | Junior/Regular C Software Engineer, L1 -Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4430464637) |
 | **IRIUM Portugal** | Java Back End - Junior · Entry level | Lisbon, Lisbon, Portugal | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498975149) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-23.md)   ·   24 / 31   ·   [Next](entry-level-25.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-23.md)   ·   24 / 31   ·   [Next](entry-level-25.md)

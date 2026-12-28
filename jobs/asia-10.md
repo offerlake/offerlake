@@ -2,7 +2,7 @@
 
 1,652 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-9.md)   ·   10 / 19   ·   [Next](asia-11.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-9.md)   ·   10 / 19   ·   [Next](asia-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Dun &amp; Bradstreet** | Data Engineer I · Entry level | Hyderabad, Telangana, India | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499963963) |
 | **Cargill** | Associate Data Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500311967) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-9.md)   ·   10 / 19   ·   [Next](asia-11.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-9.md)   ·   10 / 19   ·   [Next](asia-11.md)

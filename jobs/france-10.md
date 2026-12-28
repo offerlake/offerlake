@@ -2,7 +2,7 @@
 
 1,276 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-9.md)   ·   10 / 15   ·   [Next](france-11.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-9.md)   ·   10 / 15   ·   [Next](france-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **STMicroelectronics France** | STAGE - Développement logiciel, web et bases de données M/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500279371) |
 | **Quantificare** | Développeur web junior (Cloud &amp; Data) H/F · Entry level | Biot, Provence-Alpes-Côte D'Azur, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500442616) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-9.md)   ·   10 / 15   ·   [Next](france-11.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-9.md)   ·   10 / 15   ·   [Next](france-11.md)

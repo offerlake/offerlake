@@ -2,7 +2,7 @@
 
 113 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](unspecified-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](unspecified-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Cloudflare** | Software Engineer Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
 | **Cloudflare** | Software Engineer Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 2   ·   [Next](unspecified-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](unspecified-2.md)

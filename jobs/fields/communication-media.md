@@ -2,7 +2,7 @@
 
 22 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -29,4 +29,4 @@
 | **AISI - Expert Cybersécurité, Infrastructure &amp; Gouvernance** | Stage de fin d’études en Communication H/F (B2B, Cybersécurité) · PFE | Saint-Mandé, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495057706) |
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Information and Communications Technology (ICT) Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495301767) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

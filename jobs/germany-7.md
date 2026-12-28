@@ -2,7 +2,7 @@
 
 1,002 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-6.md)   ·   7 / 12   ·   [Next](germany-8.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-6.md)   ·   7 / 12   ·   [Next](germany-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Hyra** | Junior Data Engineer · Entry level | Mainz, Rhineland-Palatinate, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502637408) |
 | **BMW Group** | Praktikant Agentic AI und KI-gestütztes Testmanagement (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500700807) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-6.md)   ·   7 / 12   ·   [Next](germany-8.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-6.md)   ·   7 / 12   ·   [Next](germany-8.md)

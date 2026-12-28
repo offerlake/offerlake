@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 31   ·   [Next](entry-level-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 31   ·   [Next](entry-level-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **NielsenIQ** | Junior, CS Insights Analytics · Entry level | Lisbon, 11, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168315099) |
 | **NielsenIQ** | Junior Customer Success Consultant (with Dutch Language) · Entry level | AMSTELVEEN, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168258982) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 31   ·   [Next](entry-level-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 31   ·   [Next](entry-level-2.md)

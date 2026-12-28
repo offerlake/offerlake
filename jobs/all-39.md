@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-38.md)   ·   39 / 83   ·   [Next](all-40.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-38.md)   ·   39 / 83   ·   [Next](all-40.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Domingo Alonso Group** | Business Intelligence Analyst (Junior) · Entry level | Las Palmas De Gran Canaria, Canary Islands, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502962654) |
 | **Metyis** | Associate Data Scientist · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502990761) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-38.md)   ·   39 / 83   ·   [Next](all-40.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-38.md)   ·   39 / 83   ·   [Next](all-40.md)

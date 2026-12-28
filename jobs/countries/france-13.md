@@ -2,7 +2,7 @@
 
 1,276 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-12.md)   ·   13 / 15   ·   [Next](france-14.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-12.md)   ·   13 / 15   ·   [Next](france-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Inetum** | Développeur Full Stack Java / Angular junior (H/F) · Entry level | Rennes, Brittany, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494555050) |
 | **LUSIS** | Ingénieur de Projet Informatique Junior H/F · Entry level | Brest, Brittany, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495915817) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-12.md)   ·   13 / 15   ·   [Next](france-14.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-12.md)   ·   13 / 15   ·   [Next](france-14.md)

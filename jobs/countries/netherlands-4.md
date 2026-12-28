@@ -2,7 +2,7 @@
 
 327 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](netherlands-3.md)   ·   4 / 4
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](netherlands-3.md)   ·   4 / 4
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -64,4 +64,4 @@
 | **Jobster** | Junior Pentester - Utrecht - Jobbird.com · Entry level | Utrecht, Utrecht, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495335027) |
 | **Jobster** | Junior Pentester - Utrecht - Jobbird.com · Entry level | Papekop, Utrecht, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495377232) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](netherlands-3.md)   ·   4 / 4
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](netherlands-3.md)   ·   4 / 4

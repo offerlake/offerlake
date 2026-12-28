@@ -2,7 +2,7 @@
 
 220 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](mechanical-electrical-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](mechanical-electrical-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -47,4 +47,4 @@
 | **CGI** | Stagiaire PFE – Systèmes Embarqués, Automobile &amp; IA (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495822934) |
 | **Thales** | Embedded Mobile Software Engineer Intern · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443339839) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](mechanical-electrical-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](mechanical-electrical-2.md)   ·   3 / 3

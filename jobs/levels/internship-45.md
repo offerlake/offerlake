@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-44.md)   ·   45 / 48   ·   [Next](internship-46.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-44.md)   ·   45 / 48   ·   [Next](internship-46.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Pretto** | Operations &amp; Data analyst - stage H/F · Internship | Paris, Île-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496333716) |
 | **Mandarine Gestion** | Stage - Data Analyst H/F · Internship | Paris, Île-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495934173) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-44.md)   ·   45 / 48   ·   [Next](internship-46.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-44.md)   ·   45 / 48   ·   [Next](internship-46.md)

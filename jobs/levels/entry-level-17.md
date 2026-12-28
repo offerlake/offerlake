@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-16.md)   ·   17 / 31   ·   [Next](entry-level-18.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-16.md)   ·   17 / 31   ·   [Next](entry-level-18.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **WSP in the UK &amp; Ireland** | Junior Data Scientist · Entry level | London, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503083151) |
 | **QinetiQ** | Data Science Graduate, Farnborough or Malvern - UKI 2027 · Entry level | Farnborough, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502124342) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-16.md)   ·   17 / 31   ·   [Next](entry-level-18.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-16.md)   ·   17 / 31   ·   [Next](entry-level-18.md)

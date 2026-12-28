@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-10.md)   ·   11 / 48   ·   [Next](internship-12.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-10.md)   ·   11 / 48   ·   [Next](internship-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
 | **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-10.md)   ·   11 / 48   ·   [Next](internship-12.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-10.md)   ·   11 / 48   ·   [Next](internship-12.md)

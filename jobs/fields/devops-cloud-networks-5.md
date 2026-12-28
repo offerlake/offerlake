@@ -2,7 +2,7 @@
 
 500 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Magellan** | Stage - DevOps - SRE h/f · Internship | Seclin, Hauts-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496705886) |
 | **ALTEN** | Stage Devops - Smart Grids &amp; Ordonnancement (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496612708) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)

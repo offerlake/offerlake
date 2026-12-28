@@ -2,7 +2,7 @@
 
 548 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Econocom Italia** | Junior Cybersecurity Governance Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497199760) |
 | **Valura.Ai** | CYBERSECURITY INTERN · Internship | Dubai, United Arab Emirates | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495773827) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)

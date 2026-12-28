@@ -2,7 +2,7 @@
 
 275 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](italy-2.md)   ·   3 / 4   ·   [Next](italy-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](italy-2.md)   ·   3 / 4   ·   [Next](italy-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **TecnoHire** | Junior Full Stack Developer · Entry level | Cassano Magnago, Lombardy, Italy | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495392457) |
 | **PwC Italy** | Cloud Advisory Consultant - Associate - Milano · Entry level | Milan, Lombardy, Italy | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480355664) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](italy-2.md)   ·   3 / 4   ·   [Next](italy-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](italy-2.md)   ·   3 / 4   ·   [Next](italy-4.md)

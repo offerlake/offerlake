@@ -2,7 +2,7 @@
 
 666 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner · Internship | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8198582) |
 | **Waymo** | 2027 Summer Intern, MBA, Strategic Finance · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8197014) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)

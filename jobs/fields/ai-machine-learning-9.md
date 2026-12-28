@@ -2,7 +2,7 @@
 
 1,312 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning-8.md)   ·   9 / 15   ·   [Next](ai-machine-learning-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-8.md)   ·   9 / 15   ·   [Next](ai-machine-learning-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Volkswagen Group** | Praktikum / Abschlussarbeit (Master) Generative KI für autonomes Fahren (w/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499648440) |
 | **Volkswagen Group** | Internship/Master's Thesis Generative AI for Autonomous Driving (f/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499644540) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning-8.md)   ·   9 / 15   ·   [Next](ai-machine-learning-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-8.md)   ·   9 / 15   ·   [Next](ai-machine-learning-10.md)

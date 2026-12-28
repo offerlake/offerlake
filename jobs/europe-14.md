@@ -2,7 +2,7 @@
 
 1,642 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-13.md)   ·   14 / 19   ·   [Next](europe-15.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-13.md)   ·   14 / 19   ·   [Next](europe-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Lutech** | Academy \| Junior PLM Software Engineer · Entry level | Parma, Emilia-Romagna, Italy | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489744618) |
 | **Dedagroup** | Junior Software &amp; AI Developer appartenente alle categorie protette 68/99 · Entry level | Turin, Piedmont, Italy | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498432054) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-13.md)   ·   14 / 19   ·   [Next](europe-15.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-13.md)   ·   14 / 19   ·   [Next](europe-15.md)

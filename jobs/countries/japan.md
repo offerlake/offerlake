@@ -2,7 +2,7 @@
 
 54 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -61,4 +61,4 @@
 | **Woven by Toyota** | Applied Machine Learning Engineer (Internship) · Internship | Tokyo, Japan | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494842085) |
 | **Amazon Web Services (AWS)** | 【2029 Graduates／Non-Tech】 Business Developer Intern, AWS Data Center · Internship | Tokyo, Japan | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496343472) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

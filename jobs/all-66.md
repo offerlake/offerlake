@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-65.md)   ·   66 / 83   ·   [Next](all-67.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-65.md)   ·   66 / 83   ·   [Next](all-67.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Menarini Asia-Pacific** | Regional E-Commerce Business &amp; Analytics Intern · Internship | Singapore, Singapore | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498079713) |
 | **PayPal** | Cyber Defense Intern · Internship | Singapore, Singapore | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491285662) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-65.md)   ·   66 / 83   ·   [Next](all-67.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-65.md)   ·   66 / 83   ·   [Next](all-67.md)

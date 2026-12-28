@@ -2,7 +2,7 @@
 
 1,965 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-11.md)   ·   12 / 22   ·   [Next](today-13.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-11.md)   ·   12 / 22   ·   [Next](today-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Delivery Hero** | Intern Sales Executive Romania · Internship | Bucharest, , Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168495397) |
 | **Delivery Hero** | Q-Commerce Intern · Internship | Bishkek, , Kyrgyzstan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499248) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-11.md)   ·   12 / 22   ·   [Next](today-13.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-11.md)   ·   12 / 22   ·   [Next](today-13.md)

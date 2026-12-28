@@ -2,7 +2,7 @@
 
 547 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-states-6.md)   ·   7 / 7
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-6.md)   ·   7 / 7
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -14,4 +14,4 @@
 | **Google** | Administrative Business Partner, Consumer Shopping · Entry level | Pittsburgh, PA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/136615231680848582-administrative-business-partner-consumer-shopping) |
 | **Google** | Data Center Technician · Entry level | Haskell, TX, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125468988388844230-data-center-technician) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-states-6.md)   ·   7 / 7
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-6.md)   ·   7 / 7

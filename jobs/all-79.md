@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-78.md)   ·   79 / 83   ·   [Next](all-80.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-78.md)   ·   79 / 83   ·   [Next](all-80.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **S3K S.p.A. \| Security of the Third Millennium** | Stage ambito networking (provisioning CCNA) · Internship | Formello, Latium, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475787111) |
 | **Coca-Cola HBC** | FACILITY &amp; SECURITY PROJECT MANAGEMENT INTERNSHIP · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496312811) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-78.md)   ·   79 / 83   ·   [Next](all-80.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-78.md)   ·   79 / 83   ·   [Next](all-80.md)

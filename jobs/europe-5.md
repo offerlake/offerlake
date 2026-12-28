@@ -2,7 +2,7 @@
 
 1,642 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-4.md)   ·   5 / 19   ·   [Next](europe-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-4.md)   ·   5 / 19   ·   [Next](europe-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Qualcomm** | FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork · Internship | Cork, County Cork, Ireland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426970152) |
 | **EngRadar** | Software Engineer Graduate 2026/2027 · Entry level | Dublin, County Dublin, Ireland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505612928) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](europe-4.md)   ·   5 / 19   ·   [Next](europe-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-4.md)   ·   5 / 19   ·   [Next](europe-6.md)

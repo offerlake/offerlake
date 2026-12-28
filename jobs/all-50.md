@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-49.md)   ·   50 / 83   ·   [Next](all-51.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-49.md)   ·   50 / 83   ·   [Next](all-51.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **FinacPlus** | QA Automation Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502127910) |
 | **Salesforce** | Summer 2027 Intern - Software Engineer · Internship | Hyderabad, Telangana, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503204971) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-49.md)   ·   50 / 83   ·   [Next](all-51.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-49.md)   ·   50 / 83   ·   [Next](all-51.md)

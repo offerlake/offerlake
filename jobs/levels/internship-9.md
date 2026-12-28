@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-8.md)   ·   9 / 48   ·   [Next](internship-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-8.md)   ·   9 / 48   ·   [Next](internship-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **HelloFresh** | Marketing Internships (f/m/x) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8331372?gh_jid=8331372) |
 | **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-8.md)   ·   9 / 48   ·   [Next](internship-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-8.md)   ·   9 / 48   ·   [Next](internship-10.md)

@@ -2,7 +2,7 @@
 
 500 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Clevanoo LLC** | DevOps Engineer I – AWS &amp; AI · Entry level | Pune City, Maharashtra, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503652969) |
 | **PwC Acceleration Center India** | MS - IT Infra/Cloud - Associate-Network- operate · Entry level | Bengaluru East, Karnataka, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502883222) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)

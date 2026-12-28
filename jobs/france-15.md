@@ -2,7 +2,7 @@
 
 1,276 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-14.md)   ·   15 / 15
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-14.md)   ·   15 / 15
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -23,4 +23,4 @@
 | **AISI - Expert Cybersécurité, Infrastructure &amp; Gouvernance** | Stage de fin d’études en Communication H/F (B2B, Cybersécurité) · PFE | Saint-Mandé, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495057706) |
 | **Thales** | STAGE – Cybersécurité des produits : Gouvernance, Risques et Conformité (GRC) – F/H · Internship | Toulouse, Occitanie, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496002322) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](france-14.md)   ·   15 / 15
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-14.md)   ·   15 / 15

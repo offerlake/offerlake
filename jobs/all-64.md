@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-63.md)   ·   64 / 83   ·   [Next](all-65.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-63.md)   ·   64 / 83   ·   [Next](all-65.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **IQVIA** | Global data analyst 1 · Entry level | Kochi, Kerala, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499895267) |
 | **EkamApps** | AI Engineer Intern · Internship | India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498620840) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-63.md)   ·   64 / 83   ·   [Next](all-65.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-63.md)   ·   64 / 83   ·   [Next](all-65.md)

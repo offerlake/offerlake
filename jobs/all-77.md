@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-76.md)   ·   77 / 83   ·   [Next](all-78.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-76.md)   ·   77 / 83   ·   [Next](all-78.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Incubyte** | Software Craftsperson Intern · Internship | Ahmedabad, Gujarat, India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496261657) |
 | **Wayground (formerly Quizizz)** | Software Engineer, Intern · Internship | Bengaluru, Karnataka, India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496709581) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-76.md)   ·   77 / 83   ·   [Next](all-78.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-76.md)   ·   77 / 83   ·   [Next](all-78.md)

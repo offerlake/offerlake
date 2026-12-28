@@ -2,7 +2,7 @@
 
 1,652 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 19   ·   [Next](asia-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 19   ·   [Next](asia-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Grab** | Intern \[GIP\] - Marketing (Batam) · Internship | Batam, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291109) |
 | **Grab** | Intern \[GIP\]- Marketing &amp; Partnership Execution (Manado) · Internship | Manado, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168290879) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 19   ·   [Next](asia-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 19   ·   [Next](asia-2.md)

@@ -2,7 +2,7 @@
 
 500 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Thales** | STAGE - DevOps engineer F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503089472) |
 | **Theodo** | SRE / DevOps - Stage de fin d'études Paris - Theodo Cloud · PFE | Greater Paris Metropolitan Region, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445960960) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)

@@ -2,7 +2,7 @@
 
 238 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](sales-business-development.md)   ·   2 / 3   ·   [Next](sales-business-development-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development.md)   ·   2 / 3   ·   [Next](sales-business-development-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Canonical** | Graduate Sales Development Representative · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5915299) |
 | **Canonical** | Graduate Sales Development Representative - Canada (Remote) · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7981854) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](sales-business-development.md)   ·   2 / 3   ·   [Next](sales-business-development-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development.md)   ·   2 / 3   ·   [Next](sales-business-development-3.md)

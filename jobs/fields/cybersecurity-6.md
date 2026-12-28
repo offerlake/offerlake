@@ -2,7 +2,7 @@
 
 548 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](cybersecurity-5.md)   ·   6 / 7   ·   [Next](cybersecurity-7.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-5.md)   ·   6 / 7   ·   [Next](cybersecurity-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **targetjobs UK** | Junior Cyber Security Engineer - Manchester · Entry level | Manchester, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495362022) |
 | **Qualcomm** | FY27 Intern - CHERI-Based Prototype for Root of Trust Security - 6 months, Sophia · Internship | Sophia Antipolis, Provence-Alpes-Côte D'Azur, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487325020) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](cybersecurity-5.md)   ·   6 / 7   ·   [Next](cybersecurity-7.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-5.md)   ·   6 / 7   ·   [Next](cybersecurity-7.md)

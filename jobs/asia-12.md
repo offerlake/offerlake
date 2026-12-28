@@ -2,7 +2,7 @@
 
 1,652 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-11.md)   ·   12 / 19   ·   [Next](asia-13.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-11.md)   ·   12 / 19   ·   [Next](asia-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Maxgen technologies Pvt. Ltd.** | Cloud Computing Internship in Rajkot, Ahmedabad · Internship | Rajkot, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500614158) |
 | **MilegiJob.com** | Junior DevOps Engineer · Entry level | Vadodara, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500460568) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-11.md)   ·   12 / 19   ·   [Next](asia-13.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-11.md)   ·   12 / 19   ·   [Next](asia-13.md)

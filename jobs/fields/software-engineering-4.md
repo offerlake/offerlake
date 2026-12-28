@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-3.md)   ·   4 / 21   ·   [Next](software-engineering-5.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-3.md)   ·   4 / 21   ·   [Next](software-engineering-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Archer** | 2027 Technology Developer Summer Internship Programme Northampton · Internship | Northampton, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506341256) |
 | **Archer** | 2027 Technology Analyst Summer Internship Programme Northampton · Internship | Northampton, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506345259) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-3.md)   ·   4 / 21   ·   [Next](software-engineering-5.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-3.md)   ·   4 / 21   ·   [Next](software-engineering-5.md)

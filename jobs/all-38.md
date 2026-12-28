@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-37.md)   ·   38 / 83   ·   [Next](all-39.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-37.md)   ·   38 / 83   ·   [Next](all-39.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) - Rennes · Internship | Massy, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504150462) |
 | **GEODIS** | Stagiaire Data Scientist H/F · Internship | Levallois-Perret, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502926985) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-37.md)   ·   38 / 83   ·   [Next](all-39.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-37.md)   ·   38 / 83   ·   [Next](all-39.md)

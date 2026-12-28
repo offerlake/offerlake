@@ -2,7 +2,7 @@
 
 548 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](cybersecurity-6.md)   ·   7 / 7
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-6.md)   ·   7 / 7
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -15,4 +15,4 @@
 | **SecNode** | Application Security Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494242853) |
 | **TalentConnect** | Cyber Security Analyst Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496029479) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](cybersecurity-6.md)   ·   7 / 7
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-6.md)   ·   7 / 7

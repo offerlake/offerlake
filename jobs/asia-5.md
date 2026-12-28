@@ -2,7 +2,7 @@
 
 1,652 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-4.md)   ·   5 / 19   ·   [Next](asia-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-4.md)   ·   5 / 19   ·   [Next](asia-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **IBM** | Associate Application Consultant-AWS Cloud (DevOps) (Fresh Graduates) · Entry level | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487482218) |
 | **STTGDC** | Intern, Cybersecurity – 1H 2027 · Internship | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490828894) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](asia-4.md)   ·   5 / 19   ·   [Next](asia-6.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-4.md)   ·   5 / 19   ·   [Next](asia-6.md)

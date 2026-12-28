@@ -2,7 +2,7 @@
 
 1,312 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **integrators.ai** | Stage AI Business Analist / Forward Deployed Engineer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503208127) |
 | **Hospital Universitari Vall d'Hebron** | Ingeniero de Procesos Junior - IA &amp; Automatización · Entry level | Barcelona, Catalonia, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502145139) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)

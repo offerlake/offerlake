@@ -2,7 +2,7 @@
 
 666 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 8   ·   [Next](americas-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 8   ·   [Next](americas-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
 | **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 8   ·   [Next](americas-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 8   ·   [Next](americas-2.md)

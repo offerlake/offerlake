@@ -2,7 +2,7 @@
 
 1,965 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-16.md)   ·   17 / 22   ·   [Next](today-18.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-16.md)   ·   17 / 22   ·   [Next](today-18.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Avery Dennison** | Stage - Ingénieur Amélioration Continue (H/F) · Internship | Rodange, , Luxembourg | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000149860125) |
 | **Avery Dennison** | Procurement Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000148867065) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](today-16.md)   ·   17 / 22   ·   [Next](today-18.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-16.md)   ·   17 / 22   ·   [Next](today-18.md)

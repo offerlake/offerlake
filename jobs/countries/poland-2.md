@@ -2,7 +2,7 @@
 
 183 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **BVI Medical** | Global Sourcing Data Analyst Intern · Internship | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836858) |
 | **JPMorganChase** | Intelligent Automation &amp; Analytics Associate (GenAI, Python/SQL) · Entry level | Warsaw, Mazowieckie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4425970350) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)

@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-34.md)   ·   35 / 83   ·   [Next](all-36.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 83   ·   [Next](all-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Liebherr Aerospace and Transportation** | Praktikum im Bereich Data Analytics für Predictive Maintenance · Internship | Lindenberg Im Allgäu, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479144472) |
 | **valantic** | Praktikanten (all genders) im Consulting für den Bereich Process Intelligence mit Fokus Data Science · Internship | Munich, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477301501) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-34.md)   ·   35 / 83   ·   [Next](all-36.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 83   ·   [Next](all-36.md)

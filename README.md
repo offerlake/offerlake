@@ -1,6 +1,6 @@
 # Offerlake
 
-**[Search all 7,463 roles ↗](https://offerlake.github.io/offerlake/)**   ·   [Tunisia](jobs/countries/tunisia.md) · 53   ·   [PFE & thesis internships](jobs/pfe.md) · 216   ·   [Added today](jobs/today.md) · 1,965
+**[Browse all 7,463 roles](jobs/all.md)**   ·   [Tunisia](jobs/countries/tunisia.md) · 53   ·   [PFE & thesis internships](jobs/pfe.md) · 216   ·   [Added today](jobs/today.md) · 1,965
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/offerlake.png">
@@ -9,6 +9,8 @@
 </picture>
 
 **Every offer, one lake.** Find internships, final-year projects and first jobs. Apply directly through the employer or the original job board.
+
+**[Download the searchable board](offerlake.html?raw=true)** and open the HTML file in your browser. Search, filter and save roles offline. Application links require an internet connection.
 
 Updated **28 December 2026**   ·   [Watch in HD](assets/brand/offerlake.mp4?raw=true)   ·   [Still image](assets/brand/offerlake.png)   ·   [Download listings](data/listings.json)
 
@@ -46,7 +48,7 @@ Updated **28 December 2026**   ·   [Watch in HD](assets/brand/offerlake.mp4?raw
 | **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
 | **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
 
-**[All listings →](jobs/all.md)**   ·   [Search and save roles](https://offerlake.github.io/offerlake/)
+**[All listings →](jobs/all.md)**   ·   [Download offline search](offerlake.html?raw=true)
 
 ### About these listings
 

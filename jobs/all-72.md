@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-71.md)   ·   72 / 83   ·   [Next](all-73.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-71.md)   ·   72 / 83   ·   [Next](all-73.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Ingeus** | Junior Conversational AI Developer · Entry level | Birmingham, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497638757) |
 | **targetjobs UK** | Leeds Software Engineering Graduate Programme 2027 - 2028 · Graduate program | Leeds, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496902378) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-71.md)   ·   72 / 83   ·   [Next](all-73.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-71.md)   ·   72 / 83   ·   [Next](all-73.md)

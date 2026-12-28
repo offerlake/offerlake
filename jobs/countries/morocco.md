@@ -2,7 +2,7 @@
 
 59 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -66,4 +66,4 @@
 | **CGI** | Stagiaire PFE – Infrastructure IT, Cloud &amp; Transformation Digitale (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495826779) |
 | **Danone** | Stagiaire PFE Business Intelligence (H/F) · PFE | Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495856225) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

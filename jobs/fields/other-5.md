@@ -2,7 +2,7 @@
 
 437 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](other-4.md)   ·   5 / 5
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-4.md)   ·   5 / 5
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -84,4 +84,4 @@
 | **Medius** | PFE 2027 – RD-08 Single-Use and Single-Merchant Expense Cards · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8833389-pfe-2027-rd-08-single-use-and-single-merchant-expense-cards) |
 | **Société industrielle de moulage en platre** | Opérateur(trice) machine de façonnage du placo (H/F) – débutant accepté, formation assurée \| Dar Chaabane El Fehri · Entry level | Dar Chaabane El Fehri, Nabeul, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090474/op%C3%A9rateur-trice-machine-de-fa%C3%A7onnage-du-placo-h-f-d%C3%A9butant-accept%C3%A9-formation-assur%C3%A9e-dar-chaabane-el-fehri) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](other-4.md)   ·   5 / 5
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-4.md)   ·   5 / 5

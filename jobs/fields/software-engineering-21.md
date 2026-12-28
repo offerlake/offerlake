@@ -2,7 +2,7 @@
 
 1,826 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-20.md)   ·   21 / 21
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-20.md)   ·   21 / 21
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -33,4 +33,4 @@
 | **StatusNeo** | Junior Mobile App Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495068837) |
 | **BlackRock** | Java &amp; Snowflake Engineer, Aladdin Data, Associate · Entry level | Gurgaon, Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496025330) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](software-engineering-20.md)   ·   21 / 21
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-20.md)   ·   21 / 21

@@ -2,7 +2,7 @@
 
 4,320 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-46.md)   ·   47 / 48   ·   [Next](internship-48.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-46.md)   ·   47 / 48   ·   [Next](internship-48.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Decathlon Digital** | Stage Data Scientist - Forecast &amp; Foundation Models (f/h/d) · Internship | Villeneuve-D’Ascq, Hauts-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495351040) |
 | **Decathlon Digital** | Stage Data Scientist - Computer Vision &amp; Retail (f/m/d) · Internship | Villeneuve-D’Ascq, Hauts-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495355002) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](internship-46.md)   ·   47 / 48   ·   [Next](internship-48.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-46.md)   ·   47 / 48   ·   [Next](internship-48.md)

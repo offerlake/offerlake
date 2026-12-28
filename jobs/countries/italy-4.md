@@ -2,7 +2,7 @@
 
 275 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](italy-3.md)   ·   4 / 4
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](italy-3.md)   ·   4 / 4
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -12,4 +12,4 @@
 | **Miroglio Group** | Junior Data &amp; AI Engineer · Entry level | Alba, Piedmont, Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480192232) |
 | **PwC Italy** | GenAI Adoption Intern - Milano \[DIG\] · Internship | Milan, Lombardy, Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4333857414) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](italy-3.md)   ·   4 / 4
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](italy-3.md)   ·   4 / 4

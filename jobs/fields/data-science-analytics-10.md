@@ -2,7 +2,7 @@
 
 831 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](data-science-analytics-9.md)   ·   10 / 10
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-9.md)   ·   10 / 10
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -28,4 +28,4 @@
 | **Club Med** | Data Analysis Intern · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453652573) |
 | **Cushman &amp; Wakefield** | EIC Intern - Pricing &amp; Analytics, SGP · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471429020) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](data-science-analytics-9.md)   ·   10 / 10
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-9.md)   ·   10 / 10

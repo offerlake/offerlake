@@ -2,7 +2,7 @@
 
 7,463 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-81.md)   ·   82 / 83   ·   [Next](all-83.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-81.md)   ·   82 / 83   ·   [Next](all-83.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Amadeus Fire** | Junior Information Security &amp; ISMS Specialist (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495832660) |
 | **Velocity AI** | Full-Stack AI Developer Internship – Remote · Internship | Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494255281) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](all-81.md)   ·   82 / 83   ·   [Next](all-83.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-81.md)   ·   82 / 83   ·   [Next](all-83.md)

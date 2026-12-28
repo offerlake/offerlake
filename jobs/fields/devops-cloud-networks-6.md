@@ -2,7 +2,7 @@
 
 500 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -57,4 +57,4 @@
 | **CGI** | Stagiaire PFE – Infrastructure IT, Cloud &amp; Transformation Digitale (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495826779) |
 | **Spydra** | Azure DevOps Engineer (Terraform + Kubernetes) – JR 1505760 · Entry level | Hyderabad, Telangana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493870807) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6

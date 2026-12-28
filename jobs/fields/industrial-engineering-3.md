@@ -2,7 +2,7 @@
 
 269 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -96,4 +96,4 @@
 | **Würth Deutschland** | Abschlussarbeit Big Data &amp; AI: Industrielle digitale Zwillinge für Physical AI (m/w/d) · PFE | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479329689) |
 | **Teleflex** | (Junior) Production &amp; Supply Planner - Planning &amp; Analytics · Entry level | Bülach, Zurich, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470969807) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 3

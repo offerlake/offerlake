@@ -2,7 +2,7 @@
 
 1,002 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-10.md)   ·   11 / 12   ·   [Next](germany-12.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-10.md)   ·   11 / 12   ·   [Next](germany-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -97,4 +97,4 @@
 | **Grainset Data** | Junior BI Developer · Entry level | Hamburg, Hamburg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495371669) |
 | **Grainset Data** | Junior BI Engineer · Entry level | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495363979) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-10.md)   ·   11 / 12   ·   [Next](germany-12.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-10.md)   ·   11 / 12   ·   [Next](germany-12.md)

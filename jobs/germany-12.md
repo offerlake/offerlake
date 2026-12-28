@@ -2,7 +2,7 @@
 
 1,002 listings   ·   Updated 28 December 2026
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-11.md)   ·   12 / 12
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-11.md)   ·   12 / 12
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -19,4 +19,4 @@
 | **ProSiebenSat.1 Media SE** | Praktikum Corporate Security (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486988101) |
 | **Amadeus Fire** | Junior Information Security &amp; ISMS Specialist (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495832660) |
 
-[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](germany-11.md)   ·   12 / 12
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-11.md)   ·   12 / 12

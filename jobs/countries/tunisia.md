@@ -2,7 +2,7 @@
 
 53 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -60,4 +60,4 @@
 | **Renault Group** | PFE27 - AI-Powered Test Automation system H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487313620) |
 | **Renault Group** | PFE27 - AI-Driven SW Update Test Management H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487304692) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

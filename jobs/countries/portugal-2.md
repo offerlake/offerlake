@@ -2,7 +2,7 @@
 
 141 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](portugal.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -58,4 +58,4 @@
 | **Voodoo** | Product Data Analyst - Midcore &amp; Puzzle Games - Internship · Internship | Lisbon, Lisbon, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495833406) |
 | **TensorOps** | Junior Data Scientist · Entry level | Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495831575) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](portugal.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal.md)   ·   2 / 2

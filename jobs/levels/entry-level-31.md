@@ -2,7 +2,7 @@
 
 2,765 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-30.md)   ·   31 / 31
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-30.md)   ·   31 / 31
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -72,4 +72,4 @@
 | **Spydra** | Azure DevOps Engineer (Terraform + Kubernetes) – JR 1505760 · Entry level | Hyderabad, Telangana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493870807) |
 | **Intel** | Graduate Talent (Software Enabling Engineer) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495026700) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](entry-level-30.md)   ·   31 / 31
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-30.md)   ·   31 / 31

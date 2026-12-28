@@ -19,7 +19,9 @@ function update(key,value) {
   if (value) query.set(key,value);
   else query.delete(key);
   if (key !== "page") query.delete("page");
-  history.replaceState(null,"",location.pathname + (query.size ? "?" + query : ""));
+  if (location.protocol !== "file:") {
+    history.replaceState(null,"",location.pathname + (query.size ? "?" + query : ""));
+  }
   render();
 }
 function toggle(key,value) {
@@ -116,9 +118,9 @@ function render() {
   }
 }
 async function start(){
-  const r = await fetch("data/listings.json");
-  if(!r.ok) throw new Error("No data");
-  jobs = (await r.json()).filter(j=>/^https?:\/\//i.test(j.url));
+  const embedded = $("snapshot");
+  const data = embedded ? JSON.parse(embedded.textContent) : await (await fetch("data/listings.json")).json();
+  jobs = data.filter(j=>/^https?:\/\//i.test(j.url));
   today = new Date().toISOString().slice(0,10);
   const countries = new Set(jobs.map(j=>j.country).filter(c=>c&&c!=="Unspecified"));
   $("status").textContent = number(jobs.length)+" roles  ·  "+countries.size+" countries  ·  Latest "+(jobs[0]?.added||"pending");

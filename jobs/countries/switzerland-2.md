@@ -2,7 +2,7 @@
 
 165 listings   ·   Updated 28 December 2026
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](switzerland.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](switzerland.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -82,4 +82,4 @@
 | **Climate Action Accelerator** | Health Programme Intern 2027 · Internship | Geneva, Geneva, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495505889) |
 | **Teleflex** | (Junior) Production &amp; Supply Planner - Planning &amp; Analytics · Entry level | Bülach, Zurich, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470969807) |
 
-[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](switzerland.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](switzerland.md)   ·   2 / 2
