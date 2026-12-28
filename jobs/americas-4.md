@@ -1,0 +1,100 @@
+# Americas
+
+666 listings   ·   Updated 28 December 2026
+
+[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](americas-3.md)   ·   4 / 8   ·   [Next](americas-5.md)
+
+| Company | Opportunity | Location | Found | Apply |
+|:---|:---|:---|:---|:---|
+| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002) |
+| **SpaceX** | New Graduate Engineer, Software (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002) |
+| **SpaceX** | New Graduate Engineer, Software (Starship) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) |
+| **SpaceX** | New Graduate Engineer, Software (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002) |
+| **SpaceX** | New Graduate Engineer, Starship Components · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002) |
+| **SpaceX** | New Graduate Software Engineer (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
+| **SpaceX** | Pipe Welder, Stage 0 Ground Fabriciation (Starship) - Night Shift · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8831369002?gh_jid=8831369002) |
+| **SpaceX** | Propulsion Engineer, Stage Systems (Starship) · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8901004002?gh_jid=8901004002) |
+| **SpaceX** | Starlink Production Technician - Entry Level · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002) |
+| **SpaceX** | Structural Welder, Stage 0 Ground Fabrication (Starship) · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8924820002?gh_jid=8924820002) |
+| **SumUp** | Junior Business Analyst, Payments Processing (Acquiring) · Entry level | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8978427002?gh_jid=8978427002) |
+| **SumUp** | SumUp Next - Estágio em Contabilidade (Procure to Pay) · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8936705002?gh_jid=8936705002) |
+| **SumUp** | SumUp Next - Estágio em FP&amp;A · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8907468002?gh_jid=8907468002) |
+| **SumUp** | SumUp Next - Estágio em Operações · Internship | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8969828002?gh_jid=8969828002) |
+| **SumUp** | SumUp Next - FP&amp;A Intern · Internship | Santiago, Chile | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8931718002?gh_jid=8931718002) |
+| **Twilio** | Billing Operations Analyst 1 · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/twilio/jobs/8261245) |
+| **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
+| **Eurofins** | Scientist I - LC/MS- Environment Testing · Entry level | South Bend, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168847034) |
+| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing - Lima, OH · Entry level | Lima, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168839699) |
+| **Eurofins** | Biochemistry Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168311339) |
+| **Eurofins** | Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water &amp; Wastewater Southeast - Orlando (Altamonte Springs) FL · Entry level | Altamonte Springs, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168249932) |
+| **Eurofins** | Scientist I · Entry level | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167969274) |
+| **Eurofins** | Analista de Laboratório Júnior · Entry level | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167965282) |
+| **Eurofins** | Design &amp; Construction Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760689) |
+| **Eurofins** | Facilities Intern (Internal Construction &amp; Renovation) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760234) |
+| **Eurofins** | Facilities Intern (Mechanical Systems &amp; Preventive Maintenance) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
+| **Eurofins** | Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc. · Entry level | Toronto, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167735919) |
+| **MicroStrategy** | BDR Intern · Internship | Ciudad Autónoma de Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000161495070) |
+| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
+| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
+| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
+| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
+| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
+| **Red Bull** | Red Bull Student Marketeer - FUMEC · Internship | Belo Horizonte, MG, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169120555) |
+| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
+| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
+| **Red Bull** | Estágio em Vendas (Key Account) · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298999) |
+| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
+| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
+| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
+| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
+| **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
+| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
+| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
+| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
+| **Red Bull** | 2027 Internship, Summer - Control Room Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524060) |
+| **Red Bull** | 2027 Internship, Summer - Event Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524519) |
+| **Red Bull** | 2027 Internship, Summer - Data Analytics &amp; CRM · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
+| **Red Bull** | 2027 Internship, Summer - RBII Team Analysis · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
+| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
+| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269449) |
+| **Red Bull** | Sales Trainee · Entry level | Ogden, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269239) |
+| **Red Bull** | Sales Trainee · Entry level | Wilmington, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167256369) |
+| **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091081) |
+| **Red Bull** | 2027 Internship, Summer - Box Office · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091189) |
+| **Red Bull** | 2027 Internship, Summer - Sales and Service · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167089245) |
+| **Red Bull** | 2027 Internship, Summer - Corporate Partnerships · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090939) |
+| **Red Bull** | 2027 Internship, Summer - Data Science · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
+| **Red Bull** | 2027 Internship, Summer - Academy Strength &amp; Conditioning · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090879) |
+| **Red Bull** | 2027 Internship, Summer - RDS Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090869) |
+| **Red Bull** | Estagiário de Recursos Humanos (Bragança Paulista/SP) · Internship | Bragança Paulista, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167023629) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167020524) |
+| **Red Bull** | Sales Trainee · Entry level | Harrisburg, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017029) |
+| **Red Bull** | Sales Trainee - Bronx, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017018) |
+| **Red Bull** | Community Manager Intern · Internship | Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166938826) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166750650) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166717687) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166692502) |
+| **Red Bull** | Sales Trainee · Entry level | Dover, NH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166515854) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166437665) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166436920) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166438809) |
+| **Red Bull** | Sales Trainee · Entry level | Irwindale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166298160) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166286115) |
+| **Red Bull** | Inside Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166054637) |
+| **Red Bull** | Sales Trainee · Entry level | Tulsa, OK, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166050949) |
+| **Red Bull** | Sales Trainee · Entry level | Eagan, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166044249) |
+| **Red Bull** | Sales Trainee · Entry level | Weston, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166025851) |
+| **Red Bull** | Sales Trainee · Entry level | Worcester, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165837870) |
+| **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
+| **Red Bull** | Sales Trainee · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
+
+[← Home](../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](americas-3.md)   ·   4 / 8   ·   [Next](americas-5.md)

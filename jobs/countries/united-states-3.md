@@ -1,0 +1,100 @@
+# United States
+
+547 listings   ·   Updated 28 December 2026
+
+[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)
+
+| Company | Opportunity | Location | Found | Apply |
+|:---|:---|:---|:---|:---|
+| **SpaceX** | Entry-Level Production Technician, PCBA · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002) |
+| **SpaceX** | Jr. Sous Chef · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8875741002?gh_jid=8875741002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Bastrop) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994505002?gh_jid=8994505002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Starbase) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994503002?gh_jid=8994503002) |
+| **SpaceX** | Machining Technician (Starlink) - Entry Level · Entry level | Woodinville, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002) |
+| **SpaceX** | NDE Inspector Trainee (Starship) - Temporary · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731136002?gh_jid=8731136002) |
+| **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) |
+| **SpaceX** | New Graduate Engineer, Chemical &amp; Materials - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) |
+| **SpaceX** | New Graduate Engineer, Civil/Structural (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731991002?gh_jid=8731991002) |
+| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002) |
+| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) |
+| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) |
+| **SpaceX** | New Graduate Engineer, GNC- '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
+| **SpaceX** | New Graduate Engineer, Infrastructure · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) |
+| **SpaceX** | New Graduate Engineer, Launch &amp; Test (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002) |
+| **SpaceX** | New Graduate Engineer, Manufacturing (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002) |
+| **SpaceX** | New Graduate Engineer, Manufacturing (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002) |
+| **SpaceX** | New Graduate Engineer, Mechanical · Entry level | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002) |
+| **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002) |
+| **SpaceX** | New Graduate Engineer, Mechanical Design (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) |
+| **SpaceX** | New Graduate Engineer, Mechanical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002) |
+| **SpaceX** | New Graduate Engineer, Power Generation (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002) |
+| **SpaceX** | New Graduate Engineer, Propulsion (Raptor) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) |
+| **SpaceX** | New Graduate Engineer, Propulsion (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002) |
+| **SpaceX** | New Graduate Engineer, Security Software (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) |
+| **SpaceX** | New Graduate Engineer, Security Software (Starshield) · Entry level | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002) |
+| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002) |
+| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink) · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002) |
+| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002) |
+| **SpaceX** | New Graduate Engineer, Software (Application Software) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002) |
+| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) |
+| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002) |
+| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) |
+| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002) |
+| **SpaceX** | New Graduate Engineer, Software (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002) |
+| **SpaceX** | New Graduate Engineer, Software (Starship) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) |
+| **SpaceX** | New Graduate Engineer, Software (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002) |
+| **SpaceX** | New Graduate Engineer, Starship Components · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002) |
+| **SpaceX** | New Graduate Software Engineer (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
+| **SpaceX** | Pipe Welder, Stage 0 Ground Fabriciation (Starship) - Night Shift · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8831369002?gh_jid=8831369002) |
+| **SpaceX** | Propulsion Engineer, Stage Systems (Starship) · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8901004002?gh_jid=8901004002) |
+| **SpaceX** | Starlink Production Technician - Entry Level · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002) |
+| **SpaceX** | Structural Welder, Stage 0 Ground Fabrication (Starship) · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8924820002?gh_jid=8924820002) |
+| **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
+| **Eurofins** | Scientist I - LC/MS- Environment Testing · Entry level | South Bend, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168847034) |
+| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing - Lima, OH · Entry level | Lima, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168839699) |
+| **Eurofins** | Biochemistry Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168311339) |
+| **Eurofins** | Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water &amp; Wastewater Southeast - Orlando (Altamonte Springs) FL · Entry level | Altamonte Springs, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168249932) |
+| **Eurofins** | Scientist I · Entry level | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167969274) |
+| **Eurofins** | Design &amp; Construction Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760689) |
+| **Eurofins** | Facilities Intern (Internal Construction &amp; Renovation) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760234) |
+| **Eurofins** | Facilities Intern (Mechanical Systems &amp; Preventive Maintenance) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
+| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
+| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
+| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
+| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
+| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
+| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
+| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
+| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
+| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
+| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
+| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
+| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
+| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
+| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
+| **Red Bull** | 2027 Internship, Summer - Control Room Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524060) |
+| **Red Bull** | 2027 Internship, Summer - Event Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524519) |
+| **Red Bull** | 2027 Internship, Summer - Data Analytics &amp; CRM · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
+| **Red Bull** | 2027 Internship, Summer - RBII Team Analysis · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
+| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
+| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269449) |
+| **Red Bull** | Sales Trainee · Entry level | Ogden, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269239) |
+| **Red Bull** | Sales Trainee · Entry level | Wilmington, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167256369) |
+| **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091081) |
+| **Red Bull** | 2027 Internship, Summer - Box Office · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091189) |
+
+[← Home](../../README.md)   ·   [Search](https://offerlake.github.io/offerlake/)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)

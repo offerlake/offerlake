@@ -1,0 +1,73 @@
+{
+  "by_field": {
+    "AI & Machine Learning": 1312,
+    "Banking & Insurance": 51,
+    "Civil Engineering": 9,
+    "Communication & Media": 22,
+    "Consulting & Strategy": 367,
+    "Customer Success": 63,
+    "Cybersecurity": 548,
+    "Data Engineering": 220,
+    "Data Science & Analytics": 831,
+    "Design": 42,
+    "DevOps, Cloud & Networks": 500,
+    "Finance & Accounting": 133,
+    "Healthcare & Life Sciences": 62,
+    "Human Resources": 87,
+    "Industrial Engineering": 269,
+    "Legal & Compliance": 43,
+    "Marketing": 77,
+    "Mechanical & Electrical": 220,
+    "Other": 437,
+    "Product Management": 35,
+    "Sales & Business Development": 238,
+    "Software Engineering": 1826,
+    "Supply Chain & Logistics": 71
+  },
+  "by_source": {
+    "Arbeitnow": 28,
+    "Ashby": 57,
+    "Google Careers": 31,
+    "Greenhouse": 484,
+    "Keejob": 7,
+    "Lever": 124,
+    "LinkedIn": 5637,
+    "SmartRecruiters": 1086,
+    "Tanitjobs": 6,
+    "Teamtailor": 3
+  },
+  "checks": {
+    "careers-a": {
+      "date": "2026-12-28",
+      "failed": 0,
+      "successful": 62
+    },
+    "careers-b": {
+      "date": "2026-12-28",
+      "failed": 0,
+      "successful": 62
+    },
+    "careers-c": {
+      "date": "2026-12-28",
+      "failed": 0,
+      "successful": 62
+    },
+    "careers-d": {
+      "date": "2026-12-28",
+      "failed": 0,
+      "successful": 63
+    },
+    "partners": {
+      "date": "2026-12-28",
+      "failed": 0,
+      "successful": 1
+    },
+    "tunisia": {
+      "date": "2026-12-28",
+      "failed": 0,
+      "successful": 52
+    }
+  },
+  "total": 7463,
+  "updated": "2026-12-28"
+}

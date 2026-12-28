@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061524">
+<meta name="description" content="Find internships, PFE projects and entry-level jobs across the world. Filter by country, field and experience, then apply at the source.">
+<meta property="og:image" content="https://offerlake.github.io/offerlake/assets/brand/social-preview.png">
+<title>Offerlake · Internships and first jobs</title>
+<link rel="icon" href="assets/brand/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></symbol>
+</svg>
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="./"><img src="assets/brand/offerlake-icon.svg" width="40" height="40" alt="">offerlake</a>
+<button id="saved" aria-pressed="false"><svg><use href="#bookmark"/></svg>Saved <span id="savedCount">0</span></button>
+<button id="toggle" aria-label="Switch color theme"><svg><use href="#theme"/></svg></button>
+<a class="github" href="https://github.com/offerlake/offerlake">GitHub <svg><use href="#arrow"/></svg></a>
+</nav>
+<div class="intro">
+<p>INTERNSHIPS &amp; ENTRY-LEVEL JOBS</p>
+<h1>Find your first role<span>.</span></h1>
+<div id="status" role="status">Loading opportunities…</div>
+</div>
+</div>
+</header>
+<main class="container">
+<section aria-label="Search and filter">
+<div id="bar">
+<label class="search"><svg><use href="#search"/></svg><input type="search" id="q" aria-label="Search job titles, companies, cities or keywords" placeholder="Search roles, companies or cities"></label>
+<label><svg><use href="#pin"/></svg><select aria-label="Country" id="country"><option value="">All countries</option></select></label>
+<label><select id="category" aria-label="Field"><option value="">All fields</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div class="filters">
+<button data-filter="country" data-value="Tunisia">🇹🇳 Tunisia</button>
+<button data-filter="pfe" data-value="1">PFE &amp; thesis</button>
+<button data-filter="level" data-value="Internship">Internships</button>
+<button data-filter="level" data-value="Entry level">Entry level</button>
+<select id="level" aria-label="Opportunity type"><option value="">All levels</option></select>
+<select id="mode" aria-label="Work mode"><option value="">Workplace</option></select>
+<select id="age" aria-label="Date added"><option value="">Any date</option><option value="1">Added today</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option></select>
+</div>
+</section>
+<section aria-label="Listings">
+<div class="toolbar"><h2 id="count" aria-live="polite">Opportunities</h2><select id="sort" aria-label="Sort listings"><option value="">Newest first</option><option value="company">Company A–Z</option><option value="direct">Employer links first</option></select></div>
+<div id="jobs"></div>
+<div id="pages"></div>
+</section>
+</main>
+<footer class="container">Every offer, one lake. <span>Dates show when we found a role. Check availability and eligibility with the employer.</span></footer>
+<template id="listing">
+<article>
+<div class="initial" aria-hidden="true"></div>
+<div class="info"><div class="meta"><strong></strong><span class="when"></span></div>
+<h3><a target="_blank" rel="noopener noreferrer"></a></h3>
+<div class="tags"><span class="location"><svg><use href="#pin"/></svg><span></span></span></div>
+</div>
+<div class="actions"><button class="save"><svg><use href="#bookmark"/></svg></button><a class="apply" target="_blank" rel="noopener noreferrer">Apply <svg><use href="#arrow"/></svg></a></div>
+</article>
+</template>
+</body></html>
