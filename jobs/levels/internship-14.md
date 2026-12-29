@@ -1,100 +1,100 @@
 # Internship
 
-4,320 listings   ·   Updated 28 December 2026
+4,907 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-13.md)   ·   14 / 48   ·   [Next](internship-15.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-13.md)   ·   14 / 55   ·   [Next](internship-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **targetjobs UK** | Software Engineer - Intern (Europe) · Internship | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265774) |
-| **Meta** | Research Intern - Self-Improving Agentic Systems and AI Research Agents · Internship | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479430248) |
-| **Adobe** | 2027 Intern - Research Scientist · Internship | City Of London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489572265) |
-| **NCR Atleos** | Data Analytics Intern - Media Handling · Internship | Dundee, Scotland, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489002954) |
-| **targetjobs UK** | Computer Vision and Artificial Intelligence Engineer - Summer Placement · Internship | Bristol, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505266792) |
-| **LSA : London Success Academy** | Data Analyst Work Placement (Remote) · Internship | United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506354300) |
-| **Doctolib** | Software Engineering Intern - Fullstack (x/f/m) - Paris · Internship | Levallois-Perret, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490391551) |
-| **MBDA** | Stage Logiciel : Amélioration d'un démonstrateur de vidéos en réalité virtuelle F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473962167) |
-| **Datadog** | Software Engineering Intern · Internship | Paris, France | 2026-12-26 | [Employer ↗](https://careers.datadoghq.com/detail/8114186?gh_jid=8114186) |
-| **Thales** | STAGE – Développement Logiciel et Simulation - F/H · Internship | Cergy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482429932) |
-| **Ateme** | Stage de fin d'études - Ingénieur(e) Logiciel Python/Go · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491016312) |
-| **Dassault Systèmes** | STAGE – Ingénieur Développement IA – Agent IA 3DVIA (F/H) · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482138321) |
-| **SQLI** | Développeur Java GMAO - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157075399) |
-| **STMicroelectronics France** | STAGE - Developpement Outil Logiciel - F/H · Internship | Crolles, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498157592) |
-| **Artefact** | Data Scientist Intern - Paris · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464611900) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Speech-to-speech en temps réel H/F · Internship | Montrouge, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474182414) |
-| **Crédit Agricole** | Stage - Data Scientist H/F · Internship | Montrouge, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482467713) |
-| **Danone** | INTERNSHIP - Quality &amp; Food Safety Data Analytics &amp; Digitalization - February 2027 - (W/M) · Internship | Gif-Sur-Yvette, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490158818) |
-| **Pfeiffer Vacuum+Fab Solutions** | Stage Ingénieur IA / Data Science (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482479955) |
-| **Thales** | STAGE - Ingénieur mathématiques appliquées : analyse topologique des données TDA pour la quantification de réseaux de neurones - F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482104177) |
-| **Stellantis** | Stage : Data Analytics &amp; Reporting · Internship | Poissy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472917415) |
-| **Mobilize Financial Services** | Data Analyst - Bac+5- Stage (H/F) · Internship | Fontenay-Sous-Bois, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497511720) |
-| **Stellantis** | STAGE : Purchasing Data Analyst · Internship | Poissy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472912584) |
-| **Thales** | STAGE - Gestion de la performance fournisseurs, Risques et Développement durable F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481566678) |
-| **TotalEnergies** | STAGE - Digitalisation et automatisation des processus supply par l’IA et la Power Platform H/F · Internship | Courbevoie, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498522599) |
-| **mc2i** | Stage l Consultant DATA / IA H/F · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4356649688) |
-| **Sogeti** | Développeuse / Développeur IA - Stage · Internship | Nantes, Pays De La Loire, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489668149) |
-| **Esker** | Stagiaire F/H – Développement d'outils IA pour le Support Technique - 6 mois · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497326128) |
-| **GE HealthCare** | Stage Benchmarking IA au sein l'équipe Générateur rayons-X · Internship | Buc, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497685015) |
-| **Thales** | STAGE – Ingénieur Développement d’un agent IA pour l’analyse d’événements GNSS – F/H · Internship | Toulouse, Occitanie, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480979319) |
-| **STMicroelectronics France** | STAGE - Développement d’un Assistant IA - F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498164066) |
-| **STMicroelectronics France** | Stage - Développement de solutions (IA) pour la validation de plateformes STM32 - F/H · Internship | Rousset, Provence-Alpes-Côte D'Azur, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498165046) |
-| **SQLI** | Ingénieur DevOps - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157072975) |
-| **Parrot** | Stage - Refonte du framework de tests et analyse des résultats assistée par IA (H/F) · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498527319) |
-| **Esker** | Stagiaire 6 mois F/H – Automatisation de tests fonctionnels, assistés par IA · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497547260) |
-| **Stellantis** | Stage : Développement d'un outil de génération automatique d'IHM · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470882891) |
-| **Thales** | STAGE - Réduire l’impact environnemental des applications cloud - F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490508183) |
-| **Siemens** | Stage Cybersécurité IT/OT h/f · Internship | Wittelsheim, Grand Est, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489267870) |
-| **Astek** | Stage - Stage de fin d’études / Ingénieur Innovation Cybersécurité &amp; Cryptographie Avancée - Rennes, France (H/F) · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462233622) |
-| **Thales** | STAGE - Etude et conception d’une capacité d’observabilité boîte-noire pour des applications IA compilées en WASM (H/F) · Internship | Palaiseau, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490502546) |
-| **STMicroelectronics France** | STAGE - Développement d'observateurs de fautes pour microcontrolleur HW/SW - F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497653378) |
-| **Epic Brands** | Praktikum AI Software Engineer im eCommerce (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504220386) |
-| **TRUMPF** | Praktikum oder Abschlussarbeit Softwareentwicklung (SS27) · PFE | Neukirch, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473978934) |
-| **TRUMPF** | Praktikum Embedded Software Engineering (SS27) · Internship | Freiburg, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473976925) |
-| **revel8** | Applied AI Engineer Intern (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473296045) |
-| **Emerson** | Internship: AI-based Test &amp; Measurement Workflows · Internship | Dresden, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498525541) |
-| **Enpal** | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490337518) |
-| **ifm** | Praktikant, Bachelorand oder Masterand in der technischen Entwicklung (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4355003081) |
-| **TRUMPF** | Praktikum oder Abschlussarbeit KI &amp; Datenfusion in der Laserapplikationsentwicklung (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473971975) |
-| **Liebherr Group** | Praktikum im Bereich Digital Analytics &amp; Business Intelligence · Internship | Ulm, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489272811) |
-| **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - Produktentwicklung Befestigungstechnik (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479395072) |
-| **TRUMPF** | Praktikum Controlling &amp; Business Analytics EUV (SS 2027) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473989194) |
-| **De Nederlandsche Bank (DNB)** | Internship Data &amp; BI Developer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505252092) |
-| **Honeywell Technologies** | Intern Masters AI (m/f/d) · Internship | Dublin, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490507938) |
-| **Deloitte** | 2027 Enabling Areas Summer Internship Programme - ROI · Internship | Dublin, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498216753) |
-| **Winthrop Technologies** | Winthrop Technologies: Engineering Internship Programme 2027 · Internship | Dublin, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455653156) |
-| **Datadog** | Software Engineering Intern · Internship | Madrid, Spain | 2026-12-26 | [Employer ↗](https://careers.datadoghq.com/detail/8114161?gh_jid=8114161) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Software Engineering DevOps, Test Automation &amp; AI Agents Intern · Internship | Getafe, Community Of Madrid, Spain | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488598753) |
-| **HP** | Project Management &amp; Business Analytics Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506188576) |
-| **Adobe** | 2027 Intern- Software Engineer · Internship | Basel, Basel, Switzerland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489043856) |
-| **Visa** | Consulting &amp; Analytics Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490399161) |
-| **McKinsey &amp; Company** | Business Analyst Intern - Tech &amp; AI · Internship | Lisbon, Lisbon, Portugal | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437433043) |
-| **TXT Quence** | Junior Software Engineer (Internship) · Internship | Cologno Monzese, Lombardy, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489200854) |
-| **Avanade** | Front-end Developer Intern – Sitecore &amp; AI Academy · Internship | Milan, Lombardy, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490500551) |
-| **Sell Front** | Software Developer Intern (Full-Stack &amp; AI) · Internship | Mumbai, Maharashtra, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489706132) |
-| **SYplat Labs Private Limited** | AI &amp; Cloud Engineering Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504259723) |
-| **SunsysTechsol Pvt. Ltd.** | Frontend Developer Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505287448) |
-| **Cyfenix Innovative Solutions** | Mobile Application Development Intern (Flutter &amp; React Native) · Internship | Bengaluru East, Karnataka, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296618) |
-| **Talent to Opportunity** | FULLSTACK WEB DEVELOPMENT INTERN · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386750) |
-| **Talent to Opportunity** | FRONTEND DEVELOPMENT INTERN · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601358) |
-| **Lexsi Labs** | AI Research Internship · Internship | Mumbai Metropolitan Region, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262837) |
-| **College KakshA** | Data Analyst Intern – E-Commerce &amp; Retail Data Intelligence · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505280913) |
-| **Pinnacle** | Reliability Data Analyst-Intern · Internship | Greater Hyderabad Area, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489261418) |
-| **Evron Capital** | AI Automation Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505290133) |
-| **College KakshA** | Cloud Computing Intern – Cloud Deployment &amp; Infrastructure Solutions · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505293300) |
-| **Stackular** | Full Stack Developer Intern · Internship | Hyderabad, Telangana, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489554891) |
-| **Sparks To Ideas** | Diploma Project Internship IT and Software Development \| Sparks To Ideas · Internship | Junagadh, Gujarat, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505282455) |
-| **College KakshA** | Cyber Security Intern – Network Security &amp; Threat Analysis · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505294222) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, AppDev (Jan - May 2027) · Internship | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445463011) |
-| **DXC Technology** | ServiceNow Developer Intern · Internship | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497319418) |
-| **TikTok** | Data Science Project Intern (TikTok - Platform Responsibility) - 2027 Start · Internship | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505252189) |
-| **Motional** | Machine Learning Internship, Behaviors Research · Internship | Singapore, Central, Singapore | 2026-12-26 | [Employer ↗](https://motional.com/open-positions?gh_jid=7600024003) |
-| **Workato** | Intern, Data Engineering · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462799862) |
-| **ByteDance** | Big Data Engineer Intern (Data Management Suite, Data Integration) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474553401) |
-| **ByteDance** | Backend Software Engineer Intern (Data Platform, Data Management Suite) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545745) |
-| **ByteDance** | Machine Learning Engineer Intern (Global E-Commerce, Search) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474563010) |
-| **ByteDance** | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474544792) |
-| **Marina Bay Sands** | Intern, Cyber Security · Internship | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482458497) |
-| **NVIDIA** | Developer Technology Engineer Intern · Internship | Tokyo, Japan | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489095143) |
-| **Troffee Education** | Educational Software / Game Developer Intern · Internship | Seri Kembangan, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505241879) |
+| **SumUp** | SumUp Next - Estágio em Contabilidade (Procure to Pay) · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8936705002?gh_jid=8936705002) |
+| **SumUp** | SumUp Next - Estágio em FP&amp;A · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8907468002?gh_jid=8907468002) |
+| **SumUp** | SumUp Next - Estágio em Operações · Internship | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8969828002?gh_jid=8969828002) |
+| **SumUp** | SumUp Next - FP&amp;A Intern · Internship | Santiago, Chile | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8931718002?gh_jid=8931718002) |
+| **ALTEN** | Chef de projet industrialisation électrique F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168704529) |
+| **ALTEN** | Ingénieur méthodes produit (H/F) · Internship | Étrelles, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168481310) |
+| **ALTEN** | Stage Edge Computing – Supervision Énergétique (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168185034) |
+| **ALTEN** | Chargé(e) de recrutement - STAGE · Internship | Valbonne, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000167676049) |
+| **ALTEN** | STAGE - Chargé de recrutement (H/F) · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000167376912) |
+| **CERN** | Short Term Internship 2027 - LEGAL · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000161308760) |
+| **CERN** | Short Term Internship 2027 - Logistics &amp; Transport · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159640320) |
+| **CERN** | Short Term Internship 2027 - Human Resources · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159638100) |
+| **CERN** | Short Term Internship 2027 - Finance, Control &amp; Audit · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159636711) |
+| **CERN** | Short Term Internship 2027 - Facilities &amp; Infrastructure Management · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159636901) |
+| **CERN** | Short Term Internship 2027 - Communication &amp; Stakeholder Engagement · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159636610) |
+| **CERN** | Short Term Internship 2027 - Administration · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159634601) |
+| **CERN** | Short Term Internship 2027 - Mechanical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159635099) |
+| **CERN** | Short Term Internship 2027 - Information Technologies · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159634239) |
+| **CERN** | Short Term Internship 2027 - Health, Safety, Environment &amp; Sustainability · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159633159) |
+| **CERN** | Short Term Internship 2027 - Electronics Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159632039) |
+| **CERN** | Short Term Internship 2027 - Electrical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159628364) |
+| **CERN** | Short Term Internship 2027 - Data Science, AI &amp; Analytics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159629244) |
+| **CERN** | Short Term Internship 2027 - Civil Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159628329) |
+| **CERN** | Short Term Internship 2027 - Chemical, Materials &amp; Process Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159627309) |
+| **CERN** | Short Term Internship 2027 - Experimental Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159619519) |
+| **CERN** | Short Term Internship 2027 - Applied Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159422712) |
+| **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
+| **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
+| **Delivery Hero** | Intern Sales Executive Romania · Internship | Bucharest, , Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168495397) |
+| **Delivery Hero** | Q-Commerce Intern · Internship | Bishkek, , Kyrgyzstan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499248) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
+| **Delivery Hero** | Intern, Product Operations (Vendor) · Internship | Berlin, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
+| **Delivery Hero** | Intern, Paid Social &amp; Paid Search · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168167322) |
+| **Delivery Hero** | Intern, Talent Acquisition · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000167353299) |
+| **Delivery Hero** | Intern, People Experience · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166892867) |
+| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
+| **Delivery Hero** | Intern, APAC Payroll · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166379783) |
+| **Delivery Hero** | Intern, Operations Excellence · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380409) |
+| **Delivery Hero** | Intern, QC Analytics · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166373469) |
+| **Delivery Hero** | Intern, IT Service Delivery · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166369723) |
+| **Delivery Hero** | Intern, Logistics Real Time Operations · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166119879) |
+| **Delivery Hero** | Intern, Business Development · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116846) |
+| **Delivery Hero** | Intern, Account Management · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116899) |
+| **Delivery Hero** | Intern, FBS (O2C Processes) · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165901939) |
+| **Delivery Hero** | Intern, People Partner · Internship | Bangsar South, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165689344) |
+| **Delivery Hero** | HR Intern · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165629348) |
+| **Delivery Hero** | Intern Sales Top Accounts North Portugal · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165086369) |
+| **Delivery Hero** | Intern, Workplace · Internship | Phnom Penh, Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164291270) |
+| **Delivery Hero** | Strategy &amp; Project Management Intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164023431) |
+| **Delivery Hero** | Growth Analyst - Romania · Internship | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163729815) |
+| **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
+| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
+| **Eurofins** | Stage Analista Chimico - Biologics · Internship | Vimodrone, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169089128) |
+| **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
+| **Eurofins** | Stage - Chef de projets (H/F) - Sainte-Croix-en-Plaine (68) · Internship | Sainte-Croix-en-Plaine, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896329) |
+| **Eurofins** | Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
+| **Eurofins** | Stage - Chef de projets Qualité (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895825) |
+| **Eurofins** | Référent Technique (H/F) - Vennecy (45) · Internship | Vennecy, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895400) |
+| **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
+| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Ivry-sur-Seine, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168892009) |
+| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168891889) |
+| **Eurofins** | Chef.fe de Projets QHSE en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168875791) |
+| **Eurofins** | Chef.fe de Projets Amélioration continue en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168749099) |
+| **Eurofins** | Chef.fe de Projets Amélioration Continue en stage · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168745933) |
+| **Eurofins** | Chef.fe de Projets Amélioration Continue Process en stage · Internship | Les Ulis, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168748150) |
+| **Eurofins** | 4 to 6-month Internship – Digital Transformation &amp; IT Deployment · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168747589) |
+| **Eurofins** | Stage Ingénieur.e Amélioration Continue Process · Internship | Tours, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168700259) |
+| **Eurofins** | Chargé de clientèle et pilotage de la performance - Support Client - Stage · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168691421) |
+| **Eurofins** | Biochemistry Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168311339) |
+| **Eurofins** | HR-stagiair(e) · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167939819) |
+| **Eurofins** | MBO Stage Mechatronica · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
+| **Eurofins** | MBO Stagiair(e) Allround Laborant · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893479) |
+| **Eurofins** | MBO Stagiair(e) Allround Laborant · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893429) |
+| **Eurofins** | MLO Stage Chemisch Fysisch Analist · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892494) |
+| **Eurofins** | 2e jaars stage Chemische analyses – MBO niveau 2/3 · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892910) |
+| **Eurofins** | MBO Stage Chemie - Bodem Fysische Analyses (BFA) · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892999) |
+| **Eurofins** | HBO Meewerkstage Chemische Analyse Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892579) |
+| **Eurofins** | Hbo Stage Chemisch Analist Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892130) |
+| **Eurofins** | MBO 4 Stage Chemisch Analist Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892035) |
+| **Eurofins** | MBO Stage Analytische Chemie · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892189) |
+| **Eurofins** | MBO Stage Chemie - Asfalt &amp; Uitloog · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167890755) |
+| **Eurofins** | MBO Stage Fysisch Laboratorium · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167891629) |
+| **Eurofins** | Design &amp; Construction Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760689) |
+| **Eurofins** | Facilities Intern (Internal Construction &amp; Renovation) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760234) |
+| **Eurofins** | Facilities Intern (Mechanical Systems &amp; Preventive Maintenance) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Alzenau · Internship | Alzenau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874240) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-13.md)   ·   14 / 48   ·   [Next](internship-15.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-13.md)   ·   14 / 55   ·   [Next](internship-15.md)

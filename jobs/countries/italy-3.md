@@ -1,11 +1,87 @@
 # Italy
 
-275 listings   ·   Updated 28 December 2026
+351 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](italy-2.md)   ·   3 / 4   ·   [Next](italy-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NTT DATA Europe &amp; Latam** | New Graduate - Physical AI Internship · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479218942) |
+| **Target Reply** | Join Us: Data &amp; AI Engineer Intern (Milan) · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503455470) |
+| **Hitachi Rail** | Junior Automation Software Engineer · Entry level | Genoa, Liguria, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501605446) |
+| **ACTION ICT** | JUNIOR JAVA DEVELOPER - Rif.N16JJM · Entry level | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501185777) |
+| **ACTION ICT** | JUNIOR JAVA DEVELOPER - Rif. N16LNM · Entry level | Bologna, Emilia-Romagna, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501186712) |
+| **ACTION ICT** | JUNIOR JAVA DEVELOPER - Rif.N16JJT · Entry level | Turin, Piedmont, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501185779) |
+| **Stellantis** | Business Intelligence &amp; Transformation/Data Science Internship · Internship | Greater Turin Metropolitan Area, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501684189) |
+| **Boehringer Ingelheim** | Internship Analytics &amp; Insight - Focus Data &amp; AI · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503244231) |
+| **Fincons Group** | Data Analyst - Junior · Entry level | Ispra, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501661981) |
+| **Tiffany &amp; Co.** | Retail &amp; Merchandising Data Analyst – Intern · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501609754) |
+| **ATM - Azienda Trasporti Milanesi** | JUNIOR DATA ANALYST · Entry level | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503470611) |
+| **CoW Swap** | Junior Software/Data Engineer · Entry level | Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502698833) |
+| **MSC Cruises** | Cyber Security Defense SecOps Junior Specialist · Entry level | Naples, Campania, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487504797) |
+| **Prima** | Junior Software Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502654343) |
+| **Exprivia** | Developer junior M/F · Entry level | Molfetta, Apulia, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501493165) |
+| **Cerved** | Full Stack Junior Developer · Entry level | Turin, Piedmont, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500751577) |
+| **Gpi Group** | Junior Developer - Oracle / PL / SQL · Entry level | Fontevivo, Emilia-Romagna, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501807196) |
+| **Marsh** | Associate Consultant - AI &amp; Advanced technology · Entry level | Rome, Latium, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502725415) |
+| **Joinrs** | Junior Data Scientist (€60k-€85k) · Entry level | Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502629329) |
+| **agap2 Italia** | Data Scientist AI - Junior · Entry level | Dalmine, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500734129) |
+| **KPMG Italy** | Risk Analytics Junior Consultant \| Milan · Entry level | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485730779) |
+| **American Express** | Campus - Internship Programme - Payback CRM Analyst Intern - 2027 (Rome) · Internship | Rome, Latium, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501816463) |
+| **Intesa Sanpaolo** | Junior Data Analyst · Entry level | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500703371) |
+| **KPMG Italy** | Junior Data Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485773890) |
+| **Alliance of Bioversity International and CIAT** | Internal Call Only - (RFP500630) Job Trainee, AI Engineer (Intel Gathering and Knowledge Management) (Temporary assignment, 50% FTE – 11 months, Rome, Italy) · Entry level | Rome, Latium, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501472563) |
+| **S3K S.p.A. \| Security of the Third Millennium** | Junior Cloud-Native Application Engineer – Microservizi e applicazioni containerizzate · Entry level | Rome, Latium, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501465314) |
+| **vvLab** | Junior Infrastructure &amp; Cybersecurity Engineer · Entry level | Martina Franca, Apulia, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500785850) |
+| **Italdesign** | Information Security and AI Governance Internship · Internship | Moncalieri, Piedmont, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502784070) |
+| **KPMG Italy** | Junior ServiceNow Developer (Internship) · Internship | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502115404) |
+| **World Food Programme** | Internship - Data Analyst/Scientist, Food Security Assessment and Targeting team in Rome, Italy · Internship | Rome, Latium, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503081592) |
+| **PwC Italy** | Data &amp; AI Consultant - INTERNSHIP - Milano · Internship | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4266636821) |
+| **ION** | Data Engineer/Analyst - Graduate Development Program · Entry level | Trento, Trentino-Alto Adige, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404984582) |
+| **ION** | Data Engineer/Analyst - Graduate Development Program · Entry level | Pisa, Tuscany, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404984665) |
+| **Generazione AI** | Junior AI Trainer and AI Lab R&amp;D · Entry level | Naples, Campania, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503203661) |
+| **Protiviti Italia** | Technology Consulting – Cybersecurity Intern · Internship | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501171798) |
+| **HPE GROUP** | Machine Learning &amp; Computer Vision Engineer - (Master's Thesis Opportunity) · PFE | Modena, Emilia-Romagna, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502225006) |
+| **Nexia Audirevi** | Junior AI Developer · Entry level | Rome, Latium, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501239763) |
+| **ABB** | Internship - AI Specialist · Internship | Frosinone, Latium, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501251744) |
+| **Neos SpA** | Backend Junior Developer (C# .NET) · Entry level | Catania, Sicily, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502224278) |
+| **Digital360 GOV** | Junior AI Agent Developer / Cloud DevOps · Entry level | Rome, Latium, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499948902) |
+| **Intesa Sanpaolo** | AI &amp; Data Junior · Entry level | Turin, Piedmont, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499994977) |
+| **Deloitte** | Junior - Artificial Intelligence &amp; Data · Entry level | Milan, Lombardy, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501961402) |
+| **Deloitte** | Junior - Artificial Intelligence &amp; Data · Entry level | Rome, Latium, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501948840) |
+| **Herzum (now part of catworkx)** | Junior Qlik Sense Developer · Entry level | Milan, Lombardy, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487499521) |
+| **ABB** | Internship - Process Cyber Security Specialist · Internship | Frosinone, Latium, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501267035) |
+| **Tinexta Cyber** | Junior DevOps · Entry level | Greater Lecce Metropolitan Area, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501986728) |
+| **VMWay** | Network Security Engineer Junior · Entry level | Settimo Milanese, Lombardy, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499997818) |
+| **IDATA GROUP** | Cybersecurity Consultant - Junior · Entry level | Milan, Lombardy, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501229871) |
+| **Siemens Digital Industries Software** | Internship - Smart Factory Web Developer - Strategic Student Program · Internship | Genoa, Liguria, Italy | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500107385) |
+| **Mynameis** | Junior Firmware &amp; Software Engineer - R&amp;D · Entry level | Osnago, Lombardy, Italy | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501398074) |
+| **NTT DATA Europe &amp; Latam** | Junior IT Consultant/Developer - categorie protette L. 68/99 · Entry level | Turin, Piedmont, Italy | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4389781555) |
+| **Deloitte** | Junior - AI Developer - NextHub Bari · Entry level | Bari, Apulia, Italy | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501332432) |
+| **Procter &amp; Gamble** | Analytics &amp; Insights Internship - Cat. Protette (L. 68/99) · Internship | Rome, Latium, Italy | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498794178) |
+| **Siemens Digital Industries Software** | Internship - Smart Factory Web Developer - Strategic Student Program · Internship | Turin, Piedmont, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499791878) |
+| **PwC Italy** | Full Stack Developer - Associate · Entry level | Milan, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501517150) |
+| **NHOA Energy** | Junior Software &amp; SCADA Developer · Entry level | Cosio Valtellino, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500115713) |
+| **Procter &amp; Gamble** | Analytics &amp; Insights Internship · Internship | Rome, Latium, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498794180) |
+| **Cerved** | Product Data Analyst Intern · Internship | San Donato Milanese, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499140972) |
+| **Randstad Inhouse** | Ingegnere Informatico Junior · Entry level | Turin, Piedmont, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170060) |
+| **NSR datasecurity** | Network Security Junior Administrator · Entry level | Rome, Latium, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500161783) |
+| **Michael Page** | Junior Cybersecurity Analyst · Entry level | Padua, Veneto, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499151214) |
+| **Marcolin** | Jr Infrastructure &amp; Cybersecurity Specialist · Entry level | Belluno, Veneto, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499179233) |
+| **Ganassini Corporate** | AI &amp; Agentic Automation Intern · Internship | Milan, Lombardy, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498761372) |
+| **CRIF** | Internship Data Analyst · Internship | Castel San Pietro Terme, Emilia-Romagna, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500870166) |
+| **Amazon Web Services (AWS)** | Business Intelligence Intern Italy · Internship | Milan, Lombardy, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480120319) |
+| **Joinrs** | Junior Engineering (Logistica, AI, Data, Production, Quality) - Da €29,8k a €85k · Entry level | Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500665923) |
+| **Manitou Italia** | Stage Data Analyst Quality Production · Internship | Castelfranco Emilia, Emilia-Romagna, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499706254) |
+| **Versace** | IT Infrastructure Business Analyst Intern · Internship | Milan, Lombardy, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499090396) |
+| **UNOX S.p.A.** | AI &amp; Automation Intern · Internship | Padua, Veneto, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497472181) |
+| **NTT DATA Europe &amp; Latam** | New Graduate - Information Technology/STEM · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500440707) |
+| **BC Soft Srl** | Java junior developer Cat. Prot. DL 68/99 · Entry level | Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497948333) |
+| **Blue Reply IT** | Junior Agentic AI Passionate (L.68/99 art.1) · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975427) |
+| **ADHR GROUP** | UN/A IT PROGRAMMATORE JUNIOR · Entry level | Gaiarine, Veneto, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975396) |
+| **Hays** | Junior Oracle DBA &amp; PL/SQL Developer · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497989479) |
+| **agap2 Italia** | Junior AWS Cloud / Infrastructure Engineer · Entry level | Rome, Latium, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497998219) |
+| **Warp Tech** | Sistemista IT Junior / Junior System Administrator – Neolaureati in Informatica · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500285098) |
 | **Protiviti Italia** | Junior Cybersecurity Consultant · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497979899) |
 | **Randstad Digital Italia** | Operatore NOC/SOC Junior (M/F/NB) · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940473) |
 | **Hunters Group** | Junior Embedded DevOps Engineer · Entry level | Arezzo, Tuscany, Italy | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497412302) |
@@ -20,81 +96,5 @@
 | **Teoresi Group** | Junior Software Embedded Engineer · Entry level | Bergamo, Lombardy, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493867948) |
 | **Randstad Digital Italia** | Junior Mobile Developer · Entry level | Latium, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493879465) |
 | **WPP Media** | Associate, Digital Planning &amp; Analytics · Entry level | Milan, Lombardy, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496134681) |
-| **Neuram.ai** | \[Urgente\] Stage Programmatore Intelligenza Artificiale – Neuram \[Remote\] · Internship | Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496116368) |
-| **STMicroelectronics Italia** | Internship - Product &amp; Test Engineer - AI Computer Vision · Internship | Catania, Sicily, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498541157) |
-| **Materia Studios** | Junior Full-Stack Developer (React / Next.js / React Native) · Entry level | Pesaro, Marche, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498508960) |
-| **Danieli Automation DIGI&amp;MET** | Automation Software Engineer - Junior · Entry level | Buttrio, Friuli-Venezia Giulia, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308783) |
-| **STMicroelectronics Italia** | Internship - Product &amp; Test Engineer - AI Data Analysis · Internship | Catania, Sicily, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498534289) |
-| **Manni Sipre** | Junior Data Scientist · Entry level | Mozzecane, Veneto, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496127901) |
-| **Visa** | Data Science Graduate · Entry level | Milan, Lombardy, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498586173) |
-| **PwC Italy** | Data&amp;Analytics Junior Consultant - Transaction Services - Milano · Entry level | Milan, Lombardy, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498848096) |
-| **Deloitte** | Junior – Applied AI Security Research Engineer · Entry level | Turin, Piedmont, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498559045) |
-| **Deloitte** | Junior – Applied AI Security Research Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498552234) |
-| **aizoOn Technology Consulting** | Junior Data Analytics Engineer (Rif. 2026-332) · Entry level | Turin, Piedmont, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496125621) |
-| **Chaberton Professionals** | Junior Power BI Analyst · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495798882) |
-| **Deloitte** | Junior – Applied AI Security Research Engineer · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498537961) |
-| **Next04** | JUNIOR IT INFRASTRUCTURE SPECIALIST · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495794185) |
-| **HSPI S.p.A.** | Junior Security Engineer · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478460972) |
-| **Vantea SMART** | Junior Cyber security consultant · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496110660) |
-| **Grafton Recruitment** | JUNIOR ICT SECURITY SPECIALIST · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496108841) |
-| **Gi Group** | Junior Cyber Security Specialist – Categorie Protette L. 68/99 · Entry level | Rome, Latium, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496138194) |
-| **ABB** | Internship - Full Stack Software Developer · Internship | Genoa, Liguria, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497311890) |
-| **Randstad** | Sviluppatore Software - Tirocinio · Internship | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497312073) |
-| **YouCo** | Stage Software Developer ROVIGO · Internship | Rovigo, Veneto, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497182803) |
-| **BV TECH** | Software Developer Junior · Entry level | Grottaglie, Apulia, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498115834) |
-| **LHH** | Junior Software Developer .NET · Entry level | Milan, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498210487) |
-| **CRIF** | Junior Data &amp; AI Analyst · Entry level | Bologna, Emilia-Romagna, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498277147) |
-| **CRIF** | INTERNSHIP DATA ANALYST · Internship | Bologna, Emilia-Romagna, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498271546) |
-| **ESIS Srl** | Junior AWS Cloud / Infrastructure Engineer (Rif. 5975) · Entry level | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495468841) |
-| **agap2 Italia** | Junior AWS Cloud · Entry level | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497180859) |
-| **Deloitte** | Junior - Cloud and AI Security · Entry level | Turin, Piedmont, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498145145) |
-| **Deloitte** | Junior - Cloud and AI Security · Entry level | Milan, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498133680) |
-| **Sorint.SEC** | Cyber Risk Analyst - Stage · Internship | Osio Sotto, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497603942) |
-| **OVS S.p.A.** | Junior Security (Stage curricolare) · Internship | Mestre, Veneto, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495499780) |
-| **Deloitte** | Junior - Cloud and AI Security · Entry level | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498138340) |
-| **Econocom Italia** | Junior Cybersecurity Governance Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497199760) |
-| **NTT DATA Europe &amp; Latam** | New Graduate - Information Technology/STEM · Entry level | Bologna, Emilia-Romagna, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497810725) |
-| **T-Defence** | Junior Software Developer – Settore Cyber Security and Big Data · Entry level | Rome, Latium, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496926511) |
-| **Garmin Italy Technologies** | Software Engineering Graduate · Entry level | Massarosa, Tuscany, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495196368) |
-| **Dale Consulting** | Junior Java Developer - Roma · Entry level | Rome, Latium, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463958998) |
-| **KPMG Italy** | Junior Consultant (Intern) \| Microsoft Data Management &amp; AI · Internship | Rome, Latium, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480466609) |
-| **Fendi** | Internship within the IS&amp;T - Artificial Intelligence Team · Internship | Rome, Latium, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496942207) |
-| **Storeis** | Stage Digital Analytics · Internship | Padua, Veneto, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495160505) |
-| **Gemmo AI** | Forward-Deployed AI Engineer - Internship (ITS) · Internship | Milan, Lombardy, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497618991) |
-| **KPMG Italy** | Junior Consultant (Intern) \| Microsoft Business Applications, Low Code &amp; AI · Internship | Rome, Latium, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480479176) |
-| **PwC Italy** | SAP Security Intern - Brescia \[OTS\] · Internship | Brescia, Lombardy, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497800954) |
-| **agap2 Italia** | JUNIOR AUTOMOTIVE CYBERSECURITY CONSULTANT · Entry level | Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495406469) |
-| **CerberX** | SOC Analyst Junior · Entry level | Greater Milan Metropolitan Area, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485083361) |
-| **NTT DATA Europe &amp; Latam** | Junior Security Design Engineer · Entry level | Ro, Emilia-Romagna, Italy | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495416476) |
-| **KPMG Italy** | Software Engineer Intern - Digital Assurance Team · Internship | Milan, Lombardy, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496228558) |
-| **YouCo** | Stage\_Junior AI Solution Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494853909) |
-| **Baker Hughes** | Intern - Generative AI - 2027 (M/F/D) · Internship | Florence, Tuscany, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496778305) |
-| **So.Farma.Morra Group** | Junior Software Developer · Entry level | Nola, Campania, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497010666) |
-| **Gruppo Maggioli** | Junior Back-End Developer · Entry level | Matelica, Marche, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496294313) |
-| **Solv.** | Associate Software Engineer – Integrations · Entry level | Verona, Veneto, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477913993) |
-| **LivaNova** | Intern Data Science · Internship | Milan, Lombardy, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494557548) |
-| **Joinrs** | Junior Data Scientist (€60.000-€85.000) · Entry level | Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496594863) |
-| **Osculati** | Junior Product Data Analyst · Entry level | Segrate, Lombardy, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494823887) |
-| **Reply** | Junior Engineer Gen AI · Entry level | Milan, Lombardy, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494837238) |
-| **Joinrs** | Junior AI Engineer (€50.000–€80.000) · Entry level | Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496709168) |
-| **ICONSULTING** | Junior AI Engineer\_Roma/Napoli · Entry level | Rome, Latium, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496723919) |
-| **Comer Industries** | Cybersecurity Internship · Internship | Reggiolo, Emilia-Romagna, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494831562) |
-| **WeHunt** | Junior Cybersecurity Specialist - RIF 100884 · Entry level | Genoa, Liguria, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496639325) |
-| **4GET Problem Srl** | Junior Network e Security Engineer · Entry level | Greater Milan Metropolitan Area, Italy | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494512904) |
-| **TEKNEDA S.r.l.** | Stage Software Developer · Internship | Cassino, Latium, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494531900) |
-| **Fiven** | Junior Developer/Tester (Stage) – Categorie Protette L.68/99 · Internship | Naples, Campania, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494503984) |
-| **Be \| Shaping the Future** | Internship Analista Tecnico/Data Engineer - FS Banking (Palermo) · Internship | Greater Palermo Metropolitan Area, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496383011) |
-| **Dedagroup** | JUNIOR SOFTWARE &amp; AI DEVELOPER · Entry level | Prato, Tuscany, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495963786) |
-| **Deloitte** | Junior – Operations Excellence AI/GenAI · Entry level | Milan, Lombardy, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496371025) |
-| **Deloitte** | Junior – Operations Excellence AI/GenAI - Nexthub Bari · Entry level | Bari, Apulia, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496360267) |
-| **WPP Media** | Associate, Measurement and Analytics, Italy · Entry level | Milan, Lombardy, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494549403) |
-| **FERCAM** | Tirocinio I.T. Application Analyst - Artificial Intelligence · Internship | Bolzano, Trentino-Alto Adige, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494529436) |
-| **DeepAgent** | Junior AI Developer · Entry level | Rome, Latium, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496333105) |
-| **XTN Cognitive Security®** | Junior DevOps Engineer – Cloud Operations &amp; SaaS Platform · Entry level | Milan, Lombardy, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4449464148) |
-| **Prisma Srl** | Junior IT Specialist – Cybersecurity, Cloud, Networking &amp; Infrastrutture · Entry level | Rome, Latium, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493429074) |
-| **S3K S.p.A. \| Security of the Third Millennium** | Stage ambito networking (provisioning CCNA) · Internship | Formello, Latium, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475787111) |
-| **Coca-Cola HBC** | FACILITY &amp; SECURITY PROJECT MANAGEMENT INTERNSHIP · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496312811) |
-| **TecnoHire** | Junior Full Stack Developer · Entry level | Cassano Magnago, Lombardy, Italy | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495392457) |
-| **PwC Italy** | Cloud Advisory Consultant - Associate - Milano · Entry level | Milan, Lombardy, Italy | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480355664) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](italy-2.md)   ·   3 / 4   ·   [Next](italy-4.md)

@@ -1,11 +1,44 @@
 # Industrial Engineering
 
-269 listings   ·   Updated 28 December 2026
+302 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 4   ·   [Next](industrial-engineering-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **catchHR** | Praktikum AI Automation (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502454483) |
+| **HP** | Data Analytics &amp; Automation Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733725) |
+| **INVIBE** | AI &amp; Automation Intern – No-Code / Low-Code startup travel tech · Internship | Lombardy, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502439119) |
+| **GyanDhan** | AI and Automation Intern - Noida · Internship | Noida, Uttar Pradesh, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502921684) |
+| **Allo Innoware** | AI Operations and Automation Intern · Internship | India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502094959) |
+| **FIS** | Analyst I, Production Support - Windows, Cloud(Azure/AWS)- 24/7 - Rotational shift · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740826) |
+| **Leonardo** | Industrial Placement Software Engineer · Internship | Luton, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480253105) |
+| **Ricoh Europe** | Data Analysis &amp; Automation Intern · Internship | London, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501195392) |
+| **Societe Generale Corporate and Investment Banking - SGCIB** | Trainee IT &amp; Automation Developer, London (fixed-term) · Entry level | London, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503231423) |
+| **Pictet Group** | Master's Thesis - AI &amp; Automation for Customised Reporting (12 months contract) · PFE | Geneva, Geneva, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502176172) |
+| **Hitachi Rail** | Junior Automation Software Engineer · Entry level | Genoa, Liguria, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501605446) |
+| **Siemens** | Industrial AI &amp; Software Engineering Intern · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486071778) |
+| **The Digital and Intelligence Service (DIS)** | DIS Internship 2027: Development and Integration of HERMES Production Software · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498090851) |
+| **BMW Group** | Praktikant KI-basierte Computer Vision für industrielle Fehlererkennung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500705623) |
+| **Bosch** | Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung · Internship | Reutlingen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501803780) |
+| **Huisman** | Junior / Medior Automation Software Engineer · Entry level | Schiedam, South Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502752022) |
+| **Renault Group** | Stagiaire Genie Industriel/ Informatique · Internship | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501480050) |
+| **NADIA** | Junior Data Automation Developer · Entry level | Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500373867) |
+| **ClearGrid** | QA Automation Engineer I · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501838477) |
+| **TAT IT Technolgies** | Junior Cloud DevSecOps Engineer-CI/CD &amp; Mobile Release Automation · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501447161) |
+| **Motorola Solutions** | AI Automation - Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502693909) |
+| **TOOLPLACE GmbH** | Praktikant / Masterand - AI-Automation &amp; Internal Operations (m/w/d) · Internship | Leipzig, Saxony, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500315193) |
+| **ASML** | Data Science \| Industrial Engineering internship: AI and automation · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503086583) |
+| **ASML** | Data Science Internship: Industrialize Robust Design AI agent · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503082729) |
+| **GSK** | Stage : Data Analyst - Optimisation des opérations de production, Belgique - 2026 · Internship | Wavre, Walloon Region, Belgium | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4423658053) |
+| **Claranet Portugal** | Process Excellence &amp; AI Automation Trainee (Porto / Lisbon) · Entry level | Porto, Porto, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502151162) |
+| **Renault Canteleu** | Stagiaire Genie Industriel/ Informatique · Internship | Tangier Metropolitan Area, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503202920) |
+| **FinacPlus** | QA Automation Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502127910) |
+| **Rockwell Automation** | AI Agent &amp; System Test Automation Intern · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503040522) |
+| **Johnson Electric** | Intern - Automation and Data Analyst (Part - Time) · Internship | New Territories, Hong Kong | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501885779) |
+| **McLaren Automotive Ltd** | Data Engineering Industrial Placement 2027 · Internship | Woking, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499994828) |
+| **Mace** | 2027 Industrial Placement Programme - UK · Internship | Bristol, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492740481) |
+| **McLaren Automotive Ltd** | People &amp; Culture Industrial Placement 2027: People Analytics &amp; AI · Internship | Woking, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500301217) |
 | **GIXALOC** | STAGE &amp; CDD (6 mois + 12 mois) – Industrialisation d’une IA classifiant les signatures Micro-Doppler connues et inconnues · Internship | Beauzelle, Occitanie, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500308998) |
 | **Groupe Atlantic** | Stage ingénieur informatique industrielle · Internship | Chalon-Sur-Saône, Bourgogne-Franche-Comté, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499968616) |
 | **EDF** | STAGE Méthodes de détection d'intrusion dans les automates programmables industriels F/H · Internship | Palaiseau, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502202203) |
@@ -63,37 +96,5 @@
 | **GE Vernova** | STAGIAIRE - Ingénieur Digitalisation de la traçabilité Qualité - Access VBA SQL &amp; Python Industrie 4.0- H/F · Internship | Aix-Les-Bains, Auvergne-Rhône-Alpes, France | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489814096) |
 | **ING Nederland** | Internship - Innovation - AI &amp; Automation · Internship | Amsterdam, North Holland, Netherlands | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496168625) |
 | **ASML** | Computer Science \| Software Engineering internship: workflow automation framework · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498510689) |
-| **Danieli Automation DIGI&amp;MET** | Automation Software Engineer - Junior · Entry level | Buttrio, Friuli-Venezia Giulia, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308783) |
-| **Thames Valley Police** | Junior Digital Intelligent Automation Developer · Entry level | Kidlington, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497130710) |
-| **DODIN CAMPENON BERNARD** | Stagiaire Systèmes &amp; Informatique Industrielle F/H · Internship | Chevilly-Larue, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497629389) |
-| **Magellan** | Stage - Ingénieur·e de production SRE/OPS Sécurité (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498134540) |
-| **Bliro** | Internship - AI Operations &amp; Automation (m/f/d) · Internship | Munich, Bavaria, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498261280) |
-| **T-Systems Nederland B.V.** | AI &amp; Process Automation Intern – Pricing Management · Internship | Utrecht, Utrecht, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497196601) |
-| **UOB** | AI Automation Intern (Dec to June 2027) · Internship | Singapore, Singapore | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488681823) |
-| **ByteDance** | Production System Engineer Project Intern (Server DevOps) - 2027 Start · Internship | London Area, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497867645) |
-| **Leonardo** | Industrial Placement Analytics Engineer · Internship | London, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480490539) |
-| **Electronic Arts (EA)** | Software Engineer Intern - Automation · Internship | Madrid, Community Of Madrid, Spain | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497630337) |
-| **Knowit** | Junior AI-Utvecklare Till Försvarsindustrin · Entry level | Linköping, Östergötland County, Sweden | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497688901) |
-| **Kuok Group Singapore** | Intern, Automation &amp; AI (6 months) · Internship | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497657066) |
-| **targetjobs UK** | 2027 Industrial Placement Programme · Internship | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496618669) |
-| **Egis en France** | Internship / AI &amp; Automation Engineer – Innovation F/M · Internship | Guyancourt, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496593924) |
-| **SAP** | Internship – AI Automation Developer F/M · Internship | Levallois-Perret, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494889035) |
-| **be quiet! by Listan GmbH** | Junior Software Developer - AI &amp; Automation (d/m/w) · Entry level | Glinde, Schleswig-Holstein, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494852958) |
-| **be quiet! by Listan GmbH** | Trainee Software Development – AI &amp; Automation (d/m/w) · Entry level | Glinde, Schleswig-Holstein, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494862471) |
-| **ofinto** | Praktikum Data &amp; KI-Automation · Internship | Zurich, Zurich, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494877606) |
-| **Propulse Lab** | Stage de pré-embauche - AI &amp; Automation Builder · Internship | Lausanne, Vaud, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494827626) |
-| **Nedbank** | Software Quality Engineer I · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494829561) |
-| **Thales** | IT Security Intern – Process Automation &amp; Analytics · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497245330) |
-| **Institut DataIA Paris-Saclay** | Offre de stage : Industrialisation d’une solution d’IA pour l’analyse des résultats de cytométrie en flux dans le cadre de la recherche de transfusions sanguines homologues · Internship | Gif-Sur-Yvette, Île-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496341324) |
-| **Thales** | STAGE - Ingénieur développement Prompt IA interne pour les méthodes industrielles – H/F · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480976496) |
-| **Sopra Steria** | Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496332504) |
-| **Friday** | Junior AI Automation Developer · Entry level | Stockholm, Stockholm County, Sweden | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496370122) |
-| **Siemens Energy** | Project AI Automation Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495945276) |
-| **Meta** | Network Production Engineer (University Grad) · Entry level | Dublin, County Dublin, Ireland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470551526) |
-| **L'Usine Nouvelle** | Internship / AI &amp;amp; Automation Engineer – Innovation · Internship | Guyancourt, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494250257) |
-| **Egis en France** | Internship / AI &amp; Automation Engineer – Innovation · Internship | Guyancourt, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495831681) |
-| **VINCI Construction Grands Projets Hellas S.A.** | Stagiaire Systèmes &amp; Informatique Industrielle F/H · Internship | Val De Livre, Grand Est, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495858277) |
-| **Würth Deutschland** | Abschlussarbeit Big Data &amp; AI: Industrielle digitale Zwillinge für Physical AI (m/w/d) · PFE | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479329689) |
-| **Teleflex** | (Junior) Production &amp; Supply Planner - Planning &amp; Analytics · Entry level | Bülach, Zurich, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470969807) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 4   ·   [Next](industrial-engineering-4.md)

@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-831 listings   ·   Updated 28 December 2026
+835 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-6.md)   ·   7 / 10   ·   [Next](data-science-analytics-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Schneider Electric** | Ecommerce Data Analyst Intern · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500690494) |
+| **WSA – Wonderful Sound for All** | Intern - Business and Data Analyst (Jan 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498366445) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analytics &amp; Visualisation Intern (EWTD) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497952998) |
+| **Schneider Electric** | Data Analytics &amp; Excel Intern · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500674929) |
 | **foodpanda** | Intern, QC Analytics · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498376116) |
 | **Barclays** | 2027 Customer and Digital - Data Science Summer Internship Programme Glasgow · Internship | Glasgow, Scotland, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497909644) |
 | **Ededge Learning** | Data Science Intern · Internship | London Area, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499341870) |
@@ -92,9 +96,5 @@
 | **Archer** | Quantitative Analytics Associate Graduate Programme 2027 London · Graduate program | London, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498874454) |
 | **PwC UK** | Contract Data &amp; Analytics – Associate · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497559651) |
 | **AXA en France** | AXA Health International - Data Scientist Intern F/H · Internship | Puteaux, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496147016) |
-| **Sanofi** | stage 5 mois data sciences statistiques · Internship | Vitry-Sur-Seine, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498545345) |
-| **Enza Zaden** | Stage en Data Science · Internship | Allonnes, Pays De La Loire, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498567415) |
-| **Stellantis** | Stage : Data Analyst · Internship | Poissy, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496111099) |
-| **Alice &amp; Bob** | C&amp;B Data Analyst Intern F/M · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498521073) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-6.md)   ·   7 / 10   ·   [Next](data-science-analytics-8.md)

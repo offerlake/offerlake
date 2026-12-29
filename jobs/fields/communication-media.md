@@ -1,11 +1,26 @@
 # Communication & Media
 
-22 listings   ·   Updated 28 December 2026
+37 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Junior Consultant, Communications and Digital Network Engagement · Entry level | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501089564) |
+| **Svea Solar** | Praktik - Social media &amp; community · Internship | Bromma, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506646340) |
+| **bamtoo GmbH** | Werkstudent:in Social Media &amp; Creator Management (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/werkstudentin-social-media-creator-management-berlin-362652) |
+| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473997432) |
+| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473988845) |
+| **Versuni** | Internship: Communication Design · Internship | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498595496) |
+| **The British College of Gavà** | Social Media Internship · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429797040) |
+| **Four Seasons** | Communication Intern (PBX) - Four Seasons Resort Mallorca at Formentor (2027) · Internship | Baleares, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499459919) |
+| **Marriott International** | Apprenti(e) Spécialiste en communication hôtelière CFC (H/F) · Apprenticeship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505598479) |
+| **Marriott International** | Apprenti - CFC Spécialiste Communication Hotelière · Apprenticeship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588800) |
+| **Air Apps** | Junior Social Media Associate · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501694144) |
+| **Travel Distribution News** | Editorial and Research Interns · Internship | Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083240) |
+| **Leukeather** | Film and Social Media Intern · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505021287) |
+| **MoonTech (HeyMoon.ai)** | Content Creation Internship · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068470) |
+| **Richemont** | DWP Unified Communications - Messaging Intern · Internship | Meyrin, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4417861092) |
 | **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
 | **Continental** | Offre de stage – Chargé(e) de Communication (H/F/N) 6-12 mois · Internship | Lacroix-Saint-Ouen, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000163430289) |
 | **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |

@@ -1,11 +1,19 @@
 # United States
 
-547 listings   ·   Updated 28 December 2026
+555 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states.md)   ·   2 / 7   ·   [Next](united-states-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
+| **Dataiku** | Finance Intern, Tax, Treasury and Accounts Payable · Internship | United States, New York | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
+| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
+| **Duolingo** | Motion Designer Thrive Intern · Internship | Detroit, MI | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) |
+| **Duolingo** | Technical Animator, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) |
+| **Figma** | Product Design Intern (2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) |
+| **Figma** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
+| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | **Pinterest** | Master's Data Science Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138097) |
 | **Pinterest** | Master's Machine Learning Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138090) |
@@ -88,13 +96,5 @@
 | **Robinhood** | Internal Communications Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | **Robinhood** | Investor Relations Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
-| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
-| **Robinhood** | Product Design Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
-| **Robinhood** | Product Regulatory and Privacy Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
-| **Robinhood** | Security Risk Management Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
-| **Robinhood** | Software Engineering Intern, iOS (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
-| **SpaceX** | Apprentice Controls Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8676188002?gh_jid=8676188002) |
-| **SpaceX** | Apprentice Fabrication Technician - 2nd Shift · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8685947002?gh_jid=8685947002) |
-| **SpaceX** | Apprentice Weld Support Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8922265002?gh_jid=8922265002) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states.md)   ·   2 / 7   ·   [Next](united-states-3.md)

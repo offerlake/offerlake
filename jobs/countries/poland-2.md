@@ -1,11 +1,59 @@
 # Poland
 
-183 listings   ·   Updated 28 December 2026
+231 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Vaillant Group** | Junior Data Engineer · Entry level | Katowice, Śląskie, Poland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505115942) |
+| **ITELENCE** | Junior PowerBI Developer · Entry level | Poland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504807770) |
+| **Nortal** | Junior Application Security Engineer · Entry level | Poland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503179286) |
+| **Qube Research &amp; Technologies** | 2027 - Internship, Software Engineering and Quantitative Development · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504585025) |
+| **GlobalLogic** | Junior-Middle Python Developer (with QA or DevOps experience) IRC303660 · Entry level | Cracow, Małopolskie, Poland | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470322286) |
+| **Logitech** | Software Engineer Intern (3-month contract) · Internship | Cracow, Małopolskie, Poland | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471639203) |
+| **Logitech** | C++ Software Developer Intern (3-month contract) · Internship | Cracow, Małopolskie, Poland | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471632387) |
+| **Tieto** | Junior Software Engineer, C Embedded- Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480326740) |
+| **Hitachi Energy** | Internship - Software Asset Management · Internship | Małopolskie, Poland | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462426388) |
+| **Philip Morris International** | AI &amp; Digital Internship · Internship | Cracow, Małopolskie, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504182265) |
+| **GamblingCareers.com** | Junior Java Software Engineer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504197410) |
+| **Palantir Technologies** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503314468) |
+| **Beiersdorf** | Data Analyst Intern · Internship | Poznań, Wielkopolskie, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502504894) |
+| **Alcon** | Junior Data Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504124671) |
+| **Boeing** | Entry level Software DevOps Engineer · Entry level | Gdansk Metropolitan Area, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503327976) |
+| **Accenture Poland** | Java Developer Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502462204) |
+| **Accenture Poland** | iOS Developer Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502444976) |
+| **Tenvalleys** | Software Developer (Junior / Entry-Level, Backend + AI Exposure) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502072767) |
+| **Sportradar** | Junior Java Software Engineer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503977602) |
+| **Tieto** | Junior Software Engineer, C embedded - Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479269946) |
+| **Revolut** | Graduate Programme 2027: Applied AI Engineer · Graduate program | Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478442743) |
+| **BLIX** | Junior Data Analyst · Entry level | Poznań, Wielkopolskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503713720) |
+| **Creatio** | AI Associate · Entry level | Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469401073) |
+| **Accenture Poland** | Cloud Infrastructure &amp; DevOps Internship Program (He/She/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502462203) |
+| **Motorola Solutions** | Intern Linux Platform Engineer · Internship | Cracow, Małopolskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733205) |
+| **Luxoft** | Junior/Regular Cloud Observability Engineer + OpenSearch · Entry level | Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503704721) |
+| **EY** | EY GDS Poland NextGen Talent Internship - Junior Java Engineer · Internship | Katowice, Śląskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502171767) |
+| **Rockwell Automation** | Paid Embedded Software, Intern · Internship | Katowice, Śląskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503281973) |
+| **State Street** | Junior Software Engineer - SA · Entry level | Krakowski, Małopolskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503234651) |
+| **State Street** | Junior Software Engineer - SA · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503242396) |
+| **Jobgether** | Junior Fullstack Engineer (Java and React) · Entry level | Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502347496) |
+| **Procter &amp; Gamble** | Data Science Trainee · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503462760) |
+| **Hitachi Energy** | Internship - FPGA Developer · Internship | Cracow Metropolitan Area, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503228635) |
+| **Franklin Templeton** | Software Engineering Intern – AI Platform · Internship | Poznań, Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488642036) |
+| **Intel** | Software Engineering Intern · Internship | Gdańsk, Pomorskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501487785) |
+| **Intel** | System Software Engineering Intern · Internship | Gdańsk, Pomorskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494024008) |
+| **QIAGEN** | (Associate) Specialist, Data Analyst &amp; Analytics Engineering · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454305026) |
+| **Phoenix Contact** | Internship C# Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494700011) |
+| **Phoenix Contact** | Internship AI Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494384692) |
+| **Motorola Solutions** | Intern Frontend Developer · Internship | Cracow, Małopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503068469) |
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433220754) |
+| **Software Mind** | Junior Fullstack Engineer (Java and React) · Entry level | Cracow, Małopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501181812) |
+| **Phoenix Contact** | Internship BI Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502126003) |
+| **Phoenix Contact** | Internship SQL Datawarehouse Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494390575) |
+| **Brilliance.com** | AI Solutions Associate · Entry level | Gdynia, Pomorskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501170495) |
+| **Revolut** | Graduate Programme 2027: Information Security Engineer (Appsec) · Graduate program | Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433218761) |
+| **Motorola Solutions** | Intern Software Developer (React/JS) · Internship | Cracow, Małopolskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501976990) |
+| **Snowflake** | Applied AI Intern - Warsaw 2027 · Internship | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502219170) |
 | **Accenture Poland** | AI/MLOps Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500961150) |
 | **Tieto** | Junior Software Engineer, C- Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431700911) |
 | **Phoenix Contact** | Junior Software Engineer (f/m) · Entry level | Wielkopolskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500986088) |
@@ -48,53 +96,5 @@
 | **Crisil Integral IQ** | Junior AI Automation Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500002753) |
 | **AXA IT Solutions** | Trainee AI Engineer (F/M) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497795869) |
 | **GlobalLogic** | Junior Automotive Software Engineer/Embedded IRC309863 · Entry level | Cracow, Małopolskie, Poland | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498608040) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior Front-End Developer · Internship | Katowice, Śląskie, Poland | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498578678) |
-| **Tieto** | Junior/Regular C Software Engineer, L1 -Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4430464637) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior Java Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498579748) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior Python Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498800149) |
-| **Bosch** | Junior Software Developer (React) (f/m) · Entry level | Łódź, Łódzkie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498534298) |
-| **Ericsson** | Junior/ Software Developer C/C++ · Entry level | Cracow, Małopolskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497522313) |
-| **Ericsson** | Junior/ Software Developer C/C++ · Entry level | Łódź, Łódzkie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497507891) |
-| **Interia.pl Group** | Junior Frontend Developer (Zespół PocztaWeb) · Entry level | Cracow, Małopolskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497535373) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior .Net Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498581629) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior AI Automation Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498580655) |
-| **Miratech** | Junior Data Engineer (Azure Databricks) · Entry level | Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496103382) |
-| **Luxoft** | Junior/Regular Cloud Observability Engineer with OpenSearch or Elasticsearch · Entry level | Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498513479) |
-| **Jit Team** | Junior Infrastructure Engineer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498171862) |
-| **Accenture Poland** | KMP Developer Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497356401) |
-| **Sii Poland** | Junior AI/ML Developer - Internal IT (f/m/x) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495708285) |
-| **Sii Poland** | Junior AI/ML Developer - Internal IT (f/m/x) · Entry level | Cracow, Małopolskie, Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495499690) |
-| **Nortal** | Junior Software Engineer · Entry level | Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498185241) |
-| **Fortrea** | Cloud &amp; Hosting Engineering Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214909) |
-| **Electronic Toll Collection (Pty) Ltd** | Junior Security Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498133369) |
-| **Graphcore** | Cloud Software Engineering Intern · Internship | Gdańsk, Pomorskie, Poland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495187361) |
-| **Rockwell Automation** | Associate Embedded Software Engineer · Entry level | Katowice, Śląskie, Poland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497699541) |
-| **Visa** | Data Analytics Graduate · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497642246) |
-| **Kapsch Group** | Junior Security Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495426375) |
-| **Accenture Poland** | Software Engineer (C++) Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496208325) |
-| **Siemens EDA (Siemens Digital Industries Software)** | AI Quality Assurance Intern · Internship | Katowice, Śląskie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495995732) |
-| **Accenture Poland** | BI Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496634677) |
-| **Schaeffler** | Power BI Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496764698) |
-| **Netcompany** | Junior Java Developer (f/m) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494871474) |
-| **Ericsson** | Junior Software Developer · Entry level | Łódź, Łódzkie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495992881) |
-| **McKinsey &amp; Company** | Business Analyst Intern - Tech &amp; AI · Internship | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497035399) |
-| **Visa** | Consulting &amp; Analytics Graduate · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497035701) |
-| **Miratech** | Junior Data Engineer (Azure Databricks) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494884111) |
-| **Mobility Global** | Junior Cloud Engineer · Entry level | Gdansk Metropolitan Area, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494830934) |
-| **DCG** | Junior Cyber Security Test Coordinator · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496759115) |
-| **EY** | InfoSec Security Consultant- Supervising Associate · Entry level | Katowice, Śląskie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494842112) |
-| **EY** | InfoSec Security Consultant- Supervising Associate · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494822833) |
-| **JPMorganChase** | Capital Analytics &amp; Solutions - Associate · Entry level | Warsaw, Mazowieckie, Poland | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472092301) |
-| **EY** | Junior Audience Insights &amp; Analytics Specialist with German · Entry level | Katowice, Śląskie, Poland | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495971316) |
-| **Data Oriented Defence Operations** | Python AI Engineer (Junior) · Entry level | Poland | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496355775) |
-| **Boeing** | Intern Software Engineer · Internship | Gdansk Metropolitan Area, Poland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494259347) |
-| **Logitech** | Software QA Intern, Engineering (3-month contract) · Internship | Cracow, Małopolskie, Poland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471645023) |
-| **Revolut** | Graduate Programme 2027: Technology Services Specialist (IT Systems Engineer) · Graduate program | Poland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461942402) |
-| **UBS** | Internship Software Engineer · Internship | Wrocław, Dolnośląskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495309873) |
-| **TomTom** | Software Engineering Intern · Internship | Łódź, Łódzkie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495306851) |
-| **Qualtrics** | Software Engineer I · Entry level | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495845177) |
-| **GlobalLogic** | \[PS\] Associate/Junior Ignition Developer IRC309424 · Entry level | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495308885) |
-| **BVI Medical** | Global Sourcing Data Analyst Intern · Internship | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836858) |
-| **JPMorganChase** | Intelligent Automation &amp; Analytics Associate (GenAI, Python/SQL) · Entry level | Warsaw, Mazowieckie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4425970350) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)

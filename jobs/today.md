@@ -1,100 +1,100 @@
 # Added today
 
-1,965 listings   ·   Updated 28 December 2026
+1,060 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 22   ·   [Next](today-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 12   ·   [Next](today-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Analog Devices** | Software Tools Engineering Intern · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478911340) |
-| **GE Vernova** | Software Engineering Intern · Internship | Cambridge, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489806261) |
-| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418822848) |
-| **Intuit** | Graduate Software Engineer 1 · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489351332) |
-| **targetjobs UK** | Graduate Applied AI Engineer · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505532780) |
-| **Akeneo** | Associate Software Engineer (CEQ) · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803053) |
-| **targetjobs UK** | Summer Internship Programme (Actuarial) · Internship | Worcestershire, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554069) |
-| **Why Hiring** | Junior Data Scientist · Entry level | United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504783290) |
-| **IMC Trading** | Graduate Deep Learning Researcher - London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4436237642) |
-| **THE·TEAM** | Junior Data Analyst · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506676605) |
-| **hyperexponential** | People Operations Associate (AI and Automation) · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473806220) |
-| **Infosys** | Associate Consultant - Azure Cloud Network Services - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504792789) |
-| **BlackRock** | Associate/ Vice President, AI Infrastructure Engineer, Software Engineering – Aladdin · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442449947) |
-| **targetjobs UK** | Graduate - Cyber Security · Entry level | Gatwick, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554057) |
-| **Betclic Group** | Stage - Software Engineer Flutter F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482846765) |
-| **Thales** | STAGE - Ingénieur développement logiciel Java / Java Swing - F/H · Internship | Massy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474358857) |
-| **Groupe BPCE** | Stage - 6 mois - Développeur web (Front et Back) F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504797734) |
-| **Criteo** | Software Engineer Intern - Front-End or Fullstack · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4390813722) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e C++ - Développement d'Assistants IA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465843275) |
-| **Dassault Systèmes** | STAGE – Développeur Full Stack – Refonte d’une plateforme de services clients (F/H) · Internship | Plouzané, Brittany, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465872923) |
-| **SAP** | Stage: Ingénieur Logiciel Cloud / Agentic AI F/H · Internship | Mougins, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473344907) |
-| **Atos** | Développeur PHP full stack - Stage - F/H · Internship | Metz, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473141707) |
-| **ArianeGroup** | STAGE- Ingénieure / Ingénieur Développement d’un Support Package pour la programmation d'un calculateur embarqué · Internship | Les Mureaux, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482933022) |
-| **Siemens Digital Industries Software** | Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481382311) |
-| **Stellantis** | Stage : Programmeur des gammes de téléchargement, télécodage et test des futurs véhicules en projet · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472615577) |
-| **Stellantis** | STAGE : Purchasing Data Scientist – AI · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472941662) |
-| **La Banque Postale** | Stage - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484450129) |
-| **Euro Information Developpements / EID** | Stagiaire école (F/H) - Machine Learning et détection de la fraude à la carte bancaire · Internship | Nantes, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473348744) |
-| **Betclic Group** | Stage - Data Analytics F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482761697) |
-| **InterDigital, Inc.** | Intern, Deep Learning for Perceptual and Color-Aware Energy-Efficient Images · Internship | Greater Rennes Metropolitan Area, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482763192) |
-| **OPmobility** | STAGE - Ingénieur Validation : Intelligence Artificielle (H/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472199342) |
-| **La Banque Postale** | Stage - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484988466) |
-| **CEA** | Stage BAC+5 Matériaux et traitement du signal/ IA H/F · Internship | Saclay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489579640) |
-| **BPCE Solutions informatiques** | STAGE - Développeur BI F/H - NANTES · Internship | Saint-Herblain, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481062094) |
-| **Dassault Systèmes** | STAGE - Ingénieur IA – Reconnaissance 3D par similitude de graphes (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466348182) |
-| **Thales** | STAGE – Ingénieur en développement et démonstration d’une IA de confiance pour drones (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490775362) |
-| **Siemens Digital Industries Software** | Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481376618) |
-| **Stellantis** | Stage : Intelligence artificielle, automatisation et développement de "use cases" · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472948450) |
-| **Thales** | STAGE SEPTEMBRE 2027 - Ingénieur - Développement d’une IA de détection de défauts par analyse Rayons X - F/H · Internship | Valence, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483119896) |
-| **MBDA** | Stage Ingénierie Système : Développement de solutions IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474773305) |
-| **GE HealthCare** | Stage: Conception et déploiement d’un assistant IA d’ingénierie · Internship | Buc, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491260837) |
-| **Atos** | Ingénieur IA &amp; DevSecOps - Stage - F/H · Internship | Strasbourg, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473148473) |
-| **BNP Paribas Real Estate** | Stagiaire en cybersécurité (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000221) |
-| **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
-| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461575934) |
-| **Thales** | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474726926) |
-| **Wavestone** | Stage de fin d'études - Consultant·e Cybersécurité - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4413152121) |
-| **Christian Dior Couture** | Stage – Assistant Chef de projet Cybersécurité, Gouvernance &amp; Intelligence Artificielle Europe H/F · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506689033) |
-| **Thales** | STAGE - Développement d'outils de pentest F/H · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482872224) |
-| **ZEITGEIST LABS** | Full-Stack Software Engineer (Intern) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743469) |
-| **Databricks** | Software Engineering Intern (2027 Start) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
-| **Materion Corporation** | Softwareentwicklung - Studentische Hilfskraft/ Praktikant/ Abschlussarbeit · PFE | Jena, Thuringia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499243502) |
-| **Enpal** | Intern – Automation, AI &amp; Data Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816078) |
-| **VEYNOU** | Praktikum AI Operator (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506674723) |
-| **Computer Futures** | Junior PHP Backend Entwickler (m/w/d) 55.000€ · Entry level | Bad Homburg, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686847) |
-| **Computer Futures** | Junior PHP Backend Entwickler (m/w/d) 55.000€ · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686842) |
-| **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455699274) |
-| **Deutsche Apotheker- und Ärztebank - apoBank** | Trainee KI Anwendungen IT (Start 01.04.2027) (m/w/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506688587) |
-| **FERCHAU** | (Junior) Embedded-Software-Entwickler (m/w/d) · Entry level | Giessen, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438573743) |
-| **Good in Cart** | Junior Shopify Developer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505568605) |
-| **Enpal** | Praktikant:in für Strategische Projekte &amp; Business Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506805407) |
-| **McKinsey &amp; Company** | Praktikum als Associate Intern – Tech &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475001102) |
-| **Picnic Technologies** | Analytics - Future Leaders Graduate Program · Graduate program | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4289798336) |
-| **Deutsche Bundesbank** | Traineeprogramm für Bachelorabsolventinnen und -absolventen (m/w/d) im Bereich Informationstechnologie · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504781957) |
-| **KAYAK** | Associate Security Engineer · Entry level | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474747200) |
-| **SICODA GmbH** | Informationssicherheit - Berater - Junior (m/w/d) · Entry level | Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002312) |
-| **BPM Company** | Traineeship Launchpad.io Developer · Internship | Utrecht, Utrecht, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462131953) |
-| **TenneT** | Junior Data Engineer · Entry level | Arnhem, Gelderland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695271) |
-| **Breinstein** | Traineeship Data Analytics &amp; AI · Internship | The Hague, South Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504770997) |
-| **Breinstein** | IT Traineeship Data Analytics &amp; AI · Internship | Amsterdam, North Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504771956) |
-| **Breinstein** | Traineeship Data Analytics &amp; AI · Internship | Utrecht, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504777647) |
-| **DHB Bank** | Junior CRM Data Analyst · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505565456) |
-| **Axians NL** | Trainee BI Consultant · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335462709) |
-| **Anduril Industries** | 2027 Early Career Software Development in Test · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482126351) |
-| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461863220) |
-| **Susquehanna International Group** | Software Developer Graduate: September 2027 Dublin · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454665086) |
-| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Cork, County Cork, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461869241) |
-| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Limerick, County Limerick, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461878231) |
-| **Analog Devices** | FY27 Engineering Intern – Hardware, Software &amp; Systems · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454603436) |
-| **Analog Devices** | Software Quality Assurance (SQA) Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488962236) |
-| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418832553) |
-| **Fitness Tech** | Desarrollador/a de Software Junior \| Backend &amp; Full-Stack · Entry level | Ribarroja, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505017000) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Network and Storage Systems Intern - Mission-Critical Data Integration · Internship | Getafe, Community Of Madrid, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489325132) |
-| **PrimeIT España** | Data Engineer Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686664) |
-| **Aubay Spain** | Junior Data Engineer (con Inglés Avanzado) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010031) |
-| **Analog Devices** | Software QA Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072135) |
-| **Aubay Spain** | JR Devops Engineer (con Inglés) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505004249) |
-| **Excelia** | GRC Cybersecurity Junior - Bilbao · Entry level | Bilbao, Basque Country, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426861657) |
-| **Pinterest** | Machine Learning Intern 2027 (Zurich) · Internship | Zurich, CH | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214757) |
-| **Lombard Odier Group** | Internship - Network Engineer - Network, Observability and Security · Internship | Geneva, Switzerland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488943042) |
+| **Grant Thornton Germany** | Praktikant Wirtschaftsprüfung – US GAAP/US GAAS (m/w/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4412767420) |
+| **EY** | Praktikant FAAS Accounting Specialists Group (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378400165) |
+| **EY** | Praktikant Financial Accounting und Transaction Accounting Beratung (FAAS) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378279698) |
+| **BDO Germany** | Praktikum Wirtschaftsprüfung / Audit (w/m/d) · Internship | Kassel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446803861) |
+| **BDO Germany** | Praktikum Wirtschaftsprüfung / Audit (w/m/d) · Internship | Mainz, Rhineland-Palatinate, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446816208) |
+| **FTI Consulting** | Praktikant (m/w/d), Audit &amp; Forensic Accounting Services · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473998403) |
+| **FTI Consulting** | Praktikant (m/w/d), Audit &amp; Forensic Accounting Services · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473984911) |
+| **Flick Gocke Schaumburg** | Praktikant (m/w/d) Wirtschaftsprüfung · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506676327) |
+| **TRUMPF** | Praktikum Finance Operations (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473979853) |
+| **Lehleiter Steuerberatung &amp; Wirtschaftsprüfung** | DHBW Studium RSW - Rechnungswesen Steuern Wirtschaftsrecht - Ausbildungsjahr 2027 · Apprenticeship | Neckarsulm, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446056032) |
+| **Marsh** | (Junior) Consultant\* - HR Management Consulting - Rewards · Entry level | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456365249) |
+| **BearingPoint** | (Junior) Consultant \| Anti-Financial Crime &amp; Compliance (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482865856) |
+| **Marsh** | (Junior) Consultant\* - HR Management Consulting - Rewards · Entry level | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456381067) |
+| **ERM** | (Junior) Consultant - Safety Services (EHS) (m/w/d) (Associate Level) · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504290322) |
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Automotive · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378348400) |
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Life Sciences · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378343427) |
+| **Deutsche Telekom Services Europe SE** | Praktikum Telekom Strategy Consulting · Internship | Cologne Bonn Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809838) |
+| **AlixPartners** | Praktikum im Consulting - Risk Advisory (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463443315) |
+| **Senacor Technologies** | Praktikum im Business Consulting Financial Services (m/w/d) · Internship | Greater Nuremberg Metropolitan Area, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454196361) |
+| **Knorr-Bremse AG** | Praktikant Restructuring &amp; Transformation (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473200387) |
+| **EY-Parthenon** | EY-Parthenon Praktikant Economics &amp; Politics (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378282244) |
+| **EY-Parthenon** | EY-Parthenon Praktikant Sports Industry Group - Strategy and Execution (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378401139) |
+| **Siemens** | Strategy Consulting Intern (f/m/d) - Start dates: March-June · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429247906) |
+| **RÖDL** | Praktikum Consultant Energie- und Wärmewirtschaft (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4249510641) |
+| **Baader Bank AG** | Junior Securities Operations Analyst – Corporate Actions (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490360422) |
+| **Baader Bank AG** | Junior Mitarbeiter Regulatorisches Meldewesen (m/w/d) · Entry level | Unterschleißheim, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490357470) |
+| **Deutsche Bundesbank** | Traineeprogramm für Bachelorabsolventinnen und -absolventen (m/w/d) im Bereich Zahlungsverkehr und Abwicklungssysteme · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504789649) |
+| **Deutsche Bank** | Deutsche Bank Internship (f/m/x) in Investment Bank – Central: Transformation, Global Process &amp; Resilience Management, Chief Operating Office for Global Markets (FIC) 2027 · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463480308) |
+| **Stifel Europe** | Investment Banking - Analyst Intern January 2027 (Growth Fundraising and Secondaries) - Munich · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472834148) |
+| **Commerzbank AG** | Praktikant\*in im Bereich Unternehmerkunden Premium · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505008787) |
+| **UBS** | Business Management Internship –Global Family and Institutional Wealth · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498185852) |
+| **EY** | Praktikant Wirtschaftsprüfung im Bereich Banken - Assurance (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378290190) |
+| **Porsche Financial Services GmbH** | Praktikum Kreditabteilung · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496136315) |
+| **BDO Germany** | Intern / Working Student Financial Services Risk Management, Credit, Trading and Treasury (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465810211) |
+| **Deutsche Bank** | Das Deutsche Bank Praktikum (d/m/w) in Legal 2027 · Internship | Ruhr Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463972824) |
+| **EY** | Praktikant IT-Beratung/Prüfung Schwerpunkt Banken oder Versicherungen (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378400161) |
+| **tesa** | Praktikant (m/w/d) – Rechtsabteilung mit Schwerpunkt Vertragsrecht · Internship | Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497360138) |
+| **LVM Versicherung** | Rechtspflegepraktikum/Juristisches Praktikum (m/w/d) - Beginn 2027 · Internship | Münster, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438210493) |
+| **Porsche Financial Services GmbH** | Praktikum Datenschutz · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4425716415) |
+| **ENTER BV** | Trainee Recruitment &amp; (International) Onboarding · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373581) |
+| **McCain Foods** | (Junior) Payroll Officer · Entry level | Rilland, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473777949) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589514) |
+| **PIA Group Nederland** | Finance &amp; Business Analyst Intern (stage), PIAGroup - Utrecht · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378815494) |
+| **Albert Heijn** | Stage Finance - Albert Heijn Belgie · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466096543) |
+| **NewCold** | MBO Stagiair(e) Finance Accounts Payable · Internship | Breda, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816291) |
+| **Sonoco** | Treasury Analyst Trainee (Internship) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474745157) |
+| **Hilton** | Finance Intern / Trainee - February 2027 · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481214370) |
+| **PwC Nederland** | Accountancy thesis internship - Financial Services · PFE | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472544076) |
+| **Stichting De Tussenvoorziening** | Stagiair hbo meewerkstage Financiële en Salarisadministratie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498592332) |
+| **HoSt Group** | Internships Finance · Internship | Hengelo, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496103240) |
+| **My Jewellery** | Junior Financial Accountant · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504669978) |
+| **Account Adviesgroep** | Junior Assistent Accountant · Entry level | Budel, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506814702) |
+| **FITZ** | Junior controller · Entry level | Heerenveen, Friesland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505968052) |
+| **Deloitte** | Junior Consultant Business of Technology Strategy · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505056469) |
+| **IG&amp;H** | Junior Consultant Retail &amp; Products · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214879) |
+| **Deloitte** | Junior Strategy Consultant at Customer Strategy (Monitor Deloitte) · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068000) |
+| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505242595) |
+| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Breda, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505255088) |
+| **BDO Nederland** | Junior Consultant Transformatie · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015858) |
+| **Inpact** | Junior Business &amp; IT Consultant · Entry level | Veenendaal, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506690565) |
+| **Sweco** | Junior adviseur stedelijk water en klimaatadaptatie · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497353385) |
+| **Sweco** | Junior adviseur stedelijk water en klimaatadaptatie · Entry level | Arnhem, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497353384) |
+| **De Nederlandsche Bank (DNB)** | Internship European Technological Supervision 1 · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505240577) |
+| **ASML** | Law \| Finance internship: Treasury and Compliance · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506851216) |
+| **Van Lanschot Kempen** | Intern Reporting Business Analyst · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695724) |
+| **Van Lanschot Kempen** | Intern Reporting Business Analyst(EN) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506689999) |
+| **Greenberg Traurig, LLP** | Junior kandidaat-notaris Real Estate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474339618) |
+| **DLA Piper** | Junior Assistant IP&amp;T · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465328015) |
+| **Ascension Executive Recruitment** | HR &amp; Talent Acquisition Graduate · Entry level | Waterford Metropolitan Area, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496913380) |
+| **Johnson Controls** | Silent Aire Internship · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496852658) |
+| **Enterprise** | One Year Management Placement / Internship – Limerick · Internship | Limerick, County Limerick, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474538102) |
+| **Enterprise** | One Year Management Placement / Internship – Waterford · Internship | Waterford, County Waterford, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474521886) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498247054) |
+| **ServiceNow** | Intern - FP&amp;A Associate · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505426055) |
+| **Enterprise** | One Year Management Placement / Internship – Shannon · Internship | Shannon, County Clare, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474536172) |
+| **Enterprise** | One Year Management Placement / Internship – Cork · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474530363) |
+| **Enterprise** | One Year Management Placement / Internship – Galway · Internship | Galway, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474521885) |
+| **Vialto** | Global Mobility Tax Associate (Graduate) · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490511238) |
+| **Arcadis** | Summer Intern - Structural Engineer APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469328043) |
+| **Arcadis** | Summer Intern – Project Management APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486635534) |
+| **Jacobs** | Highways &amp; Civils Engineering Intern (Cork) · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489984667) |
+| **Glanua** | Civil Engineer Intern · Internship | Loughrea, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489264680) |
+| **Susquehanna International Group** | Quantitative Strategy Developer Internship: Summer 2027 (Dublin) · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454667074) |
+| **OpenText** | Junior Technical Consultant - Cork · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495740227) |
+| **Douglas** | Iberia Junior Finance · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826149) |
+| **Universia España** | Junior Financial Transactions Analyst- EY GDS Spain - Hybrid · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504286404) |
+| **Deloitte** | Junior Contabilidad y Finanzas · Entry level | Greater Bilbao Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444591746) |
+| **Ebury** | Junior Operations Analyst · Entry level | León, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437839315) |
+| **KPMG España** | Graduate Program Strategy &amp; Value Creation - Strategy Madrid - Septiembre 2027 · Graduate program | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505030199) |
+| **CON&amp;SEL15, Consultoría y Selección** | Analista Funcional Junior Contabilidad · Entry level | Tres Cantos, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504780353) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 22   ·   [Next](today-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 12   ·   [Next](today-2.md)

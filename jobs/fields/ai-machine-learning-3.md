@@ -1,11 +1,29 @@
 # AI & Machine Learning
 
-1,312 listings   ·   Updated 28 December 2026
+1,330 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-2.md)   ·   3 / 15   ·   [Next](ai-machine-learning-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Valeo** | Stagiaire Ingénieur(e) AI Safety - F/H · Internship | Créteil, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628949) |
+| **Mobility Care Group BV** | Junior AI Engineer · Entry level | Oosterhout, North Brabant, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505203427) |
+| **bol** | Stage AI-innovatie &amp; creatieve technologie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482066185) |
+| **Kosmos** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504698011) |
+| **Kings League** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505943821) |
+| **Universität St.Gallen (HSG)** | Internship: Agentic AI, Digital Transformation &amp; Digital Sovereignty (m/f/d) · Internship | Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506315523) |
+| **Fastweb + Vodafone** | INTERNSHIP – AI Algorithm &amp; Generative AI Engineer Junior · Internship | Milan, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464343526) |
+| **DXC Technology** | Graduate Academy – Full Stack &amp; AI Assisted Development · Entry level | Rome, Latium, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480488466) |
+| **SERVIZI ITALIA S.P.A.** | AI Governance &amp; Data Protection Intern · Internship | Soragna, Emilia-Romagna, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442739716) |
+| **Dash Sports** | Computer Vision &amp; AI Intern – Football Player Tracking · Internship | Sfax, Sfax, Tunisia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506187304) |
+| **UM6P - University Mohammed VI Polytechnic** | CBS - Postdoctoral Position, Artificial Intelligence Applied to Retrosynthesis Reaction Prediction · PFE | Morocco | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506320812) |
+| **College KakshA** | Data Science Intern – Machine Learning &amp; Predictive Analytics · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505240761) |
+| **Google** | Associate Data Scientist, Causal Machine Learning, Decision Science Systems, gReach Program (Japanese, English) · Entry level | Tokyo, Tokyo, Japan | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489559369) |
+| **Woven by Toyota** | AI / ML Engineer, Digital Twin Platform (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497278740) |
+| **Mistral** | Applied Scientist (Internship), EMEA · Internship | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503852544) |
+| **Final Frame™** | Junior Design Engineer (AI Builder) · Entry level | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505947289) |
+| **Sopra Steria** | Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502641480) |
+| **Dassault Systèmes** | STAGE - Ingénieur Développement C++/IA - CATIA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464303060) |
 | **Thales** | STAGE – Développeur solution Web / IA (Solution offres et projets) – F/H · Internship | Massy, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481244434) |
 | **Thales** | STAGE - Ingénieur IA - Inversion des mesures satellitaires de CO₂ - F/H · Internship | Toulouse, Occitanie, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480968749) |
 | **STMicroelectronics France** | STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H · Internship | Tours, Centre-Val De Loire, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505941441) |
@@ -78,23 +96,5 @@
 | **Capgemini Invent** | (Associate) Consultant Customer Data Science &amp; AI Strategy (w/m/d) · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503133258) |
 | **NXP Semiconductors** | AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504470162) |
 | **SPIEGEL-Gruppe** | Junior AI-Engineer /-Developer (m/w/d) · Entry level | Hamburg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503804326) |
-| **DHL** | Associate MLOps Engineer (d/f/m) · Entry level | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505616172) |
-| **Accenture DACH** | (Junior) Generative AI Engineer (all genders) · Entry level | Hamburg, Hamburg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504625319) |
-| **Koninklijke De Kuyper** | Stagiair Insights &amp; AI · Internship | Schiedam, South Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503514215) |
-| **Vanderlande** | Graduation/Internship: AI Process Optimization in Engineering · Internship | Veghel, North Brabant, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503188285) |
-| **Roche** | Intern - Computational &amp; Applied AI · Internship | Basel, Basel, Switzerland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505431479) |
-| **Momentum® Collaboration** | Praktikant:in AI &amp; Innovation (70 - 100%) · Internship | Zurich, Zurich, Switzerland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505417222) |
-| **Nestlé** | Associate Data Science and AI Engineer · Entry level | Konolfingen, Berne, Switzerland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505438505) |
-| **GetVocal AI** | AI Agent Engineer Intern - Portugal (Estágio IEFP) · Internship | Lisbon, Lisbon, Portugal | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504651896) |
-| **Cannon PU, Elastomer &amp; Composite Technologies** | JUNIOR DATA SCIENTIST / MACHINE LEARNING ENGINEER · Entry level | Caronno Pertusella, Lombardy, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504479353) |
-| **Smarterise** | Junior Agentic AI Engineer · Entry level | Lekki, Lagos State, Nigeria | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505917805) |
-| **PayPal** | Machine Learning, AI Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425607) |
-| **PayPal** | Machine Learning, AI Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505443021) |
-| **UST** | ML Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503515725) |
-| **Amgen** | Associate ML Engineer (Commercial) · Entry level | Hyderabad, Telangana, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505925454) |
-| **Prime Video &amp; Amazon MGM Studios** | Applied Scientist I, Prime Video Experiences Technology · Entry level | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505443709) |
-| **Zebra Technologies** | Computer Vision Developer-1 · Entry level | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487471247) |
-| **AIA Singapore** | AI Engineering Intern · Internship | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505698262) |
-| **ByteDance** | AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start · Entry level | Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505436932) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-2.md)   ·   3 / 15   ·   [Next](ai-machine-learning-4.md)

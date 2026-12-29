@@ -1,11 +1,44 @@
 # Industrial Engineering
 
-269 listings   ·   Updated 28 December 2026
+302 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering.md)   ·   2 / 3   ·   [Next](industrial-engineering-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering.md)   ·   2 / 4   ·   [Next](industrial-engineering-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **KOSTAL Group** | Werkstudent Competence Centre Pre-Series (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165035174) |
+| **KOSTAL Group** | Werkstudent (m/w/d/k.A.) Industrial Engineering · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162690820) |
+| **KOSTAL Group** | Estagiário de Manufatura · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139679) |
+| **KOSTAL Group** | PRACTICANTE LEAN MANUFACTURING - TPM (Mantenimiento Productivo Total) · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156047599) |
+| **Syngenta Group** | Estagiário Técnico \| Eletrotécnica (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000165310592) |
+| **Syngenta Group** | Ausbildung Pflanzentechnolog/in (m/w/d) · Apprenticeship | Bad Salzuflen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164026650) |
+| **Syngenta Group** | Estágio Técnico \| Química/Embalagem (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000154748869) |
+| **Syngenta Group** | Apprentissage de Laborantin-e en chimie CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146910194) |
+| **Veolia** | Manufacturing Software Engineer Intern · Internship | Boulder, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto/Braga · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168770274) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168772689) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769869) |
+| **Veolia** | Técnico(a) de Manutenção AVAC - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769069) |
+| **Veolia** | Chefe de Equipa de Manutenção - Porto · Internship | Leça do Balio, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168764960) |
+| **Veolia** | Stage - Assistant chargé d'affaires CVC H/F · Internship | Rillieux-la-Pape, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168748989) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Lisboa · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168717271) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Cascais · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168714445) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168211489) |
+| **Veolia** | Stagiaire Méthode et Suivi Travaux (6 mois) · Internship | Nice, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167626129) |
+| **Veolia** | Eletricista Industrial - Loures · Internship | Loures, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621049) |
+| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584969) |
+| **Veolia** | Alternant Technicien de maintenance Poids-Lourds F/H · Internship | Roncq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167432846) |
+| **Lucid Motors** | Intern, Infotainment SW Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007) |
+| **Lucid Motors** | Intern, OTA Test and Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) |
+| **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) |
+| **Lucid Motors** | Jr. Autonomous Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299605007?gh_jid=5299605007) |
+| **Lucid Motors** | Jr. Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299659007?gh_jid=5299659007) |
+| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299669007?gh_jid=5299669007) |
+| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299802007?gh_jid=5299802007) |
+| **Rocket Lab Corporation** | Additive Manufacturing Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) |
+| **Rocket Lab Corporation** | Junior Manufacturing Engineer · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8032172003) |
+| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
@@ -63,38 +96,5 @@
 | **ELIS** | Ingénieur(e) Stagiaire - Data Analyse, Performance Qualité (H/F) · Internship | Brétigny-Sur-Orge, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503947992) |
 | **CESI** | Stage M 2 : Modélisation IA pour jumeau numérique industriel H/F · Internship | Lingolsheim, Grand Est, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487022092) |
 | **Mercedes-Benz AG** | Praktikant\*in Digitalisierung und Data Analytics mit Power BI, Process Mining und Automation (Pflicht-Praktikum) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502044462) |
-| **catchHR** | Praktikum AI Automation (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502454483) |
-| **HP** | Data Analytics &amp; Automation Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733725) |
-| **INVIBE** | AI &amp; Automation Intern – No-Code / Low-Code startup travel tech · Internship | Lombardy, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502439119) |
-| **GyanDhan** | AI and Automation Intern - Noida · Internship | Noida, Uttar Pradesh, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502921684) |
-| **Allo Innoware** | AI Operations and Automation Intern · Internship | India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502094959) |
-| **FIS** | Analyst I, Production Support - Windows, Cloud(Azure/AWS)- 24/7 - Rotational shift · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740826) |
-| **Leonardo** | Industrial Placement Software Engineer · Internship | Luton, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480253105) |
-| **Ricoh Europe** | Data Analysis &amp; Automation Intern · Internship | London, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501195392) |
-| **Societe Generale Corporate and Investment Banking - SGCIB** | Trainee IT &amp; Automation Developer, London (fixed-term) · Entry level | London, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503231423) |
-| **Pictet Group** | Master's Thesis - AI &amp; Automation for Customised Reporting (12 months contract) · PFE | Geneva, Geneva, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502176172) |
-| **Hitachi Rail** | Junior Automation Software Engineer · Entry level | Genoa, Liguria, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501605446) |
-| **Siemens** | Industrial AI &amp; Software Engineering Intern · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486071778) |
-| **The Digital and Intelligence Service (DIS)** | DIS Internship 2027: Development and Integration of HERMES Production Software · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498090851) |
-| **BMW Group** | Praktikant KI-basierte Computer Vision für industrielle Fehlererkennung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500705623) |
-| **Bosch** | Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung · Internship | Reutlingen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501803780) |
-| **Huisman** | Junior / Medior Automation Software Engineer · Entry level | Schiedam, South Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502752022) |
-| **Renault Group** | Stagiaire Genie Industriel/ Informatique · Internship | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501480050) |
-| **NADIA** | Junior Data Automation Developer · Entry level | Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500373867) |
-| **ClearGrid** | QA Automation Engineer I · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501838477) |
-| **TAT IT Technolgies** | Junior Cloud DevSecOps Engineer-CI/CD &amp; Mobile Release Automation · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501447161) |
-| **Motorola Solutions** | AI Automation - Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502693909) |
-| **TOOLPLACE GmbH** | Praktikant / Masterand - AI-Automation &amp; Internal Operations (m/w/d) · Internship | Leipzig, Saxony, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500315193) |
-| **ASML** | Data Science \| Industrial Engineering internship: AI and automation · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503086583) |
-| **ASML** | Data Science Internship: Industrialize Robust Design AI agent · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503082729) |
-| **GSK** | Stage : Data Analyst - Optimisation des opérations de production, Belgique - 2026 · Internship | Wavre, Walloon Region, Belgium | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4423658053) |
-| **Claranet Portugal** | Process Excellence &amp; AI Automation Trainee (Porto / Lisbon) · Entry level | Porto, Porto, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502151162) |
-| **Renault Canteleu** | Stagiaire Genie Industriel/ Informatique · Internship | Tangier Metropolitan Area, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503202920) |
-| **FinacPlus** | QA Automation Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502127910) |
-| **Rockwell Automation** | AI Agent &amp; System Test Automation Intern · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503040522) |
-| **Johnson Electric** | Intern - Automation and Data Analyst (Part - Time) · Internship | New Territories, Hong Kong | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501885779) |
-| **McLaren Automotive Ltd** | Data Engineering Industrial Placement 2027 · Internship | Woking, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499994828) |
-| **Mace** | 2027 Industrial Placement Programme - UK · Internship | Bristol, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492740481) |
-| **McLaren Automotive Ltd** | People &amp; Culture Industrial Placement 2027: People Analytics &amp; AI · Internship | Woking, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500301217) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering.md)   ·   2 / 3   ·   [Next](industrial-engineering-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering.md)   ·   2 / 4   ·   [Next](industrial-engineering-3.md)

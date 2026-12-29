@@ -1,11 +1,29 @@
 # AI & Machine Learning
 
-1,312 listings   ·   Updated 28 December 2026
+1,330 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Target Reply** | Join Us: Data &amp; AI Engineer Intern (Milan) · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503455470) |
+| **Boehringer Ingelheim** | Internship Analytics &amp; Insight - Focus Data &amp; AI · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503244231) |
+| **Security Accent GmbH** | PFE: AI-Powered Intelligent Knowledge Management Platform · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502172455) |
+| **Security Accent GmbH** | PFE: Autonomous AI Newsroom &amp; Action Decision Engine · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502163715) |
+| **ODDO BHF** | Stagiaire – Digitalisation, Data &amp; IA · Internship | Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502168327) |
+| **FIVE Hotels and Resorts** | Intern - Artificial Intelligence · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502350660) |
+| **ABC Fitness** | Junior AI Engineer-1 · Entry level | Greater Hyderabad Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502356584) |
+| **ABC Fitness** | Junior AI Engineer-2 · Entry level | Greater Hyderabad Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502370041) |
+| **Arcwheel** | Intern- Applied Machine Learning · Internship | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501673950) |
+| **Protoheim Pvt Ltd** | Machine Learning and AI Intern · Internship | Kochi, Kerala, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502305138) |
+| **MyCareernet** | Associate AI/ML Engineer\_107732 · Entry level | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501680102) |
+| **CloudZenia** | AI Solution Intern · Internship | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501659775) |
+| **Seetharam Tech services** | AI Engineer Intern · Internship | Salem, Tamil Nadu, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502347355) |
+| **Graymatics** | Computer Vision Artificial Intelligence Intern · Internship | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502381125) |
+| **Hima App** | AI Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502146643) |
+| **NXP Semiconductors** | Entry Level Business Intelligence Engineer (AI-Enabled) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502341745) |
+| **Maxis** | AI &amp; Data Analytics Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502320777) |
+| **targetjobs UK** | Graduate - Enterprise Leadership Programme - Technology &amp; AI · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501495225) |
 | **Vela Software** | M&amp;A AI Analyst (Recent Graduates) · Entry level | City Of Bristol, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502748084) |
 | **Myn** | Junior Machine Learning Software Engineer · Entry level | United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502656547) |
 | **La Banque Postale** | Stage - Développeur Augmenté par l'IA F/H · Internship | Gradignan, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502698904) |
@@ -78,23 +96,5 @@
 | **WSP in the UK &amp; Ireland** | Junior AI Engineer · Entry level | Didcot, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503073750) |
 | **Roku** | AI Engineering Internship Program (Summer 2027) · Internship | Cambridge, United Kingdom | 2026-12-16 | [Employer ↗](https://www.weareroku.com/jobs/8345947?gh_jid=8345947) |
 | **WSP in the UK &amp; Ireland** | Junior AI Engineer · Entry level | Bristol, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503084199) |
-| **Euris** | STAGE INGÉNIEUR DÉVELOPPEMENT LOGICIEL &amp; IA GÉNÉRATIVE (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501891976) |
-| **Sogeti** | Développeuse / Développeur Fullstack IA - STAGE · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503077706) |
-| **AG2R LA MONDIALE** | STAGE CONCEPTEUR DEVELOPPEUR FULL STACK IA – WEB FACTORY DSID F/H · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503067690) |
-| **Groupe SEB** | STAGE – Ingénieur R&amp;D en Intelligence Artificielle F/H · Internship | Écully, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503088335) |
-| **Cefem Group** | Stage ingénieur IA F/H · Internship | Aubenas, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503069426) |
-| **Thales** | stage – Ingénieur en intelligence artificielle F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479509742) |
-| **Stellantis** | Stage : Application de l'IA générative à l'automatisation des tests xIL · Internship | Poissy, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485007360) |
-| **Veolia** | Stage - Développement de fonctionnalités à base d’IA pour un logiciel de simulation de filières de traitement- H/F · Internship | Aubervilliers, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503046298) |
-| **Kereval** | Stage Ingénieur.e évaluation des systèmes d'IA F/H · Internship | Thorigné-Fouillard, Brittany, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503066499) |
-| **Kereval** | Stage Ingénieur.e IA appliqué au test F/H · Internship | Thorigné-Fouillard, Brittany, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503073302) |
-| **STMicroelectronics France** | STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494629464) |
-| **TRUSTEQ GmbH** | AI Engineer Intern (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501157728) |
-| **Pace Payments** | AI Engineering Intern (m/w/d) - München · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503210093) |
-| **Schwarz Digits** | Praktikum Data Science - AI Forecasting (m/w/d) · Internship | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502148418) |
-| **AUMOVIO** | Internship - Digital Business Transformation (AI &amp; Analytics) · Internship | Frankfurt, Hesse, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503070576) |
-| **Fraunhofer IPK** | Pflichtpraktikum im Bereich KI und Semantische Technologien · Internship | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503070843) |
-| **integrators.ai** | Stage AI Business Analist / Forward Deployed Engineer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503208127) |
-| **Hospital Universitari Vall d'Hebron** | Ingeniero de Procesos Junior - IA &amp; Automatización · Entry level | Barcelona, Catalonia, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502145139) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)

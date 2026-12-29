@@ -1,11 +1,16 @@
 # Kenya
 
-17 listings   ·   Updated 28 December 2026
+22 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Mombasa, Mombasa County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589535) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Ruaraka, Nairobi County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220883) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Kisumu, Kisumu County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498218861) |
+| **Travel Distribution News** | Editorial and Research Interns · Internship | Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083240) |
+| **Capital Seaboard &amp; G. Cefalu &amp; Bro., Inc. (CGC Holdings, Inc)** | Junior Sales Representative Req# 21173 · Entry level | Nzalae/ Nzawa Locations, Kitui County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588250) |
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Programme and Communication Support Internship · Internship | Nairobi, Nairobi County, Kenya | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504943990) |
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Data Science and Business Analysis Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504467551) |
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Cybersecurity Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504469495) |

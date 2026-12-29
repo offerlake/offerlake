@@ -1,11 +1,26 @@
 # DevOps, Cloud & Networks
 
-500 listings   ·   Updated 28 December 2026
+514 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Nordea** | Junior IT Infrastructure Specialist - timanställning till IT Operations · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246755) |
+| **agap2 Italia** | Junior AWS Cloud / Infrastructure Engineer · Entry level | Rome, Latium, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497998219) |
+| **FaceIntel Technologies** | Junior Platform / DevOps Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500208567) |
+| **Masters India Private Limited** | Junior DevOps Engineer /DevOps Engineer (Immediate Joiner preferred ) · Entry level | Ghaziabad, Uttar Pradesh, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498303311) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Cloud Migration &amp; Digital Transformation · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483371995) |
+| **Capgemini** | DevOps &amp; GCC AWS Engineer (Graduate Hire) · Entry level | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500268805) |
+| **Capgemini** | DevOps &amp; GCC AWS Engineer (Graduate Hire) · Entry level | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499304984) |
+| **Salt** | Junior DevOps Engineer · Entry level | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489053884) |
+| **Apple** | Internship - Character Animation with Neural Networks · Internship | London, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496845101) |
+| **Marshall Wace** | Software/Infrastructure Graduate - 2027 - London · Entry level | London Area, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499846872) |
+| **Sopra Steria** | Stage - Ingénieur(e) systèmes - Infrastructure - Rennes · Internship | Cesson-Sévigné, Brittany, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499856201) |
+| **NTT DATA, Inc.** | Junior Cloud OpenStack Engineer - Cloud Souverain F/H · Entry level | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496810140) |
+| **NTT DATA, Inc.** | Junior Storage Engineer - Cloud Souverain F/H · Entry level | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496812033) |
+| **NAVAL GROUP** | STAGE - Intégrateur système et réseau - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474054287) |
+| **NewData** | (Junior) Cloud Platform Engineer · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500001511) |
 | **Fortray Global Service Limited** | Junior DevOps Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499835263) |
 | **Fortray Global Service Limited** | Junior Cloud Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499835254) |
 | **Siemens Healthineers** | Platform Engineering Academy - Trainee (m/f/d) · Entry level | Lisboa, Lisbon, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496821314) |
@@ -59,7 +74,6 @@
 | **The Ninth Seat** | Junior DevOps Specialist · Entry level | Hamburg, Hamburg, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497329359) |
 | **Sopra Steria** | Graduate Program Cloud Computing · Graduate program | Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498182774) |
 | **The Ninth Seat** | Junior Platform Engineer · Entry level | Frankfurt, Hesse, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497312944) |
-| **Autodesk** | Intern, Software Engineer - DevOps · Internship | Dublin, County Dublin, Ireland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497327019) |
 | **Fortrea** | Cloud &amp; Hosting Engineering Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214909) |
 | **ESIS Srl** | Junior AWS Cloud / Infrastructure Engineer (Rif. 5975) · Entry level | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495468841) |
 | **agap2 Italia** | Junior AWS Cloud · Entry level | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497180859) |
@@ -82,19 +96,5 @@
 | **The Ninth Seat** | Associate DevOps Engineer · Entry level | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496942827) |
 | **NTT DATA, Inc.** | IT-Techniker / Junior Network Engineer - Staging (m/w/d) · Entry level | Bad Homburg, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496936168) |
 | **The Ninth Seat** | Junior Network Engineer · Entry level | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496952421) |
-| **Lely** | Internship Point Cloud Driven Camera Placement Tool Zeta · Internship | Maassluis, South Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497675113) |
-| **BSI** | Junior Cloud Operations Engineer (all genders) · Entry level | Zurich, Zurich, Switzerland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496919772) |
-| **Vistasys AG** | Junior Cloud Engineer (Microsoft Azure &amp; M365) 80% -100% · Entry level | Schafisheim, Aargau, Switzerland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497656601) |
-| **Graphcore** | Cloud Software Engineering Intern · Internship | Gdańsk, Pomorskie, Poland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495187361) |
-| **OLX** | Junior Site Reliability Engineer · Entry level | Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497621868) |
-| **Maxgen technologies Pvt. Ltd.** | AWS Devops Internship in Pune · Internship | Satara, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497615166) |
-| **Maxgen technologies Pvt. Ltd.** | AWS Devops Internship in Pune · Internship | Yavatmal, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497607583) |
-| **Kris Infotech : Technology &amp; Talent - Synced** | Junior Cloud Devops Engineer (AWS) · Entry level | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497273843) |
-| **Amazon Web Services (AWS)** | Data Center Engineering Operations Intern, AWS Infrastructure Operations · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497813364) |
-| **targetjobs UK** | Cloud Operations &amp; Infrastructure Graduate · Entry level | Londonderry, Northern Ireland, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496617600) |
-| **Axon** | Site Reliability Engineer I · Entry level | London, England, United Kingdom | 2026-12-01 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7631390003) |
-| **Agence du numérique en santé** | Stagiaire Développement logiciel &amp; Kubernetes H/F · Internship | Greater Paris Metropolitan Region, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494881092) |
-| **Magellan** | Stage - DevOps - SRE h/f · Internship | Seclin, Hauts-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496705886) |
-| **ALTEN** | Stage Devops - Smart Grids &amp; Ordonnancement (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496612708) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)

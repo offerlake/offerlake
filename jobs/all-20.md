@@ -1,100 +1,100 @@
 # All opportunities
 
-7,463 listings   ·   Updated 28 December 2026
+8,523 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-19.md)   ·   20 / 83   ·   [Next](all-21.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-19.md)   ·   20 / 95   ·   [Next](all-21.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
-| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
-| **Axon** | Full Stack Software Engineer I, Marketplace · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
-| **Axon** | Full Stack Software Engineer I, Partner Portal &amp; Admin · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
-| **Axon** | Graduate Site Reliability Engineer (Australia) · Entry level | Australia; Melbourne, Victoria, Australia; Sydney, New South Wales, Australia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8001665003) |
-| **Axon** | Junior Android Developer · Entry level | Romania-Bucharest Office; Romania-Timisoara Office | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7816769003) |
-| **Axon** | Mechanical Design Engineer I (Hybrid) · Entry level | Sterling, Virginia, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8196965003) |
-| **Axon** | R&amp;D Werkstudent, Kassel · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/6307547003) |
-| **Axon** | Software Engineer I · Entry level | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7818932003) |
-| **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
-| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
-| **Brex** | Operations Intern · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
-| **Brex** | Software Engineer, Internship - 2027 · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
-| **Careem** | Software Engineer I - Backend \| NextGen Engineering · Entry level | Karachi, Pakistan; Lahore, Pakistan | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002) |
-| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
-| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
-| **Cloudflare** | Product Manager Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) |
-| **Cloudflare** | Product Manager Intern (2027) - Lisbon, PT · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
-| **Cloudflare** | Product Manager Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
-| **Cloudflare** | Software Engineer Intern (2027) · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
-| **Cloudflare** | Software Engineer Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
-| **Cloudflare** | Software Engineer Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
-| **Dropbox** | Global Collections Analyst Intern (Summer 2027) · Internship | Remote - Ireland | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
-| **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) · Internship | Remote - US: All locations | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
-| **Flexport** | Area Manager - New Grad · Entry level | Phillipsburg Warehouse | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8070269) |
-| **Flexport** | Data Analyst I · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8433187) |
-| **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
-| **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
-| **Flexport** | Software Engineer Ⅰ · Entry level | Shenzhen, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/7978696) |
-| **GoCardless** | Integration Engineer I · Entry level | Riga, Latvia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gocardless/jobs/8346105) |
-| **Lucid Motors** | Accounting Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) |
-| **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
-| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
-| **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
-| **Lucid Motors** | Business Analyst Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) |
-| **Lucid Motors** | Financial Planning &amp; Analysis Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) |
-| **Lucid Motors** | Financial Services Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) |
-| **Lucid Motors** | Fleet Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306660007?gh_jid=5306660007) |
-| **Lucid Motors** | HR &amp; Internal Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306664007?gh_jid=5306664007) |
-| **Lucid Motors** | Indirect Procurement Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007) |
-| **Lucid Motors** | Integrated Content &amp; Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007) |
-| **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| **Lucid Motors** | Intern, ADAS Product Benchmarking &amp; Analytics, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
-| **Lucid Motors** | Intern, ADAS Systems, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
-| **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
-| **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
-| **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
-| **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
-| **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
-| **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
-| **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
-| **Lucid Motors** | Intern, Infotainment Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| **Lucid Motors** | Intern, Infotainment SW Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007) |
-| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
-| **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
-| **Lucid Motors** | Intern, IT Help Desk Level 3, Summer 2027 · Internship | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
-| **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
-| **Lucid Motors** | Intern, IT Salesforce Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007) |
-| **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) |
-| **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) |
-| **Lucid Motors** | Intern, OTA Test and Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) |
-| **Lucid Motors** | Intern, Simulation &amp; Virtualization Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) |
-| **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
-| **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
-| **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
-| **Lucid Motors** | Intern, Vehicle Motion Controls Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007) |
-| **Lucid Motors** | Jr. Autonomous Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299605007?gh_jid=5299605007) |
-| **Lucid Motors** | Jr. Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299659007?gh_jid=5299659007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299669007?gh_jid=5299669007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299802007?gh_jid=5299802007) |
-| **Lucid Motors** | Jr. Metal Finisher · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299439007?gh_jid=5299439007) |
-| **Lucid Motors** | Jr. Paint Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299397007?gh_jid=5299397007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5261793007?gh_jid=5261793007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | King Abdullah Economic City, 02 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299689007?gh_jid=5299689007) |
-| **Lucid Motors** | Jr. Underbody Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299425007?gh_jid=5299425007) |
-| **Lucid Motors** | Marketing Operations, Retail &amp; Experiential Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306590007?gh_jid=5306590007) |
-| **Lucid Motors** | PMO &amp; Strategic Projects Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007) |
-| **Lucid Motors** | Power Electronics Control Engineer Intern, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) |
-| **Lucid Motors** | Project Management &amp; Reporting Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306687007?gh_jid=5306687007) |
-| **Lucid Motors** | Salesforce Engineer Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) |
-| **Lucid Motors** | Sales Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007) |
-| **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin automobile · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
-| **Riot Games** | Animation Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) |
-| **Riot Games** | Community Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416) |
+| **Pinterest** | Product Manager Intern 2027 (USA) · Internship | San Francisco, CA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443069) |
+| **Pinterest** | Sales Analytics Intern 2027 (USA) · Internship | San Francisco, CA, US; Remote, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214783) |
+| **Pinterest** | Software Engineering Intern 2027 (Toronto) · Internship | Toronto, ON, CA | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138039) |
+| **Pinterest** | Software Engineer Intern, AI Enablement (USA) · Internship | San Francisco, CA, US; Seattle, WA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443043) |
+| **Pinterest** | UX Quantitative Research Intern (USA) · Internship | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8140217) |
+| **Stripe** | Finance &amp; Strategy Intern · Internship | San Francisco, New York | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8496305) |
+| **Stripe** | High School Internship, Software Engineering (Summer 2027) · Internship | Seattle, San Francisco | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8241260) |
+| **Stripe** | Master's Machine Learning Engineer, Intern · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8333122) |
+| **Stripe** | Master's Machine Learning Engineer, Intern · Internship | San Francisco, New York City, Seattle | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8333074) |
+| **Stripe** | Operations Associate, New Grad (Mexico) · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7544547) |
+| **Stripe** | Product Design Intern · Internship | San Francisco, Seattle, New York City | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8332681) |
+| **Stripe** | Product Design Intern · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8332683) |
+| **Stripe** | Product Manager: New Grad Accelerator · Entry level | San Francisco, New York City, Seattle | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7737124) |
+| **Stripe** | Software Engineer, Early Career — Immediate Start · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8212517) |
+| **Stripe** | Software Engineer, Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130883) |
+| **Stripe** | Software Engineer, Intern · Internship | London | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130867) |
+| **Stripe** | Software Engineer, Intern · Internship | Bucharest | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130807) |
+| **Stripe** | Software Engineer, Intern (Summer) · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130805) |
+| **Stripe** | Software Engineer, Intern (Summer) · Internship | San Francisco, Seattle, New York City | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8128745) |
+| **Stripe** | Software Engineer, Intern (Summer or Winter) · Internship | Dublin | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8097801) |
+| **Stripe** | Software Engineer, New Grad · Entry level | Bucharest | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130922) |
+| **Stripe** | Software Engineer, New Grad · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8157838) |
+| **Stripe** | Software Engineer, New Grad · Entry level | Taiwan | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8202299) |
+| **Stripe** | Software Engineer, New Grad · Entry level | San Francisco, Seattle, New York | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8128744) |
+| **Stripe** | Software Engineer, New Grad - Frontend · Entry level | Barcelona | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130927) |
+| **Stripe** | Tech Operations Associate, New Grad (Mexico) · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7718947) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085374101) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Sharjah, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085861101) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085864101) |
+| **Tamara** | Tamara Internship Program · Internship | Riyadh Saudi Arabia, Dubai United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/4996993101) |
+| **1X** | Fiber Scientist — Polymer Synthesis &amp; Spinning · PFE | San Carlos, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/1x/ec6e8b51-e47d-4995-88a4-9204ca3717c5) |
+| **AccorHotel** | Apprentice (m/f/d) from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169139062) |
+| **AccorHotel** | Estagiário administrativo · Internship | Guarulhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169112179) |
+| **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Créatif · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095949) |
+| **AccorHotel** | STAGE - Chargé(e) de Projets Expérience Client, Leadership, Formation &amp; Qualité · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095879) |
+| **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Stratégie · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095839) |
+| **AccorHotel** | Apprentice I - Culinary Unrestricted (Full-time) · Apprenticeship | Victoria, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169047199) |
+| **AccorHotel** | Junior Florist · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168897889) |
+| **AccorHotel** | ALTERNANCE - Commis de cuisine · Apprenticeship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168721289) |
+| **Bosch Group** | MID-LEVEL – SAP BI / BO SUPPORT ANALYST - 36492 · Internship | Campinas, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169116100) |
+| **Bosch Group** | Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
+| **Bosch Group** | \[Bosch HcP – Internship\] Production Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169084239) |
+| **Bosch Group** | Workshop Intern (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079849) |
+| **Bosch Group** | JMP-Trainee of Motor and Electronic Control (PT) · Entry level | Hangzhou, , China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079149) |
+| **Bosch Group** | Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA) · Internship | Khet Khlong Toei, Krung Thep Maha Nakhon, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971898) |
+| **Bosch Group** | \[SX/EIT-MM\] SAP Consultant Intern · Internship | Tân Bình, Thành phố Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971859) |
+| **Bosch Group** | \[QMM\] Quality Assurance Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168963039) |
+| **Bosch Group** | Digital Projects &amp; Analytics Intern · Internship | Beograd, , Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
+| **Bosch Group** | Stage – Assistant(e) Service client et Coordination Supply Chain H/F/N · Internship | La Ferte-Bernard, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168891674) |
+| **Bosch Group** | Supplier Quality Assurance Intern · Internship | Šimanovci, Vojvodina, Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168869530) |
+| **Bosch Group** | Junior Business digital Specialist\_ME · Entry level | Suzhou, Jiangsu, China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168868559) |
+| **Bosch Group** | Production Engineer Smart Start · Internship | manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168861279) |
+| **Bosch Group** | \[SO\] Internship\_Translation-Requirement Management Support (Japanese + English required) · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168857529) |
+| **Bosch Group** | 【VM/BDO-JP】Internship at the Business Digital Office, Vehicle Motion · Internship | Yokohama, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168854089) |
+| **Bosch Group** | \[Internship\] Digital Engagement &amp; Operations Assistant Intern · Internship | Thành phố Hồ Chí Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168853259) |
+| **Bosch Group** | Sales Coordinator and Business Administration · Internship | Coventry, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168738159) |
+| **Bosch Group** | Pflichtpraktikum IT-Migration im Engineering · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168729320) |
+| **Bosch Group** | Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168715129) |
+| **Bosch Group** | Masterarbeit Gießereitechnik - Untersuchung &amp; Optimierung der Gussoberflächenqualität · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168714929) |
+| **Bosch Group** | Praktikum im Projekt- &amp; Prozessmanagement bei Bosch eBike Systems · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168699209) |
+| **Bosch Group** | Working Student - Design &amp; Communication · Internship | Timișoara, TM, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168697379) |
+| **Bosch Group** | Power Tools Marketing Smart Start · Internship | İstanbul, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168694379) |
+| **Bosch Group** | Płatny Staż w dziale Service Desk (f/m) · Internship | Łódź, województwo łódzkie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
+| **Bosch Group** | Praktikum - Datenerfassung · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |
+| **Bosch Group** | Werkstudent im Bereich Marketing und Kommunikation (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684739) |
+| **Bosch Group** | Praktikum im Bereich User Experience - UX-Design oder User Research · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
+| **Bosch Group** | 【GS/PUI-JP】Internship at the GS PUI JP · Internship | Yokohama-shi, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168680679) |
+| **Bosch Group** | Intern, Sales Excellence Data Analyst · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168674009) |
+| **Bosch Group** | ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881) · Internship | Campina Grande do Sul, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) |
+| **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
+| **Bosch Group** | Płatny staż w dziale IT - Wsparcie w obszarze CAX/PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168594549) |
+| **Bosch Group** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
+| **Bosch Group** | IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) · Internship | San Francisco, Heredia, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589749) |
+| **Bosch Group** | Sales &amp; Project Support Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168555689) |
+| **Bosch Group** | Junior Commercial Manager – Temporary (f/m/div.) · Entry level | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551399) |
+| **Bosch Group** | Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551214) |
+| **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
+| **Bosch Group** | Praktikum im Bereich Halbleitertechnologie - Reinraum &amp; Prozessanalytik · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541949) |
+| **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541289) |
+| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
+| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| **Bosch Group** | Administrative Assistant Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) |
+| **Bosch Group** | Praktikum in der Halbleiterprozessentwicklung – Reinraumprozesse · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168521880) |
+| **Bosch Group** | Praktikum im internationalen Produktmanagement · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
+| **Bosch Group** | Extracurricular Internship: Industrialization Project Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168509770) |
+| **Bosch Group** | Pflichtpraktikum Produktmanagement und Digitalstrategie · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
+| **Bosch Group** | Mandatory Internship in Product Management and Digital Strategy · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496043) |
+| **Bosch Group** | Werkstudent Projektabwicklung (w/m/div.) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168482075) |
+| **Bosch Group** | Lehrausbildung Informationstechnologie (m/w/div.) · Apprenticeship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168481572) |
+| **Bosch Group** | Praktikum UX/UI Design (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-19.md)   ·   20 / 83   ·   [Next](all-21.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-19.md)   ·   20 / 95   ·   [Next](all-21.md)

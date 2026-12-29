@@ -1,11 +1,37 @@
 # Legal & Compliance
 
-43 listings   ·   Updated 28 December 2026
+69 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deutsche Bank** | Das Deutsche Bank Praktikum (d/m/w) in Legal 2027 · Internship | Ruhr Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463972824) |
+| **tesa** | Praktikant (m/w/d) – Rechtsabteilung mit Schwerpunkt Vertragsrecht · Internship | Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497360138) |
+| **LVM Versicherung** | Rechtspflegepraktikum/Juristisches Praktikum (m/w/d) - Beginn 2027 · Internship | Münster, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438210493) |
+| **ELMUNDODELBECARIO** | Prácticas de legal y Relaciones Laborales · Internship | Terrassa, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504777959) |
+| **KPMG España** | Prácticas Graduate Program Abogados Legal Mercantil Palma - Septiembre 2027 · Internship | Palma, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488532893) |
+| **AXA** | Legal Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464356538) |
+| **Sysmex España** | Public Tenders and Legal &amp; Compliance trainee · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506399831) |
+| **Deloitte** | Junior / Beca en Deloitte Legal - Málaga - Septiembre 2027 · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445508699) |
+| **Deloitte** | Junior/Beca en Deloitte Legal - Sevilla - Septiembre 2027 · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445512597) |
+| **PwC Belgium** | Junior - Legal Services - September 2027 · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469314558) |
+| **Michael Page** | Junior legal officer · Entry level | Mortsel, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696843) |
+| **Randstad Belgium** | Junior jurist rechtsbijstand · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697307) |
+| **Schaeffler** | Governance and Compliance Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498177744) |
+| **PwC Polska** | Junior Legal Analyst \| Centre of Excellence · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481123181) |
+| **Nexia Audirevi** | Junior Consultant – Legal, Regulatory &amp; ESG · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862541) |
+| **Modexus Solutions** | Legal &amp; Compliance Intern · Internship | Pocenia, Friuli-Venezia Giulia, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506698237) |
+| **OBI Italia** | STAGE UFFICIO LEGALE &amp; COMPLIANCE · Internship | Cologno Monzese, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506832023) |
+| **BE-COME** | Legal Trainee – Venture Capital &amp; M&amp;A \| Milan · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506837352) |
+| **Bayut KSA - بيوت السعودية** | Legal Coordinator (تدريب تعاوني) · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504730543) |
+| **Legzo** | Compliance Intern · Internship | Noida, Uttar Pradesh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475601644) |
+| **Hanwha Ocean EPU** | Junior Legal Counsel \[SGP\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482437431) |
+| **Zuellig Pharma** | Compliance Analyst (Internship - 6 months) · Internship | Shah Alam, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498414740) |
+| **Roche** | Travel &amp; Expense Compliance Intern (Mandarin Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4289794672) |
+| **Roche** | Travel &amp; Expense Compliance Intern (Korea Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473738932) |
+| **CHANG &amp; CO.** | Legal Executive / Paralegal / Trainee Solicitor / Assistant Solicitor · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818663) |
+| **Navys** | Legal Intern · Internship | London | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/navys/legal-intern-london-13967) |
 | **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488296) |
 | **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
 | **Continental** | Rechtsreferendar - Datenschutzrecht (m/w/d) - REF101483A · Internship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167430939) |

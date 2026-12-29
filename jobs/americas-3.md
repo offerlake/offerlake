@@ -1,11 +1,22 @@
 # Americas
 
-666 listings   ·   Updated 28 December 2026
+677 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-2.md)   ·   3 / 8   ·   [Next](americas-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Match Group** | Data Scientist Intern · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) |
+| **Match Group** | iOS Engineer Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef) |
+| **Match Group** | Machine Learning Engineer Intern · Internship | Palo Alto, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) |
+| **Match Group** | Product Design Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/dff2b57b-17a7-4ac7-b193-1ca6f143cfc2) |
+| **Match Group** | Product Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) |
+| **Match Group** | Social Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) |
+| **Match Group** | Technical Program Management Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) |
+| **Match Group** | User Experience Research Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) |
+| **2K** | Junior Game Capture Artist · Entry level | Los Angeles, California, United States; Novato, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/2k/jobs/8225674003) |
+| **Airtable** | Junior Sales and Account Manager · Entry level | Austin, TX | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/airtable/jobs/8970447002) |
+| **AppLovin** | Creator Operations Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
 | **AppLovin** | Platform Partnerships Intern · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006) |
 | **Coinbase** | Accounting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | **Coinbase** | Forward Deployed Engineer Intern (HR Technology) · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
@@ -85,16 +96,5 @@
 | **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) |
 | **SpaceX** | New Graduate Engineer, Mechanical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002) |
 | **SpaceX** | New Graduate Engineer, Power Generation (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002) |
-| **SpaceX** | New Graduate Engineer, Propulsion (Raptor) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) |
-| **SpaceX** | New Graduate Engineer, Propulsion (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002) |
-| **SpaceX** | New Graduate Engineer, Security Software (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) |
-| **SpaceX** | New Graduate Engineer, Security Software (Starshield) · Entry level | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002) |
-| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002) |
-| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink) · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002) |
-| **SpaceX** | New Graduate Engineer, Software - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002) |
-| **SpaceX** | New Graduate Engineer, Software (Application Software) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002) |
-| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) |
-| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002) |
-| **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-2.md)   ·   3 / 8   ·   [Next](americas-4.md)

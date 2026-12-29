@@ -1,11 +1,39 @@
 # PFE & thesis internships
 
-216 listings   ·   Updated 28 December 2026
+244 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](pfe.md)   ·   2 / 3   ·   [Next](pfe-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AstraZeneca** | Thesis Work, 15 Credits (two students) - The 30% Challenge: Reinventing Industrial Maintenance with AI · PFE | Södertälje, Stockholm County, Sweden | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504474512) |
+| **Renault Group** | Stage PFE/PFA \| Process Engineering \| Bac+5 en préparation : Génie industriel / Génie mécanique / IA / Automatisme · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504491090) |
+| **Dashdoc** | End of studies Software Engineer Intern - Shippers Team - Paris · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504057608) |
+| **Synopsys Inc** | Software Engineering Internship – CI/CD &amp; Build Automation (End of studies internship) · PFE | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505189342) |
+| **Galadrim** | Product &amp; Software Engineer - Stage de fin d'études · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504095439) |
+| **Allphins** | Data Scientist (H/F) - Core platform - Stage 6 mois (stage de fin d'études) · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504065810) |
+| **Theodo** | AI Engineer - Stage de fin d'études Paris - Theodo Data &amp; AI · PFE | Greater Paris Metropolitan Region, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492917451) |
+| **Galadrim** | AI Engineer - Stage de fin d'études · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504096030) |
+| **Airbus Defence and Space** | Praktikum/Abschlussarbeit: Softwareentwicklung in einer 3D Simulationsengine · PFE | Immenstaad Am Bodensee, Baden-Württemberg, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453013692) |
+| **RENK Group** | Verfasser (m/w/d) einer Abschlussarbeit Master im Bereich OT-Security von Prüfständen · PFE | Greater Munich Metropolitan Area, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503189145) |
+| **Cercina Studio** | Stage PFE AI Engineer (ingénieur) – Agents IA et LLM · PFE | Tunis, Tunis, Tunisia | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503193463) |
+| **Cercina Studio** | Stagiaire PFE Data Science (ingénieur) · PFE | Tunis, Tunis, Tunisia | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503199233) |
+| **Cercina Studio** | Stage PFE Data Analyst / BI (ingénieur) – Dashboards et pilotage · PFE | Tunis, Tunis, Tunisia | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503184851) |
+| **CASHPLUS** | Stagiaires PFE – Software Engineer · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504404714) |
+| **STMicroelectronics** | Stagiaire PFE / Eleve ING. computer science, data science, information systems ( ref 16155 ) · PFE | Bouskoura, Casablanca-Settat, Morocco | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505188708) |
+| **KSB Company** | Praktikum/Abschlussarbeit im Bereich Data Science · PFE | Frankenthal, Rhineland-Palatinate, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502829549) |
+| **Würth Deutschland** | Praktikum Qualitätssicherung - Data Analytics &amp; KI (Abschlussarbeit möglich) (m/w/d) · PFE | Künzelsau, Baden-Württemberg, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479396030) |
+| **Mercedes-Benz AG** | Student\*in für Abschlussarbeit - KI-basiertes Fahrermodell für die virtuelle Absicherung · PFE | Stuttgart, Baden-Württemberg, Germany | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502568968) |
+| **Renault Group** | PFE27 - Fast AI DTC Root Cause H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487319415) |
+| **Renault Group** | PFE27 - DevOps Automation Platform H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487302833) |
+| **Réseau de Transport d'Électricité** | Stage PFE - Ingénieur IT - Optimisation IA F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502951992) |
+| **Deloitte** | Thesis Intern Trustworthy AI · PFE | Amsterdam, North Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502957714) |
+| **Renault Group** | PFE27- Modernization of DDT Applications &amp; AI H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486777354) |
+| **Renault Group** | PFE27 - Smart factory test campaign automation using AI H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487323272) |
+| **Stellantis Middle East &amp; Africa** | IT Data &amp; AI Intern - PFE · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502542754) |
+| **Talan** | Stage de fin d'études - Développeur Solutions digitales &amp; IA - F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502909858) |
+| **Agence Régionale de Santé Occitanie (ARS)** | 📊 Stage de fin d’études M2 Data Science / Ingénierie logicielle – 6 mois – Toulouse · PFE | Toulouse, Occitanie, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502443110) |
+| **Roche** | Thèse Cifre Data Science / LLM en Pharmacovigilance Oncologique (ICO x Roche) · PFE | Boulogne-Billancourt, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503736554) |
 | **Réseau de Transport d'Électricité** | STAGE PFE – Développeur et Data Analyst F/H · PFE | La Chapelle-Sur-Erdre, Pays De La Loire, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502460173) |
 | **Geberit Deutschland** | Praktikum/Abschlussarbeit - Informatik Data Engineering (m/w/d) · PFE | Pfullendorf, Baden-Württemberg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486375554) |
 | **SAP** | Working and Thesis Student (f/m/d): Platform Engineer - AI Foundation · PFE | Potsdam, Brandenburg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502521248) |
@@ -68,33 +96,5 @@
 | **DEEP** | Stage de fin d’études – IA appliquée à l’observabilité et à la performance des bases de données F/H · PFE | Levallois-Perret, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497403435) |
 | **Advens** | STAGE PFE 2027 - Consultant Cybersécurité - GRC (F/H) - Lille · PFE | Lille, Hauts-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499857848) |
 | **Freudenberg Group** | Master Thesis in AI for fiber technologies (f/m/d) · PFE | Weinheim, Baden-Württemberg, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499877248) |
-| **SYMSON** | Data Science Intern (Master's thesis) · PFE | Rotterdam, South Holland, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496481363) |
-| **HUBER+SUHNER** | PFE Intern –Design and Development of a Power BI Defect Dashboard (4-5 Months) · PFE | Sousse, Sousse, Tunisia | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496891485) |
-| **Scalian** | PFE Intern \| Embedded Software Engineer · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499849708) |
-| **Scalian** | PFE Internship – AI-Powered Quality &amp; Compliance Automation Platform · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499859232) |
-| **Sofrecom Maroc** | Stage PFE 2027 – IA, Développement, Tests, Cloud (F/H) · PFE | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500023340) |
-| **Soitec** | Stage de fin d'études - DevOps (6 mois) · PFE | Bernin, Auvergne-Rhône-Alpes, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496448590) |
-| **Artelia** | STAGE de Fin d'études - Outils IA pour le bâtiment · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499257967) |
-| **Fraunhofer IOSB** | Abschlussarbeit (Bachelor / Master): LLM-gestützte semantische Validierung / Generierung digitaler · PFE | Karlsruhe, Baden-Württemberg, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498479740) |
-| **TECHLETES** | Thesis Internship Data &amp; AI · PFE | Hoofddorp, North Holland, Netherlands | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499265280) |
-| **I-TRACING** | Analyste SOC - Stage PFE - F/H/X · PFE | Courbevoie, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498834435) |
-| **MTU Aero Engines** | Masterarbeit Physics-Informed Machine Learning · PFE | Munich, Bavaria, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498206943) |
-| **Volkswagen Group** | Internship / Thesis Electric Drive Systems Cybersecurity (f/m/d) · PFE | Gaimersheim, Bavaria, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497511838) |
-| **Volkswagen Algérie** | Internship / Thesis Electric Drive Systems Cybersecurity (f/m/d) · PFE | Gaimersheim, Bavaria, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498524473) |
-| **Volkswagen Group** | Praktikum / Abschlussarbeit Cybersicherheit elektrischer Antriebssysteme (w/m/d) · PFE | Gaimersheim, Bavaria, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497527164) |
-| **Philips** | Internship: AI Tool Development (non-thesis) · PFE | Eindhoven, North Brabant, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497548726) |
-| **Cytiva** | Master Thesis Project - Edge AI · PFE | Uppsala, Uppsala County, Sweden | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496114853) |
-| **Auto Sans Risque** | Stage PFE–Ingénierie des systèmes embarqués&amp; intelligence artificielle · PFE | Tunis, Tunis, Tunisia | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498828183) |
-| **HarfangLab** | Stage de fin d'études Ingénieur IA · PFE | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497346346) |
-| **HMS Networks** | Master’s Thesis: AI-Assisted Technical Documentation · PFE | Halmstad, Halland County, Sweden | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498130957) |
-| **Auto Sans Risque** | Stage PFE– Ingénierie des systèmes embarqués&amp;intelligence artificielle · PFE | Tunis, Tunis, Tunisia | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498265675) |
-| **Btechnologie** | Stage PFE - IT &amp; Télécom · PFE | Rabat Metropolitan Area, Morocco | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498178140) |
-| **Ateme** | Stage de fin d'études - Ingénieur(e) Logiciel Embarqué (C++/Linux/Python) · PFE | Vélizy-Villacoublay, Île-De-France, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495142741) |
-| **Levana by SQLI** | Développeur Full-Stack Java / Angular - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497638363) |
-| **Levana by SQLI** | Développeur Java GMAO - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497636513) |
-| **Talan** | Nantes / Stage de fin d'études - Consultant Data Engineer - H/F · PFE | Nantes, Pays De La Loire, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496944146) |
-| **Levana by SQLI** | Ingénieur DevOps - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497640279) |
-| **TKMS ATLAS ELEKTRONIK GmbH** | Abschlussarbeit/Pflichtpraktikum im A-LAB im Bereich: Deep-Learning Performance Analyse eines KI-Systems (m/w/d) · PFE | Bremen, Bremen, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495409376) |
-| **Banque Centrale Populaire - BCP** | STAGE PFE - Modèles décisionnels basés sur l’IA · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497613339) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](pfe.md)   ·   2 / 3   ·   [Next](pfe-3.md)

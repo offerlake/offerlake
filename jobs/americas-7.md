@@ -1,11 +1,22 @@
 # Americas
 
-666 listings   ·   Updated 28 December 2026
+677 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-6.md)   ·   7 / 8   ·   [Next](americas-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
+| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
+| **Axon** | Mechanical Design Engineer I (Hybrid) · Entry level | Sterling, Virginia, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8196965003) |
+| **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
+| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
+| **Brex** | Operations Intern · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
+| **Brex** | Software Engineer, Internship - 2027 · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
+| **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
+| **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
+| **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
+| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
 | **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
 | **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
 | **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
@@ -85,16 +96,5 @@
 | **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
 | **Rocket Lab Corporation** | R&amp;D Engineering Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) |
 | **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
-| **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
-| **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
-| **Rocket Lab Corporation** | RF Trainee · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) |
-| **Rocket Lab Corporation** | Spacecraft GNC Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8214652003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058075003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058356003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058455003) |
-| **Rocket Lab Corporation** | Spacecraft Structural Analysis Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7784244003) |
-| **Rocket Lab Corporation** | Spacecraft Thermal Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008852003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-6.md)   ·   7 / 8   ·   [Next](americas-8.md)

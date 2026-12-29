@@ -1,11 +1,51 @@
 # India
 
-944 listings   ·   Updated 28 December 2026
+984 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506612805) |
+| **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Kurla, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506616699) |
+| **D Square Consulting Services Pvt Ltd** | Intern - Accountant · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505072276) |
+| **Perleybrook Labs Inc** | Accounts &amp; Operations Intern · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503887754) |
+| **MJSN &amp; CO. LLP** | Finance Intern · Internship | Gurugram, Haryana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580460) |
+| **Ramanaja &amp; Praveen LLP** | Chartered Accountant Intern · Internship | India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296104) |
+| **Skill College** | Account Intern · Internship | Ahmedabad, Gujarat, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583352) |
+| **The Bajaj Partners** | Audit Intern · Internship | Model Town, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504700595) |
+| **AssetPlus** | Finance &amp; Compliance Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505845699) |
+| **Eesha G &amp; Associates** | Company Secretary Article/ Intern · Internship | Chandigarh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505851537) |
+| **CMNITY HIRE** | CS Intern / Company Secretary Trainee · Internship | Chennai, Tamil Nadu, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505836855) |
+| **JINAL MODI &amp; ASSOCIATES** | Company Secretary Intern · Internship | Ahmedabad, Gujarat, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505063753) |
+| **Legzo** | Compliance Intern · Internship | Noida, Uttar Pradesh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475601644) |
+| **Identize** | CS Internship · Internship | Ahmedabad, Gujarat, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505059643) |
+| **Attero** | CS Management Trainee · Graduate program | Noida, Uttar Pradesh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809444) |
+| **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
+| **iDWTeam** | JUNIOR AI ENGINEERS · Entry level | Thiruvananthapuram, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018260) |
+| **GE Vernova** | Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515023) |
+| **Infosys** | EDA Data Replication Platform (Junior Level) · Entry level | Hyderabad, Telangana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505814550) |
+| **FRND** | Associate Product Manager · Entry level | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506699924) |
+| **SpaceWire Tech** | Associate Product Manager - Growth &amp; Monetization · Entry level | Bengaluru South, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505056707) |
+| **Global PayEX** | Associate Product Manager – India and US Timings · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052872) |
+| **Grapes Worldwide** | Junior Graphic Designer · Entry level | New Delhi, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506680773) |
+| **Pivot Apparel** | Junior Print Designer: Apparel · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505551968) |
+| **Paper Plane Tales** | Junior Graphic Designer \[Social Media &amp; Video\] · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505054968) |
+| **HYPERLOOP CONSULTANCY GROUP** | Jr. Architect (Fresher / Exp.) · Entry level | Navi Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505084233) |
+| **Absolute Veritas** | Digital Marketing Internship in Faridabad · Internship | Faridabad, Haryana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506880448) |
+| **ZenCure Holistic Studio** | Marketing Intern – Digital Marketing &amp; Brand Promotion · Internship | Chennai, Tamil Nadu, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505867697) |
+| **Buildsy Retail Technologies** | Digital Marketing Internship in Dehradun · Internship | Dehradun, Uttarakhand, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506383001) |
+| **Fawrit Technologies** | Digital Marketing Intern - Content and social media · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297208) |
+| **Fawrit Technologies** | Digital Marketing Intern – Content &amp; Social Media · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505246555) |
+| **JVS Technologies Pvt. Ltd.** | Digital Marketing Intern · Internship | Ahmedabad, Gujarat, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504797813) |
+| **Scaler** | Community &amp; Brand Marketing Internship in Bangalore · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506660746) |
+| **EMIAC Technologies** | Social Media Marketing Internship in Jaipur · Internship | Jaipur, Rajasthan, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506614750) |
+| **Banter Marketo** | Performance Marketing Internship in Delhi, Netaji Subhash Place, Delhi, Rohini, Delhi, Delhi, Delhi, Delhi, Delhi, Delhi, Delhi, Pitampura, Delhi, Delhi, Delhi · Internship | Saraswati Vihar, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506887235) |
+| **Natchkin** | Marketing Intern · Internship | Chandigarh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505841542) |
+| **College KakshA** | DevOps Intern \| Docker \| CI/CD \| Cloud Deployment · Internship | India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505861039) |
+| **Bluebex** | Software Engineer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505050499) |
+| **LH2 AI Labs** | Automation Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505019065) |
+| **Johnson Controls** | Intern · Internship | Pune/Pimpri-Chinchwad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034851) |
 | **VTAG Software** | Software Development Internship · Internship | Krishna, Andhra Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743942) |
 | **NXUS** | Full Stack Developer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504724979) |
 | **Bildx AI** | Full-Stack AI Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506655273) |
@@ -56,45 +96,5 @@
 | **CittaAI** | Junior AI Developer - Computer Vision and Web · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504295966) |
 | **RecruitBots AI** | Associate AI Engineer · Entry level | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518221) |
 | **Accenture in India** | Web Developer New Associate · Entry level | Mumbai Metropolitan Region, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490048323) |
-| **College KakshA** | Data Science Intern \| Python \| Machine Learning \| Data Analytics · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505506959) |
-| **College KakshA** | Data Analyst Intern \| Python \| Data Visualization \| Business Intelligence · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505517413) |
-| **College KakshA** | Data Analyst Intern \| SQL \| Power BI \| Advanced Excel · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505521219) |
-| **Vena Group** | Associate, CoE Analytics · Entry level | Greater Bengaluru Area, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418727837) |
-| **College KakshA** | Data Analyst Intern \| Python \| SQL \| Data Visualization · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505507750) |
-| **College KakshA** | AI &amp; Prompt Engineering Intern \| Generative AI \| Prompt Design \| AI Tools · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505941) |
-| **PwC Acceleration Center India** | AI Engineers (AI coding) - Associate 2 · Entry level | Bengaluru East, Karnataka, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488921931) |
-| **Goldman Sachs** | The Core Engineering-L2-Hyderabad-Associate-Software Engineering · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489561642) |
-| **GEO Vibe** | Intern - AI Nextjs Devops · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506614883) |
-| **College KakshA** | Cyber Security Intern \| Network Security \| Ethical Hacking · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505940) |
-| **Sell Front** | Software Developer Intern (Full-Stack &amp; AI) · Internship | Mumbai, Maharashtra, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489706132) |
-| **SYplat Labs Private Limited** | AI &amp; Cloud Engineering Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504259723) |
-| **SunsysTechsol Pvt. Ltd.** | Frontend Developer Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505287448) |
-| **TalentRabbit** | Associate Software Engineer · Entry level | Coimbatore, Tamil Nadu, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504294244) |
-| **TalentRabbit** | Associate Software Engineer · Entry level | Vadodara, Gujarat, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296197) |
-| **Miamin Systems** | Associate Software Engineer · Entry level | Noida, Uttar Pradesh, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504299100) |
-| **Miamin Systems** | Associate Software Engineer · Entry level | Mumbai, Maharashtra, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504278846) |
-| **Lowe's India** | Associate Software Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505209972) |
-| **VH Consulting India** | Associate Forward Deployed Engineer (Claude &amp; Full-Stack AI) - Mumbai - 0-3Yrs · Entry level | Mumbai, Maharashtra, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506360177) |
-| **TalentRabbit** | Associate Software Engineer · Entry level | Patna, Bihar, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504282718) |
-| **Cyfenix Innovative Solutions** | Mobile Application Development Intern (Flutter &amp; React Native) · Internship | Bengaluru East, Karnataka, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296618) |
-| **Talent to Opportunity** | FULLSTACK WEB DEVELOPMENT INTERN · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386750) |
-| **Talent to Opportunity** | FRONTEND DEVELOPMENT INTERN · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601358) |
-| **Lexsi Labs** | AI Research Internship · Internship | Mumbai Metropolitan Region, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262837) |
-| **College KakshA** | Data Analyst Intern – E-Commerce &amp; Retail Data Intelligence · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505280913) |
-| **Pinnacle** | Reliability Data Analyst-Intern · Internship | Greater Hyderabad Area, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489261418) |
-| **Diamond Exports** | AI &amp; Business Automation Associate · Entry level | Agra, Uttar Pradesh, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505242874) |
-| **Synechron** | Jr. Data Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505254442) |
-| **Evron Capital** | AI Automation Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505290133) |
-| **College KakshA** | Cloud Computing Intern – Cloud Deployment &amp; Infrastructure Solutions · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505293300) |
-| **Stackular** | Full Stack Developer Intern · Internship | Hyderabad, Telangana, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489554891) |
-| **Sparks To Ideas** | Diploma Project Internship IT and Software Development \| Sparks To Ideas · Internship | Junagadh, Gujarat, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505282455) |
-| **College KakshA** | Cyber Security Intern – Network Security &amp; Threat Analysis · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505294222) |
-| **Chirpn IT Solutions** | Software Development Internship in Jodhpur, Rajasthan · Internship | Jodhpur, Rajasthan, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506321525) |
-| **College KakshA** | MERN Stack Developer Intern – Dynamic Web Applications · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505243288) |
-| **ReOrbit** | Software Intern · Internship | Bengaluru, Karnataka, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504242024) |
-| **Jobs4PanIndia** | Application Developer Intern · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505219795) |
-| **Qualcomm** | Associate Agentic Application Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497197975) |
-| **College KakshA** | Data Science Intern – Machine Learning &amp; Predictive Analytics · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505240761) |
-| **JLL** | Intern - Tech &amp; AI Automation · Internship | Gurgaon, Haryana, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506350578) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)

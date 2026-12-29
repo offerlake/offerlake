@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-831 listings   ·   Updated 28 December 2026
+835 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-7.md)   ·   8 / 10   ·   [Next](data-science-analytics-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sanofi** | stage 5 mois data sciences statistiques · Internship | Vitry-Sur-Seine, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498545345) |
+| **Enza Zaden** | Stage en Data Science · Internship | Allonnes, Pays De La Loire, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498567415) |
+| **Stellantis** | Stage : Data Analyst · Internship | Poissy, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496111099) |
+| **Alice &amp; Bob** | C&amp;B Data Analyst Intern F/M · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498521073) |
 | **Odyssey Hotel Group** | Feasibility and Business Intelligence Internship (January/February) · Internship | Utrecht, Utrecht, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498590402) |
 | **UBS** | 2027 Internship – GWM Data Science – Zürich · Internship | Zurich, Zurich, Switzerland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498556714) |
 | **XTEL** | Junior Data Scientist · Entry level | Leuven, Flemish Region, Belgium | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495792407) |
@@ -92,9 +96,5 @@
 | **Planet Pharma** | Statistical Programming Intern (Master’s) based in Uxbridge · Internship | Uxbridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494880982) |
 | **UK National Audit Office** | Data Science Internship · Internship | Newcastle Upon Tyne, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494565404) |
 | **Atrium (EMEA)** | Interns – Biostatistics – Data Science – Uxbridge · Internship | Uxbridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497031893) |
-| **UK National Audit Office** | Data Science Internship · Internship | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496719921) |
-| **Hastings Direct** | Data Science Graduate · Entry level | Leicester, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496532262) |
-| **Compare the Market** | Data Science Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496775060) |
-| **Frontier Economics** | 2027 Junior Data Scientist - London · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496228376) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-7.md)   ·   8 / 10   ·   [Next](data-science-analytics-9.md)

@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-831 listings   ·   Updated 28 December 2026
+835 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-4.md)   ·   5 / 10   ·   [Next](data-science-analytics-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484353663) |
+| **La Banque Postale** | STAGE - Data Scientist F/H · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490376161) |
+| **Orange Business** | Data scientist junior – Valorisation des données / Flux Vision H/F · Entry level | Belfort, Bourgogne-Franche-Comté, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489632157) |
+| **Renault Group** | CS27 - STAGE - BAC+4/5 - Cadrage amont des liaisons au sols par approche data science - H/F · Internship | Le Mans, Pays De La Loire, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501809313) |
 | **Picnic Technologies** | Analytics - Future Leaders Graduate Program · Graduate program | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404312654) |
 | **STÄUBLI** | Data Analyst – Amélioration Continue (H/F) - stage · Internship | Faverges-Seythenex, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501478129) |
 | **Equativ** | Data Analyst Intern (6 months - Internship only) · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502705361) |
@@ -92,9 +96,5 @@
 | **Saily** | Data Scientist \| Junior-Mid \| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502246684) |
 | **Innovations for Poverty Action** | Data Scientist I · Entry level | Nigeria | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501252401) |
 | **Innovations for Poverty Action** | Data Scientist I · Entry level | Kenya | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250450) |
-| **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501278280) |
-| **DP World** | Business Analytics &amp; PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953622) |
-| **MedTourEasy Dwarka** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499961387) |
-| **MedTourEasy Punjab** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499957053) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-4.md)   ·   5 / 10   ·   [Next](data-science-analytics-6.md)

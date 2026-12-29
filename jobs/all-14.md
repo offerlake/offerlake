@@ -1,100 +1,100 @@
 # All opportunities
 
-7,463 listings   ·   Updated 28 December 2026
+8,523 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-13.md)   ·   14 / 83   ·   [Next](all-15.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-13.md)   ·   14 / 95   ·   [Next](all-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Alzenau · Internship | Alzenau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874240) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Ludwigshafen am Rhein · Internship | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167873074) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bad Neustadt · Internship | Bad Neustadt an der Saale, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874069) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bruckmühl · Apprenticeship | Bruckmühl, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167855589) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Dachau · Apprenticeship | Dachau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167854799) |
-| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167669889) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Oppenheim · Internship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167650249) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bensheim · Internship | Bensheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167648095) |
-| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
-| **JYSK** | Stage Retail · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167615319) |
-| **JYSK** | Stage Retail · Internship | Kampen, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167477259) |
-| **JYSK** | Store Manager Trainee · Entry level | Lebbeke, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167417922) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Neustadt an der Weinstraße · Internship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167406639) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Crailsheim · Internship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167405391) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Schlüchtern · Internship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404474) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Offenbach am Main · Internship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167402314) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Speyer · Internship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404709) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Weinheim · Internship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404218) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401336) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401331) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401061) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401779) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400684) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399662) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400319) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399440) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399679) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399269) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395152) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167398249) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397754) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397719) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397249) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167396789) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395949) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395449) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393540) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167391975) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167394189) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393699) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393339) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393039) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389614) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167392319) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390195) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167391469) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390393) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167388004) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389004) |
-| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389659) |
-| **MicroStrategy** | BDR Intern · Internship | Ciudad Autónoma de Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000161495070) |
-| **MicroStrategy** | Associate Sales Engineer Intern · Internship | Seoul, Seoul, Korea, republic of | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000155813838) |
-| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
-| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
-| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
-| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
-| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
-| **Red Bull** | Red Bull Student Marketeer - FUMEC · Internship | Belo Horizonte, MG, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169120555) |
-| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
-| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
-| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
-| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
-| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
-| **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
-| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
-| **Red Bull** | Internship Global Partnerships · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168477269) |
-| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
-| **Red Bull** | Estágio em Vendas (Key Account) · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298999) |
-| **Red Bull** | Logistics Supply Chain Graduate · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298869) |
-| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
-| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
-| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
-| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
-| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
-| **Red Bull** | (Junior) Business Controller · Entry level | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168234521) |
-| **Red Bull** | Praktikum Kommunikation Red Bull Österreich · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168209430) |
-| **Red Bull** | Praktikum Culture Marketing Red Bull Österreich · Internship | Vienna, Vienna, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168202449) |
-| **Red Bull** | Internship AI Product Engineering · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168171900) |
-| **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
-| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
-| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
-| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
-| **Red Bull** | Field Marketing Events Intern · Internship | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167903619) |
-| **Red Bull** | Working Student Knowledge Management · Working student | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167881339) |
-| **Red Bull** | Internship International Revenue Management · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167861290) |
-| **Red Bull** | Internship Transactional Data &amp; Process Development - Procurement · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167817669) |
+| **Kovaan** | Software Engineering Intern (AI &amp; Full-Stack) – Remote · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753445) |
+| **Brick &amp; Bolt** | Intern - Full stack Development · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580553) |
+| **Merit &amp; Match** | Python Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504794330) |
+| **Brazen Group** | Software Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505006323) |
+| **Dexterz Technology** | Frontend Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583425) |
+| **Peacock Wholesale io** | Junior Software Engineer · Entry level | Akola, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504769947) |
+| **BEMI PRIME** | Junior Backend Engineer · Entry level | Delhi, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505570059) |
+| **EXL** | Associate - Business Analyst-Application Development-Backend Development · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446744290) |
+| **Sandal Tree soft** | Internship for Non IT Students in a Software Startup ( Pune Based Candidates ) · Internship | Haveli, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719256) |
+| **EXL** | Associate Developer - A1 (DE &amp; AI) · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747025) |
+| **MacroEdtech™** | Agentic AI Research &amp; Development Intern · Internship | Pune District, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504759226) |
+| **Fully Promoted India** | Artificial Intelligence (AI) Intern · Internship | Greater Chennai Area, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552310) |
+| **GRUNDFOS** | CBS CSU Associate AI Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482866225) |
+| **JPMorganChase** | Commercial &amp; Investment Bank - Payments Data Scientist Associate · Entry level | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491070313) |
+| **Alphafoundry LLP** | Quantitative Developer Intern · Internship | Faridabad, Haryana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505544546) |
+| **MSD** | Associate Specialist, Veeva Developer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691777) |
+| **EXL** | Associate AI Data Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747023) |
+| **Forman Technology** | AI Engineer Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505560763) |
+| **SunsysTechsol Pvt. Ltd.** | DevOps Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505009584) |
+| **Quantiphi** | Intern - Cybersecurity · Internship | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505004732) |
+| **Cyber Secure India (CSI)** | Associate Technical Services Engineer, Cloud \| Bengaluru · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506699629) |
+| **Baker Tilly US** | Baker Tilly One - IT SOC - Intern · Internship | Bengaluru East, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504760286) |
+| **Baker Tilly US** | Baker Tilly One - IT SOC - Intern · Internship | Gurugram, Haryana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504764208) |
+| **EXL** | Associate Consultant - Technology Infrastructure Compliance · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446743046) |
+| **Cysigil** | Associate Security Engineer (L2) · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505591044) |
+| **ByteDance** | Software Engineer Intern (Data Management Suite, Traffic Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474565036) |
+| **PhillipCapital** | Intern, Software Development · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504789353) |
+| **MediaTek** | \[2027\] Streamlit QA Platform Engineering Intern (Python, DRC, Dashboards) · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456237479) |
+| **MediaTek** | \[2027 Internship\] CPV AI Integration Engineer Intern · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456248281) |
+| **ByteDance** | Software Engineer Graduate (Data Management Suite, Traffic Infrastructure) - 2027 Start · Entry level | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064116) |
+| **Bitdeer (NASDAQ: BTDR)** | AI Engineering Graduate Talent Trainee · Entry level | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445707494) |
+| **Patsnap** | life science data analytics intern · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505564845) |
+| **Natixis Corporate &amp; Investment Banking** | Trainee - Portfolio Analytics and Resource Management (1-Year Contract) · Entry level | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486592341) |
+| **YouTrip** | Data Analytics Intern · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499229866) |
+| **Mapletree** | Intern, Information Systems &amp; Technology (Jan to Jun 2027) · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478460649) |
+| **ByteDance** | Backend Software Engineer (SRE) Graduate (Cloud Infrastructure) - 2027 Start · Entry level | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475047862) |
+| **ByteDance** | Software Engineer Graduate (SRE - Platform Services) - 2027 Start · Entry level | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475051631) |
+| **ByteDance** | Security Software Engineer Intern (Security Assurance) - 2027 Start · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475049711) |
+| **Marina Bay Sands** | Intern, Security Planning · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4145050569) |
+| **Mercedes-Benz Singapore** | Early Careers Programme - Cyber Security Defensive Operation Analyst Trainee · Entry level | Jurong East, West Region, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505540526) |
+| **Mercedes-Benz Singapore** | Early Careers Programme - Cyber Security Offensive Operation Analyst Trainee · Entry level | Jurong East, West Region, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554084) |
+| **KPMG Singapore** | Consulting, Cyber Operational Technology \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456355965) |
+| **ByteDance** | Security Engineer (Infrastructure Security SDLC) Graduate (Security BP) - 2027 Start · Entry level | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475049699) |
+| **Woven by Toyota** | ML Engineer, Offboard ML Behavior (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504752492) |
+| **Woven by Toyota** | Robotics Operations Engineer, Robot PF Software (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504742959) |
+| **Polymer Capital** | C++ Developer - Analyst/Associate, Risk &amp; Quant Analytics · Entry level | Chiyoda, Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474160081) |
+| **Woven by Toyota** | Data Engineer, Data and Model Enablement (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504744963) |
+| **Woven by Toyota** | Research Scientist, Foundation Model, Vision AI (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504749672) |
+| **NETS** | Software Developer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505545233) |
+| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Intern, Information Management · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666842) |
+| **Motorola Solutions** | Software Engineer Fresh Graduate · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466049423) |
+| **UOB** | UOB Smart Bankers Internship Programme 2027 · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325874776) |
+| **NETS** | Software Tester Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554026) |
+| **Bitdeer (NASDAQ: BTDR)** | AI Engineering Graduate Talent Trainee · Entry level | Penang, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445704496) |
+| **TG Malaysia** | Junior .Net Developer \| 1 Year Contract · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505543973) |
+| **Hewlett Packard Enterprise** | Data Analytics Intern (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506693889) |
+| **VisionGroup** | Business Analyst Intern (AI Chatbot &amp; Callbot) · Internship | Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505561567) |
+| **RHB Banking Group** | Associate Data Scientist · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335861577) |
+| **ByteDance** | Datacenter Operations Engineer (DCO) Graduate (Infrastructure Engineering) - 2027 Start · Entry level | Kulai, Johore, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475066013) |
+| **DXC Technology** | Security Analyst - Japanese Speaker (Fresh Grad May 2027) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411338817) |
+| **Adecco** | Junior Analyst Programmer - C#/Java · Entry level | Hong Kong, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505572162) |
+| **Pulsar** | Junior Developer · Entry level | Hong Kong, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504746814) |
+| **Hong Kong Exchanges and Clearing Limited (HKEX)** | Associate - Security Engineer - Security Services - IT - 12 months contract · Entry level | Hong Kong, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506810203) |
+| **The Hong Kong University of Science and Technology** | Associate IT Specialist - Information Technology Services Office · Entry level | Tai Po District, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505548944) |
+| **AbbVie** | Stagiaire Ingénieur Méthodes Maintenance – Fiabilité &amp; Performance Industrielle (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017628559) |
+| **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) |
+| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
+| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
+| **AbbVie** | Junior Production Manager (all genders) - unbefristet, Vollzeit · Entry level | Ludwigshafen, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017554625) |
+| **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
+| **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
+| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
+| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515126) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
+| **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
+| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488296) |
+| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
+| **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
+| **Believe** | Assistant.e marketing label - Stage · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
+| **Believe** | Digital Marketing Intern · Internship | Bangkok, , Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
+| **Continental** | Estágio em Vendas · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
+| **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
+| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
+| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bückeburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168711100) |
+| **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
+| **Continental** | Intern de Automatización - Ingeniería de Procesos en Extrusión - Recetas (estudiante activo) · Internship | San Luis Potosí, S.L.P., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168574089) |
+| **Continental** | HR Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168557553) |
+| **Continental** | Trade Marketing Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168523218) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-13.md)   ·   14 / 83   ·   [Next](all-15.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-13.md)   ·   14 / 95   ·   [Next](all-15.md)

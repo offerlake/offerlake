@@ -1,11 +1,22 @@
 # Product Management
 
-35 listings   ·   Updated 28 December 2026
+46 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Noah Holdings** | Operations Intern (Multi-Product Operations) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496255615) |
+| **GamblingCareers.com** | Junior Product Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506881630) |
+| **Picnic Technologies** | Graduate Product Manager - Picnic App · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4331347194) |
+| **Supermicro** | Associate Product Manager - Key Components · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446870413) |
+| **Revolut** | Graduate Programme 2027: Product Owner (UX) · Graduate program | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418826688) |
+| **Revolut** | Graduate Programme 2027: Product Owner (UX) · Graduate program | Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418837411) |
+| **ILPRA** | Product Manager Junior · Entry level | Vigevano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504298656) |
+| **Revolut** | Graduate Programme 2027: Product Owner (UX) · Graduate program | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418842250) |
+| **FRND** | Associate Product Manager · Entry level | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506699924) |
+| **SpaceWire Tech** | Associate Product Manager - Growth &amp; Monetization · Entry level | Bengaluru South, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505056707) |
+| **Global PayEX** | Associate Product Manager – India and US Timings · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052872) |
 | **Lesaffre** | STAGE ASSISTANT CHEF DE PRODUITS/MARQUES (H/F) - 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000153797629) |
 | **Pinterest** | Product Manager Intern 2027 (USA) · Internship | San Francisco, CA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443069) |
 | **Stripe** | Product Manager: New Grad Accelerator · Entry level | San Francisco, New York City, Seattle | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7737124) |

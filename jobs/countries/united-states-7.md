@@ -1,11 +1,19 @@
 # United States
 
-547 listings   ·   Updated 28 December 2026
+555 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-6.md)   ·   7 / 7
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Samsung Semiconductor** | Intern, HBM Memory Architecture · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003) |
+| **Samsung Semiconductor** | Intern, LLM Inference Acceleration Architecture (MoE &amp; Attention–FFN Disaggregation) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003) |
+| **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) |
+| **Samsung Semiconductor** | Intern, RF Analog Circuit Design Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003) |
+| **Samsung Semiconductor** | Intern, Serdes Analog Design Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) |
+| **Samsung Semiconductor** | Intern, SSD Firmware Development · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
+| **Samsung Semiconductor** | Intern, SSD Firmware Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
+| **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside · Entry level | San Francisco, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76400863932752582-associate-partner-solutions-engineer-gtech-ads-sellside) |
 | **Google** | Data Center Technician I · Entry level | Hutto, TX, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/108727308948251334-data-center-technician-i) |
 | **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions · Entry level | Los Angeles, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/143709610341999302-account-strategist-midmarket-sales-google-customer-solutions) |
 | **Google** | Logistics Operations Specialist · Entry level | Fort Wayne, IN, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93613099990295238-logistics-operations-specialist) |

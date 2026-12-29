@@ -1,100 +1,100 @@
 # Added today
 
-1,965 listings   ·   Updated 28 December 2026
+1,060 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-6.md)   ·   7 / 22   ·   [Next](today-8.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-6.md)   ·   7 / 12   ·   [Next](today-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Talan** | Stage de fin d'études - Consultant - Banque (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682494) |
-| **Talan** | Stage - Consultant EPM - H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000160823942) |
-| **Talan** | Ingénieur d'étude F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000158488295) |
-| **Talan** | Stage de fin d’études – Consultant EPM / F/H · PFE | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000157459486) |
-| **Talan** | STAGE - Consultant ERP Finance Sage x3 - H/F · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155927173) |
-| **Talan** | Stage de fin d'études - Consultant MDM (H/F) · PFE | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155766021) |
-| **Talan** | Ingénieur DevOps F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155493579) |
-| **Talan** | Talan - Alternant Conseil en Management en Transport &amp; Mobilités · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000127837085) |
-| **Western Digital** | Summer 2027 Internship - Information Technology · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000168625309) |
-| **Western Digital** | Summer 2027 Intern - Signal Processing Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
-| **Western Digital** | Intern, Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167364669) |
-| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813459) |
-| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813359) |
-| **Western Digital** | Research Intern, Hardware Development Engineering (Studying Master's Degree) · Internship | Phra Nakhon Si Ayutthaya,, BangPa-in, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166809988) |
-| **Western Digital** | Summer 2027 Intern - Global Supply Chain &amp; Procurement · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165141479) |
-| **Western Digital** | Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR) · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
-| **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer · Internship | Fremont, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
-| **Western Digital** | Internship - Test Equipment Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000164960570) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) |
-| **Western Digital** | Intern - Data Analytics · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) |
-| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
-| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
-| **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
-| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
-| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
-| **Western Digital** | Summer/Fall 2027 Co-Op: Channel Integration · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
-| **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
-| **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate &amp; MBA · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148348049) |
-| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
-| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
-| **Western Digital** | Werkstudent (m/w/d) im Bereich Wafermessplätze · Internship | Ulm, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000120610097) |
-| **Ciandt** | \[Job 32917\] - Advogado de Contratos Júnior · Entry level | Campinas, SP | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/f22899d7-ad9a-40a1-b62e-dbbbc4412de7) |
-| **Ciandt** | \[Job 32948\] Analista Administrativo de Facilities Júnior · Entry level | Belo Horizonte, MG | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7b20ecd1-acf0-4c67-9cc0-362bc3ee54bf) |
-| **Ciandt** | \[Job-32770\] Junior IT Support Analyst · Entry level | London | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7ee2c955-700f-433c-afed-519c6f3ec720) |
-| **Crusoe** | Legal Intern · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6) |
-| **Crusoe** | Procurement / Strategic Sourcing Intern, Summer 2027 · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
-| **Crusoe** | FP&amp;A Intern, Summer 2027 · Internship | San Francisco, CA - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) |
-| **Glide** | Full Stack Engineer - Early Career · Entry level | New York City | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d) |
-| **LangChain** | Deployed Engineer (Early Career- SF) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) |
-| **Malt** | HR Internship - Talent Acquisition Specialist (January 2027) · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/malt/2ed4df4e-f6dc-469f-ba40-52dc5b5c508d) |
-| **Modal** | ML Research Intern · Internship | New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) |
-| **Notion** | Software Engineer, Early Career (AI) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) |
-| **Notion** | Software Engineer, Growth (Early Career) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
-| **Notion** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) |
-| **Notion** | Software Engineer, New Grad (Dec 2026) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) |
-| **Notion** | Software Engineering Intern, Full Stack (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
-| **Notion** | Software Engineering Intern, iOS (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
-| **Notion** | Product Design Intern (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) |
-| **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) · Entry level | Remote - Multiple Locations | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
-| **Replit** | Support Engineer I (FC, Weekend Shift) · Entry level | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4) |
-| **Replit** | Cohort 0 · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c) |
-| **Vestiaire Collective** | Process and Tools Engineer Intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/vestiairecollective/cdd8e2ec-5539-45e0-9a84-91d87443ecbf) |
-| **Zoox** | AI Engineering Intern, Operational Safety \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
-| **Zoox** | Data Science Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
-| **Zoox** | Data Scientist Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
-| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
-| **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
-| **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
-| **Zoox** | Process Improvement - Customer Support \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
-| **Zoox** | Process Improvement Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
-| **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
-| **Zoox** | Service Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
-| **Zoox** | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
-| **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
-| **Zoox** | Supply Chain AI Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
-| **Zoox** | Systems &amp; Safety Engineering Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
-| **Zoox** | UX Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) |
-| **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |
-| **Airbnb** | Brand Marketing Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
-| **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
-| **Airbnb** | Legal Intern, General Counsel · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
-| **Airbnb** | Legal Intern, Policy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
-| **Airbnb** | Legal Intern, Privacy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
-| **Airbnb** | Legal Intern, Tax · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
-| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
-| **Airbnb** | Partnerships Enablement Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) |
-| **Airbnb** | Sales Development Intern, Services, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) |
-| **Airbnb** | Sales Development Intern, Services, Italy · Internship | Milan, Italy | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) |
-| **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
-| **Carta** | Junior Inbound Compliance Analyst (KYC) · Entry level | Sandy, Utah; Seattle, Washington; New York, NY | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/7904721003) |
-| **Carta** | Junior Paralegal, Compliance (Analyst) · Entry level | Hamilton, NJ; Seattle,WA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8231365003) |
-| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
-| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
-| **Dataiku** | Finance Intern, Tax, Treasury and Accounts Payable · Internship | United States, New York | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
-| **Dataiku** | Software Engineer Intern - France, Paris · Internship | France, Paris | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
-| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
-| **Duolingo** | Motion Designer Thrive Intern · Internship | Detroit, MI | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) |
+| **act digital** | Junior Data Loss Prevention Analyst · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816102) |
+| **SKF Group** | Master Thesis Student · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496124517) |
+| **SSC Space** | Master thesis: Noise monitoring from rocket engine testing · PFE | Kiruna, Norrbotten County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481353715) |
+| **SSC Space** | Master thesis: Measuring and monitoring emissions from rocket engine testing · PFE | Kiruna, Norrbotten County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481667058) |
+| **Väderstad AB** | Väderstad Junior Engineering Team · Entry level | Väderstad, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486062713) |
+| **Svea Solar** | Praktik - Social media &amp; community · Internship | Bromma, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506646340) |
+| **Uppsala universitet (Uppsala University)** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566393) |
+| **Uppsala University** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506692409) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498576846) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: AI Engineer with passion of AIOps \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491290920) |
+| **Arm** | GPU Hardware Intern · Internship | Lund, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489026535) |
+| **SEB** | SEB Tech Trainee Programme Data Engineer with GCP developer skills 2027-28: \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491503277) |
+| **Openjobmetis SpA** | Junior HR Data Analyst &amp; Reward Specialist · Entry level | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497328010) |
+| **Deloitte** | Categorie Protette - Junior Fondi Strutturali Pubblica Amministrazione - Nexthub Palermo · Entry level | Palermo, Sicily, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469577915) |
+| **Micron Technology** | Intern EDG - Robotics UM exploration · Internship | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489003082) |
+| **Eight Sleep** | New Grad - Engineering (internship) · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262907) |
+| **Campari Group** | Global Data Governance &amp; Data Quality Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507016240) |
+| **The Magnum Ice Cream Company** | HR Digital &amp; Analytics Intern · Internship | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496105556) |
+| **Var Group** | Incident Responder Entry Level · Entry level | Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499579320) |
+| **SentinelFlow** | Marketing Intern · Internship | Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804197) |
+| **JTI** | SALES ANALYST INTERN · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497507558) |
+| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593732) |
+| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505803483) |
+| **SEGULA Technologies** | Campagne PFE 2026-2027 · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485636052) |
+| **Glovo** | Catalog Operations Intern Q-Commerce · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472143840) |
+| **IBM** | AI Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034839) |
+| **AtlaCyber** | Stagiaire · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506868004) |
+| **Alexandria Business Association- SME Project)** | Junior Red Team &amp; Penetration Testing Engineer · Entry level | Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803441) |
+| **Alexandria Business Association- SME Project)** | Junior Oracle Database Administrator · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803510) |
+| **Gaming Laboratories International, LLC** | Math Analyst I - South Africa · Entry level | Midrand, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308804) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
+| **BETSoftware** | Junior Product Specialist · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495785796) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Ruaraka, Nairobi County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220883) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Kisumu, Kisumu County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498218861) |
+| **Amana Healthcare** | Junior Financial Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504798608) |
+| **Parsons Corporation** | Junior AI Specialist (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845183) |
+| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455453875) |
+| **ByteDance** | Solution Architect Intern (BytePlus) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474559221) |
+| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
+| **Honeywell Technologies** | Cyber Security Architect/Engineer I - UAE National Only · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490305782) |
+| **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4370329661) |
+| **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
+| **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
+| **iDWTeam** | JUNIOR AI ENGINEERS · Entry level | Thiruvananthapuram, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018260) |
+| **GE Vernova** | Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515023) |
+| **Infosys** | EDA Data Replication Platform (Junior Level) · Entry level | Hyderabad, Telangana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505814550) |
+| **KPMG Singapore** | Tax - Tax Reimagined \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456370077) |
+| **Applied Materials South East Asia** | College Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374905) |
+| **Lam Research** | Engineering Intern 1 · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576492) |
+| **Micron Technology** | Intern - RDA (Real-Time Defect Analysis) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463291845) |
+| **Brevan Howard** | 2027 Summer Internship Program – Trading, Singapore · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465641253) |
+| **Micron Technology** | Intern - Product Development Engineer · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457924312) |
+| **Deutsche Bank** | Technology intern - YTP · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472184137) |
+| **Singtel** | Forward Deployed Engineer Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482090511) |
+| **ByteDance** | Solutions Architect Graduate (BytePlus, Japan) - 2027 Start · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435849659) |
+| **IBM** | \[AI Foundation\]Research Student Intern · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463944949) |
+| **Marvell Technology** | Intern, Application Engineer · Internship | Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478994930) |
+| **GAIDOOR RECRUIT** | Data Architect (Junior / Mid-Level) \| Fintech SQL &amp; Data Management \| Tokyo Hybrid · Entry level | Greater Tokyo Area, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500099715) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480755500) |
+| **Vertiv** | Graduate Sales Pricing Analytics Analyst (Bid Management Track) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498520542) |
+| **Motorola Solutions** | Junior Chemical Data Analyst · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498289169) |
+| **AI Rudder** | Product Delivery - Intern(A147582) · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025036) |
+| **HABIB Group** | Internship Program · Internship | Ampang, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795054) |
+| **Applied Materials South East Asia** | College Intern · Internship | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374898) |
+| **Emerson** | 2027 R&amp;D Engineering Internship · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474583830) |
+| **AIA Digital+** | Intern, Process Transformation · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505857229) |
+| **Omterra** | Digital Engineering Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505559193) |
+| **AZURIT HANSA Gruppe** | Pflegehilfskraft mit einjähriger Ausbildung (m/w/d) · Apprenticeship | Leipzig, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024017) |
+| **AZURIT HANSA Gruppe** | Pflegehilfskraft mit einjähriger Ausbildung (m/w/d) · Apprenticeship | Gotha, Thuringia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015495) |
+| **STADA Group** | Pharmazeut im Praktikum - Qualitätskontrolle (w/m/d) · Internship | Bad Vilbel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464215604) |
+| **STADA Group** | Pharmazeut im Praktikum - Analytical Science &amp; Technology (w/m/d) · Internship | Bad Vilbel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464232530) |
+| **Vetter Pharma** | Praktikum Qualitätskontrolle mit Schwerpunkt Digitale Transformation (m/w/d) · Internship | Ravensburg, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463898327) |
+| **Beiersdorf** | Pharmazeut im Praktikum Quality Management Health Care (w/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496105284) |
+| **Merck Healthcare** | Pharmazie‑Praktikum (gem. §4 Apotheken‑Approbationsverordnung) - Pflichtpraktikum (6 Monate) (m/w/d) · Internship | Darmstadt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419488150) |
+| **Daiichi Sankyo Europe GmbH** | Pharmazie-Praktikum im Bereich Pharma Packaging · Internship | Pfaffenhofen An Der Ilm, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4409364827) |
+| **Medipolis** | PhiP, Pharmazeut:in im Praktikum Jena (m/w/d) · Internship | Jena, Thuringia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048113) |
+| **Boost &amp; People** | Junior Supply Chain Specialist · Entry level | The Hague, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795317) |
+| **Boost &amp; People** | Junior Supply Chain Specialist · Entry level | Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786712) |
+| **Alfen** | Service Improvement Intern – Energy Storage Systems (ESS) · Internship | Almere, Flevoland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482127780) |
+| **Thales** | Internship/graduation assignment - VSM Portal · Internship | Hengelo, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482721498) |
+| **targetjobs UK** | Talent Pool for Campus Internship 2027 – Manufacturing &amp; Engineering · Internship | Terneuzen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505512230) |
+| **Albert Heijn** | Stage Preparation Support eCommerce · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474326009) |
+| **Albert Heijn** | Stage Preparation Logistics eCommerce · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466092625) |
+| **HoSt Group** | Internships Bright · Internship | Hengelo, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466683347) |
+| **Damen** | Stage IT Business Systems · Internship | Vlissingen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472155332) |
+| **HoSt Group** | Internship Thermal Gasification · Internship | Hengelo, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495461764) |
+| **Jobster** | Junior Mechanical Engineer - jouwtechniekbaan.nl · Entry level | Sassenheim, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505292891) |
+| **TWD** | TWD - Graduate Marine Engineer · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488956729) |
+| **Uptec** | Junior CAD Engineer · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507011498) |
+| **Uptec** | Junior Manufacturing Engineer · Entry level | Eindhoven Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507008582) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-6.md)   ·   7 / 22   ·   [Next](today-8.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](today-6.md)   ·   7 / 12   ·   [Next](today-8.md)

@@ -1,79 +1,100 @@
 # Africa & Middle East
 
-339 listings   ·   Updated 28 December 2026
+499 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-3.md)   ·   4 / 4
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-3.md)   ·   4 / 6   ·   [Next](africa-mena-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Valura.Ai** | CYBERSECURITY INTERN · Internship | Dubai, United Arab Emirates | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495773827) |
-| **Gini Talent** | Junior Software Engineer · Entry level | Dubai, United Arab Emirates | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498116998) |
-| **HTC Global Services** | Junior Full Stack Developer · Entry level | Dubai, United Arab Emirates | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488171259) |
-| **MedTourEasy Navi Mumbai** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495776285) |
-| **UN Environment Programme** | PROGRAMME SUPPORT INTERN - SEAGRASS BREAKTHROUGH · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497120154) |
-| **Banque Centrale Populaire - BCP** | STAGE PFE - Modèles décisionnels basés sur l’IA · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497613339) |
-| **Systems Limited - Egypt** | junior IOS Developer · Entry level | 6Th Of October, Al Jizah, Egypt | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497633601) |
-| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cyber GRC Associate (German Speaker) · Entry level | Cairo, Cairo, Egypt | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487155314) |
-| **Remote Choice** | Junior Mobile App Developer (Part-Time) · Entry level | South Africa | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497637449) |
-| **University of Alaska Fairbanks Petroleum Engineering** | Embedded Software Engineering Intern · Internship | Oserian Engineering, Nakuru, Kenya | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497895225) |
-| **hyreflow.ai** | Data Analytics Engineer Intern · Internship | United Arab Emirates | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494876252) |
-| **New York University Abu Dhabi** | Junior Research Scientist in the Division of Social Science (CITIES) - Dr. Etienne Wasmer · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4417140518) |
-| **مرزم** | Software Developer Trainee (Remote) · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495402087) |
-| **Why Hiring** | Jr. Data Scientist · Entry level | Saudi Arabia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495163401) |
-| **Airbus** | Secure Land Communication COOP internship · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495442467) |
-| **Auto Sans Risque** | Stage PFE – Ingénierie des systèmes embarqués et intelligence artificielle. · PFE | Tunis, Tunis, Tunisia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496753645) |
-| **KPMG Tunisia** | Stagiaire PFE - IA : RAG et développement agentique sur Azure F/H · PFE | Tunis, Tunis, Tunisia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494557678) |
-| **KPMG Tunisia** | Stagiaire PFE - IA : Agents IA « prêts à l’emploi » pour les clients F/H · PFE | Tunis, Tunis, Tunisia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494551852) |
-| **KPMG Tunisia** | Stagiaire PFE - IA : Agents Microsoft 365 et Dynamics 365 F/H · PFE | Tunis, Tunis, Tunisia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494570047) |
-| **KPMG au Maroc** | Consultant(e) Junior – DATA/IA \|CDI\|F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494559670) |
-| **Sofrecom Maroc** | Ingénieur DevOps Junior (F/H) – CDD · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496762009) |
-| **geidea** | Network Operation Center Intern · Internship | Cairo, Egypt | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496718118) |
-| **ExecutivePlacements.com** | Software Communications Developer Trainee · Entry level | Sandton, Gauteng, South Africa | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496690200) |
-| **Nedbank** | Software Quality Engineer I · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494829561) |
-| **TWG Tea Company** | Junior Application Developer · Entry level | Dubai, United Arab Emirates | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496562802) |
-| **MedTourEasy Hyderabad** | AI Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496619999) |
-| **MedTourEasy Singapore** | AI Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494865677) |
-| **DXC Technology** | Cybersecurity Associate – Fresh Graduate · Entry level | Riyadh, Saudi Arabia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496760659) |
-| **Yokogawa** | Associate Engineer - Cybersecurity Trainee · Entry level | Al Khobar, Eastern, Saudi Arabia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496711762) |
-| **KPMG Tunisia** | Stagiaire PFE - IA : Concevoir un socle de données prêt pour l’IA F/H · PFE | Tunis, Tunis, Tunisia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494523801) |
-| **Flow Studio** | Ingénieur en développement web – Stage de pré-embauche · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496372755) |
-| **Money Fellows** | Data Science Intern · Internship | New Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496329624) |
-| **Money Fellows** | Security Intern · Internship | New Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496319999) |
-| **York Towers** | Software Engineer (Junior/Mid) — AI-Native Full-Stack · Entry level | Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495962867) |
-| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Full Stack Developer (Python - Node+React) - Associate · Entry level | Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487157322) |
-| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity - IDAM - Associate (German Speaker) · Entry level | Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495968245) |
-| **Siemens Energy** | Project AI Automation Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495945276) |
-| **MedTourEasy Navi Mumbai** | AI Data Analyst Trainee · Entry level | United Arab Emirates | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494534494) |
-| **New York University Abu Dhabi** | Junior Research Scientist in Center of Translational Medical Devices (CENTMED) - Dr. Rafael Song · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495916942) |
-| **ADIB - Abu Dhabi Islamic Bank** | Associate - Unsecured Policy · Entry level | Sharjah, Sharjah Emirate, United Arab Emirates | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496312697) |
-| **PulseMediaNL** | Front-End Developer Trainee – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496302732) |
-| **PulseMediaNL** | Junior Software Developer (Frontend) – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496301808) |
-| **PulseMediaNL** | Junior Vue.js Developer – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496319024) |
-| **PulseMediaNL** | Junior Front-End Software Engineer – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496300831) |
-| **PulseMediaNL** | Entry-Level JavaScript Engineer – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496306595) |
-| **PulseMediaNL** | Junior Front-End Developer (React &amp; TypeScript) – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496306594) |
-| **PulseMediaNL** | Junior JavaScript Developer – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496315057) |
-| **PulseMediaNL** | Junior Front-End Application Developer – Remote · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496314065) |
-| **Renault Group** | PFE27 - Android Acceptance Test Stabilization H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487314602) |
-| **Ahram Security Group** | Junior Oracle Developer · Entry level | 10Th Of Ramadan, Sharkia, Egypt | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494292022) |
-| **The American University in Cairo** | Junior Analyst, AI-Assisted Reporting - Office of Innovative Learning Experiences · Entry level | Cairo, Egypt | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495602646) |
-| **Joblet-AI** | Junior Software Engineer (Remote) · Entry level | South Africa | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495611181) |
-| **SIHAMCO** | Junior Software Developer · Entry level | Johannesburg, Gauteng, South Africa | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496079371) |
-| **Joblet-AI** | Junior Data Scientist (Remote) · Entry level | South Africa | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495611182) |
-| **Emirates** | Discover Emirates Group Internship Programme · Internship | Dubai, Dubai, United Arab Emirates | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470119671) |
-| **SIHAMCO** | Junior Software Developer · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496085084) |
-| **SIHAMCO** | Junior Software Developer · Entry level | Jiddah, Makkah, Saudi Arabia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496081230) |
-| **Kamka IT** | PFE 2027 · Solutions Developer (Internal &amp; Client Solutions) · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495053218) |
-| **Kamka IT** | PFE 2027 · QA &amp; Cybersecurity Tester · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495044613) |
-| **Renault Group** | PFE27 - AI-Powered Test Automation system H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487313620) |
-| **Renault Group** | PFE27 - AI-Driven SW Update Test Management H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487304692) |
-| **TRIGO** | Stage PFE – AI Engineer ( Possibilité d'embauche) · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494217007) |
-| **CGI** | Stagiaire PFE – Systèmes Embarqués, Automobile &amp; IA (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495822934) |
-| **CGI** | Stagiaire PFE – Infrastructure IT, Cloud &amp; Transformation Digitale (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495826779) |
-| **Danone** | Stagiaire PFE Business Intelligence (H/F) · PFE | Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495856225) |
-| **Africa Specialty Risks** | Internship - Environmental Data Scientist (Earthquakes) · Internship | City Of Johannesburg, Gauteng, South Africa | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495835146) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Information and Communications Technology (ICT) Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495301767) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Undergraduate Internship Programme, Jan - March 2027 · Internship | Molo, Nakuru, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495098977) |
-| **New York University Abu Dhabi** | Junior Research Scientist in the Division of Science (Computer Science) - Dr. Sarah Nadi · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486756833) |
+| **IIT Madras BS in Electronic Systems** | Revenue Assurance Analyst / Investment Research Associate / Financial Data Analyst · Entry level | Dubai, United Arab Emirates | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503355667) |
+| **Renault Group** | PFE27 - Integration and Industrialization of an Automotive Diagnostic Stack on an Embedded Platform QNX/Android H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486702309) |
+| **Sofrecom Maroc** | Développeur junior en data visualisation (F/H) CDD · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733448) |
+| **McKinsey &amp; Company** | Associate - Tech &amp; AI · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479889899) |
+| **Amazon** | 2027 Software Dev Engineer Intern - Cairo, Egypt · Internship | Cairo, Cairo, Egypt | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503742978) |
+| **CENSUS** | 🚀 CENSUS UAE Cybersecurity Engineering Internship Program: Learn. Hack. Secure! UAE · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487270200) |
+| **Jumeirah** | Intern - Information &amp; Technology - Jumeirah Al Naseem · Internship | Dubai, United Arab Emirates | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502071623) |
+| **Security Accent GmbH** | PFE: AI-Powered Intelligent Knowledge Management Platform · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502172455) |
+| **Security Accent GmbH** | PFE: Autonomous AI Newsroom &amp; Action Decision Engine · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502163715) |
+| **ODDO BHF** | Stagiaire – Digitalisation, Data &amp; IA · Internship | Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502168327) |
+| **Security Accent GmbH** | PFE: Automated Multi-Tenant Kubernetes Environments · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502171433) |
+| **EndeavourOn** | Provenfluence Campaign Operations &amp; Analytics Associate (Agadir) · Entry level | Agadir, Souss-Massa, Morocco | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503424439) |
+| **DigiOutsource** | Junior Dynamics 365 Business Central Developer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4414593243) |
+| **FIVE Hotels and Resorts** | Intern - Artificial Intelligence · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502350660) |
+| **Medius** | PFE 2027 – RD-02 Mobile Web REST API Migration · PFE | Tunis | 2026-12-16 | [Employer ↗](https://career.medius.com/jobs/8833265-pfe-2027-rd-02-mobile-web-rest-api-migration) |
+| **Epitome Advisory** | Stage PFE – Développeur Full Stack React / Spring Boot · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501445949) |
+| **COLAS DIGITAL SOLUTIONS** | Stagiaire PFE - Equipe de développement SuccessFactors · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500700828) |
+| **Stellantis Middle East &amp; Africa** | PFE Internship – Data &amp; Artificial Intelligence · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500704628) |
+| **Renault Group** | Stagiaire Genie Industriel/ Informatique · Internship | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501480050) |
+| **The Shoprite Group of Companies** | Analytics Engineer I · Entry level | Brackenfell, Western Cape, South Africa | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502649753) |
+| **Peach Cars KE** | BI Analyst Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502620693) |
+| **NADIA** | Junior Data Automation Developer · Entry level | Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500373867) |
+| **Parsons Corporation** | AI Associate (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502725599) |
+| **ClearGrid** | QA Automation Engineer I · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501838477) |
+| **TALENTMATE** | Business Analytics and PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502674483) |
+| **MedTourEasy Ghaziabad** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500719857) |
+| **Why Hiring** | Junior Data Scientist · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500373993) |
+| **TAT IT Technolgies** | Junior Cloud DevSecOps Engineer-CI/CD &amp; Mobile Release Automation · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501447161) |
+| **TWMed** | un(e) stagiaire PFE : Développement d'un site web · PFE | Sfax, Tunisia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501146318) |
+| **Renault Canteleu** | Stagiaire Genie Industriel/ Informatique · Internship | Tangier Metropolitan Area, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503202920) |
+| **noon** | Software Developement Engineer 1 (Backend) · Entry level | Cairo, Egypt | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503095693) |
+| **noon** | DevOps Engineer 1 · Entry level | New Cairo, Cairo, Egypt | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503208061) |
+| **Famous Brands** | Data Analytics Graduate Programme · Graduate program | Midrand, Gauteng, South Africa | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503206025) |
+| **Brevan Howard** | 2027 Summer Internship Program - AI &amp; Quantitative Analyst, Abu Dhabi · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469922500) |
+| **CFTE - Centre for Finance, Technology and Entrepreneurship** | Artificial Intelligence Intern · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501148232) |
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433233279) |
+| **Mdtresy Medical Travel Pvt Ltd** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502123812) |
+| **MedTourEasy Jaipur** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502115183) |
+| **MedTourEasy Ghaziabad** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501119404) |
+| **New York University Abu Dhabi** | Junior Research Scientist in the Center for Interdisciplinary Data Science and Artificial Intelligence (CIDSAI) - Dr. Pierre Youssef · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442079356) |
+| **MedTourEasy Abu Dhabi** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497939633) |
+| **Deloitte** | Stage PFE - Conception et développement d’un outil de gouvernance des données · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501259077) |
+| **Deloitte** | Stage PFE - Développement d’une méthodologie intégrée d’AMOA, d’optimisation des parcours utilisateurs et d’assurance qualité des solutions digitales · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501246605) |
+| **Deloitte** | Stage PFE - Optimisation de programmes de réassurance à l’aide de l’IA générative · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250509) |
+| **Deloitte** | Stage PFE - Conception d’un modèle d’évaluation de la maturité digitale, des systèmes d’information et de la préparation à l’intelligence artificielle dans le secteur de l’éducation · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501251441) |
+| **Deloitte** | Stage PFE - Modélisation ECL/ IFRS9 et développement d'un SNI) · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501240749) |
+| **Deloitte** | Stage PFE - Stratégie d’adoption de l’IA dans les banques · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501256178) |
+| **A-GOS** | Applied AI &amp; Data Science Intern · Internship | Egypt | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499939647) |
+| **Innovations for Poverty Action** | Data Scientist I · Entry level | Nigeria | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501252401) |
+| **Innovations for Poverty Action** | Data Scientist I · Entry level | Kenya | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250450) |
+| **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501278280) |
+| **DP World** | Business Analytics &amp; PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953622) |
+| **MedTourEasy Dwarka** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499961387) |
+| **MedTourEasy Punjab** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499957053) |
+| **MedTourEasy Singapore** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500300294) |
+| **MedTourEasy AP** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501237411) |
+| **IT Security C&amp;T** | Junior Cyber Threat Intelligence Analyst-- Saudi National · Entry level | Al Khobar, Eastern, Saudi Arabia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501956319) |
+| **SMART Technology Solutions** | AI &amp; Data Trainee · Entry level | Cairo, Cairo, Egypt | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501787089) |
+| **Public Cloud Services - PCS** | Junior Microsoft Fabric &amp; Azure Data Engineer · Entry level | Giza, Al Jizah, Egypt | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500906684) |
+| **Smollan** | Information Technology Graduate · Entry level | City Of Johannesburg, Gauteng, South Africa | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499529669) |
+| **ELITE.Org** | Web Development Intern · Internship | Lagos State, Nigeria | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499574119) |
+| **MedTourEasy Navi Mumbai** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499554695) |
+| **MedTourEasy Singapore** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499551523) |
+| **Purples** | Data Acquisition &amp; AI Extraction intern · Internship | Sfax, Tunisia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500029113) |
+| **BMCE Capital** | Stage PFE Data Analyst RH H/F · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501074984) |
+| **FM Staff** | Remote Role - Junior Full Stack Developer · Entry level | Gauteng, South Africa | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500187807) |
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500159553) |
+| **Crewlia** | Software Engineer, New Grad (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501314496) |
+| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501303108) |
+| **MedTourEasy Delhi** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498748498) |
+| **MedTourEasy Dwarka** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500118509) |
+| **Crewlia** | Junior Machine Learning Engineer (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501304129) |
+| **Banque Centrale Populaire - BCP** | STAGE PFE - Développement d'outils et automatisation (H/F) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500678641) |
+| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity Business Continuity &amp; Resilience - Associate · Entry level | Cairo, Cairo, Egypt | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498754926) |
+| **PwC** | ETIC, Cybersecurity Business Continuity &amp; Resilience - Associate · Entry level | Cairo, Cairo, Egypt | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500877932) |
+| **Amazon** | 2027 Software Dev Engineer Intern - ZAF · Internship | Cape Town, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479056967) |
+| **Locate2u** | Junior Software Engineer · Entry level | City Of Cape Town, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500638288) |
+| **SAP Fioneer** | Graduate ABAP Developer South Africa (f/d/m) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499668035) |
+| **SAP Fioneer** | Graduate ABAP Developer South Africa (f/d/m) · Entry level | Pretoria, Gauteng, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499654777) |
+| **Sanlam** | Graduate Software Engineer: JG9 · Entry level | Bellville, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499730360) |
+| **HENSOLDT South Africa** | Junior Software Engineer · Entry level | Pretoria, Gauteng, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500816740) |
+| **Pedros Group** | Junior Full-Stack Software Engineer · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500473763) |
+| **SAP Fioneer** | Graduate ABAP Developer South Africa (f/d/m) · Entry level | Cape Town, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499659543) |
+| **Pernod Ricard** | Graduate Internship Programme · Internship | City Of Johannesburg, Gauteng, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498391878) |
+| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Frontend Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499711208) |
+| **Britam** | Backend Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500696465) |
+| **Britam** | Frontend Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500689926) |
+| **Britam** | Data Scientist Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500695515) |
+| **Tana** | Junior Tech Roles (IT, Software, QA, Data) – Tana Talent Pool · Entry level | Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500897174) |
+| **CIMMYT** | IRS26391 - Associate Scientist - Agricultural Intelligence and Geospatial AI · Entry level | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500603559) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-3.md)   ·   4 / 4
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-3.md)   ·   4 / 6   ·   [Next](africa-mena-5.md)

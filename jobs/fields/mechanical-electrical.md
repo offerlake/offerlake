@@ -1,11 +1,38 @@
 # Mechanical & Electrical
 
-220 listings   ·   Updated 28 December 2026
+247 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](mechanical-electrical-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Automotive · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378348400) |
+| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505242595) |
+| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Breda, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505255088) |
+| **ALTEN** | Stagiaire UAT - Recette · Internship | Fes, Fez-Meknès, Morocco | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000169252489) |
+| **Rocket Lab Corporation** | Electrical Engineer I · Entry level | Phoenix, AZ | 2026-12-29 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) |
+| **TotalEnergies** | Energy Data Portfolio Intern · Internship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482859396) |
+| **Arm** | GPU Hardware Intern · Internship | Lund, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489026535) |
+| **Micron Technology** | Intern EDG - Robotics UM exploration · Internship | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489003082) |
+| **Alfen** | Service Improvement Intern – Energy Storage Systems (ESS) · Internship | Almere, Flevoland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482127780) |
+| **Jobster** | Junior Mechanical Engineer - jouwtechniekbaan.nl · Entry level | Sassenheim, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505292891) |
+| **Lute** | Hardware Maintenance Intern · Internship | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086322) |
+| **The Manitowoc Company** | Intern - Safety, Energy, Envirement · Internship | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482141745) |
+| **Kirby Group Engineering** | Graduate Mechanical Engineer \| Europe · Entry level | Gävle, Gävleborg County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473755934) |
+| **SEGULA Technologies** | Ingénieur Junior – Génie Industriel / Génie Mécanique · Entry level | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496382083) |
+| **SEGULA Technologies** | Offre d’emploi : Technicien Génie Mécanique Junior (H/F) · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491587789) |
+| **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
+| **SEGULA Technologies** | Stage PFE – Technicien en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425394) |
+| **Anduril Industries** | 2027 Early Career Mechanical Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482128327) |
+| **Arcadis** | Graduate Electrical Engineer APM · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462214491) |
+| **BETWEEN Group** | Diseñador/a Mecánico/a Junior – Catia V5 · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471511289) |
+| **SEGULA Technologies** | Technicien Mécanique Junior · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500429345) |
+| **Discovery Limited** | Electrician TVET Intern · Internship | Sandton, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496460134) |
+| **The Boring Company** | Mechanical Engineer Internships · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507004127) |
+| **Parsons Corporation** | Co-op Trainee (Mechanical Engineering) (Saudi National) · Entry level | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506615679) |
+| **BNP Paribas** | Internship Robotics IT Hub · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002101) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 High Energy Rigs SW Engineer Intern. · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488589955) |
+| **Microsoft** | Research Internship - Robotics and Control · Internship | Cambridge, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506362212) |
 | **ArianeGroup** | STAGE- Ingénieure / Ingénieur Développement d’un Support Package pour la programmation d'un calculateur embarqué · Internship | Les Mureaux, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482933022) |
 | **InterDigital, Inc.** | Intern, Deep Learning for Perceptual and Color-Aware Energy-Efficient Images · Internship | Greater Rennes Metropolitan Area, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482763192) |
 | **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
@@ -69,32 +96,5 @@
 | **Bosch Group** | \[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
 | **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002) |
 | **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) |
-| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) |
-| **SpaceX** | New Graduate Engineer, Mechanical · Entry level | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002) |
-| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002) |
-| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002) |
-| **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002) |
-| **SpaceX** | New Graduate Engineer, Mechanical Design (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002) |
-| **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) |
-| **SpaceX** | New Graduate Engineer, Mechanical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002) |
-| **ALTEN** | Junior Project Manager - Energy · Entry level | Bridgwater, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168737847) |
-| **ALTEN** | Chef de projet industrialisation électrique F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168704529) |
-| **ALTEN** | Stage Edge Computing – Supervision Énergétique (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168185034) |
-| **CERN** | Junior Electrical Systems Asset Manager (EN-EL-MO-2026-253-GRAE) · Entry level | Geneva, GENEVA, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000166385956) |
-| **CERN** | Short Term Internship 2027 - Mechanical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159635099) |
-| **CERN** | Short Term Internship 2027 - Electronics Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159632039) |
-| **CERN** | Short Term Internship 2027 - Electrical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159628364) |
-| **Eurofins** | MBO Stage Mechatronica · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
-| **Eurofins** | Facilities Intern (Mechanical Systems &amp; Preventive Maintenance) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
-| **Avery Dennison** | Ausbildung Mechatroniker (m/w/d) - 2027 · Apprenticeship | Gotha, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000148738950) |
-| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168804152) |
-| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168805240) |
-| **KOSTAL Group** | Werkstudent Hardware-Entwicklung (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041762) |
-| **KOSTAL Group** | Werkstudent (m/w/d/kA) Hardwareentwicklung · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156012249) |
-| **KOSTAL Group** | Ausbildung Werkzeugmechaniker (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146149308) |
-| **KOSTAL Group** | Ausbildung Stanz- und Umformmechaniker (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146148958) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](mechanical-electrical-2.md)

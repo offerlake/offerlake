@@ -1,11 +1,15 @@
 # Civil Engineering
 
-9 listings   ·   Updated 28 December 2026
+13 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Glanua** | Civil Engineer Intern · Internship | Loughrea, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489264680) |
+| **HESTIM** | Offre de Stage PFE – Génie Civil- · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386588) |
+| **Amazon** | 【2029年卒 \| インターンシップ】Construction Manager Intern · Internship | Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506352433) |
+| **Stantec** | Graduate Civil Engineer - 2027 (ROI) · Entry level | Galway, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457437131) |
 | **Egis Group** | Intern, Construction Inspector · Internship | Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166459679) |
 | **SIXT** | Werkstudent EHS (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167234306) |
 | **SIXT** | Werkstudent Arbeitsschutz &amp; Sicherheitsmanagement (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166140539) |

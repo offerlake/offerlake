@@ -1,100 +1,100 @@
 # Asia
 
-1,652 listings   ·   Updated 28 December 2026
+1,815 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia.md)   ·   2 / 19   ·   [Next](asia-3.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia.md)   ·   2 / 21   ·   [Next](asia-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Grab** | Intern \[GIP\] - Marketing &amp; Partnership Execution (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168137832) |
-| **Grab** | Intern, People Experience · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000164490899) |
-| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
-| **Grab** | Intern, Commercial Enablement, Sales Enablement · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000149795174) |
-| **Lesaffre** | Junior Accountant · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165931654) |
-| **Western Digital** | Intern, Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167364669) |
-| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813459) |
-| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813359) |
-| **Western Digital** | Research Intern, Hardware Development Engineering (Studying Master's Degree) · Internship | Phra Nakhon Si Ayutthaya,, BangPa-in, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166809988) |
-| **Western Digital** | Internship - Test Equipment Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000164960570) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) |
-| **Western Digital** | Intern - Data Analytics · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) |
-| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
-| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
-| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
-| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
-| **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
-| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
-| **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) · Internship | Singapore, Central, Singapore | 2026-12-28 | [Employer ↗](https://motional.com/open-positions?gh_jid=8223062003) |
-| **Stripe** | Software Engineer, Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130883) |
-| **Stripe** | Software Engineer, New Grad · Entry level | Taiwan | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8202299) |
-| **Bosch Group** | \[Bosch HcP – Internship\] Production Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169084239) |
-| **Bosch Group** | Workshop Intern (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079849) |
-| **Bosch Group** | JMP-Trainee of Motor and Electronic Control (PT) · Entry level | Hangzhou, , China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079149) |
-| **Bosch Group** | Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA) · Internship | Khet Khlong Toei, Krung Thep Maha Nakhon, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971898) |
-| **Bosch Group** | \[SX/EIT-MM\] SAP Consultant Intern · Internship | Tân Bình, Thành phố Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971859) |
-| **Bosch Group** | \[QMM\] Quality Assurance Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168963039) |
-| **Bosch Group** | Junior Business digital Specialist\_ME · Entry level | Suzhou, Jiangsu, China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168868559) |
-| **Bosch Group** | \[SO\] Internship\_Translation-Requirement Management Support (Japanese + English required) · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168857529) |
-| **Bosch Group** | 【VM/BDO-JP】Internship at the Business Digital Office, Vehicle Motion · Internship | Yokohama, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168854089) |
-| **Bosch Group** | \[Internship\] Digital Engagement &amp; Operations Assistant Intern · Internship | Thành phố Hồ Chí Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168853259) |
-| **Bosch Group** | 【GS/PUI-JP】Internship at the GS PUI JP · Internship | Yokohama-shi, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168680679) |
-| **Bosch Group** | Intern, Sales Excellence Data Analyst · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168674009) |
-| **Bosch Group** | \[EMN\] Hardware Internship for High-Performance Computing Platform (3–6 Months) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
-| **Bosch Group** | \[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
-| **Bosch Group** | \[Internship\] Planning Support Intern (Logistics Planning - Japanese speaking) · Internship | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168372724) |
-| **Endava** | Junior Developer (C++/ Python) · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000168903620) |
-| **Endava** | Software Developer Intern (C++) · Internship | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000168170694) |
-| **Endava** | Junior Service Desk Analyst · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000167589710) |
-| **Endava** | Fresher/Junior C Developers (Network, Linux) · Entry level | Hanoi, Hanoi, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166485250) |
-| **Endava** | Junior Infrastructure Engineer · Entry level | Hanoi, Hanoi, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166416819) |
-| **Endava** | Junior Infrastructure Engineer · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166414201) |
-| **Endava** | JUNIOR DEVOPS ENGINEER · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165940049) |
-| **Endava** | Endava Internship Opportunities · Internship | Kuala Lumpur, Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165217469) |
-| **Endava** | Junior Software Engineer (C/C++, Linux) · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000163611539) |
-| **Endava** | Junior Cloud Native Developer · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000162003605) |
-| **Endava** | Junior C/C++ Software Engineer · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000160785749) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Mumbai, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168239479) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Chandigarh, CH, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165945660) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Ahmedabad, GJ, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165724739) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Kolkata, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165684569) |
-| **Delivery Hero** | Intern, Paid Social &amp; Paid Search · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168167322) |
-| **Delivery Hero** | Intern, Talent Acquisition · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000167353299) |
-| **Delivery Hero** | Intern, People Experience · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166892867) |
-| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
-| **Delivery Hero** | Intern, APAC Payroll · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166379783) |
-| **Delivery Hero** | Intern, Operations Excellence · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380409) |
-| **Delivery Hero** | Intern, QC Analytics · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166373469) |
-| **Delivery Hero** | Intern, IT Service Delivery · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166369723) |
-| **Delivery Hero** | Intern, Logistics Real Time Operations · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166119879) |
-| **Delivery Hero** | Intern, Business Development · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116846) |
-| **Delivery Hero** | Intern, Account Management · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116899) |
-| **Delivery Hero** | Intern, FBS (O2C Processes) · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165901939) |
-| **Delivery Hero** | Intern, People Partner · Internship | Bangsar South, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165689344) |
-| **Delivery Hero** | HR Intern · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165629348) |
-| **Ubisoft** | Junior 2D Artist · Entry level | Da Nang, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163140529) |
-| **Palantir** | Deployment Strategist, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8) |
-| **Palantir** | Forward Deployed Software Engineer, Internship - Commercial · Internship | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
-| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
-| **Palantir** | Software Engineer, Internship · Internship | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) |
-| **Palantir** | Software Engineer, New Grad · Entry level | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) |
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
-| **HelloFresh** | Junior Analytics Engineer · Entry level | Manila, Manila, Philippines | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8413409?gh_jid=8413409) |
-| **Netskope** | Information Technology Trainee · Entry level | Taguig, Taguig, Philippines | 2026-12-28 | [Employer ↗](https://www.netskope.com/company/careers/open-positions?gh_jid=8487386) |
-| **Avery Dennison** | Operations Apprentice · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000144234730) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108599) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108349) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108099) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107809) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107309) |
-| **Experian** | Software Engineer I (Contract) · Entry level | Cyberjaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000168167249) |
-| **Experian** | Software Engineering Intern · Internship | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161988609) |
-| **Experian** | Junior Buyer, Procurement · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155980229) |
-| **Experian** | Software Engineer I - (12 months contract) · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000141870709) |
-| **SGS** | IT Intern - IT Helpdesk · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167598929) |
-| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
-| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
-| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
+| **BlackRock** | 2027 Summer Internship Program - APAC · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482447143) |
+| **Macquarie Group** | Equities Data Analytics Intern – Client Strategy · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505063241) |
+| **AlixPartners** | Risk Advisory Intern · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404673925) |
+| **ERM** | Intern - ESG Advisory · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504270461) |
+| **Arcadis** | Arcadis 2027 Graduate Consultant (Hong Kong) · Entry level | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465536762) |
+| **GUM \| Your MPF &amp; EB Expert \| Hong Kong** | Consulting Associate (Relationship Management Trainee Program) · Graduate program | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505863477) |
+| **Arcadis** | Arcadis 2027 Graduate Project Manager (Hong Kong) · Entry level | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465531858) |
+| **Natixis Corporate &amp; Investment Banking** | Trainee, Client Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503671423) |
+| **BetterPaymentNetwork** | Client Onboarding Intern - (KYB / KYC / Operations) · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505324) |
+| **Societe Generale** | TRAINEE: COO Team Assistant - Risk Management · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474348160) |
+| **Natixis Corporate &amp; Investment Banking** | Trainee, Global Markets Credit Risk Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500967206) |
+| **CHANG &amp; CO.** | Legal Executive / Paralegal / Trainee Solicitor / Assistant Solicitor · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818663) |
+| **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
+| **Bosch Group** | \[QMM\] Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) |
+| **Bosch Group** | 设备维护工程师（电气/自动化方向）/Junior Maintenance Engineer\_PT · Entry level | Hangzhou, Zhejiang, China | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169183594) |
+| **Google** | Account Strategist, Engage, Google Customer Solutions (Vietnamese) · Entry level | Ho Chi Minh City, Ho Chi Minh, Vietnam | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/86474516451992262-account-strategist-engage-google-customer-solutions-vietnamese) |
+| **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
+| **iDWTeam** | JUNIOR AI ENGINEERS · Entry level | Thiruvananthapuram, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018260) |
+| **GE Vernova** | Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515023) |
+| **Infosys** | EDA Data Replication Platform (Junior Level) · Entry level | Hyderabad, Telangana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505814550) |
+| **KPMG Singapore** | Tax - Tax Reimagined \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456370077) |
+| **Applied Materials South East Asia** | College Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374905) |
+| **Lam Research** | Engineering Intern 1 · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576492) |
+| **Micron Technology** | Intern - RDA (Real-Time Defect Analysis) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463291845) |
+| **Brevan Howard** | 2027 Summer Internship Program – Trading, Singapore · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465641253) |
+| **Micron Technology** | Intern - Product Development Engineer · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457924312) |
+| **Deutsche Bank** | Technology intern - YTP · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472184137) |
+| **Singtel** | Forward Deployed Engineer Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482090511) |
+| **ByteDance** | Solutions Architect Graduate (BytePlus, Japan) - 2027 Start · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435849659) |
+| **IBM** | \[AI Foundation\]Research Student Intern · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463944949) |
+| **Marvell Technology** | Intern, Application Engineer · Internship | Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478994930) |
+| **GAIDOOR RECRUIT** | Data Architect (Junior / Mid-Level) \| Fintech SQL &amp; Data Management \| Tokyo Hybrid · Entry level | Greater Tokyo Area, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500099715) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480755500) |
+| **Vertiv** | Graduate Sales Pricing Analytics Analyst (Bid Management Track) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498520542) |
+| **Motorola Solutions** | Junior Chemical Data Analyst · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498289169) |
+| **AI Rudder** | Product Delivery - Intern(A147582) · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025036) |
+| **HABIB Group** | Internship Program · Internship | Ampang, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795054) |
+| **Applied Materials South East Asia** | College Intern · Internship | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374898) |
+| **Emerson** | 2027 R&amp;D Engineering Internship · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474583830) |
+| **AIA Digital+** | Intern, Process Transformation · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505857229) |
+| **Omterra** | Digital Engineering Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505559193) |
+| **FRND** | Associate Product Manager · Entry level | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506699924) |
+| **SpaceWire Tech** | Associate Product Manager - Growth &amp; Monetization · Entry level | Bengaluru South, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505056707) |
+| **Global PayEX** | Associate Product Manager – India and US Timings · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052872) |
+| **Grapes Worldwide** | Junior Graphic Designer · Entry level | New Delhi, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506680773) |
+| **Pivot Apparel** | Junior Print Designer: Apparel · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505551968) |
+| **Paper Plane Tales** | Junior Graphic Designer \[Social Media &amp; Video\] · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505054968) |
+| **HYPERLOOP CONSULTANCY GROUP** | Jr. Architect (Fresher / Exp.) · Entry level | Navi Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505084233) |
+| **Absolute Veritas** | Digital Marketing Internship in Faridabad · Internship | Faridabad, Haryana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506880448) |
+| **ZenCure Holistic Studio** | Marketing Intern – Digital Marketing &amp; Brand Promotion · Internship | Chennai, Tamil Nadu, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505867697) |
+| **Buildsy Retail Technologies** | Digital Marketing Internship in Dehradun · Internship | Dehradun, Uttarakhand, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506383001) |
+| **Fawrit Technologies** | Digital Marketing Intern - Content and social media · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297208) |
+| **Fawrit Technologies** | Digital Marketing Intern – Content &amp; Social Media · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505246555) |
+| **JVS Technologies Pvt. Ltd.** | Digital Marketing Intern · Internship | Ahmedabad, Gujarat, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504797813) |
+| **Scaler** | Community &amp; Brand Marketing Internship in Bangalore · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506660746) |
+| **EMIAC Technologies** | Social Media Marketing Internship in Jaipur · Internship | Jaipur, Rajasthan, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506614750) |
+| **Banter Marketo** | Performance Marketing Internship in Delhi, Netaji Subhash Place, Delhi, Rohini, Delhi, Delhi, Delhi, Delhi, Delhi, Delhi, Delhi, Pitampura, Delhi, Delhi, Delhi · Internship | Saraswati Vihar, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506887235) |
+| **Natchkin** | Marketing Intern · Internship | Chandigarh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505841542) |
+| **College KakshA** | DevOps Intern \| Docker \| CI/CD \| Cloud Deployment · Internship | India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505861039) |
+| **Bluebex** | Software Engineer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505050499) |
+| **LH2 AI Labs** | Automation Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505019065) |
+| **Johnson Controls** | Intern · Internship | Pune/Pimpri-Chinchwad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034851) |
+| **Seatrium** | Engineer, Engineering Digital Solutions (Management Trainee) · Graduate program | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498295818) |
+| **MediaTek** | \[2027 Internship\] Full Stack Software Engineer Intern · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456229641) |
+| **Rakuten Viki** | Intern, Apps · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466306468) |
+| **Standard Chartered Singapore** | 027 GBS Technology Graduate Singapore · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696243) |
+| **Alibaba Cloud** | Data Center Infrastructure Operations Engineer (Graduate Program)-Tokyo, Japan · Graduate program | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505043825) |
+| **DXC Technology** | ITO Intern - 2027 Intake · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497514495) |
+| **Tencent** | Tencent Cloud - Edge Platform Product Solutions Architecture Intern -Malaysia · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695263) |
+| **Dell Technologies** | Manufacturing IT Engineer Intern · Internship | Bukit Mertajam, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251083) |
+| **Tencent** | Tencent Cloud- Edge Platform Product Solutions Architecture Intern (3 months) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505285862) |
+| **ASTRI - Hong Kong Applied Science and Technology Research Institute** | ASTRI Summer Internship Programme 2027 · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504964062) |
+| **JD.COM** | JDY Program - Process Optimization Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580516) |
+| **VTAG Software** | Software Development Internship · Internship | Krishna, Andhra Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743942) |
+| **NXUS** | Full Stack Developer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504724979) |
+| **Bildx AI** | Full-Stack AI Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506655273) |
+| **Kovaan** | Software Engineering Intern (AI &amp; Full-Stack) – Remote · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753445) |
+| **Brick &amp; Bolt** | Intern - Full stack Development · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580553) |
+| **Merit &amp; Match** | Python Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504794330) |
+| **Brazen Group** | Software Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505006323) |
+| **Dexterz Technology** | Frontend Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583425) |
+| **Peacock Wholesale io** | Junior Software Engineer · Entry level | Akola, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504769947) |
+| **BEMI PRIME** | Junior Backend Engineer · Entry level | Delhi, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505570059) |
+| **EXL** | Associate - Business Analyst-Application Development-Backend Development · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446744290) |
+| **Sandal Tree soft** | Internship for Non IT Students in a Software Startup ( Pune Based Candidates ) · Internship | Haveli, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719256) |
+| **EXL** | Associate Developer - A1 (DE &amp; AI) · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747025) |
+| **MacroEdtech™** | Agentic AI Research &amp; Development Intern · Internship | Pune District, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504759226) |
+| **Fully Promoted India** | Artificial Intelligence (AI) Intern · Internship | Greater Chennai Area, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552310) |
+| **GRUNDFOS** | CBS CSU Associate AI Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482866225) |
+| **JPMorganChase** | Commercial &amp; Investment Bank - Payments Data Scientist Associate · Entry level | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491070313) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia.md)   ·   2 / 19   ·   [Next](asia-3.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia.md)   ·   2 / 21   ·   [Next](asia-3.md)

@@ -1,11 +1,16 @@
 # Data Engineering
 
-220 listings   ·   Updated 28 December 2026
+225 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-engineering-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rewire** | Junior Data Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498118612) |
+| **SAP** | Data Engineering Associate · Entry level | Dublin, County Dublin, Ireland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495742459) |
+| **YASH Technologies Middle East** | Associate Data Engineer - MDM Job · Entry level | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497374473) |
+| **Dun &amp; Bradstreet** | Data Engineer I (R-19281) · Entry level | Hyderabad, Telangana, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498144973) |
+| **Reply** | Graduate Data Engineer · Entry level | Manchester Area, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495188807) |
 | **BASE** | Junior Data Engineer · Entry level | United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497673919) |
 | **Accenture France** | Stage Data Engineer - F/H Clermont-Ferrand · Internship | Clermont-Ferrand, Auvergne-Rhône-Alpes, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496941590) |
 | **SymBio.** | (Junior) Data Engineer (m/w/d) · Entry level | Frankfurt Rhine-Main Metropolitan Area, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496930468) |

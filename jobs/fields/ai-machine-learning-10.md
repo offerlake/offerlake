@@ -1,11 +1,29 @@
 # AI & Machine Learning
 
-1,312 listings   ·   Updated 28 December 2026
+1,330 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Haystack** | Junior AI Developer · Entry level | United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499709072) |
+| **targetjobs UK** | Machine Learning Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499711150) |
+| **The University of Salford** | Artificial Intelligence and Computer Vision Engineer (KTP Associate position) · Entry level | Salford, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499645496) |
+| **Free-Work UK** | Junior AI Engineer · Entry level | City Of Westminster, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498364019) |
+| **Boldspace \| B Corp™** | Junior AI Engineer - Remote · Entry level | London, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499709909) |
+| **Wavelyt** | AI/ML Engineer – Junior · Entry level | England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498317269) |
+| **targetjobs UK** | AI Engineering Graduate · Entry level | London Area, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499656223) |
+| **Cdiscount** | STAGE - DATA SCIENTIST DEEP LEARNING &amp; RECOMMANDATION F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498741171) |
+| **Deloitte** | Stagiaire AI &amp; Data · Internship | La Défense, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499718097) |
+| **Dassault Systèmes** | STAGE - Ingénieur développement - Agent IA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466542848) |
+| **Schneider Electric** | Stage – Optimisation du Routage des Agents d’Intelligence Artificielle - H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500676837) |
+| **Wiremind** | AI Engineer - Internal Workflows (H/F) - Stage - Paris · Internship | Paris, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491450167) |
+| **ALTEN** | Stage Innovation : Ingénieur Intelligence Artificielle / Système · Internship | Sèvres, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499350497) |
+| **Munich Re** | AI Engineer Intern (Full Stack Developer) (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500855710) |
+| **Munich Re** | AI Engineer - Operations &amp; Process Intern (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500854744) |
+| **Volkswagen Algérie** | Internship/Master's Thesis Generative AI for Autonomous Driving (f/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500809413) |
+| **Volkswagen Group** | Praktikum / Abschlussarbeit (Master) Generative KI für autonomes Fahren (w/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499648440) |
+| **Volkswagen Group** | Internship/Master's Thesis Generative AI for Autonomous Driving (f/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499644540) |
 | **23DATA** | Junior Data &amp; AI Engineer m/w/d - remote - deutschlandweit · Entry level | Berlin, Berlin, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498721968) |
 | **SAS** | CareerStart@SAS 2027 -AI and Analytics System Engineer Public-intern · Internship | Frankfurt, Hesse, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500849635) |
 | **Bliro** | Internship - AI GTM (m/f/d) · Internship | Munich, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498749001) |
@@ -78,23 +96,5 @@
 | **Tencent** | AI Engineer Intern · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499325263) |
 | **Clifford Capital** | Project Intern, AI &amp; Data Analytics (Jan to Jun 2027) · Internship | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497938631) |
 | **Plaud** | Applied AI Engineer Intern SG · Internship | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499337786) |
-| **TNG Digital** | Associate Specialist, AI Engineer · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500259433) |
-| **LeafIoT Technology Limited 樹聯綠碳科技有限公司** | Student Intern - Software &amp; AI Engineering (Global Urban Forestry &amp; Digital Twins) · Internship | Hong Kong, Hong Kong | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499337814) |
-| **STMicroelectronics** | Product Validation AI Engineering Intern · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499409762) |
-| **Seagate Technology** | AI Machine Learning Intern · Internship | Londonderry, Northern Ireland, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496482913) |
-| **Wayve** | Research Scientist Intern - GAIA World Models · Internship | London, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499856891) |
-| **Reply** | Graduate AI Software Developer · Entry level | London Area, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497448284) |
-| **targetjobs UK** | Undergraduate - Data Analytics &amp; AI · Entry level | Bracknell, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499012110) |
-| **Multiverse** | AI Engineer I (Conversational Inteligence) · Entry level | London Area, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497433490) |
-| **Sanofi** | stage 6 mois développeur logiciel intelligence artificielle · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499869099) |
-| **Groupe SII** | Stage - Développeur Full Stack C# / Angular IA (H/F) · Internship | Strasbourg, Grand Est, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499882824) |
-| **OLVEA** | Stagiaire Intelligence Artificielle Appliquée (H/F) · Internship | Fécamp, Normandy, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499415026) |
-| **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Ingénierie des Données - Conversion de Messages et Ontologies F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498694570) |
-| **DEEP** | Stage de fin d’études – IA appliquée à l’observabilité et à la performance des bases de données F/H · PFE | Levallois-Perret, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497403435) |
-| **ALTEN** | Stage Innovation : Ingénieur Intelligence Artificielle / Computer Vision · Internship | Sèvres, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498691973) |
-| **Sopra Steria Next** | Stage - Ingénieur IA Générative - AI4B - Strasbourg · Internship | Schiltigheim, Grand Est, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500022041) |
-| **Comutitres** | STAGE \_Développeur de Solutions d’Intelligence Artificielle Générative · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498602626) |
-| **Airbus Defence and Space** | intern (d/f/m) AI-Driven Aerodynamic Simulations · Internship | Manching, Bavaria, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496879441) |
-| **Concept Reply GmbH** | Praktikant (m/w/d) Multi-Agent Orchestration &amp; AI Engineering · Internship | Munich, Bavaria, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497421387) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)

@@ -1,11 +1,47 @@
 # United Kingdom
 
-771 listings   ·   Updated 28 December 2026
+807 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk-7.md)   ·   8 / 9   ·   [Next](uk-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SoCode Recruitment** | Graduate AI Research Engineer · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497512478) |
+| **Candour** | Junior Software Engineer · Entry level | Bradford, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498549123) |
+| **Hawksworth** | Engineer (Snr Associate level) - .NET, C#, Azure, AI - London (Hybrid) - £50k - £62k + Bonus + 21% pension + package · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497521981) |
+| **targetjobs UK** | SAP Graduate Technology Consultant Programme September 2027 · Entry level | Brighton, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497520789) |
+| **Archer** | Quantitative Analytics Associate Graduate Programme 2027 London · Graduate program | London, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498874454) |
+| **targetjobs UK** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting &amp; Reinsurance Analytics · Graduate program | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495747803) |
+| **PwC UK** | Contract Data &amp; Analytics – Associate · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497559651) |
+| **Morgan Stanley** | Automation Engineer - Data Engineering - Associate · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463832385) |
+| **Jumpstart** | AI &amp; Automation Associate at VC backed AI Consultancy startup (£45-55k) · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498512647) |
+| **Rolls-Royce** | Associate Cloud Security Engineer · Entry level | Derby, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498574159) |
+| **CyPro** | Graduate SOC Analyst · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496150395) |
+| **Archer** | Global Cybersecurity Education and Awareness Associate · Entry level | Bournemouth, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498882321) |
+| **Proactive.IT Appointments Ltd.** | Junior Cyber Security Analyst · Entry level | Aylesbury, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498534057) |
+| **Pfizer** | AI Application Developer Undergraduate · Entry level | Tadworth, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498188872) |
+| **Mistral** | Applied Scientist (Internship) · Internship | London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498251845) |
+| **Omterra** | Data Science / Computer Science Intern · Internship | Lincoln, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497126671) |
+| **NewSpace Technical** | Junior GoLang Engineer · Entry level | Greater Edinburgh Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497181751) |
+| **targetjobs UK** | Software Developer Graduate · Entry level | Cambridge, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495769586) |
+| **NewSpace Technical** | Junior Cloud Engineer · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497194234) |
+| **Amentum** | Graduate Computer Science &amp; AI Engineer · Entry level | London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498297128) |
+| **Thames Valley Police** | Junior Digital Intelligent Automation Developer · Entry level | Kidlington, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497130710) |
+| **targetjobs UK** | Data Science Internship 2027 · Internship | Tottenham, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497194199) |
+| **Inspiring Search** | Data Science Intern · Internship | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498140025) |
+| **targetjobs UK** | Data Science Internship 2027 · Internship | Newcastle Upon Tyne, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496918486) |
+| **Johnson &amp; Johnson Innovative Medicine** | Summer Intern - Statistics &amp; Decision Sciences · Internship | Maidenhead, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498213045) |
+| **TikTok** | Data Analyst Intern (TikTok-LIVE) - 2027 Start · Internship | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497382714) |
+| **SOCOTEC UK &amp; Ireland** | Part Time AI Internship · Internship | Altrincham, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497181131) |
+| **Expedia Group** | Data Scientist I, Competitive Intelligence · Entry level | London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497325562) |
+| **Marshmallow** | Junior Pricing Data Scientist · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497301965) |
+| **TikTok** | AI Data Operation Graduate (TikTok LIVE) - 2027 Start · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497381741) |
+| **Synapx** | Graduate Data &amp; AI Engineer · Entry level | Greater London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498176631) |
+| **IBM** | Data Scientist Associate · Entry level | Leicester, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495711451) |
+| **IBM** | Data Scientist Associate · Entry level | Manchester, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495719119) |
+| **Immunocore** | Year in industry placement \| Research Operations &amp; Programme Management · Internship | Oxford, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497359137) |
+| **Avencia Talent Solutions** | Associate Data Engineer · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495488718) |
+| **GIOS Technology** | Junior Snowflake Data Engineer · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498128585) |
 | **Mistral** | Associate AI Deployment Strategist · Entry level | London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498269173) |
 | **Aptura** | AI Operations Intern · Internship | London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497343431) |
 | **Rolls-Royce** | Associate Cloud Platform Engineer (Terraform) · Entry level | Derby, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498267378) |
@@ -60,41 +96,5 @@
 | **TPP** | Graduate AI and Machine Learning Software Engineer · Entry level | Horsforth, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496616622) |
 | **Acturis Limited** | Graduate Integration Developer, Birmingham · Entry level | Birmingham, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494822679) |
 | **RaptorTech Recruitment** | Junior PHP Developer · Entry level | Ipswich, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496599765) |
-| **Defence Infrastructure Organisation (DIO)** | Junior Software Developer · Entry level | Hereford, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496505800) |
-| **Leonardo** | Graduate Test Software Engineer · Entry level | Newcastle Upon Tyne, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479916009) |
-| **targetjobs UK** | Graduate AI and Machine Learning Software Engineer · Entry level | Leeds, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496608478) |
-| **The University of Edinburgh** | Junior Web Developer · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494861308) |
-| **targetjobs UK** | Cloud Operations &amp; Infrastructure Graduate · Entry level | Londonderry, Northern Ireland, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496617600) |
-| **Vertiv** | Placement Student - Software Engineering · Internship | Londonderry, Northern Ireland, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497235536) |
-| **EY** | AI Tax Technology Transformation Summer Internship - July 2027 intake · Internship | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496771483) |
-| **Atrium (EMEA)** | Interns – Biostatistics – Data Science – Uxbridge · Internship | Uxbridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497031893) |
-| **UK National Audit Office** | Data Science Internship · Internship | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496719921) |
-| **Hastings Direct** | Data Science Graduate · Entry level | Leicester, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496532262) |
-| **Compare the Market** | Data Science Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496775060) |
-| **Frontier Economics** | 2027 Junior Data Scientist - London · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496228376) |
-| **Compare the Market** | Data Science Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496764690) |
-| **Hastings Direct** | Data Science Graduate · Entry level | Bexhill, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496535083) |
-| **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting – Modelling and Technology · Graduate program | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489184464) |
-| **targetjobs UK** | 2027 Industrial Placement Programme · Internship | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496618669) |
-| **National Grid** | Graduate Reporting Analyst, Strategic Infrastructure, Warwick · Entry level | Warwick, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487194243) |
-| **Robert Half** | Junior Data Engineer · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494850681) |
-| **Compare the Market** | Data Engineering Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496765634) |
-| **Compare the Market** | Data Engineering Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496765633) |
-| **CPS Group (UK) Limited** | Junior Data Engineer · Entry level | Cardiff, Wales, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496759786) |
-| **RedTech Recruitment** | Data Engineer – Graduate Considered · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494832565) |
-| **Hastings Direct** | Data Engineering Graduate · Entry level | Leicester, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496530460) |
-| **Hastings Direct** | Data Engineering Graduate · Entry level | Bexhill, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496535066) |
-| **Amentum** | Graduate Digital, Data &amp; Cyber Engineer · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496596038) |
-| **Amentum** | Graduate Digital, Data &amp; Cyber Engineer · Entry level | Cardiff, Wales, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496594129) |
-| **Compare the Market** | Machine Learning Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496760755) |
-| **Compare the Market** | Machine Learning Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496773191) |
-| **Compare the Market** | AI Engineering Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496772207) |
-| **Compare the Market** | AI Engineering Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496770459) |
-| **Axon** | Site Reliability Engineer I · Entry level | London, England, United Kingdom | 2026-12-01 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7631390003) |
-| **Defence Infrastructure Organisation (DIO)** | Digital Leadership Graduate Scheme – Cyber Risk Management · Graduate program | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496508532) |
-| **NHS England** | Junior Cyber Security Analyst (Security Officer) · Entry level | Exeter, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496743560) |
-| **Amentum** | Graduate Digital, Data &amp; Cyber Engineer · Entry level | Risley, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496596037) |
-| **Defence Infrastructure Organisation (DIO)** | Cyber Risk Associate · Entry level | Corsham, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496525029) |
-| **IBM** | Software Developer Intern 2027 (12 month Placement) · Internship | Hursley, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494535178) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk-7.md)   ·   8 / 9   ·   [Next](uk-9.md)

@@ -1,11 +1,39 @@
 # France
 
-1,276 listings   ·   Updated 28 December 2026
+1,304 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france.md)   ·   2 / 15   ·   [Next](france-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Egis Group** | Alternant - Ingénieur d’Études Traitement des Eaux H/F · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164556209) |
+| **Egis Group** | Internship / AI &amp; Automation Engineer – Innovation F/M · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
+| **Egis Group** | Stage BAC+5 - Ingénieur Géotechnique – Terrassement d’infrastructure linéaire ferroviaire H/F · Internship | Seyssins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164259599) |
+| **Lesaffre** | Data Assessment &amp; Governance Internship in Product Compliance Department (6 months starting from February / March 2027) - M/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168244515) |
+| **Lesaffre** | STAGE MARKETING DE 3 à 6 MOIS - MAISONS-ALFORT · Internship | Maisons-Alfort, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168201359) |
+| **Lesaffre** | Stage R&amp;D (3 mois à partir de février 2026) – H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167728779) |
+| **Lesaffre** | Stage : Assistant Qualité (H/F) - 4 à 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167273175) |
+| **Lesaffre** | Automated Benchmarking of a DIA Proteomics Pipeline \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000166439159) |
+| **Lesaffre** | STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165772899) |
+| **Lesaffre** | Chargé(e) de missions RH Talent Management – stage 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164749469) |
+| **Lesaffre** | Stage R&amp;D - Développement de méthodes de caractérisation de probiotiques (6 mois à partir de février / mars 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164253709) |
+| **Lesaffre** | INSTRUCTIONAL DESIGN INTERNSHIP (M/F) 6 months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161523689) |
+| **Lesaffre** | CRM &amp; Lesaffre &amp; Me Internship (6 months) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161515768) |
+| **Lesaffre** | Stage Qualification composé agro-alimentaire (6 mois) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000160257549) |
+| **Lesaffre** | Stage Recherche en biologie cellulaire (6 mois à partir de janvier 2027) - H/F · Internship | Seysses, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000159692176) |
+| **Lesaffre** | Stage Ingénieur – Sécurité industrielle, consignation &amp; performance maintenance – F/H · Internship | Loches, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000158748689) |
+| **Lesaffre** | Genome-Scale Metabolic Modelling of Industrial Microbes \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000157867139) |
+| **Lesaffre** | Stage - Chargé(e) de Mission Marketing (H/F) · Internship | Beaucouzé, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154418500) |
+| **Lesaffre** | Internship - Strategy and M&amp;A Analyst (6 months starting January 2027) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154051230) |
+| **Lesaffre** | STAGE ASSISTANT CHEF DE PRODUITS/MARQUES (H/F) - 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000153797629) |
+| **Lesaffre** | Stagiaire R&amp;D - Caractérisation fonctionnelle de parois et extraits de levures - 6 mois (H/F) · Internship | Marquette-lez-Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000152858282) |
+| **Lesaffre** | Stage Recherche en Immunologie du porc (6 mois à partir de janvier/février 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000151910000) |
+| **Lesaffre** | Alternance Chargé(e) de Produit Marketing – Santé Globale (F/H) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000149061799) |
+| **Lesaffre** | Data Analyst Internship (M/F) - 6 Months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
+| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162116229) |
+| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061769) |
+| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162059610) |
+| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061051) |
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061249) |
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061099) |
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060644) |
@@ -68,33 +96,5 @@
 | **MAZARS** | Analyste Junior - Forward Deployed Software Engineer -2027 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166506090) |
 | **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
 | **MAZARS** | Auditeur financier - Stage de fin d'études -Strasbourg - Janvier 2028 H/F · PFE | Strasbourg, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165763125) |
-| **MAZARS** | Collaborateur(trice) Expertise Comptable Junior 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165536089) |
-| **MAZARS** | Apprenti Collaborateur Expertise Comptable 2027 (H/F) · Apprenticeship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165535949) |
-| **MAZARS** | Stagiaire en Evaluation Immobilière - Janvier 2027 H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165535829) |
-| **MAZARS** | Alternant Auditeur Financier - Rouen - Septembre 2027 H/F · Internship | Rouen, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164996664) |
-| **MAZARS** | Alternance Expertise Comptable - Le Havre - Septembre 2027 H/F · Internship | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164998534) |
-| **MAZARS** | Alternant Auditeur Financier - Le Havre - Septembre 2027 H/F · Internship | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165000689) |
-| **MAZARS** | Auditeur Financier Junior - Le Havre - Septembre 2027 H/F · Entry level | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165000199) |
-| **MAZARS** | Stagiaire de fin d'études Auditeur financier Assurance - Paris - à partir de janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164055267) |
-| **MAZARS** | Gestionnaire de paie junior SEM - Reims - Décembre 2026 - CDD (H/F) · Entry level | Bezannes, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164032071) |
-| **MAZARS** | AMOA SIRH Junior 2026-27 - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000163707778) |
-| **MAZARS** | Collaborateur Comptable Junior - Le Havre - 2026 H/F · Entry level | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000162737409) |
-| **MAZARS** | Consultant Junior Tech Risk &amp; IT M&amp;A – Tech4Value (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000161333079) |
-| **MAZARS** | Consultant Junior Cybersécurité - 2026 - Paris - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159433489) |
-| **MAZARS** | Stagiaire de fin d’études Tech Risk &amp; IT M&amp;A – Tech4Value 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159427189) |
-| **MAZARS** | Stagiaire - Expertise comptable – Lille – Janvier 2028 H/F · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159144465) |
-| **MAZARS** | Junior Expertise Comptable - Lille – Sept / Nov 2027 - H/F · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159144599) |
-| **MAZARS** | Alternance - Expertise comptable – Lille – Septembre 2027 H/F · Apprenticeship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159141809) |
-| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159140299) |
-| **MAZARS** | Alternant Auditeur Financier - Lille - Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159132125) |
-| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Janvier 2028 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159129578) |
-| **MAZARS** | Auditeur Financier Junior - Lille - Septembre 2027 (H/F) · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159124677) |
-| **MAZARS** | Stage de fin d’études ou césure (6 mois) – Analyste Corporate Finance M&amp;A - début 2027 - H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158515130) |
-| **MAZARS** | Forvis Mazars Avocats - Stage de fin d'études - Mobilité internationale et fiscalité individuelle– Début 2027 - Lyon - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158493129) |
-| **MAZARS** | Collaborateur Comptable - Junior - H/F - Bordeaux · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156830919) |
-| **MAZARS** | Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156346029) |
-| **MAZARS** | Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155802437) |
-| **MAZARS** | Stage Expertise Comptable - Caen - Janvier/février 2027 H/F · Internship | Bretteville-sur-Odon, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155426929) |
-| **MAZARS** | Stage final élève/avocat - Droit Fiscal - 26/27 - F/H · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000153786144) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france.md)   ·   2 / 15   ·   [Next](france-3.md)

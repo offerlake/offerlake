@@ -1,11 +1,19 @@
 # United States
 
-547 listings   ·   Updated 28 December 2026
+555 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
+| **Robinhood** | Product Design Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
+| **Robinhood** | Product Regulatory and Privacy Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
+| **Robinhood** | Security Risk Management Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
+| **Robinhood** | Software Engineering Intern, iOS (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
+| **SpaceX** | Apprentice Controls Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8676188002?gh_jid=8676188002) |
+| **SpaceX** | Apprentice Fabrication Technician - 2nd Shift · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8685947002?gh_jid=8685947002) |
+| **SpaceX** | Apprentice Weld Support Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8922265002?gh_jid=8922265002) |
 | **SpaceX** | Entry-Level Production Technician, PCBA · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002) |
 | **SpaceX** | Jr. Sous Chef · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8875741002?gh_jid=8875741002) |
 | **SpaceX** | Jr. Sous Chef - Temporary (Bastrop) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
@@ -88,13 +96,5 @@
 | **Red Bull** | 2027 Internship, Summer - Control Room Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524060) |
 | **Red Bull** | 2027 Internship, Summer - Event Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524519) |
 | **Red Bull** | 2027 Internship, Summer - Data Analytics &amp; CRM · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
-| **Red Bull** | 2027 Internship, Summer - RBII Team Analysis · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
-| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
-| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
-| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269449) |
-| **Red Bull** | Sales Trainee · Entry level | Ogden, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269239) |
-| **Red Bull** | Sales Trainee · Entry level | Wilmington, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167256369) |
-| **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091081) |
-| **Red Bull** | 2027 Internship, Summer - Box Office · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091189) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-2.md)   ·   3 / 7   ·   [Next](united-states-4.md)

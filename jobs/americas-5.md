@@ -1,11 +1,22 @@
 # Americas
 
-666 listings   ·   Updated 28 December 2026
+677 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166436920) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166438809) |
+| **Red Bull** | Sales Trainee · Entry level | Irwindale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166298160) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166286115) |
+| **Red Bull** | Inside Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166054637) |
+| **Red Bull** | Sales Trainee · Entry level | Tulsa, OK, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166050949) |
+| **Red Bull** | Sales Trainee · Entry level | Eagan, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166044249) |
+| **Red Bull** | Sales Trainee · Entry level | Weston, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166025851) |
+| **Red Bull** | Sales Trainee · Entry level | Worcester, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165837870) |
+| **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
+| **Red Bull** | Sales Trainee · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
 | **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165342589) |
 | **Red Bull** | Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165096839) |
 | **Red Bull** | Sales Trainee - Contract · Entry level | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164889243) |
@@ -85,16 +96,5 @@
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | **Roblox** | \[2027\] Security Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | **Roblox** | \[2027\] Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) |
-| **Roblox** | \[2027\] Software Engineer, Rendering - Early Career · Entry level | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
-| **Roblox** | \[Summer 2027 Canada\] Software Engineer Intern, Engine · Internship | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
-| **Rubrik Job Board** | Product Growth Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
-| **Rubrik Job Board** | Product Management Intern (Identity Resilience), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
-| **Rubrik Job Board** | Product Management Operations Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) |
-| **Rubrik Job Board** | Product Management Strategy Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
-| **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 · Internship | Austin, TX | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
-| **Rubrik Job Board** | Software Engineering Intern, Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
-| **Waymo** | 2027 Summer Intern, MBA, Operations Planning · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8165014) |
-| **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner · Internship | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8198582) |
-| **Waymo** | 2027 Summer Intern, MBA, Strategic Finance · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8197014) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)

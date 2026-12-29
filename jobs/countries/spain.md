@@ -1,11 +1,84 @@
 # Spain
 
-233 listings   ·   Updated 28 December 2026
+306 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](spain-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](spain-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Douglas** | Iberia Junior Finance · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826149) |
+| **Universia España** | Junior Financial Transactions Analyst- EY GDS Spain - Hybrid · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504286404) |
+| **Deloitte** | Junior Contabilidad y Finanzas · Entry level | Greater Bilbao Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444591746) |
+| **Ebury** | Junior Operations Analyst · Entry level | León, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437839315) |
+| **KPMG España** | Graduate Program Strategy &amp; Value Creation - Strategy Madrid - Septiembre 2027 · Graduate program | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505030199) |
+| **CON&amp;SEL15, Consultoría y Selección** | Analista Funcional Junior Contabilidad · Entry level | Tres Cantos, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504780353) |
+| **Talenom España** | Prácticas Fiscal-contable · Internship | Oviedo, Principality Of Asturias, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505843796) |
+| **AXA** | Financial Controlling &amp; Performance Management Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442720791) |
+| **EY** | Intern - Assurance - LP -SC, BOL 1 · Internship | Bo, Principality Of Asturias, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818013) |
+| **EY** | Prácticas Auditoría Sector Público · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471989789) |
+| **Deloitte** | Glow UP \| Prácticas Assurance Sector Público Madrid · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495798194) |
+| **Zurich Insurance** | Group Functions - Intern Auditor · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481367437) |
+| **PwC España** | ASS \| Prácticas o Recién graduados Auditoría Financiera PwC Andorra · Internship | Greater Madrid Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480065718) |
+| **Zurich Insurance** | Group Functions - Intern Auditor · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481377000) |
+| **Deloitte** | Glow Up \| Prácticas Auditoría Valladolid Febrero 2027 · Internship | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495710215) |
+| **Remote and Talent** | Consultor de innovación junior · Entry level | Greater Barcelona Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506815626) |
+| **KPMG España** | Junior Tax Consultant - IVA / Tributación Indirecta BCN · Entry level | L'Hospitalet De Llobregat, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495716288) |
+| **Atradius** | Analista de Riesgos Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495732672) |
+| **ELMUNDODELBECARIO** | Prácticas de legal y Relaciones Laborales · Internship | Terrassa, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504777959) |
+| **KPMG España** | Prácticas Graduate Program Abogados Legal Mercantil Palma - Septiembre 2027 · Internship | Palma, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488532893) |
+| **Soluciona Mi Deuda** | Prácticas Jurídicas – Departamento Concursal · Internship | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490356695) |
+| **AXA** | Legal Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464356538) |
+| **KPMG España** | Graduate Program Abogados - Prácticas Tax CTS - Septiembre 2027 Las Palmas · Internship | Las Palmas De Gran Canaria, Canary Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504788962) |
+| **Sysmex España** | Public Tenders and Legal &amp; Compliance trainee · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506399831) |
+| **Deloitte** | Junior / Beca en Deloitte Legal - Málaga - Septiembre 2027 · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445508699) |
+| **Deloitte** | Junior/Beca en Deloitte Legal - Sevilla - Septiembre 2027 · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445512597) |
+| **GamblingCareers.com** | Junior Product Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506881630) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498586535) |
+| **Mitsui Chemicals Group** | Internship Analyst Automated Driving (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478470094) |
+| **Cuatrecasas** | Prácticas IT: Inteligencia Artificial · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490394071) |
+| **Mitsui Chemicals Group** | Internship Data Tooling Engineer (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478448949) |
+| **Ericsson** | Change Maker Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408688187) |
+| **Zelestra** | M&amp;A Intern · Internship | Bilbao, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506353373) |
+| **hiberus** | Ingeniero o ingeniera de Ciberseguridad Junior · Entry level | Greater Madrid Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691402) |
+| **Digital Profiles** | Consultor/a júnior en ciberseguridad e IA · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505005862) |
+| **SKLUM** | Planificador/a de aprovisionamiento junior · Entry level | Gandía, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505868802) |
+| **Michael Page** | Administrativo de Logistica Junior con Inglés alto · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786940) |
+| **Ecolab** | Supply Planning Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490366835) |
+| **Empowering Knowledge Automotive S.L.U** | Ingeniero/a Junior - Automoción · Entry level | Martorell, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009841) |
+| **Mondelēz International** | Taste The Future Engineering &amp; Operations Leadership Graduate Program – Viana, Spain – September 2026 · Graduate program | Viana, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420289610) |
+| **Iddtek - Talento al Servicio de la Industria** | Ingeniero/a de Mantenimiento Junior · Entry level | Barakaldo, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502023052) |
+| **Serveo** | Ingeniera/o de Mantenimiento Junior - Madrid · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505881126) |
+| **Amazon** | Graduate Engineering Manager · Entry level | Figueres, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506835876) |
+| **Henkel** | Intern Maintenance Aero · Internship | Montornès Del Vallès, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506840248) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 INTERNSHIP PROJECTS ASSEMBY LINE A400M RETRO · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488902495) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 Eurodrone Process Engineer Intern · Internship | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488596843) |
+| **Valeo** | Prácticas Ingeniero/a de Métodos · Internship | Zaragoza, Aragon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4179101139) |
+| **CONSTRUCCIONES HISPANO GERMANAS SA** | Ingeniero/a o Arquitecto/a Junior – Obra Residencial · Entry level | Oliva, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505181540) |
+| **Grupo Lantania** | TÉCNICO OFERTAS JUNIOR OBRA CIVIL DG ENERGÍA · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505073817) |
+| **WSP en España** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505870474) |
+| **AniCura** | Veterinario/a Junior - AniCura Alhaurín (Málaga) · Entry level | Alhaurín El Grande, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478987692) |
+| **SEGULA Technologies** | Project Manager Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483588526) |
+| **BETWEEN Group** | Diseñador/a Mecánico/a Junior – Catia V5 · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471511289) |
+| **SEGULA Technologies** | Ingeniero/a Junior de Diseño NX · Entry level | Aranjuez, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470908444) |
+| **SEGULA Technologies** | Diseñador/a Junior Catia V5 · Entry level | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472153881) |
+| **WSP in Canada** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862708) |
+| **WSP in Canada** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862707) |
+| **Blent** | Marketing &amp; Growth Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507031124) |
+| **Opella** | Marketing Intern Iberia · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498522135) |
+| **ARKANA - La empresa de las Apps** | Prácticas en MUAK (Publicidad) · Internship | Region Of León, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506806969) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 PRODUCT MARKETING INTERN. #Discover I 2026-2027 · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488904445) |
+| **Fencia** | Becario de marketing · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015919) |
+| **Enhol Group** | TRAINEE GESTOR/A DE CONTENIDOS DIGITALES · Entry level | Tudela, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505040413) |
+| **The British College of Gavà** | Social Media Internship · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429797040) |
+| **JDE Peet's** | Trade Marketing Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495794551) |
+| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505846553) |
+| **AXA** | HR &amp; Communication Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492063154) |
+| **Four Seasons** | Communication Intern (PBX) - Four Seasons Resort Mallorca at Formentor (2027) · Internship | Baleares, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499459919) |
+| **dentsu** | Programa de prácticas - Boost Camp Dentsu Media · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489019636) |
+| **Axpo Group** | Digital transformation PMO Intern(f/m/d) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465036006) |
+| **METRICA** | Desarrollador/a SAP ABAP Junior \| S/4HANA · CFM/TRM · CDS y OData 100% REMOTO · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505590132) |
+| **BNP Paribas** | Internship Robotics IT Hub · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002101) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 High Energy Rigs SW Engineer Intern. · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488589955) |
 | **Analog Devices** | FY27 Engineering Intern – Hardware, Software &amp; Systems · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454603436) |
 | **Analog Devices** | Software Quality Assurance (SQA) Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488962236) |
 | **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418832553) |
@@ -23,78 +96,5 @@
 | **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
 | **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
-| **Delivery Hero** | Backend Engineer I (They/She/He) · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166713649) |
-| **Delivery Hero** | Junior Occupational Health and Safety · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451674) |
-| **Delivery Hero** | Junior PRL · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
-| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989) |
-| **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
-| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
-| **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
-| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
-| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
-| **Devoteam** | Becario Managed Services · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167621759) |
-| **Devoteam** | Becari@ Atlassian Consultant · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000159421154) |
-| **KOSTAL Group** | Student Program Departamento Compras (all genders) · Internship | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163656119) |
-| **KOSTAL Group** | Técnico/a Junior de Mejora Continua (All genders) · Entry level | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162021790) |
-| **Monolithic Power Systems** | Software Engineer - New Grad · Entry level | Barcelona, Catalonia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464477941) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Health Management and Predictive Analytics Engineer Internship · Internship | Getafe, Community Of Madrid, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488590967) |
-| **CAF (Construcciones y Auxiliar de Ferrocarriles)** | Prácticas Ingeniería \| IA · Internship | San Sebastián, Basque Country, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481393010) |
-| **Devoteam** | Data &amp; BI Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481685449) |
-| **Lutech** | Junior Cloud &amp; Software Operations Analyst · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497538765) |
-| **Crisalix** | Ai Automation &amp; Prototyping Intern ( Location: -Barcelona-Spain/ Dubai-Uae /Lausanne- Switzerland) · Internship | Málaga, Andalusia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501371) |
-| **Datadog** | Software Engineering Intern · Internship | Madrid, Spain | 2026-12-26 | [Employer ↗](https://careers.datadoghq.com/detail/8114161?gh_jid=8114161) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Software Engineering DevOps, Test Automation &amp; AI Agents Intern · Internship | Getafe, Community Of Madrid, Spain | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488598753) |
-| **HP** | Project Management &amp; Business Analytics Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506188576) |
-| **Monolithic Power Systems** | Software Engineer Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482150344) |
-| **Fever** | Graduate Software Engineer · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455267769) |
-| **HP** | Business Intelligence &amp; Data Analytics Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506193479) |
-| **Zenova** | Analytics Engineer (Junior) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503826071) |
-| **Kosmos** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504698011) |
-| **Kings League** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505943821) |
-| **ENGIE España** | GRC Cybersecurity Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490005158) |
-| **Volkswagen Group España Distribución** | Information Technology &amp; Digital Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504995359) |
-| **Kings League** | Internship – Broadcast AI &amp; Automation · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505941937) |
-| **Kosmos** | Internship – Broadcast AI &amp; Automation · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504697101) |
-| **Inveready** | Applied AI Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505929956) |
-| **WPP Production** | Trainee Frontend Developer · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505406917) |
-| **IMDEA Software Institute** | Internship in Human-AI Systems · Internship | Pozuelo De Alarcón, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503864566) |
-| **Stripe** | Software Engineer, New Grad - Frontend · Entry level | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505994550) |
-| **Lejan Brand** | JUNIOR DEVELOPER (SHOPIFY) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505944746) |
-| **Glovo** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496948031) |
-| **Publicis Groupe España** | The Future Of One: Advanced Analytics Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471959503) |
-| **Criteo** | Data Analyst Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497687957) |
-| **Kings League** | Internship – Business Intelligence, Sponsorship &amp; Market Intelligence · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505950530) |
-| **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503832503) |
-| **Celonis** | Associate Applied (AI) Value Engineer (DACH) - Orbit Program · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487177737) |
-| **Volkswagen Group España Distribución** | Data Analyst Internship · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504982930) |
-| **Kosmos** | Internship – Business Intelligence, Sponsorship &amp; Market Intelligence · Internship | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504682718) |
-| **Oxigent Technologies** | Junior Data Analyst (SQL / Power BI) - 100% Remoto · Entry level | Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503824756) |
-| **Kingfisher plc** | Prácticas en Data &amp; Cloud · Internship | El Prat De Llobregat, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504699461) |
-| **Brico Depôt Iberia (Grupo Kingfisher)** | Prácticas en Data &amp; Cloud · Internship | El Prat De Llobregat, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504915336) |
-| **Capgemini** | Associate Cybersecurity Operations Analyst · Entry level | Málaga, Andalusia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505984434) |
-| **Swiss Re** | Cloud Engineering Intern - Digital Twins Project (Hybrid, m/f/x/d) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504482665) |
-| **Roche** | AI Business Development Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488895611) |
-| **Capgemini** | Associate Cybersecurity Operations Analyst · Entry level | Langreo, Principality Of Asturias, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505933572) |
-| **theInterna** | Software Engineering Intern in a Software Startup Enhancing the Maintenance Services · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503189148) |
-| **Telefónica** | Agentic AI Engineering Internship 1 · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504080040) |
-| **Capgemini** | Prácticas Desarrollo Software 1º FP 1 · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504843502) |
-| **Capgemini** | Prácticas Desarrollo Software 2º FP · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505113512) |
-| **Sopra Steria** | Programador/a Java junior con francés · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456573499) |
-| **W Hunt España** | Ingeniero de Software Junior · Entry level | Greater Valencia Metropolitan Area, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504452335) |
-| **Derecho Virtual** | Desarrollador/a junior de automatizaciones, CRM, apps e IA aplicada · Entry level | Seville, Andalusia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504809462) |
-| **Sage** | Graduate Machine Learning Engineer (Start: 8 Feb 2027) · Entry level | Barcelona, Catalonia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505177909) |
-| **knowmad mood** | Desarrollador/a Backend Java Junior (A Coruña) · Entry level | A Coruña, Galicia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504082337) |
-| **Technip Energies** | Becario Data Analyst · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503160985) |
-| **Alex AI** | Data Analyst Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503197351) |
-| **Glovo** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504457137) |
-| **Eurostars Hotel Company** | AI Engineer Junior · Entry level | Vigo, Galicia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031665) |
-| **Capgemini** | Prácticas Desarrollo Software 1º FP 1 · Internship | Barcelona, Catalonia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505189430) |
-| **eXperience IT Solutions** | Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2 · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504833444) |
-| **DIGITAL55** | DevOps Engineer Junior · Entry level | Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505182632) |
-| **METRICA** | Técnico/a DevOps de soporte L2 (junior) \| 100 % remoto desde España · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031049) |
-| **YUXUS** | AI &amp; Automation Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504583224) |
-| **BSH Electrodomésticos España, S.A.** | Prácticas en Arquitectura de Sistemas e IA · Internship | Zaragoza, Aragon, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504586478) |
-| **Signify** | Digitalization, Data &amp; AI Intern – Quality &amp; Operations · Internship | Valladolid, Castilla And Leon, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504801227) |
-| **Excelia** | Backend Junior - Node.js, Python, .NET · Entry level | Pozuelo De Alarcón, Community Of Madrid, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486278015) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](spain-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](spain-2.md)

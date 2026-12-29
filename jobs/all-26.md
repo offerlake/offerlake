@@ -1,100 +1,100 @@
 # All opportunities
 
-7,463 listings   ·   Updated 28 December 2026
+8,523 listings   ·   Updated 29 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-25.md)   ·   26 / 83   ·   [Next](all-27.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-25.md)   ·   26 / 95   ·   [Next](all-27.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Archer** | 2027 Technology Analyst Summer Internship Programme Northampton · Internship | Northampton, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506345259) |
-| **Rheinmetall** | Graduate Embedded Software Engineer · Entry level | Newport, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504208533) |
-| **Minton Resources** | Junior Web Developer · Entry level | Greater Lincoln Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506333593) |
-| **Goldman Sachs** | The Core Engineering - London - Associate - Software Engineering · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488681728) |
-| **SLB** | Data Scientist Intern (12 months) · Internship | Cambridge, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504233093) |
-| **S&amp;P Global** | Summer Intern - Client Analytics and Insights \| Totem · Internship | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505212179) |
-| **Ferrero** | Data &amp; Revenue Growth Analytics Internship (9-12 Months) · Internship | Greenford, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506318579) |
-| **TikTok** | AI Data Operation Graduate (TikTok LIVE) - 2027 Start · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505213249) |
-| **targetjobs UK** | Junior AI Engineer · Entry level | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504678595) |
-| **SLB** | Software Engineer Intern (12 months) - Starting Summer 2027 · Internship | Stonehouse, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504214863) |
-| **Deluxe** | Junior Data Scientist · Entry level | England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505975785) |
-| **McKinsey &amp; Company** | Junior Associate - Tech &amp; AI · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473923235) |
-| **targetjobs UK** | BGC &amp; Cantor 2027 UK Technology Summer Internship Programme - Infrastructure · Internship | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505241010) |
-| **targetjobs UK** | 2027 Internship – Security Engineer · Internship | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505236263) |
-| **Goldman Sachs** | Foundation Engineering - SRE Platforms - Site Reliability Engineer – Associate - London · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471346413) |
-| **targetjobs UK** | Security Graduate Scheme · Graduate program | Bristol, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504993990) |
-| **targetjobs UK** | Digital Leadership Graduate Scheme – Cyber Risk Management · Graduate program | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505217977) |
-| **targetjobs UK** | Graduate Product Security Advisor · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504994729) |
-| **Thales** | STAGE - Ingénieur Développement logiciel &amp; IA - Conception d'une plateforme de gestion des exigences aéronautiques - F/H · Internship | Toulouse, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481560905) |
-| **EDF** | Stage - Génie logiciel - Développement d'une interface graphique Qt · Internship | Puteaux, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506327842) |
-| **MBDA** | Stage Logiciel : Développement logiciel de test réseau automatisé F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473796292) |
-| **EDF** | STAGE – Développeur / Développeuse augmenté(e) par l'IA &amp; DevOps F/H · Internship | St.-Denis, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506320359) |
-| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Secteur Public - Theodo GovTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506318948) |
-| **Framatome** | Stage - Génie logiciel - Développement d'une interface graphique Qt · Internship | Courbevoie, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505213399) |
-| **Centum T&amp;S** | Stage logiciel : Développement d’un logiciel de contrôle commande H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506165816) |
-| **EngRadar** | Stage - Ingénieur Full Stack - Services Financiers - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506190402) |
-| **Tohmo** | CDI - Junior Software Engineer · Entry level | Paris, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504964247) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Machine learning (F/H) · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464094112) |
-| **VINCI Energies** | Stage IA F/H F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505960940) |
-| **Hermès** | STAGE - Assistant Chef de projet Data Développement Durable et Conformité Produit (H/F) · Internship | Pantin, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462934607) |
-| **CHANEL** | Stage - Assistant(e) Chef de Projet Digital Analytics (H/F/X) - Mode – Janvier/Février 2027 · Internship | Paris, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504999719) |
-| **Siemens** | Stage développement d'un outil d'analyse de données f/h · Internship | Châtillon, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480748965) |
-| **Caisse d'Epargne Languedoc-Roussillon** | Assistant chef de projets DATA/IA (H/F) - Stage · Internship | Montpellier, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495426293) |
-| **CEA** | STAGE Ingénieur(e) Génie Logiciel / Analyse de Données H/F · Internship | Lille, Hauts-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480273491) |
-| **Thales** | STAGE – Ingénieur IA appliquée à l'exploitation Cloud – F / H · Internship | Toulouse, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482091548) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche IA en segmentation médicale (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464087412) |
-| **Sogeti** | Développeuse / Développeur IA - Stage · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489671134) |
-| **Dassault Systèmes** | STAGE - Ingénieur R&amp;D Generative IA Surfacique - Aix-en-Provence (F/H) · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464095148) |
-| **Thales** | STAGE - Ingénieur IA &amp; Développement Logiciel (H/F) · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481750647) |
-| **VISEO** | Stage - Ingénieur Cloud &amp; DevOps F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490329596) |
-| **NAVAL GROUP** | STAGE - Assistant(e) Practice Leader – Transformation DevOps &amp; Qualité H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488521246) |
-| **Thales** | STAGE – Développeur IA – H/F · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506174395) |
-| **NaTran** | Stage Ingénieur Développement Plateforme F/H · Internship | Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506176750) |
-| **Wavestone** | Cloud : Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté ? (Stage de fin d'études) · PFE | Paris, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504222159) |
-| **Centum T&amp;S** | Stage logiciel : Mise en conformité Cyber Resilience Act H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506169732) |
-| **Valeo** | Stagiaire Ingénieur(e) AI Safety - F/H · Internship | Créteil, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628949) |
-| **Webfleet** | Internship - Embedded Software Engineer · Internship | Leipzig, Saxony, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487814098) |
-| **ETO GRUPPE** | Praktikant oder Bachelorand (m/w/d) im Bereich Embedded Systems - LIN-Kommunikation &amp; Anwendersoftware · Internship | Stockach, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453203190) |
-| **BMW Group** | Praktikant Fertigungstechnologien und KI Integration (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495709416) |
-| **Enpal** | Praktikum AI &amp; Automation – Virtual Power Plant (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489991844) |
-| **TRUMPF** | Praktikum im Bereich der Build-Infrastruktur und Test-Automatisierung in Azure DevOps (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473986447) |
-| **CHECK24** | (Junior) Softwareentwickler (m/w/d) in der Reise CTO Taskforce - Hotel · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498510676) |
-| **Objectway** | Junior Softwareentwickler Backend / Cobol Settlement Dev &amp; Delivery (m/w/d) · Entry level | Ebersberg, Bavaria, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4439825944) |
-| **GOB Software &amp; Systeme GmbH &amp; Co. KG** | Trainee Softwareentwicklung (w/m/d) · Entry level | Krefeld, North Rhine-Westphalia, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506176993) |
-| **TRUMPF** | Praktikum im Bereich Data Engineering und Data Science (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473995054) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Düsseldorf · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487854081) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Hannover · Entry level | Hannover, Lower Saxony, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487839579) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Hamburg · Entry level | Hamburg, Hamburg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487855004) |
-| **WIRTGEN GROUP** | Bachelor- oder Masterthesis im Bereich Customer Support zum Thema "Entwicklung eines datenbasierten Konzepts zur Optimierung der Ersatzteilplanung" · PFE | Göppingen, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503873083) |
-| **Accelerate Tomorrow** | AI &amp; Business Operations Intern (m/f/d) · Internship | Berlin, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503826248) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Köln · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487836646) |
-| **The Ninth Seat** | Junior Platform Engineer · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505233892) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Frankfurt (Main) · Entry level | Frankfurt, Hesse, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487835754) |
-| **Everllence** | Schülerpraktikum: Fachinformatiker mit dualem Studium (m/w/d) - 19.07.2027 - 23.07.2027 · Internship | Augsburg, Bavaria, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473205973) |
-| **Endress+Hauser Group** | Schülerpraktikum (3-5 Tage) im Bereich Fachinformatik · Internship | Nesselwang, Bavaria, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369454139) |
-| **actago GmbH** | Junior Consultant für Datenschutz und Informationssicherheit (m/w/d) · Entry level | Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503827465) |
-| **Optiver** | Software Engineer Internship (2027 Start) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452261514) |
-| **Thales** | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer · Internship | Hengelo, Overijssel, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628351) |
-| **Mobility Care Group BV** | Junior AI Engineer · Entry level | Oosterhout, North Brabant, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505203427) |
-| **Metyis** | Data Science Associate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462927153) |
-| **Kraft Heinz** | Data Analyst Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489022477) |
-| **bol** | Stage AI-innovatie &amp; creatieve technologie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482066185) |
-| **LANXESS** | Stage HSE &amp; AI Data Automation (MBO-4 of HBO-5) · Internship | Botlek, South Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480786650) |
-| **Autodesk** | Intern, Software Engineer · Internship | Dublin, County Dublin, Ireland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497313672) |
-| **Monolithic Power Systems** | Software Engineer Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482150344) |
-| **Fever** | Graduate Software Engineer · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455267769) |
-| **HP** | Business Intelligence &amp; Data Analytics Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506193479) |
-| **Zenova** | Analytics Engineer (Junior) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503826071) |
-| **Kosmos** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504698011) |
-| **Kings League** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505943821) |
-| **ENGIE España** | GRC Cybersecurity Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490005158) |
-| **Volkswagen Group España Distribución** | Information Technology &amp; Digital Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504995359) |
-| **Embotech** | Perception Software Internship – ATS (Autonomous Tractor Solution) · Internship | Zürich Metropolitan Area, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506150874) |
-| **Embotech** | Perception Software Internship – AVM (Automated Vehicle Marshalling) · Internship | Zürich Metropolitan Area, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506168844) |
-| **HICO Group AG** | Junior Consultant Planung &amp; AI (100%) (w/m/d), CH, hybrid · Entry level | Ermatingen, Thurgau, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811803) |
-| **Universität St.Gallen (HSG)** | Internship: Agentic AI, Digital Transformation &amp; Digital Sovereignty (m/f/d) · Internship | Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506315523) |
-| **SQLI** | Software Testing &amp; QA Internship · Internship | Diepenbeek, Vlaanderen, Belgium | 2026-12-25 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000160904189) |
-| **Octave** | Junior Software Developer - BricsCAD (C++) · Entry level | Ghent, Flemish Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481386670) |
-| **Swift** | Graduate Programme · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481563308) |
-| **Ypto** | Junior Cyber Security Specialist · Entry level | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504220485) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Speyer · Internship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404709) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Weinheim · Internship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404218) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401336) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401331) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401061) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401779) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400684) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399662) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400319) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399440) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399679) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399269) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395152) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167398249) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397754) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397719) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397249) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167396789) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395949) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395449) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393540) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167391975) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167394189) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393699) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393339) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393039) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389614) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167392319) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390195) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167391469) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390393) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167388004) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389004) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389659) |
+| **MicroStrategy** | BDR Intern · Internship | Ciudad Autónoma de Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000161495070) |
+| **MicroStrategy** | Associate Sales Engineer Intern · Internship | Seoul, Seoul, Korea, republic of | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000155813838) |
+| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
+| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
+| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
+| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
+| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
+| **Red Bull** | Red Bull Student Marketeer - FUMEC · Internship | Belo Horizonte, MG, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169120555) |
+| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
+| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
+| **Red Bull** | Internship Global Partnerships · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168477269) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
+| **Red Bull** | Estágio em Vendas (Key Account) · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298999) |
+| **Red Bull** | Logistics Supply Chain Graduate · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298869) |
+| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
+| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
+| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
+| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
+| **Red Bull** | (Junior) Business Controller · Entry level | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168234521) |
+| **Red Bull** | Praktikum Kommunikation Red Bull Österreich · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168209430) |
+| **Red Bull** | Praktikum Culture Marketing Red Bull Österreich · Internship | Vienna, Vienna, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168202449) |
+| **Red Bull** | Internship AI Product Engineering · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168171900) |
+| **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
+| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
+| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
+| **Red Bull** | Field Marketing Events Intern · Internship | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167903619) |
+| **Red Bull** | Working Student Knowledge Management · Working student | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167881339) |
+| **Red Bull** | Internship International Revenue Management · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167861290) |
+| **Red Bull** | Internship Transactional Data &amp; Process Development - Procurement · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167817669) |
+| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
+| **Red Bull** | Working Student Manufacturing · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167707859) |
+| **Red Bull** | Junior Key Account Manager – Velkoobchody a specializované retailové sítě · Entry level | Prague, Prague, Czechia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167689120) |
+| **Red Bull** | Internship Portfolio Management Finance · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167624150) |
+| **Red Bull** | 2027 Internship, Summer - Control Room Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524060) |
+| **Red Bull** | 2027 Internship, Summer - Event Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524519) |
+| **Red Bull** | 2027 Internship, Summer - Data Analytics &amp; CRM · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
+| **Red Bull** | 2027 Internship, Summer - RBII Team Analysis · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
+| **Red Bull** | Internship Project- and Portfoliomanagement · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167508109) |
+| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
+| **Red Bull** | (Junior) Regional Marketing Manager - Bielefeld · Entry level | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167450375) |
+| **Red Bull** | Growth &amp; Revenue Graduate Program · Graduate program | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167408689) |
+| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269449) |
+| **Red Bull** | Sales Trainee · Entry level | Ogden, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269239) |
+| **Red Bull** | Sales Trainee · Entry level | Wilmington, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167256369) |
+| **Red Bull** | Junior Rayonmanager (Sales Activator) - Den Haag/Leiden · Entry level | The Hague, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167098884) |
+| **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091081) |
+| **Red Bull** | 2027 Internship, Summer - Box Office · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091189) |
+| **Red Bull** | 2027 Internship, Summer - Sales and Service · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167089245) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-25.md)   ·   26 / 83   ·   [Next](all-27.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-25.md)   ·   26 / 95   ·   [Next](all-27.md)

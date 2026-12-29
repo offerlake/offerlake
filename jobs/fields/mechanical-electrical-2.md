@@ -1,11 +1,38 @@
 # Mechanical & Electrical
 
-220 listings   ·   Updated 28 December 2026
+247 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](mechanical-electrical.md)   ·   2 / 3   ·   [Next](mechanical-electrical-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) |
+| **SpaceX** | New Graduate Engineer, Mechanical · Entry level | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002) |
+| **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002) |
+| **SpaceX** | New Graduate Engineer, Mechanical Design (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) |
+| **SpaceX** | New Graduate Engineer, Mechanical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002) |
+| **ALTEN** | Junior Project Manager - Energy · Entry level | Bridgwater, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168737847) |
+| **ALTEN** | Chef de projet industrialisation électrique F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168704529) |
+| **ALTEN** | Stage Edge Computing – Supervision Énergétique (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168185034) |
+| **CERN** | Junior Electrical Systems Asset Manager (EN-EL-MO-2026-253-GRAE) · Entry level | Geneva, GENEVA, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000166385956) |
+| **CERN** | Short Term Internship 2027 - Mechanical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159635099) |
+| **CERN** | Short Term Internship 2027 - Electronics Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159632039) |
+| **CERN** | Short Term Internship 2027 - Electrical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159628364) |
+| **Eurofins** | MBO Stage Mechatronica · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
+| **Eurofins** | Facilities Intern (Mechanical Systems &amp; Preventive Maintenance) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
+| **Avery Dennison** | Ausbildung Mechatroniker (m/w/d) - 2027 · Apprenticeship | Gotha, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000148738950) |
+| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168804152) |
+| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168805240) |
+| **KOSTAL Group** | Werkstudent Hardware-Entwicklung (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041762) |
+| **KOSTAL Group** | Werkstudent (m/w/d/kA) Hardwareentwicklung · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156012249) |
+| **KOSTAL Group** | Ausbildung Werkzeugmechaniker (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146149308) |
+| **KOSTAL Group** | Ausbildung Stanz- und Umformmechaniker (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146148958) |
 | **KOSTAL Group** | Ausbildung Mechatroniker (m/w/d/kA), Start 2027 · Apprenticeship | Schalksmühle, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146147618) |
 | **SGS** | Graduate Mechatronics Engineer - Robotics · Entry level | Alexandria, NSW, Australia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168458080) |
 | **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
@@ -69,32 +96,5 @@
 | **Synopsys Inc** | Agentic AI for Model-Based Embedded Software Engineering Internship · Internship | Biot, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502639824) |
 | **KNDS France** | STAGE - Développement d'outils de tests embarqués F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500729966) |
 | **moverloop** | Praktikum Product &amp; Software – Energiemanagement für Batteriespeicher (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502643009) |
-| **STIHL** | Praktikum Embedded Software &amp; Machine Learning · Internship | Waiblingen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502763263) |
-| **Huawei** | Fresh Graduate Program – Hardware Optimization for AI Accelerators · Graduate program | Zurich, Zurich, Switzerland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501845244) |
-| **Rockwell Automation** | AI &amp; Embedded Engineering Intern · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502654530) |
-| **QinetiQ** | Embedded Software Engineering Graduate - UKI 2027 · Entry level | Great Malvern, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502112829) |
-| **Concurrent** | Graduate Embedded Software Engineer · Entry level | Theale, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503065747) |
-| **KNDS France** | STAGE - Développement logiciel embarqué critique C - Linux F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501150506) |
-| **Siemens Healthineers** | R&amp;D Electronics &amp; Software Engineering Intern · Internship | Oxford, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499591403) |
-| **Siemens Healthineers** | R&amp;D Electronics &amp; Software Engineering Intern · Internship | Bicester, England, United Kingdom | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499584622) |
-| **Free-Work** | Ingénieur développement IA embarquée junior - Computer Vision &amp; Robotics (F/H) · Entry level | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500311468) |
-| **Free-Work** | Ingénieur développement IA embarquée junior - UWB &amp; Sensor Fusion (F/H) · Entry level | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500315321) |
-| **Gobano Robotics** | AI &amp; Robotics Engineering Intern · Internship | Nantes, Pays De La Loire, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501265762) |
-| **Fendt** | Praktikant (m/w/d) Machine Learning für Hardware-in-the-Loop-Systeme (SoSe 2027) · Internship | Marktoberdorf, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501257183) |
-| **Bosch** | Praktikum im Bereich Enterprise Data &amp; AI im Sondermaschinenbau · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500984491) |
-| **Innovam \| Grootste opleider in de mobiliteit** | Stagiair AI &amp; Procesoptimalisatie - Automotive · Internship | Nieuwegein, Utrecht, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501926766) |
-| **STMicroelectronics France** | STAGE - Safety &amp; IA pour protection Infrastructure Ips &amp; systèmes embarqués - H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492495940) |
-| **CGI** | Stage : Ingénieur(e) IA Agentique secteur énergie F/H · Internship | Paris, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501379854) |
-| **ZEISS Group** | Praktikum Embedded Software (m/w/x) · Internship | Oberkochen, Baden-Württemberg, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501322794) |
-| **NXP Semiconductors** | Internship/Thesis – Signal Processing and AI for autonomous driving · PFE | Eindhoven, North Brabant, Netherlands | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491185352) |
-| **Nokia** | Internship on AI-based signal processing in passive optical networks · Internship | Antwerp, Flemish Region, Belgium | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498726101) |
-| **STMicroelectronics** | Internship (6-7 month) – Hardware deployment, verification &amp; security of ML/AI models · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500031865) |
-| **CEA** | Stage Développement d'un logiciel Python d'analyse de cycle de vie d'IA embarqué-Grenoble-H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483215484) |
-| **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499018514) |
-| **TNO** | Internship \| Formal verification of hardware security · Internship | The Hague, South Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500438373) |
-| **TNO** | Stage \| Formele methodes voor hardware security · Internship | The Hague, South Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500420896) |
-| **Volvo Group** | Master Thesis - AI &amp; Electromagnetic Simulation for RF Performance · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500278078) |
-| **TotalEnergies** | STAGE - Business Data Analyst - Mobilité Electrique - H/F · Internship | Nanterre, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499405053) |
-| **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498698892) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](mechanical-electrical.md)   ·   2 / 3   ·   [Next](mechanical-electrical-3.md)

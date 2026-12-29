@@ -1,11 +1,33 @@
 # Banking & Insurance
 
-51 listings   ·   Updated 28 December 2026
+73 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deutsche Bank** | Deutsche Bank Internship (f/m/x) in Investment Bank – Central: Transformation, Global Process &amp; Resilience Management, Chief Operating Office for Global Markets (FIC) 2027 · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463480308) |
+| **Stifel Europe** | Investment Banking - Analyst Intern January 2027 (Growth Fundraising and Secondaries) - Munich · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472834148) |
+| **EY** | Praktikant Wirtschaftsprüfung im Bereich Banken - Assurance (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378290190) |
+| **EY** | Intern - Assurance - LP -SC, BOL 1 · Internship | Bo, Principality Of Asturias, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818013) |
+| **Deloitte** | Glow UP \| Prácticas Assurance Sector Público Madrid · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495798194) |
+| **Deutsche Bank** | Private Banking Graduate Programme 2027 - Investment Manager Track (f/m/x) · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498231376) |
+| **PwC Polska** | Junior Legal Analyst for Mass Claims (Banking) \| Centre of Excellence · Entry level | Lublin, Lubelskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481935752) |
+| **BNP Paribas** | Strategy and Strategic Investments Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809945) |
+| **BNP Paribas CIB** | Investment Banking Trainee - M&amp;A Advisory · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4399794674) |
+| **Inetum** | Junior Banking Operations (Porto) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444425576) |
+| **KPMG Italy** | Junior - Actuarial Services \| Roma · Entry level | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446965303) |
+| **Zurich Insurance** | ZURICH BANK \| Stage Insurance Products 1 · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505591616) |
+| **Bloomsbury Capital Investment Pte. Ltd.** | Financial &amp; Investment Analyst Internship (Property) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505555715) |
+| **Deutsche Bank** | Investment Banking intern - YTP program · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473933311) |
+| **UOB** | Private Banking Intern (Mar - Sep 2027) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505574585) |
+| **UOB** | SG Bancassurance Product Intern (Aug - Dec 2027) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571717) |
+| **Natixis Corporate &amp; Investment Banking** | Trainee, Global Markets Credit Risk Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500967206) |
+| **targetjobs UK** | London Investment Banking Summer Analyst, Fund Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245666) |
+| **Menzies LLP** | Graduate Programme 2027 - ACA Audit &amp; Assurance · Graduate program | Crawley, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465619957) |
+| **Euroclear** | Internship in Credit Risk Modelling · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497307854) |
+| **Marsh** | Junior Investments Performance Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490770047) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: Developer - Investment \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491504236) |
 | **targetjobs UK** | Summer Internship Programme (Actuarial) · Internship | Worcestershire, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554069) |
 | **Analog Devices** | Software Quality Assurance (SQA) Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488962236) |
 | **ByteDance** | Security Software Engineer Intern (Security Assurance) - 2027 Start · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475049711) |
@@ -34,7 +56,7 @@
 | **addactis** | STAGE M1/M2 – Agents IA &amp; Actuariat – Tassin – F/H · Internship | Tassin-La-Demi-Lune, Auvergne-Rhône-Alpes, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495817167) |
 | **Archer** | 2027 Retail, Business and Customer Banking Summer Internship Programme Northampton · Internship | Northampton, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502090207) |
 | **ABN AMRO Bank N.V.** | Data Scientist I (Credit Risk) (316011) · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503979231) |
-| **eXalt** | 🏛️ Junior Avaloq Developer – Core Banking (Java / Python / PL/SQL) · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502364088) |
+| **eXalt** | Junior Developer – Get Trained on Avaloq Core Banking (Java, Python or PL/SQL) · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502364088) |
 | **EY** | Intern - Assurance, Forensic - Cyber Investigations (Summer 2027) · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501881012) |
 | **Maybank** | Finastra SDK Developer I Technology Business - Global Banking, Group Technology &amp; Digital · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503055149) |
 | **Deloitte** | Stage PFE - Optimisation de programmes de réassurance à l’aide de l’IA générative · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250509) |

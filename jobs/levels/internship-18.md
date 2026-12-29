@@ -1,100 +1,100 @@
 # Internship
 
-4,320 listings   ·   Updated 28 December 2026
+4,907 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-17.md)   ·   18 / 48   ·   [Next](internship-19.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-17.md)   ·   18 / 55   ·   [Next](internship-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Dassault Systèmes** | STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464301072) |
-| **NAVAL GROUP** | STAGE - Développeur/développeuse outillage IA (H/F) · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503114464) |
-| **Thales** | STAGE - Ingénieur DevOps/ Cloud - Étude et intégration d’un socle d’échange de données aéronautiques SWIM - F/H · Internship | Toulouse, Occitanie, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480963940) |
-| **Framatome** | Stage - Développement et tests d'automatismes pour outil interne de Contrôle-Commande F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471518694) |
-| **TerX** | Stage - Ingénieur d'affaires stagiaire (Cybersécurité) · Internship | Levallois-Perret, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505488418) |
-| **John Deere** | Praktikum im AI Software Engineering (m/w/d) · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488396622) |
-| **Schwarz Corporate Solutions** | Praktikant Engineering - Agentic AI &amp; Robotics (m/w/d) · Internship | Heilbronn, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414315) |
-| **Deutsche Telekom** | Praktikum Financial Controlling &amp; Analytics · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504449955) |
-| **Deutsche Telekom Services Europe SE** | Internship Financial Controlling &amp; Analytics · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414405) |
-| **syncdit** | Full Stack Intern · Internship | The Hague, South Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504635272) |
-| **KPMG Nederland** | Stagiair(e) Reporting P&amp;C - Data Science &amp; Pay Equity Analytics · Internship | Amstelveen, North Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504683139) |
-| **Koninklijke De Kuyper** | Stagiair Insights &amp; AI · Internship | Schiedam, South Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503514215) |
-| **De Nederlandsche Bank (DNB)** | Stagiair Data &amp; BI Developer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504653973) |
-| **ABN AMRO Bank N.V.** | Internship Market Risk Reporting &amp; Data Analysis · Internship | Amstelveen, North Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505415684) |
-| **9altitudes Netherlands** | Young Data Professional / Traineeship Data &amp; BI · Internship | Veenendaal, Utrecht, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447143704) |
-| **Vanderlande** | Graduation/Internship: AI Process Optimization in Engineering · Internship | Veghel, North Brabant, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503188285) |
-| **ON2IT Cybersecurity International** | Traineeship Cybersecurity · Internship | Zaltbommel, Gelderland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464545299) |
-| **Breinstein** | Traineeship Cyber Security · Internship | Utrecht, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503596279) |
-| **Qualcomm** | FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork · Internship | Cork, County Cork, Ireland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426970152) |
-| **Swiss Re** | Cloud Engineering Intern - Digital Twins Project (Hybrid, m/f/x/d) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504482665) |
-| **Roche** | AI Business Development Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488895611) |
-| **Roche** | Intern - Computational &amp; Applied AI · Internship | Basel, Basel, Switzerland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505431479) |
-| **Momentum® Collaboration** | Praktikant:in AI &amp; Innovation (70 - 100%) · Internship | Zurich, Zurich, Switzerland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505417222) |
-| **Telenet group** | Data Scientist Intern · Internship | Mechelen, Flemish Region, Belgium | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505925458) |
-| **Johnson &amp; Johnson Innovative Medicine** | Internship - Integrated Data Analytics and Reporting · Internship | Beerse, Flemish Region, Belgium | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488891588) |
-| **Siemens EDA (Siemens Digital Industries Software)** | Software Development Intern · Internship | Katowice, Śląskie, Poland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504480622) |
-| **Airbus Helicopters** | Intern System Integration Developer · Internship | Gdańsk, Pomorskie, Poland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503531806) |
-| **ABB** | Snowflake Data Platform Intern · Internship | Cracow Metropolitan Area, Poland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425281) |
-| **ABB** | Snowflake Data Platform Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505417637) |
-| **Ampleshift** | Integration Developer Intern · Internship | Vila Franca De Xira, Lisbon, Portugal | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505912940) |
-| **GetVocal AI** | AI Agent Engineer Intern - Portugal (Estágio IEFP) · Internship | Lisbon, Lisbon, Portugal | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504651896) |
-| **AstraZeneca** | Thesis Work, 15 Credits (two students) - The 30% Challenge: Reinventing Industrial Maintenance with AI · PFE | Södertälje, Stockholm County, Sweden | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504474512) |
-| **PwC Italy** | Digital Process &amp; Hyperautomation Intern - Ambito Low Code Developer - Milano - Financial Services · Internship | Milan, Lombardy, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4275268283) |
-| **Engineering Group** | Data Analyst &amp; Reporting Analyst Intern · Internship | Rome, Latium, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504660758) |
-| **Mare Group** | Junior IT Infrastructure, Network &amp; Cybersecurity Engineer - Tirocinio · Internship | Salerno, Campania, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505934032) |
-| **Smollan** | IT &amp; Data Analyst INTERN · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4400235818) |
-| **Renault Group** | Stage PFE/PFA \| Process Engineering \| Bac+5 en préparation : Génie industriel / Génie mécanique / IA / Automatisme · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504491090) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Data Science and Business Analysis Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504467551) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Cybersecurity Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504469495) |
-| **Vector Robotics** | Robotics Software Engineering Internship · Internship | Pune Division, Maharashtra, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504469507) |
-| **ASPIRE10X** | Web Application Developer-Biological Sciences-Winter Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503599934) |
-| **Zapuza** | Python Developer Internship (Non Paid) · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503513113) |
-| **NeuraCamp** | Frontend Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503512517) |
-| **TVL MEDIA** | Full Stack Development Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504658222) |
-| **NeuraCamp** | Data Science Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503521234) |
-| **PayPal** | Machine Learning, AI Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425607) |
-| **PayPal** | Machine Learning, AI Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505443021) |
-| **AI Assistant.co** | Data Analyst Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504668761) |
-| **College KakshA** | Junior Data Analyst Intern \| SQL &amp; Python · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504652856) |
-| **Global Consulting GC.** | DATA ANALYST &amp; IT INTERN · Internship | Mumbai, Maharashtra, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503574297) |
-| **Pragyan-ai** | AI Engineer Intern (Training Cum Internship Program) · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504688068) |
-| **CoinsLive** | AI Automation &amp; AI Agents Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504641560) |
-| **GoKwik** | Intern - AI Automation Engineer · Internship | Gurugram, Haryana, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504692029) |
-| **AssureNode** | QA and DevOps Engineer (Internship) · Internship | Mumbai, Maharashtra, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503575994) |
-| **PayPal** | Cyber Security Engineer – Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505428470) |
-| **ASPIRE10X** | Web Application Developer-Life Sciences-Winter Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503808234) |
-| **ByteDance** | Software Engineer Intern (Global Payment-Payment Network) - 2027 Start · Internship | Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505453162) |
-| **AIA Singapore** | AI Engineering Intern · Internship | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505698262) |
-| **KARL STORZ** | AI Solutions &amp; Adoption Intern · Internship | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504632612) |
-| **GSK** | Internship - Digital Data Analytics, Singapore (July to December 2027) · Internship | Jurong East, West Region, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503528350) |
-| **Infineon Technologies** | Internship - Physics-Based AI/ML Modelling · Internship | Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489460047) |
-| **STTGDC** | Intern, Cybersecurity – 1H 2027 · Internship | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490828894) |
-| **PwC Singapore** | Network Information Security Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496276995) |
-| **Woven by Toyota** | Software Engineer, Backend &amp; Frontend &amp; Facility (Internship) · Internship | Tokyo, Japan | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503588741) |
-| **Woven by Toyota** | Research Scientist (World Models), Vision AI Platform (Internship) · Internship | Tokyo, Japan | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503594511) |
-| **Woven by Toyota** | Software Engineer, Arene Tooling (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503804188) |
-| **IBM** | Data Scientist-Advanced Analytics Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503597658) |
-| **Maxis** | Network Enterprise Digital Transformation Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504675281) |
-| **PwC** | Intern - Risk Services, Data &amp; Analytics (D&amp;A) · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503572403) |
-| **China State Construction Engineering (Hong Kong) Limited** | Intern (AI &amp; Computer Vision Engineering) · Internship | Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504034662) |
-| **WeLab Bank** | WeLab Bank - Intern, GBA Programme · Internship | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504674698) |
-| **Motorola Solutions** | Front End Software Engineer - Intern Placement 12 Months - Summer 27 · Internship | Glasgow, Scotland, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504828295) |
-| **EA SPORTS** | Software Engineer Intern - Tools · Internship | Birmingham, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502898794) |
-| **NCR Voyix** | Software Engineer Intern · Internship | Bath, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502899886) |
-| **SPAICE** | Computer Vision Intern (Summer 2027) · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504815952) |
-| **Travelport** | Cloud Platform Intern · Internship | Slough, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105444) |
-| **Airbus** | Flight Physics Data Science Engineer Placement (12.5 months) · Internship | Filton, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503110111) |
-| **Oracle** | Cloud Service Centre Site Reliability Developer Intern · Internship | Reading, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105890) |
-| **Oracle** | Account Cloud Engineer (ACE) Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503123101) |
-| **Travelport** | Analytics Intern · Internship | Slough, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503106265) |
-| **theInterna** | Software Engineering Intern in a Software Startup Enhancing the Maintenance Services · Internship | England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503171984) |
-| **Tencent** | LLM &amp; Agent Research Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482073516) |
-| **Archer** | Client Data and Engineering Group Summer Internship Programme 2027 London · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504432253) |
-| **Archer** | 2027 Customer and Digital - Data Science Summer Internship Programme London · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504423582) |
-| **Oracle** | AI Platform &amp; Strategy Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105892) |
-| **Insulet Corporation** | Intern, Product Analytics: June-August 2027 (Hybrid) · Internship | Angus, Scotland, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504053328) |
-| **Skynopy** | Software Engineer Internship · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504076731) |
-| **Thales** | STAGE - Ingénieur Développement Logiciel &amp; IA appliqué Gestion de flotte de Drones - F/H · Internship | Gennevilliers, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504856684) |
-| **BPCE Solutions informatiques** | STAGE - Développeur logiciel (F/H) - Dijon · Internship | Dijon, Bourgogne-Franche-Comté, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503132777) |
-| **MBDA** | Stage Logiciel : Développement application Web F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472084574) |
+| **Brex** | Operations Intern · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
+| **Brex** | Software Engineer, Internship - 2027 · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
+| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
+| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
+| **Cloudflare** | Product Manager Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) |
+| **Cloudflare** | Product Manager Intern (2027) - Lisbon, PT · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
+| **Cloudflare** | Product Manager Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
+| **Cloudflare** | Software Engineer Intern (2027) · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
+| **Cloudflare** | Software Engineer Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
+| **Cloudflare** | Software Engineer Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
+| **Dropbox** | Global Collections Analyst Intern (Summer 2027) · Internship | Remote - Ireland | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
+| **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) · Internship | Remote - US: All locations | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
+| **Lucid Motors** | Accounting Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) |
+| **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
+| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
+| **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
+| **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
+| **Lucid Motors** | Business Analyst Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) |
+| **Lucid Motors** | Financial Planning &amp; Analysis Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) |
+| **Lucid Motors** | Financial Services Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) |
+| **Lucid Motors** | Fleet Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306660007?gh_jid=5306660007) |
+| **Lucid Motors** | HR &amp; Internal Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306664007?gh_jid=5306664007) |
+| **Lucid Motors** | Indirect Procurement Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007) |
+| **Lucid Motors** | Integrated Content &amp; Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007) |
+| **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
+| **Lucid Motors** | Intern, ADAS Product Benchmarking &amp; Analytics, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
+| **Lucid Motors** | Intern, ADAS Systems, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
+| **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
+| **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
+| **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
+| **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
+| **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
+| **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
+| **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
+| **Lucid Motors** | Intern, Infotainment Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
+| **Lucid Motors** | Intern, Infotainment SW Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007) |
+| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
+| **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
+| **Lucid Motors** | Intern, IT Help Desk Level 3, Summer 2027 · Internship | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
+| **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
+| **Lucid Motors** | Intern, IT Salesforce Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007) |
+| **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) |
+| **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) |
+| **Lucid Motors** | Intern, OTA Test and Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) |
+| **Lucid Motors** | Intern, Simulation &amp; Virtualization Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) |
+| **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
+| **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
+| **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) |
+| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
+| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
+| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
+| **Lucid Motors** | Intern, Vehicle Motion Controls Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007) |
+| **Lucid Motors** | Marketing Operations, Retail &amp; Experiential Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306590007?gh_jid=5306590007) |
+| **Lucid Motors** | PMO &amp; Strategic Projects Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007) |
+| **Lucid Motors** | Power Electronics Control Engineer Intern, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) |
+| **Lucid Motors** | Project Management &amp; Reporting Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306687007?gh_jid=5306687007) |
+| **Lucid Motors** | Salesforce Engineer Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) |
+| **Lucid Motors** | Sales Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007) |
+| **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) |
+| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin automobile · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) |
+| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
+| **Riot Games** | Animation Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) |
+| **Riot Games** | Community Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416) |
+| **Riot Games** | Concept Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866) |
+| **Riot Games** | Data Engineering Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
+| **Riot Games** | Illustration Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) |
+| **Riot Games** | Insights Analyst Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) |
+| **Riot Games** | Motion Graphics Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815) |
+| **Riot Games** | Rendering Technical Art Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) |
+| **Riot Games** | Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807) |
+| **Riot Games** | Social Media Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358) |
+| **Riot Games** | Technical Game Design Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) |
+| **Rocket Lab Corporation** | Additive Manufacturing Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) |
+| **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
+| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
+| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
+| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
+| **Rocket Lab Corporation** | Export Compliance Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
+| **Rocket Lab Corporation** | Flight Software Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
+| **Rocket Lab Corporation** | Fluid Component Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) |
+| **Rocket Lab Corporation** | Government Operations Intern Summer 2027 · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
+| **Rocket Lab Corporation** | Ground Systems Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
+| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Stennis Space Center, MS | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
+| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
+| **Rocket Lab Corporation** | Indirect Procurement Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-17.md)   ·   18 / 48   ·   [Next](internship-19.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-17.md)   ·   18 / 55   ·   [Next](internship-19.md)

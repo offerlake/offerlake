@@ -1,11 +1,49 @@
 # Singapore
 
-362 listings   ·   Updated 28 December 2026
+400 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](singapore-3.md)   ·   4 / 5   ·   [Next](singapore-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Nanyang Technological University Singapore** | Research Engineer I (Ground Mission Software) · Entry level | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501386838) |
+| **Tencent** | Data Science Intern · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480989309) |
+| **SCOR** | Data Science &amp; Engineering Intern (6 Months) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501300242) |
+| **Beyondsoft Singapore** | Data Analyst Intern · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501311858) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analytics and Automation Intern (QMD) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498367821) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analysis Intern (WPD) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499130017) |
+| **Micron Technology** | Intern - NAND Product Engineering - Probe AI/ML · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500139669) |
+| **Siemens** | Cybersecurity Intern · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500180538) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Software Engineer Intern – Career &amp; Skills Passport (CSP) (DX.WOC) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498371615) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Software Engineer Intern – SWDA OurWorkforce (DX.EC) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498372591) |
+| **Shopee** | Backend Engineer Intern, Marketplace Order Operations (Spring 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498383719) |
+| **Shopee** | Backend Engineer Intern, Marketplace Buyer (Spring 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498394315) |
+| **Schneider Electric** | Ecommerce Data Analyst Intern · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500690494) |
+| **PwC Singapore** | Consulting - (Data) Cloud, Engineering, Data &amp; Analytics Off Cycle Internship (July to December 2027) · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500800300) |
+| **WSA – Wonderful Sound for All** | Intern - Business and Data Analyst (Jan 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498366445) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analytics &amp; Visualisation Intern (EWTD) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497952998) |
+| **Schneider Electric** | Data Analytics &amp; Excel Intern · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500674929) |
+| **PwC Singapore** | Consulting - (IoT) Cloud, Engineering, Data &amp; Analytics Off Cycle Internship (July to December 2027) · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500647458) |
+| **PwC Singapore** | Consulting - (IoT) Cloud, Engineering, Data &amp; Analytics Mid Year Internship (May to July 2027) · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500642920) |
+| **PwC** | Consulting - (IoT) Cloud, Engineering, Data &amp; Analytics Off Cycle Internship (July to December 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498709632) |
+| **PwC** | Consulting - (IoT) Cloud, Engineering, Data &amp; Analytics Mid Year Internship (May to July 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498705778) |
+| **The HEINEKEN Company** | GenAI Intern (Technical) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499639528) |
+| **Tencent** | Site Reliability Engineer Intern · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500680277) |
+| **PwC** | Consulting - Cyber Consulting Mid Year Internship (May to July 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498353328) |
+| **PwC** | Consulting - Cyber Consulting Off Cycle Internship (July to December 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498341894) |
+| **PwC Singapore** | Consulting - Cyber Consulting Mid Year Internship (May to July 2027) · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500637912) |
+| **Amperesand** | Full Stack Software Engineering Intern · Internship | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499071563) |
+| **CPF Board** | \[2027 H1 Term-time Internship\] Application Developer Intern (RDD) · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454117639) |
+| **Tencent** | AI Engineer Intern · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499325263) |
+| **Micron Technology** | Intern- Data Scientist · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499353346) |
+| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analytics Intern (TPPD) · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497966388) |
+| **DMK** | Data Analytics Intern · Internship | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498046449) |
+| **Clifford Capital** | Project Intern, AI &amp; Data Analytics (Jan to Jun 2027) · Internship | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497938631) |
+| **Seatrium** | AI Engineer (Management Trainee) · Graduate program | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500245239) |
+| **Plaud** | Applied AI Engineer Intern SG · Internship | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499337786) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Cloud Migration &amp; Digital Transformation · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483371995) |
+| **Capgemini** | DevOps &amp; GCC AWS Engineer (Graduate Hire) · Entry level | Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500268805) |
+| **Capgemini** | DevOps &amp; GCC AWS Engineer (Graduate Hire) · Entry level | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499304984) |
 | **Salt** | Junior DevOps Engineer · Entry level | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489053884) |
 | **Shopee** | Security Engineer Intern - SOC Analyst (Spring 2027) · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499323930) |
 | **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Cybersecurity Services Internship · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500233018) |
@@ -58,43 +96,5 @@
 | **The HEINEKEN Company** | Global GenAI Lab Intern · Internship | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498104003) |
 | **HIGOGAME** | Full Stack Data Analyst Intern · Internship | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495442769) |
 | **Industrial Scientific** | Business Analytics Intern · Internship | Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495145744) |
-| **Keppel (Infrastructure Division)** | \[Keppel Internship Programme 2027\] Intern (Jan - May 2027) · Internship | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445450142) |
-| **Kuok Group Singapore** | Intern, Automation &amp; AI (6 months) · Internship | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497657066) |
-| **Kris Infotech : Technology &amp; Talent - Synced** | Junior Cloud Devops Engineer (AWS) · Entry level | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497273843) |
-| **TikTok** | AI Full-Stack Engineer Graduate (TikTok Shop - SEA) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496222895) |
-| **PwC** | Risk Services - AI Factory Data Scientist Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494812436) |
-| **PwC Singapore** | Risk Services - AI Factory Data Scientist Off-Cycle Internship (Jul - Dec 27) · Internship | Marina South, Central Singapore Community Development Council, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496288463) |
-| **PwC Singapore** | Operations and Change Management - Data Analyst Off-Cycle Internship (Jul - Dec 27) · Internship | Marina South, Central Singapore Community Development Council, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496295330) |
-| **PwC** | Operations and Change Management - Data Analyst Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494826602) |
-| **Thales** | IT Security Intern – Process Automation &amp; Analytics · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497245330) |
-| **PwC Singapore** | Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496265328) |
-| **PwC** | Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494808702) |
-| **Univers** | Product Security Intern · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496632710) |
-| **PwC** | Risk Services - Cybersecurity Testing Internship (Jul - Dec 27) · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494803921) |
-| **PwC Singapore** | Risk Services - Cybersecurity Testing Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496269330) |
-| **PwC** | Network Information Security Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494838139) |
-| **TikTok** | Search Security Strategy Project Intern (TikTok-Platform Responsibility-Search) - 2027 Start · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496645131) |
-| **Cyber Security Agency of Singapore (CSA)** | Workforce &amp; Strategic Partnerships Division (SG Cyber Talent) Intern, CSA · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494854555) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, AppDev (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494288623) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, Data/AI Engineering (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494297092) |
-| **CPF Board** | \[2027 H1 Term-time Internship\] Site Reliability Engineer Intern · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494536400) |
-| **Banyan Group** | Junior AI Driven Engineer · Entry level | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494502476) |
-| **Shopee** | Data Analyst Intern - Regional BI &amp; Planning (Spring 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495691429) |
-| **Keppel (Infrastructure Division)** | \[Keppel Internship Programme 2027\] Intern, P&amp;R (May - Aug/Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494286672) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, AI Platform (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494293328) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, Data Analytics (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494278906) |
-| **Versuni** | Commercial Insights &amp; Analytics Intern · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496320341) |
-| **Parfums Christian Dior** | Data Analytics &amp; Project Management Intern, Travel Retail · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494510680) |
-| **Keppel Data Centres** | \[Keppel Internship Programme 2027\] Intern, PM (May - Aug 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494282763) |
-| **CapitaLand Investment (CLI)** | Intern, Data &amp; AI (Data Engineering) (Off-cycle Jan-Jun 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496331397) |
-| **QCP** | Intern, Software QA Engineer (Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496094854) |
-| **Keppel (Infrastructure Division)** | \[Keppel Internship Programme 2027\] Intern, Cybersecurity Analyst (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494277952) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, Cyber Security (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494294308) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, IT Governance (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494280889) |
-| **OCBC** | Internship: Global Markets, Management Information Systems \[Jan - Jun 2027\] · Internship | Singapore, Singapore | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472017976) |
-| **Thales** | Embedded Mobile Software Engineer Intern · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443339839) |
-| **Seagate Technology** | GFIT Intern, Computer Vision Machine Learning · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494202732) |
-| **Club Med** | Data Analysis Intern · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453652573) |
-| **Cushman &amp; Wakefield** | EIC Intern - Pricing &amp; Analytics, SGP · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471429020) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](singapore-3.md)   ·   4 / 5   ·   [Next](singapore-5.md)

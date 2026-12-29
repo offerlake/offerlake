@@ -1,11 +1,64 @@
 # Marketing
 
-77 listings   ·   Updated 28 December 2026
+130 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](marketing-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Logitech** | Marketing Intern (Young Professional Programme - 12 month contract) · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474364388) |
+| **Rossignol Agency** | Stagiaire en marketing et commerce · Internship | Sousse, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506604965) |
+| **Aajil \| عاجل** | Growth &amp; Operations Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845988) |
+| **Major League Baseball (MLB)** | 2027 Internship - Events &amp; Marketing (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488271864) |
+| **AccorHotel** | Events, Marketing &amp; Sales Stagiair · Internship | Amsterdam, NH, Netherlands | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169211199) |
+| **Vlerick Business School** | Research internship: consumer marketing, retail &amp; branding (unpaid) · Internship | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378005137) |
+| **SentinelFlow** | Marketing Intern · Internship | Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804197) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480755500) |
+| **Eneto GmbH** | Werkstudent Growth Associate (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-341024) |
+| **Shopwise GmbH** | Werkstudent (m/w/d) SEO-/GEO-Content im E-Commerce · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/shopwise-gmbh/werkstudent-seo-geo-content-im-e-commerce-berlin-424563) |
+| **Silvernova GmbH** | Junior Marketing Manager (m/w/d) · Entry level | Munich | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/silvernova-gmbh/junior-marketing-manager-munich-304228) |
+| **Bilancor GmbH** | Werkstudent:in Paid Growth &amp; Content (m/w/d) – Meta Ads, Creatives &amp; AI · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bilancor-gmbh/werkstudentin-paid-growth-content-meta-ads-creatives-ai-berlin-232587) |
+| **Navys** | Sales and Marketing Intern · Internship | London | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/navys/sales-and-marketing-intern-london-364754) |
+| **95percent B.V.** | Stage E-commerce \| Content Marketing · Internship | Deventer | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/95percent-bv/stage-e-commerce-content-marketing-deventer-402766) |
+| **L'Oréal** | PRAKTIKUM (M/W/D) Digital Marketing - Start ab Februar/März/April für 6 Monate · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463514774) |
+| **VEYNOU** | Praktikum Marketing (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506678432) |
+| **Kempinski Hotels** | Trainee Marketing im Rahmen eines Pflichtpraktikums (w/m/d) (internship) ab März 2027 · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505848673) |
+| **Allianz Versicherungs AG** | Praktikant im Marketing - Kampagnen &amp; Social Media für Junge Familien (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052191) |
+| **Mars** | Praktikum im Bereich Marketing für die Marke BE-KIND DACH · Internship | Unterhaching, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489747836) |
+| **YKONE** | PraktikantIn Influencer Marketing (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061162) |
+| **Wemolo** | Intern Marketing (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495797564) |
+| **Uplane** | AI Marketing Strategist Intern - Berlin (German Speaking) · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505837099) |
+| **&amp;Olives Travel** | (Junior) Marketingmedewerker · Entry level | Alkmaar, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504810128) |
+| **Blent** | Marketing &amp; Growth Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507031124) |
+| **Opella** | Marketing Intern Iberia · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498522135) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 PRODUCT MARKETING INTERN. #Discover I 2026-2027 · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488904445) |
+| **Fencia** | Becario de marketing · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015919) |
+| **JDE Peet's** | Trade Marketing Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495794551) |
+| **Logitech** | Marketing and GTM Intern · Internship | Lausanne, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482144137) |
+| **Weleda AG** | Praktikant Marketing Cosmetics DACH (m/w/d) 100% · Internship | Arlesheim, Basel-Country, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506675433) |
+| **InterSoccer** | Marketing Performance &amp; Sales Funnel Intern · Internship | Nyon, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507008864) |
+| **Nestlé** | Purina - Stage Marketing FELIX Brand (Main Meal &amp; Snacks) · Internship | Assago, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506667542) |
+| **EssilorLuxottica** | Trade Marketing Internship · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251604) |
+| **Campari Group** | Channel and Customer Marketing Off-Trade Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009497) |
+| **Bonduelle** | Stage Digital Marketing · Internship | San Paolo D'Argon, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496134423) |
+| **Modexus Solutions** | Marketing &amp; Brand Analyst Intern · Internship | Pocenia, Friuli-Venezia Giulia, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684701) |
+| **Safilo** | Stage - Licensed Brand Management · Internship | Padua, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498252665) |
+| **Nestlé** | Stage Trade Marketing - Category Purina · Internship | Assago, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506675120) |
+| **Monethical Agri** | Business Development &amp; Marketing (Stage) · Internship | Umbria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068785) |
+| **OSTAZI** | Marketing Intern · Internship | Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506398905) |
+| **IT Valley** | Marketing Specialist-MASSCOMMUNICATION GRAD · Entry level | Giza, Al Jizah, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507034062) |
+| **CHANEL** | WFJ - Marketing &amp; Events Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481904073) |
+| **Absolute Veritas** | Digital Marketing Internship in Faridabad · Internship | Faridabad, Haryana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506880448) |
+| **ZenCure Holistic Studio** | Marketing Intern – Digital Marketing &amp; Brand Promotion · Internship | Chennai, Tamil Nadu, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505867697) |
+| **Buildsy Retail Technologies** | Digital Marketing Internship in Dehradun · Internship | Dehradun, Uttarakhand, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506383001) |
+| **Fawrit Technologies** | Digital Marketing Intern - Content and social media · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297208) |
+| **Fawrit Technologies** | Digital Marketing Intern – Content &amp; Social Media · Internship | Kochi, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505246555) |
+| **JVS Technologies Pvt. Ltd.** | Digital Marketing Intern · Internship | Ahmedabad, Gujarat, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504797813) |
+| **Scaler** | Community &amp; Brand Marketing Internship in Bangalore · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506660746) |
+| **EMIAC Technologies** | Social Media Marketing Internship in Jaipur · Internship | Jaipur, Rajasthan, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506614750) |
+| **Banter Marketo** | Performance Marketing Internship in Delhi, Netaji Subhash Place, Delhi, Rohini, Delhi, Delhi, Delhi, Delhi, Delhi, Delhi, Delhi, Pitampura, Delhi, Delhi, Delhi · Internship | Saraswati Vihar, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506887235) |
+| **Natchkin** | Marketing Intern · Internship | Chandigarh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505841542) |
 | **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
 | **Believe** | Assistant.e marketing label - Stage · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
 | **Believe** | Digital Marketing Intern · Internship | Bangkok, , Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
@@ -43,45 +96,5 @@
 | **Delivery Hero** | Growth Analyst - Romania · Internship | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163729815) |
 | **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Ivry-sur-Seine, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168892009) |
 | **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168891889) |
-| **Red Bull** | Praktikum Culture Marketing Red Bull Österreich · Internship | Vienna, Vienna, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168202449) |
-| **Red Bull** | Field Marketing Events Intern · Internship | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167903619) |
-| **Red Bull** | (Junior) Regional Marketing Manager - Bielefeld · Entry level | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167450375) |
-| **Red Bull** | Growth &amp; Revenue Graduate Program · Graduate program | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167408689) |
-| **Red Bull** | 2027 Internship, Summer - Youth Programs Marketing · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167091081) |
-| **Red Bull** | Community Manager Intern · Internship | Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166938826) |
-| **Red Bull** | Internship Global Music Marketing · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166633942) |
-| **Red Bull** | Trade Marketing Stage · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166440400) |
-| **Canonical** | Graduate Partner Marketing Manager · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/4981249) |
-| **DataCamp** | Social Media Growth Intern (Part-time) · Internship | Leuven, Belgium | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/datacamp/jobs/8462566) |
-| **Epic Games** | Player Marketing Intern (MBA) · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004) |
-| **HelloFresh** | Marketing Internships (f/m/x) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8331372?gh_jid=8331372) |
-| **Rubrik Job Board** | Product Growth Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
-| **Devoteam** | Creative Marketing Intern · Internship | Stockholm, Stockholms län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000161741902) |
-| **SGS** | Marketing Intern-Six Months Project · Internship | Maadi, Cairo Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167381920) |
-| **Veolia** | Alternance - Marketing opérationnel &amp; communication (H/F) · Apprenticeship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167923561) |
-| **Veolia** | Stage - Marketing opérationnel &amp; communication (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167880659) |
-| **Veolia** | Stagiaire marketing stratégique &amp; communication commerciale (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167852979) |
-| **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) · Internship | Remote - US: All locations | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
-| **Lucid Motors** | Marketing Operations, Retail &amp; Experiential Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306590007?gh_jid=5306590007) |
-| **Google** | Accelerated Growth Consultant, Google Customer Solutions (English, Chinese) · Entry level | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/120655791412650694-accelerated-growth-consultant-google-customer-solutions-english-chinese) |
-| **Cyrus Digital GmbH** | Junior Digital Marketing Manager · Entry level | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/junior-digital-marketing-manager-munich-478238) |
-| **Cyrus Digital GmbH** | Junior Growth Marketing Manager (m/w/d) · Entry level | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/junior-growth-marketing-manager-munich-237825) |
-| **Pure Beverage GmbH** | Werkstudent (m/w/d) Customer Success &amp; Growth · Working student | Kiel | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/pure-beverage-gmbh/werkstudent-customer-success-growth-kiel-283555) |
-| **Werkia** | Praktikum im Growth Management (m/w/d) · Internship | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/werkia/praktikum-im-growth-management-berlin-66486) |
-| **docunest GmbH** | Werkstudent:in Marketing &amp; Content (m/w/d) · Working student | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559) |
-| **Fix Solutions GmbH (BidFix)** | Founders Associate Growth Marketing, Praktikum (m/w/d) · Internship | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092) |
-| **Lease a Bike** | Stage Communication &amp; Marketing (3) · Internship | Paris, Île-de-France, Frankrijk | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/lease-a-bike/stage-communication-marketing-3-paris-267345) |
-| **PULSCOM !** | Praktikum Projektleitung Marketing/Kommunikation · Internship | Rotkreuz | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.ch/jobs/companies/pulscom/praktikum-projektleitung-marketing-kommunikation-rotkreuz-439627) |
-| **Prijsvrij Vakanties** | Stage Online Marketing - Content · Internship | 's-Hertogenbosch, Noord-Brabant, Nederland | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/stage-online-marketing-content-s-hertogenbosch-94649) |
-| **NeufCom** | Stage marketing digital (H/F) – 2 à 6 mois, télétravail ou hybride, Bac+2 à Bac+5 \| Ben Arous · Internship | Ben Arous, Ben Arous, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090572/stage-marketing-digital-h-f-2-%C3%A0-6-mois-t%C3%A9l%C3%A9travail-ou-hybride-bac-2-%C3%A0-bac-5-ben-arous) |
-| **INTERNATIONAL DELIGHTS (CHO group)** | Chargé(e) de marketing international junior (H/F) – campagnes digitales, salons et études de marché, débutant accepté \| Tunis · Entry level | Tunis, Tunis, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090601/charg%C3%A9-e-de-marketing-international-junior-h-f-campagnes-digitales-salons-et-%C3%A9tudes-de-march%C3%A9-d%C3%A9butant-accept%C3%A9-tunis) |
-| **Neulabs** | Business analyst - Strategy, Analytics &amp; Growth (stage) · Internship | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498873111) |
-| **Ferrero** | Data &amp; Revenue Growth Analytics Internship (9-12 Months) · Internship | Greenford, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506318579) |
-| **TikTok** | Machine Learning Engineer Graduate (Global E-Commerce, User Growth) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504914100) |
-| **ERPoida** | AI Engineer – Growth &amp; Partnerships (Fresh Graduate) · Entry level | Egypt | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504332698) |
-| **IGEN WORLD - www.igenworld.com** | BUSINESS ANALYST &amp; GROWTH ANALYST INTERNSHIP at VIKSIT BHARAT WORLD and IGEN WORLD AI DIGITAL PLATFORMS (for MBA Students &amp; Engineers) · Internship | Bengaluru, Karnataka, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503758974) |
-| **SecureRoot Risk Advisory LLP** | AI SEO Intern · Internship | Noida, Uttar Pradesh, India | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500933182) |
-| **Securespherelabs** | Growth Intern — SecureSphere LabsBusiness Development Executive · Internship | Kochi, Kerala, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496427774) |
-| **LiveTicketGroup** | AI Automation Intern, Product &amp; Growth · Internship | Amsterdam, North Holland, Netherlands | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496593962) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](marketing-2.md)

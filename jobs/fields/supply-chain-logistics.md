@@ -1,11 +1,29 @@
 # Supply Chain & Logistics
 
-71 listings   ·   Updated 28 December 2026
+89 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AccorHotel** | Stagiaire Achats H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229484) |
+| **Bosch Group** | Intern for Direct Delivery Transport · Internship | Beograd, , Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206670) |
+| **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
+| **Nestlé** | Junior Supply Chain Modelling Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506661679) |
+| **Bosch Home Comfort Portugal** | Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div) · Internship | Aveiro, Aveiro, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506820802) |
+| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
+| **Boost &amp; People** | Junior Supply Chain Specialist · Entry level | The Hague, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795317) |
+| **Boost &amp; People** | Junior Supply Chain Specialist · Entry level | Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786712) |
+| **Albert Heijn** | Stage Preparation Logistics eCommerce · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466092625) |
+| **PepsiCo** | Global Procurement Graduate 2027 · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496146791) |
+| **Michael Page** | Administrativo de Logistica Junior con Inglés alto · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786940) |
+| **Richemont** | Procurement Excellence Intern · Internship | Plan-Les-Ouates, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489563675) |
+| **Armonea** | Stagiair(e) logistiek assistent (in de zorg) · Internship | Geel, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482374652) |
+| **Armonea** | Stagiair(e) logistiek assistent (in de zorg) · Internship | Balen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482373746) |
+| **Katoen Natie** | Supply Chain Trainee (m/v) Ghent · Entry level | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4309619164) |
+| **Jet Import** | Young graduate supply chain · Entry level | Lauwe, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4460494887) |
+| **astara** | Estágio Logística De Frotas Automóveis · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506651258) |
+| **Westinghouse Electric Company** | Procurement Assistant French/Spanish- Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437380569) |
 | **Stellantis** | STAGE : Purchasing Data Scientist – AI · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472941662) |
 | **Continental** | Berufsausbildung Fachkraft für Lagerlogistik ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hanover, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166941180) |
 | **Continental** | Supply Chain Management Intern · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000141423849) |

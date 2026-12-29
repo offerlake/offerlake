@@ -1,11 +1,68 @@
 # Sales & Business Development
 
-238 listings   ·   Updated 28 December 2026
+295 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-2.md)   ·   3 / 4   ·   [Next](sales-business-development-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
+| **Red Bull** | Junior Key Account Manager – Velkoobchody a specializované retailové sítě · Entry level | Prague, Prague, Czechia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167689120) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
+| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
+| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269449) |
+| **Red Bull** | Sales Trainee · Entry level | Ogden, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269239) |
+| **Red Bull** | Sales Trainee · Entry level | Wilmington, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167256369) |
+| **Red Bull** | Junior Rayonmanager (Sales Activator) - Den Haag/Leiden · Entry level | The Hague, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167098884) |
+| **Red Bull** | 2027 Internship, Summer - Sales and Service · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167089245) |
+| **Red Bull** | 2027 Internship, Summer - Corporate Partnerships · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090939) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167020524) |
+| **Red Bull** | Sales Trainee · Entry level | Harrisburg, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017029) |
+| **Red Bull** | Sales Trainee - Bronx, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017018) |
+| **Red Bull** | Internship International Off Premise Field Sales · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167003620) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166750650) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166717687) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166692502) |
+| **Red Bull** | Sales Trainee · Entry level | Dover, NH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166515854) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166437665) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166436920) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166438809) |
+| **Red Bull** | Sales Trainee · Entry level | Irwindale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166298160) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166286115) |
+| **Red Bull** | Inside Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166054637) |
+| **Red Bull** | Sales Trainee · Entry level | Tulsa, OK, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166050949) |
+| **Red Bull** | Sales Trainee · Entry level | Eagan, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166044249) |
+| **Red Bull** | Sales Trainee · Entry level | Weston, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166025851) |
+| **Red Bull** | Sales Trainee · Entry level | Worcester, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165837870) |
+| **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
+| **Red Bull** | Sales Trainee · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165342589) |
+| **Red Bull** | Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165096839) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164889243) |
+| **Red Bull** | Sales Trainee · Entry level | Loveland, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164640424) |
+| **Red Bull** | Sales Trainee - Bronx, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164636108) |
+| **Red Bull** | Sales Trainee · Entry level | Cleveland, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164628904) |
+| **Red Bull** | Sales Trainee · Entry level | Parker, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164617529) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164587154) |
+| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164331730) |
+| **Red Bull** | Sales Trainee · Entry level | Allentown, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164323219) |
+| **Lemlist** | BDR intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06) |
+| **Palantir** | Deployment Strategist, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - Commercial · Internship | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Poland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) |
+| **Palantir** | Meritocracy Fellowship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
+| **Ramp** | Sales Development Representative \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) |
+| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2) |
+| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
+| **Vanta** | Account Executive, Early Stage - DACH · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2) |
+| **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
+| **Canonical** | Graduate Sales Development Representative · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5915299) |
+| **Canonical** | Graduate Sales Development Representative - Canada (Remote) · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7981854) |
 | **Canonical** | Graduate Sales Development Representative (UK) · Entry level | Office Based - London, UK | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7661586) |
 | **Canonical** | Ubuntu Sales Engineer (Entry-Level) · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5643282) |
 | **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 · Internship | Austin, TX | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
@@ -39,30 +96,5 @@
 | **Google** | Account Strategist, Small Business Sales, Google Customer Solutions · Entry level | Ann Arbor, MI, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions) |
 | **Google** | Sales Administration Support Specialist, gReach Program (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93287979555922630-sales-administration-support-specialist-greach-program-japanese) |
 | **Google** | Account Executive, New Business Sales Central Europe, DACH (German, English) · Entry level | Hamburg, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76537061640676038-account-executive-new-business-sales-central-europe-dach-german-english) |
-| **multimerx GmbH** | Ausbildung / Kauffrau (m/w/d) für eCommerce · Apprenticeship | Herten | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/multimerx-gmbh/ausbildung-kauffrau-fur-ecommerce-herten-275584) |
-| **My Jewellery** | Stage Sales Backoffice · Internship | 's-Hertogenbosch, Noord-Brabant, Nederland | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-sales-backoffice-s-hertogenbosch-296533) |
-| **Tencent** | Tencent Cloud – Business Development Intern (Gen AI &amp; Cloud, 3 months), Malaysia · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446572986) |
-| **Legrand** | Business Intelligence e AI Intern - Controllo gestione Commerciale · Internship | Varese, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506315272) |
-| **Roche** | AI Business Development Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488895611) |
-| **La Lorraine Bakery Group** | Junior Data Engineer – Commercial &amp; Support Functions · Entry level | Ninove, Flemish Region, Belgium | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504460520) |
-| **Mercedes-Benz Switzerland** | Praktikant/in AI &amp; Business Development (m/w/d), 100%, befristet auf 6-12 Monate · Internship | Schlieren, Zurich, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504440534) |
-| **bolttech** | Intern, AI Commercial Team · Internship | Malaysia | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503197190) |
-| **Palantir Technologies** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503314468) |
-| **Tesco Ireland** | Commercial Internship Programme - Tesco Ireland · Internship | County Dublin, Ireland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468567692) |
-| **Sopra Steria** | Stage - Cybersecurity Alliance &amp; Business Development - Île-De-France · Internship | Courbevoie, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501395045) |
-| **Siemens** | Business development (AI) Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500178557) |
-| **SYNETIS** | Stage - Consultant Avant-vente Cybersécurité H/F · Internship | Paris, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498729356) |
-| **CYBEX** | Junior Specialist Commercial Strategy, Analytics &amp; AI (m/f/d) · Entry level | Bayreuth, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499729075) |
-| **WorkAce AI** | AI Engineer &amp; business development Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499371850) |
-| **BMW Group** | Praktikant Performance Data &amp; Analytics im internationalen Vertrieb (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496481957) |
-| **MarsAscend Technologies** | Business Development Interns, DevOps Intern (AWS) · Internship | Bangalore Urban, Karnataka, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496830981) |
-| **Brenntag** | Trainee AI in Commercial (m/w/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499246163) |
-| **Exceltic** | Business Development &amp; AI Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487180114) |
-| **Rheinmetall** | Praktikant Data Analyst Business Development / Intelligence (m/w/d) · Internship | Bremen, Bremen, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498117880) |
-| **Agfa** | Internship - Commercial Excellence &amp; Business Analytics · Internship | Mortsel, Flemish Region, Belgium | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498162384) |
-| **ErasmusTalent** | Commercial Analytics Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497629500) |
-| **Teleport** | Intern, Commercial Data Analyst · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496589873) |
-| **Versuni** | Commercial Insights &amp; Analytics Intern · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496320341) |
-| **Amazon Web Services (AWS)** | 【2029 Graduates／Non-Tech】 Business Developer Intern, AWS Data Center · Internship | Tokyo, Japan | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496343472) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-2.md)   ·   3 / 4   ·   [Next](sales-business-development-4.md)

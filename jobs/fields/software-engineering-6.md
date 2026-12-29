@@ -1,11 +1,37 @@
 # Software Engineering
 
-1,826 listings   ·   Updated 28 December 2026
+1,853 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-5.md)   ·   6 / 21   ·   [Next](software-engineering-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Tohmo** | Stage - Software Engineer - H/F · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503853332) |
+| **VISEO** | Stage Développeur Full-stack F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480246642) |
+| **CEA** | STAGE Ingénieur(e) Génie Logiciel Modélisation et Back H/F · Internship | Lille, Hauts-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480263819) |
+| **ACENSI** | Développeur C# / .NET / WPF Junior (H/F) · Entry level | Strasbourg, Grand Est, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504681745) |
+| **MBDA** | Stage Logiciel : Conception d'algorithme d'assignation pour systèmes de défense F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473000931) |
+| **GRDF** | STAGIAIRE Développeur ANDROID (H/F) · Internship | St.-Denis, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480977598) |
+| **Crédit Agricole Charente-Maritime Deux-Sèvres** | Stage - Développement, automatisation et analyse de données · Internship | Lagord, Nouvelle-Aquitaine, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506171372) |
+| **Aubert &amp; Duval** | Stagiaire - Développement base de données (Forge) (F/H) · Internship | Les Ancizes-Comps, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505961441) |
+| **Artefact** | Stage Software Engineer - Paris - H/F/X · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464393079) |
+| **Avanade** | Stagiaire Développeur ERP Microsoft Dynamics 365 F&amp;O · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489947524) |
+| **Ateme** | Stage de fin d'études - Ingénieur(e) FullStack (Go/K8s/VueJS) · PFE | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487857478) |
+| **STMicroelectronics France** | STAGE - Développement d'algorithmes prédictifs pour TPMs F/H · Internship | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505994349) |
+| **TKMS** | Abschlussarbeit / Pflichtpraktikum im Bereich: Entwicklung Software Simulationsumgebung (m/w/d) · PFE | Bremen, Bremen, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503830396) |
+| **Schaeffler** | Praktikum - Funktionsentwicklung im Bereich E-Drive (d/m/w) · Internship | Bühl, Baden-Württemberg, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4405150278) |
+| **PflegeHelfer24** | (Junior) Software Engineer (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503812898) |
+| **revel8** | Junior Software Engineer – Java/React (all genders) · Entry level | Munich, Bavaria, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426307069) |
+| **EngRadar** | Junior Software Developer (with German and English) · Entry level | Dresden, Saxony, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506129705) |
+| **Good in Cart** | Junior Full-stack Developer · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504994195) |
+| **Good in Cart** | Junior Web Developer · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504979903) |
+| **Siemens** | Pflichtpraktikum im Bereich Vorfeldentwicklung ab März 2027 · Internship | Amberg, Bavaria, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504920064) |
+| **Devoteam** | (Junior) Software Developer – Compilerbau &amp; TTCN-3 (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488367305) |
+| **DEPT®** | Intern Backend Developer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489463172) |
+| **Koen Pack B.V.** | Junior software-ingenieur · Entry level | Amstelveen, North Holland, Netherlands | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505962072) |
+| **Qualcomm** | FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork · Internship | Cork, County Cork, Ireland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4417144574) |
+| **Stripe** | Software Engineer, New Grad · Entry level | Dublin | 2026-12-24 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130881) |
+| **McKesson** | Associate Software Engineer, Incentives · Entry level | Cork, County Cork, Ireland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506166336) |
 | **WPP Production** | Trainee Frontend Developer · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505406917) |
 | **Stripe** | Software Engineer, New Grad - Frontend · Entry level | Barcelona, Catalonia, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505994550) |
 | **Lejan Brand** | JUNIOR DEVELOPER (SHOPIFY) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505944746) |
@@ -70,31 +96,5 @@
 | **Alstom** | AMECA Future Track - Full Stack Software Engineering Graduate · Entry level | Cairo, Cairo, Egypt | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503551267) |
 | **Alstom** | AMECA Future Track - Software Verification &amp; Validation Engineering Graduate · Entry level | Cairo, Cairo, Egypt | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503552230) |
 | **Emirates** | Business Insights Analyst - Emiratization Graduate Programme · Graduate program | Dubai, Dubai, United Arab Emirates | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470866415) |
-| **Zapuza** | Python Developer Internship (Non Paid) · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503513113) |
-| **NeuraCamp** | Frontend Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503512517) |
-| **Vayvora Technologies Private Limited** | Trainee software Engineer · Entry level | Greater Hyderabad Area, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503519132) |
-| **TVL MEDIA** | Full Stack Development Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504658222) |
-| **India's Future Investors - Money Entertainment Reality Show** | Junior Software Engineer · Entry level | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504630887) |
-| **S&amp;P Global** | Engineer I, Software Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504481192) |
-| **ASPIRE10X** | Web Application Developer-Life Sciences-Winter Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503808234) |
-| **National University of Singapore** | Research Assistant/Associate (Biomedical Informatics) · Entry level | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505622564) |
-| **Woven by Toyota** | Software Engineer, Backend &amp; Frontend &amp; Facility (Internship) · Internship | Tokyo, Japan | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503588741) |
-| **Woven by Toyota** | Software Engineer, Arene Tooling (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503804188) |
-| **WeLab Bank** | WeLab Bank - Intern, GBA Programme · Internship | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504674698) |
-| **Motorola Solutions** | Front End Software Engineer - Intern Placement 12 Months - Summer 27 · Internship | Glasgow, Scotland, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504828295) |
-| **EA SPORTS** | Software Engineer Intern - Tools · Internship | Birmingham, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502898794) |
-| **NCR Voyix** | Software Engineer Intern · Internship | Bath, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502899886) |
-| **Archer** | Client Data and Engineering Group Summer Internship Programme 2027 London · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504432253) |
-| **Nominal** | Graduate Software Engineer/Mission Dev Engineer - London · Entry level | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487123482) |
-| **Quant Capital** | Junior Java Engineer · Entry level | London Area, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453875460) |
-| **Archer** | Graduate Software Engineer · Entry level | Gloucester, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504432252) |
-| **Zurich Insurance** | Associate Software Engineer · Entry level | Bristol, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504050116) |
-| **ClearScore** | Backend Engineer (Junior-Mid Level) · Entry level | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505183659) |
-| **Skynopy** | Software Engineer Internship · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504076731) |
-| **BPCE Solutions informatiques** | STAGE - Développeur logiciel (F/H) - Dijon · Internship | Dijon, Bourgogne-Franche-Comté, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503132777) |
-| **MBDA** | Stage Logiciel : Développement application Web F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472084574) |
-| **Dashdoc** | End of studies Software Engineer Intern - Shippers Team - Paris · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504057608) |
-| **Visian** | Stage 6 mois ingénieur(e) Full Stack · Internship | La Défense, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504085515) |
-| **Bouygues Telecom** | Stage développeur PHP F/H · Internship | Meudon, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504807652) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-5.md)   ·   6 / 21   ·   [Next](software-engineering-7.md)

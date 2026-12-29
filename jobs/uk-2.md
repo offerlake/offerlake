@@ -1,11 +1,47 @@
 # United Kingdom
 
-771 listings   ·   Updated 28 December 2026
+807 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk.md)   ·   2 / 9   ·   [Next](uk-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **CoStar** | AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482730011) |
+| **targetjobs UK** | Network Security Intern Placement · Internship | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296862) |
+| **targetjobs UK** | Technical Graduate - Technology Engineer - Software, Cloud &amp; Infrastructure 2027 · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505506531) |
+| **targetjobs UK** | Summer 2027 Internship Programme - Customer Processing · Internship | Hatfield, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513236) |
+| **EY** | Technology Consulting Graduate Programme - Northern Ireland - September 2027 intake · Graduate program | Londonderry, Northern Ireland, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474322096) |
+| **Arcadis** | Graduate Network Modeller · Entry level | Warrington, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488201805) |
+| **Immunocore** | Year in industry placement \| Programme &amp; Portfolio Management · Internship | Oxford, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497553281) |
+| **targetjobs UK** | Project Associate (Displacement Tracking Matrix (DTM) - Analytics Knowledge and Output (AKO)) (P) - Call for Applications · Internship | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505295892) |
+| **targetjobs UK** | Quantitative Developer, Graduate · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505508414) |
+| **targetjobs UK** | Software Engineer - Intern (Europe) · Internship | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265774) |
+| **Meta** | Research Intern - Self-Improving Agentic Systems and AI Research Agents · Internship | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479430248) |
+| **Adobe** | 2027 Intern - Research Scientist · Internship | City Of London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489572265) |
+| **NCR Atleos** | Data Analytics Intern - Media Handling · Internship | Dundee, Scotland, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489002954) |
+| **targetjobs UK** | 2027 Technology Graduate Programme · Graduate program | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238976) |
+| **targetjobs UK** | Computer Vision and Artificial Intelligence Engineer - Summer Placement · Internship | Bristol, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505266792) |
+| **targetjobs UK** | 2027 Customer and Digital - Data Science Graduate Programme · Graduate program | Glasgow, Scotland, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265757) |
+| **Goldman Sachs** | Risk - AI Model Validation - Associate - Birmingham · Entry level | West Midlands, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481134553) |
+| **Goldman Sachs** | Risk - AI Model Validation - Associate - London · Entry level | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481123913) |
+| **LSA : London Success Academy** | Data Analyst Work Placement (Remote) · Internship | United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506354300) |
+| **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting- CTS · Graduate program | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490545542) |
+| **iPartner Consulting** | Junior Cybersecurity Analyst – Ethical Hacking, Blue Team &amp; Red Team (Entry-Level) · Entry level | United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251572) |
+| **Checkout.com** | Engineer I, IT Engineering (Network) · Entry level | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496140864) |
+| **Addepar** | Software Engineering Intern - Summer 2027 · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489639196) |
+| **Optiver** | Software Engineer Internship (2027 Start) · Internship | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452248710) |
+| **SLB** | Software Engineer Intern (6 months) · Internship | Abingdon-On-Thames, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504224467) |
+| **SLB** | Cloud Software Engineer Intern (12 months) · Internship | Abingdon-On-Thames, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504224466) |
+| **Archer** | 2027 Technology Developer Summer Internship Programme Northampton · Internship | Northampton, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506341256) |
+| **NCR Atleos** | AI Engineering Internship · Internship | Dundee, Scotland, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489017454) |
+| **Archer** | 2027 Technology Analyst Summer Internship Programme Northampton · Internship | Northampton, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506345259) |
+| **Rheinmetall** | Graduate Embedded Software Engineer · Entry level | Newport, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504208533) |
+| **Minton Resources** | Junior Web Developer · Entry level | Greater Lincoln Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506333593) |
+| **Goldman Sachs** | The Core Engineering - London - Associate - Software Engineering · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488681728) |
+| **SLB** | Data Scientist Intern (12 months) · Internship | Cambridge, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504233093) |
+| **S&amp;P Global** | Summer Intern - Client Analytics and Insights \| Totem · Internship | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505212179) |
+| **Ferrero** | Data &amp; Revenue Growth Analytics Internship (9-12 Months) · Internship | Greenford, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506318579) |
+| **TikTok** | AI Data Operation Graduate (TikTok LIVE) - 2027 Start · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505213249) |
 | **targetjobs UK** | Junior AI Engineer · Entry level | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504678595) |
 | **SLB** | Software Engineer Intern (12 months) - Starting Summer 2027 · Internship | Stonehouse, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504214863) |
 | **Deluxe** | Junior Data Scientist · Entry level | England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505975785) |
@@ -60,41 +96,5 @@
 | **National Grid** | Cyber Security Summer Internship, Warwick · Internship | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487159373) |
 | **WorkNest Secure** | Junior Offensive Security Consultant · Entry level | Leeds, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504466790) |
 | **Reversec** | Associate Scheme - Security Consultant - Manchester · Entry level | Manchester, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504609538) |
-| **Reversec** | Associate Scheme - Security Consultant - London · Entry level | London, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504606617) |
-| **National Grid** | Graduate Cyber Security Operational Technology, Network Operations &amp; Intelligence, Warwick · Entry level | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487158407) |
-| **Games Workshop** | Junior Information Security Analyst · Entry level | Nottingham, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505478402) |
-| **National Grid** | Graduate System &amp; Cyber, Interconnectors, Lincolnshire · Entry level | Quadring, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487163340) |
-| **Motorola Solutions** | Front End Software Engineer - Intern Placement 12 Months - Summer 27 · Internship | Glasgow, Scotland, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504828295) |
-| **EA SPORTS** | Software Engineer Intern - Tools · Internship | Birmingham, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502898794) |
-| **NCR Voyix** | Software Engineer Intern · Internship | Bath, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502899886) |
-| **SPAICE** | Computer Vision Intern (Summer 2027) · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504815952) |
-| **Travelport** | Cloud Platform Intern · Internship | Slough, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105444) |
-| **Airbus** | Flight Physics Data Science Engineer Placement (12.5 months) · Internship | Filton, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503110111) |
-| **Oracle** | Cloud Service Centre Site Reliability Developer Intern · Internship | Reading, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105890) |
-| **Oracle** | Account Cloud Engineer (ACE) Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503123101) |
-| **Travelport** | Analytics Intern · Internship | Slough, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503106265) |
-| **theInterna** | Software Engineering Intern in a Software Startup Enhancing the Maintenance Services · Internship | England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503171984) |
-| **Tencent** | LLM &amp; Agent Research Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482073516) |
-| **Archer** | Client Data and Engineering Group Summer Internship Programme 2027 London · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504432253) |
-| **Nominal** | Graduate Software Engineer/Mission Dev Engineer - London · Entry level | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487123482) |
-| **Quant Capital** | Junior Java Engineer · Entry level | London Area, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453875460) |
-| **Archer** | Graduate Software Engineer · Entry level | Gloucester, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504432252) |
-| **Zurich Insurance** | Associate Software Engineer · Entry level | Bristol, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504050116) |
-| **ClearScore** | Backend Engineer (Junior-Mid Level) · Entry level | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505183659) |
-| **Archer** | 2027 Customer and Digital - Data Science Summer Internship Programme London · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504423582) |
-| **Oracle** | AI Platform &amp; Strategy Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105892) |
-| **Insulet Corporation** | Intern, Product Analytics: June-August 2027 (Hybrid) · Internship | Angus, Scotland, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504053328) |
-| **Archer** | 2027 Customer and Digital - Data Science Graduate Programme London · Graduate program | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504427344) |
-| **Hyra** | Junior AI Engineer · Entry level | United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505178022) |
-| **iPartner Consulting** | Entry Level Data Engineer · Entry level | United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504430611) |
-| **National Grid** | Graduate System &amp; Cyber, Interconnectors, Kent · Entry level | Sellindge, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487154540) |
-| **targetjobs UK** | Summer Internship 2027 - Wi-Fi SoC Software · Internship | Bristol, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503633624) |
-| **Oxford Instruments EMEAI** | Software Engineering Placement Student · Internship | Belfast, Northern Ireland, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504584718) |
-| **Oxford Instruments plc** | Software Engineering Placement Student · Internship | Belfast, Northern Ireland, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504577721) |
-| **targetjobs UK** | Graduate Software Engineering Scholarship Programme UK - 2027 · Entry level | Ely, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503620204) |
-| **Manchester City Football Club** | Graduate Software Engineer · Entry level | Manchester, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504578248) |
-| **LSA : London Success Academy** | Software Testing (QA) Work Placement (Remote) · Internship | United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504374257) |
-| **Microchip Technology Inc.** | Graduate Embedded Software Engineer · Entry level | Cambridge, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504805048) |
-| **targetjobs UK** | Junior Network Security Engineer Internship · Internship | Oxford, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503639316) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk.md)   ·   2 / 9   ·   [Next](uk-3.md)

@@ -1,100 +1,100 @@
 # Internship
 
-4,320 listings   ·   Updated 28 December 2026
+4,907 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 48   ·   [Next](internship-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 55   ·   [Next](internship-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **AccorHotel** | STAGE - Chargé(e) de Projets Expérience Client, Leadership, Formation &amp; Qualité · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095879) |
-| **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Stratégie · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095839) |
-| **Bosch Group** | MID-LEVEL – SAP BI / BO SUPPORT ANALYST - 36492 · Internship | Campinas, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169116100) |
-| **Bosch Group** | Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
-| **Bosch Group** | \[Bosch HcP – Internship\] Production Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169084239) |
-| **Bosch Group** | Workshop Intern (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079849) |
-| **Bosch Group** | Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA) · Internship | Khet Khlong Toei, Krung Thep Maha Nakhon, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971898) |
-| **Bosch Group** | \[SX/EIT-MM\] SAP Consultant Intern · Internship | Tân Bình, Thành phố Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971859) |
-| **Bosch Group** | \[QMM\] Quality Assurance Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168963039) |
-| **Bosch Group** | Digital Projects &amp; Analytics Intern · Internship | Beograd, , Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
-| **Bosch Group** | Stage – Assistant(e) Service client et Coordination Supply Chain H/F/N · Internship | La Ferte-Bernard, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168891674) |
-| **Bosch Group** | Supplier Quality Assurance Intern · Internship | Šimanovci, Vojvodina, Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168869530) |
-| **Bosch Group** | Production Engineer Smart Start · Internship | manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168861279) |
-| **Bosch Group** | \[SO\] Internship\_Translation-Requirement Management Support (Japanese + English required) · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168857529) |
-| **Bosch Group** | 【VM/BDO-JP】Internship at the Business Digital Office, Vehicle Motion · Internship | Yokohama, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168854089) |
-| **Bosch Group** | \[Internship\] Digital Engagement &amp; Operations Assistant Intern · Internship | Thành phố Hồ Chí Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168853259) |
-| **Bosch Group** | Sales Coordinator and Business Administration · Internship | Coventry, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168738159) |
-| **Bosch Group** | Pflichtpraktikum IT-Migration im Engineering · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168729320) |
-| **Bosch Group** | Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168715129) |
-| **Bosch Group** | Masterarbeit Gießereitechnik - Untersuchung &amp; Optimierung der Gussoberflächenqualität · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168714929) |
-| **Bosch Group** | Praktikum im Projekt- &amp; Prozessmanagement bei Bosch eBike Systems · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168699209) |
-| **Bosch Group** | Working Student - Design &amp; Communication · Internship | Timișoara, TM, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168697379) |
-| **Bosch Group** | Power Tools Marketing Smart Start · Internship | İstanbul, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168694379) |
-| **Bosch Group** | Płatny Staż w dziale Service Desk (f/m) · Internship | Łódź, województwo łódzkie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
-| **Bosch Group** | Praktikum - Datenerfassung · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |
-| **Bosch Group** | Praktikum im Bereich User Experience - UX-Design oder User Research · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
-| **Bosch Group** | 【GS/PUI-JP】Internship at the GS PUI JP · Internship | Yokohama-shi, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168680679) |
-| **Bosch Group** | Intern, Sales Excellence Data Analyst · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168674009) |
-| **Bosch Group** | ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881) · Internship | Campina Grande do Sul, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) |
-| **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
-| **Bosch Group** | Płatny staż w dziale IT - Wsparcie w obszarze CAX/PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168594549) |
-| **Bosch Group** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
-| **Bosch Group** | IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) · Internship | San Francisco, Heredia, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589749) |
-| **Bosch Group** | Sales &amp; Project Support Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168555689) |
-| **Bosch Group** | Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551214) |
-| **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
-| **Bosch Group** | Praktikum im Bereich Halbleitertechnologie - Reinraum &amp; Prozessanalytik · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541949) |
-| **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541289) |
-| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
-| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| **Bosch Group** | Administrative Assistant Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) |
-| **Bosch Group** | Praktikum in der Halbleiterprozessentwicklung – Reinraumprozesse · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168521880) |
-| **Bosch Group** | Praktikum im internationalen Produktmanagement · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
-| **Bosch Group** | Extracurricular Internship: Industrialization Project Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168509770) |
-| **Bosch Group** | Pflichtpraktikum Produktmanagement und Digitalstrategie · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
-| **Bosch Group** | Mandatory Internship in Product Management and Digital Strategy · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496043) |
-| **Bosch Group** | Praktikum UX/UI Design (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
-| **Bosch Group** | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
-| **Bosch Group** | Masterarbeit Integrierte Multiskalen-Simulation des Einflusses von Prozessparametern auf die Mikrostruktur von Einsatzstählen · PFE | Renningen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168463969) |
-| **Bosch Group** | Abschlussarbeit im Bereich der Fertigungsplanung mit Fokus auf nachhaltiges Lackierkonzept. · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168461029) |
-| **Bosch Group** | \[EMN\] Hardware Internship for High-Performance Computing Platform (3–6 Months) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
-| **Bosch Group** | \[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
-| **Bosch Group** | \[Internship\] Planning Support Intern (Logistics Planning - Japanese speaking) · Internship | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168372724) |
-| **Bosch Group** | AI/ML: Foundation Models - Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| **Bosch Group** | Praktikum im Bereich Prozess Integration / Technologie · Internship | Dresden, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168293749) |
-| **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
-| **Bosch Group** | Praktikum - Fertigungsplanung im Automobilbereich · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168255199) |
-| **Bosch Group** | AI-Native Software Engineering Intern · Internship | Tranås, Jönköpings län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Bosch Group** | Pflichtpraktikum im Bereich Sales · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168246960) |
-| **Bosch Group** | Mobility Aftermarket Workshop Sales Smart Start · Internship | İstanbul, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168230089) |
-| **Bosch Group** | Sales Logistics Smart Start · Internship | Manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168225765) |
-| **Bosch Group** | Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168225699) |
-| **Bosch Group** | Development Engineer Smart Start · Internship | Manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168224668) |
-| **Bosch Group** | Jogi gyakornok · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220892) |
-| **Bosch Group** | Estágio Extracurricular: Implementação de Estratégia de Manutenção para Laboratórios de Engenharia (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220279) |
-| **Bosch Group** | Praktikum im Bereich Bosch Classic · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168218874) |
-| **Bosch Group** | Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.) · Internship | Braga, Braga, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168209124) |
-| **Bosch Group** | PreMaster Programm I Produktmanagement Batterie · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168204449) |
-| **Bosch Group** | Demand planning intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168200619) |
-| **Bosch Group** | Paid Internship in AI Application Team (f/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
-| **Bosch Group** | Pflichtpraktikum im Konzerncontrolling · Internship | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168193939) |
-| **Bosch Group** | Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168179679) |
-| **Endava** | Software Developer Intern (C++) · Internship | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000168170694) |
-| **Endava** | Endava Internship Opportunities · Internship | Kuala Lumpur, Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165217469) |
-| **Intuitive** | Reinforcement Learning Engineer Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
-| **Intuitive** | Computer Vision Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
-| **Intuitive** | Brand and Content Strategy Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168325879) |
-| **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
-| **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167741019) |
-| **Intuitive** | Manufacturing Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
-| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
-| **Intuitive** | Product Management MBA Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
-| **Intuitive** | Learning Experience Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000162406479) |
-| **Intuitive** | Clinical Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000161532709) |
-| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
-| **MAZARS** | Alternance - Collaborateur Expertise Comptable - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193029) |
-| **MAZARS** | Alternant Auditeur Financier Gestion d'Actifs financiers et immobiliers - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168189919) |
-| **MAZARS** | Alternant Auditeur Financier - Rennes- Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168188710) |
-| **MAZARS** | Alternant Auditeur Financier - Nantes - Septembre 2027 H/F · Internship | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649249) |
+| **Analog Devices** | FY27 Intern Opportunities · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461858246) |
+| **Henkel** | Intern Maintenance Aero · Internship | Montornès Del Vallès, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506840248) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 INTERNSHIP PROJECTS ASSEMBY LINE A400M RETRO · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488902495) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 Eurodrone Process Engineer Intern · Internship | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488596843) |
+| **Valeo** | Prácticas Ingeniero/a de Métodos · Internship | Zaragoza, Aragon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4179101139) |
+| **Richemont** | Customer Service Operations &amp; Project - Internship · Internship | Plan-Les-Ouates, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481675686) |
+| **Nestlé** | Manufacturing Management Intern · Internship | Vevey, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506630820) |
+| **La Prairie Switzerland** | Intern - Packaging Development · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498825917) |
+| **Merck Healthcare** | Internship - QA Qualification&amp;Validation (all genders) · Internship | Corsier, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498183186) |
+| **Richemont** | Procurement Excellence Intern · Internship | Plan-Les-Ouates, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489563675) |
+| **Swissgrid AG** | Praktikant/in System Operations Engineer - Leitstelle Aarau (80-100%) · Internship | Aarau, Aargau, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498941959) |
+| **Roche** | Praktikum für Pharmazeuten und Naturwissenschaftler in der MU Packaging &amp; Assembly - Asset Small Volume (ab 1. Mai 2027 für 6-12 Monate in Kaiseraugst) · Internship | Kaiseraugst, Aargau, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482414719) |
+| **Merchery** | Operations Intern · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4441436423) |
+| **Armonea** | Stagiair(e) logistiek assistent (in de zorg) · Internship | Geel, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482374652) |
+| **Armonea** | Stagiair(e) logistiek assistent (in de zorg) · Internship | Balen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482373746) |
+| **CHANEL** | Internship – Boutique Stock – Brussels – March 2027 – M/F/D · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481604342) |
+| **GSK** | Stage : Gestion de Projet en Production de vaccins, Belgique - 2026 · Internship | Wavre, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488951447) |
+| **Aptiv** | Engineering Intern - Product Engineering · Internship | Cracow Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499284457) |
+| **Airbus Helicopters** | Stress Engineer Intern (f/m) · Internship | Łódź, Łódzkie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489310644) |
+| **Aptiv** | Engineering Intern · Internship | Cracow Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499248142) |
+| **Lute** | Hardware Maintenance Intern · Internship | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086322) |
+| **Westinghouse Electric Company** | GNFE Poland Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498498570) |
+| **Air Liquide** | Estágio em Engenharia – Gestão de Ativos e Normas (F/M) · Internship | Arruda Dos Vinhos, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456309359) |
+| **Universia Portugal** | Facilities Engineering &amp; Workplace Intern \| Brisa · Internship | São Domingos De Rana, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504477945) |
+| **The Manitowoc Company** | Intern - Safety, Energy, Envirement · Internship | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482141745) |
+| **astara** | Estágio Logística De Frotas Automóveis · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506651258) |
+| **Norsk Hydro** | Master Thesis at Hydro R&amp;D · PFE | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826719) |
+| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
+| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
+| **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
+| **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
+| **SEGULA Technologies** | Stagiaire Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467277120) |
+| **SEGULA Technologies** | Pilote Fonction Élémentaire (PFE) – Pédalier et Frein de Parc · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502636941) |
+| **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
+| **SEGULA Technologies** | Stage technique pré-embauche · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455296877) |
+| **SEGULA Technologies** | Stage PFE – Technicien en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425394) |
+| **Auto1Group** | Talent Acquisition Internship (m/w/d) · Internship | HQ Berlin - Bergmannstr 214\|Bergmannstr | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/auto1group/talent-acquisition-internship-hq-berlin-bergmannstr-214bergmannstr-302610) |
+| **IndieKidz GmbH** | Unpaid Internship- AI-Stable diffusion &amp; Generative AI Image generation · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649) |
+| **Atrya** | Internship – Founders' Associate (m/f/d) · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-310821) |
+| **Navys** | Legal Intern · Internship | London | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/navys/legal-intern-london-13967) |
+| **Navys** | Sales and Marketing Intern · Internship | London | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/navys/sales-and-marketing-intern-london-364754) |
+| **Groupe Fondasol** | Stage PFE Ingénieur Géotechnique F/H · PFE | Avignon, Provence-Alpes-Côte d'Azur, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/stage-pfe-ingenieur-geotechnique-f-h-avignon-163044) |
+| **HEMERIA** | Stage : Développement IPs de décodage IRIG (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-ips-de-decodage-irig-f-h-16000-angouleme-342511) |
+| **HEMERIA** | Stage: DevOps et processus CI/CD (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-devops-et-processus-ci-cd-f-h-16000-angouleme-259164) |
+| **Isembard** | Stagiaire ingénieur(e) production · Internship | Wissous | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/isembard/stagiaire-ingenieure-production-wissous-284569) |
+| **95percent B.V.** | Stage E-commerce \| Content Marketing · Internship | Deventer | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/95percent-bv/stage-e-commerce-content-marketing-deventer-402766) |
+| **L'Oréal** | PRAKTIKUM (M/W/D) Digital Marketing - Start ab Februar/März/April für 6 Monate · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463514774) |
+| **VEYNOU** | Praktikum Marketing (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506678432) |
+| **Kempinski Hotels** | Trainee Marketing im Rahmen eines Pflichtpraktikums (w/m/d) (internship) ab März 2027 · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505848673) |
+| **Allianz Versicherungs AG** | Praktikant im Marketing - Kampagnen &amp; Social Media für Junge Familien (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052191) |
+| **Mars** | Praktikum im Bereich Marketing für die Marke BE-KIND DACH · Internship | Unterhaching, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489747836) |
+| **YKONE** | PraktikantIn Influencer Marketing (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061162) |
+| **Wemolo** | Intern Marketing (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495797564) |
+| **Uplane** | AI Marketing Strategist Intern - Berlin (German Speaking) · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505837099) |
+| **Digital Solution Lab** | Field Sales &amp; Business Development Intern (Pflichtpraktikum) · Internship | Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505060744) |
+| **Zurich Insurance** | Praktikum (m/w/d) im Vertrieb · Internship | Lommatzsch, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465129055) |
+| **The Social Hub (B Corp™)** | Summer Sales Intern · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223940) |
+| **Adobe** | 2027 Intern - Business Development Representative (Adobe Sales Academy) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497555215) |
+| **BidFix** | Founders Associate Sales, Praktikum (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795129) |
+| **FINN** | Internship - B2B Sales (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4204769449) |
+| **Daimler Buses Solutions GmbH** | Praktikant / Werkstudent (m/w/d) Vertrieb – Ladeinfrastruktur für Busdepots – Mannheim · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504793817) |
+| **TRUMPF** | Praktikum Vertrieb Services &amp; Software (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474175986) |
+| **Snowflake** | SDR Intern - Munich · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438802015) |
+| **bunch** | Customer Success Internship (f/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826279) |
+| **MeisterPfad** | GTM - Founder's Associate Intern, Vertical AI Startup · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296326) |
+| **Mammotion Tech** | After-Sales Operations Intern · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505550554) |
+| **TRUMPF** | Praktikum Business Development Technical Sales und Global Key Account Management (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473980884) |
+| **WMF** | Praktikant (m/w/d) E-Commerce / Key Account Management · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490353981) |
+| **TRUMPF** | Praktikum Global Customer Center (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473986417) |
+| **A. Lange &amp; Söhne** | Praktikant / Werksstudent im Bereich Business Operations &amp; Customer Care (m/w/d) · Internship | Glashütte, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489556852) |
+| **Implify** | Praktikum im Start-up Operations Management · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504249930) |
+| **Daimler Buses Solutions GmbH** | Praktikant (m/w/d) Public Charging und Operations – Fokus Business, Strategie und Projekte - hybrid · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504791894) |
+| **FGS Global** | Praktikant (m/w/d) strategische Unternehmenskommunikation (Fokus Krisenkommunikation) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499819992) |
+| **FGS Global** | Praktikant (all genders) Kommunikationsberatung, Campaigning · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497516897) |
+| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473997432) |
+| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473988845) |
+| **M+C Saatchi Group** | PraktikantIn im PR-Bereich (m/w/d) - BERLIN · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490712215) |
+| **BMW Group** | Praktikant Presse- und Öffentlichkeitsarbeit Werk Dingolfing (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488953429) |
+| **RIMOWA** | Intern PR EMEA (m/f/d) · Internship | Cologne, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498586201) |
+| **BMW Group** | Praktikant Interne Kommunikation Produktion Antriebsmaschinen (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496136151) |
+| **Europa-Park Resort** | Praktikum im Bereich Unternehmenskommunikation (m\|w\|d) · Internship | Rust, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260628) |
+| **Universal Music Deutschland** | Praktikant:in Promotion Coordination (all genders) – Universal Music Domestic – Universal Music GmbH · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504749166) |
+| **Picnic Technologies** | Intern - Visual Design · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4298221406) |
+| **Vedder &amp; Vedder** | STAGE - Graphic Designer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052335) |
+| **Versuni** | Internship: Communication Design · Internship | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498595496) |
+| **Albert Heijn** | Stage Design/Visuele Identiteit · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465677741) |
+| **KEEN** | Graphic/Digital Design Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490322391) |
+| **Kamera Express** | Stagiair Design Team · Internship | Capelle Aan Den Ijssel, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497515633) |
+| **Wehkamp Retail Group** | Stagiair Design Private Label Fashion · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488921334) |
+| **Louwman Group** | Stagiair Grafisch vormgeving en visuele content · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500597199) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 48   ·   [Next](internship-6.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 55   ·   [Next](internship-6.md)

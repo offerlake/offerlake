@@ -1,11 +1,19 @@
 # United States
 
-547 listings   ·   Updated 28 December 2026
+555 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 7   ·   [Next](united-states-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SpaceX** | Entry Level Laser Production Technician · Entry level | Redmond, WA | 2026-12-29 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8997827002?gh_jid=8997827002) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169248663) |
+| **Red Bull** | Sales Trainee · Entry level | Kalamazoo, MI, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169238865) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169233479) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169179590) |
+| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169184939) |
+| **Rocket Lab Corporation** | Electrical Engineer I · Entry level | Phoenix, AZ | 2026-12-29 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) |
+| **Google** | Data Engineer, Users and Products Engineering · Entry level | Boulder, CO, USA | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering) |
 | **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
 | **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
@@ -88,13 +96,5 @@
 | **Airbnb** | Legal Intern, Privacy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | **Airbnb** | Legal Intern, Tax · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | **Carta** | Junior Inbound Compliance Analyst (KYC) · Entry level | Sandy, Utah; Seattle, Washington; New York, NY | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/7904721003) |
-| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
-| **Dataiku** | Finance Intern, Tax, Treasury and Accounts Payable · Internship | United States, New York | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
-| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
-| **Duolingo** | Motion Designer Thrive Intern · Internship | Detroit, MI | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) |
-| **Duolingo** | Technical Animator, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) |
-| **Figma** | Product Design Intern (2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) |
-| **Figma** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
-| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 7   ·   [Next](united-states-2.md)

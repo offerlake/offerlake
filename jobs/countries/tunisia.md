@@ -1,11 +1,21 @@
 # Tunisia
 
-53 listings   ·   Updated 28 December 2026
+63 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Golden Ticket Advisors** | 🚀 GTA – Golden Ticket Advisors recrute un(e) Gestionnaire de Paie Junior à Tunis ! · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489446063) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Sfax, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589516) |
+| **Inetum** | Sujet 24 : Consultant SIRH Stagiaire · Internship | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811308) |
+| **TUI** | Process Engineering End-of-Studies Internship Process Excellence O2C · PFE | Sousse Metropolitan Area, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490316798) |
+| **Inetum** | Sujet 2 : Consultant Technique SAP Stagiaire · Internship | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503187043) |
+| **Rossignol Agency** | Stagiaire en marketing et commerce · Internship | Sousse, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506604965) |
+| **Smartdoc Dental** | Stage Sales and Customer Success · Internship | Hammamet, Nabeul, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753128) |
+| **SentinelFlow** | Marketing Intern · Internship | Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804197) |
+| **Atlas énergies** | Commercial junior - CIVP · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378471711) |
+| **SOQUIBAT** | Chargé(e) RH Junior · Entry level | Tunisia | 2026-12-29 | [Keejob ↗](https://www.keejob.com/offres-emploi/250466/charg%C3%A9e-rh-junior) |
 | **Medius** | PFE 2027 – RD-08 Single-Use and Single-Merchant Expense Cards · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8833389-pfe-2027-rd-08-single-use-and-single-merchant-expense-cards) |
 | **Medius** | PFE 2027 – IT-05 Modernizing Power BI Reporting with Microsoft Fabric Apps · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8743939-pfe-2027-it-05-modernizing-power-bi-reporting-with-microsoft-fabric-apps) |
 | **SOTEFI SELECTA** | Apprentis Conducteurs Machine de Production · Apprenticeship | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250612/apprentis-conducteurs-machine-de-production) |

@@ -1,11 +1,13 @@
 # Remote roles
 
-26 listings   ·   Updated 28 December 2026
+28 listings   ·   Updated 29 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **IndieKidz GmbH** | Unpaid Internship- AI-Stable diffusion &amp; Generative AI Image generation · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649) |
+| **Eneto GmbH** | Werkstudent Growth Associate (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-341024) |
 | **Continental** | Field Sales Trainee - Passenger &amp; Light Truck Tire · Entry level | Fort Mill, SC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167753209) |
 | **Talan** | Stage de fin d’études – Consultant EPM / F/H · PFE | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000157459486) |
 | **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |

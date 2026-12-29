@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-831 listings   ·   Updated 28 December 2026
+835 listings   ·   Updated 29 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-8.md)   ·   9 / 10   ·   [Next](data-science-analytics-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **UK National Audit Office** | Data Science Internship · Internship | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496719921) |
+| **Hastings Direct** | Data Science Graduate · Entry level | Leicester, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496532262) |
+| **Compare the Market** | Data Science Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496775060) |
+| **Frontier Economics** | 2027 Junior Data Scientist - London · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496228376) |
 | **Compare the Market** | Data Science Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496764690) |
 | **Hastings Direct** | Data Science Graduate · Entry level | Bexhill, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496535083) |
 | **AXA en France** | Stagiaire - Data Scientist - Méthodes de détection des biais et du drift en modélisation du risque F/H · Internship | Suresnes, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494802178) |
@@ -92,9 +96,5 @@
 | **Inspot IT** | Data Analyst Intern (Junior/Fresher) · Internship | India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495389879) |
 | **CBTS** | Jr Data Analyst - Data Visualization · Entry level | Chennai, Tamil Nadu, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479385078) |
 | **Baker Hughes** | Intern - Modelling and Data Analytics - 2027 · Internship | Farnborough, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495834494) |
-| **CEA** | Stage Bac+4/5 – Développement Angular, ASP .net core, openAPI et Business Intelligence · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486998978) |
-| **Decathlon Digital** | Stage Data Scientist - Forecast &amp; Foundation Models (f/h/d) · Internship | Villeneuve-D’Ascq, Hauts-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495351040) |
-| **Renault Canteleu** | Data Science - Bac+5 - Stage (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495823561) |
-| **Hitachi Rail** | STAGE – Ingénieur Data Scientist et Simulation H/F · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494219264) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-8.md)   ·   9 / 10   ·   [Next](data-science-analytics-10.md)

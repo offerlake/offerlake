@@ -1,11 +1,26 @@
 # Working student
 
-88 listings   ·   Updated 28 December 2026
+103 listings   ·   Updated 29 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](working-student-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **JPMorganChase** | 2027 - Firmwide - Switzerland Working Student - Asset Management Sales Support - Geneva · Working student | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498885798) |
+| **BMW Group** | Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496118925) |
+| **idealo internet GmbH** | Werkstudent:in – Account Management &amp; Kundensupport (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/werkstudentin-account-management-kundensupport-berlin-314227) |
+| **bamtoo GmbH** | Werkstudent:in Social Media &amp; Creator Management (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/werkstudentin-social-media-creator-management-berlin-362652) |
+| **OctoGate IT Security Systems GmbH** | Werkstudent IT-System-Management / IT &amp; Business (m/w/d) · Working student | 33100, Nordrhein-Westfalen, Deutschland | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-36070) |
+| **Eneto GmbH** | Werkstudent Growth Associate (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-341024) |
+| **Shopwise GmbH** | Werkstudent (m/w/d) SEO-/GEO-Content im E-Commerce · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/shopwise-gmbh/werkstudent-seo-geo-content-im-e-commerce-berlin-424563) |
+| **Bilancor GmbH** | Werkstudent:in Paid Growth &amp; Content (m/w/d) – Meta Ads, Creatives &amp; AI · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bilancor-gmbh/werkstudentin-paid-growth-content-meta-ads-creatives-ai-berlin-232587) |
+| **Teampicnic** | Commercial Working Student · Working student | Paris, Paris | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/teampicnic/commercial-working-student-paris-paris-129781) |
+| **Enjins** | Working Student (AI Engineering) · Working student | Amsterdam, Netherlands | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/enjins/working-student-ai-engineering-amsterdam-362359) |
+| **SAP** | Working Student (f/m/d) - Customer Success Management - SAP Finance &amp; Spend Management MEE · Working student | Walldorf, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463522503) |
+| **MB Energy** | Working Student (m/w/d) Data Engineering &amp; DevOps · Working student | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506821754) |
+| **CHAPTERS Group AG** | AI Platform Working Student (German speaking) · Working student | Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504713056) |
+| **revel8** | Working Student Software Engineering (all genders) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453073916) |
+| **adesso SE** | Werkstudent/-in Microsoft Cloud - Azure &amp; Office 365 (all genders) · Working student | Essen, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472561819) |
 | **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488296) |
 | **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
 | **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
@@ -81,18 +96,5 @@
 | **KOSTAL Group** | Werkstudent HR Digital Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000143828479) |
 | **KOSTAL Group** | Werkstudent in Bereich Corporate Strategy &amp; Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000140889899) |
 | **KOSTAL Group** | Werkstudent Vorentwicklung Recherche Komfortelektronik (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000115433597) |
-| **KOSTAL Group** | Werkstudent (m/w/d/kA) - Weiterentwicklung im Umfeld CATIA für die Produktentwicklung · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000104880203) |
-| **Axon** | DSP Engineer - Werkstudent · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7779874003) |
-| **Axon** | R&amp;D Werkstudent, Kassel · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/6307547003) |
-| **Axon** | R&amp;D Werkstudent, Kassel · Working student | Kassel, Hesse | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/axon/rd-werkstudent-kassel-kassel-hesse-292150) |
-| **Octopus Energy Group** | Werkstudent\*in Promotion (m/w/d) · Working student | Berlin (DE) | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/octopus-energy-group/werkstudentin-promotion-berlin-de-6187) |
-| **BANSE Objektverwaltung Süd GmbH** | Werkstudent Tech, KI &amp; IT-Infrastruktur (m/w/d) · Working student | Bayreuth | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/banse-objektverwaltung-sud-gmbh/werkstudent-tech-ki-it-infrastruktur-bayreuth-149734) |
-| **The Bellezza Group** | Servicemitarbeiter:in (m/w/d) in Teilzeit und Werkstudent:in · Working student | The Italian Shot Glockenbach München, Bayern, Deutschland | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/the-bellezza-group/servicemitarbeiterin-in-teilzeit-und-werkstudentin-the-italian-shot-glockenbach-munchen-157446) |
-| **Pure Beverage GmbH** | Werkstudent (m/w/d) Customer Success &amp; Growth · Working student | Kiel | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/pure-beverage-gmbh/werkstudent-customer-success-growth-kiel-283555) |
-| **hey contact heroes GmbH** | Werkstudent (m/w/d) HR &amp; Recruiting · Working student | Hamburg | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/werkstudent-hr-recruiting-hamburg-385664) |
-| **flatexDEGIRO SE** | Werkstudent/in im Bereich regulatorisches Transaktionsmeldewesen (m/w/d) · Working student | Frankfurt am Main | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flatexdegiro-se/werkstudent-in-im-bereich-regulatorisches-transaktionsmeldewesen-frankfurt-am-main-326093) |
-| **Spira Labs GmbH** | Werkstudent:in Bioinformatik - Mikrobiom · Working student | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-bioinformatik-mikrobiom-munich-128904) |
-| **Spira Labs GmbH** | Werkstudent:in Software &amp; KI · Working student | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-software-ki-munich-414809) |
-| **docunest GmbH** | Werkstudent:in Marketing &amp; Content (m/w/d) · Working student | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](working-student-2.md)

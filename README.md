@@ -1,6 +1,6 @@
 # Offerlake
 
-**[Browse all 7,463 roles](jobs/all.md)**   ·   [Tunisia](jobs/countries/tunisia.md) · 53   ·   [PFE & thesis internships](jobs/pfe.md) · 216   ·   [Added today](jobs/today.md) · 1,965
+**[Browse all 8,523 roles](jobs/all.md)**   ·   [Tunisia](jobs/countries/tunisia.md) · 63   ·   [PFE & thesis internships](jobs/pfe.md) · 244   ·   [Added today](jobs/today.md) · 1,060
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/offerlake.png">
@@ -12,41 +12,41 @@
 
 **[Download the searchable board](offerlake.html?raw=true)** and open the HTML file in your browser. Search, filter and save roles offline. Application links require an internet connection.
 
-Updated **28 December 2026**   ·   [Watch in HD](assets/brand/offerlake.mp4?raw=true)   ·   [Still image](assets/brand/offerlake.png)   ·   [Download listings](data/listings.json)
+Updated **29 December 2026**   ·   [Watch in HD](assets/brand/offerlake.mp4?raw=true)   ·   [Still image](assets/brand/offerlake.png)   ·   [Download listings](data/listings.json)
 
 ## Browse opportunities
 
-[Internship](jobs/levels/internship.md) · 4,320   ·   [Entry level](jobs/levels/entry-level.md) · 2,765   ·   [Apprenticeship](jobs/levels/apprenticeship.md) · 164   ·   [Graduate program](jobs/levels/graduate-program.md) · 126   ·   [Working student](jobs/levels/working-student.md) · 88   ·   [Remote roles](jobs/remote.md) · 26
+[Internship](jobs/levels/internship.md) · 4,907   ·   [Entry level](jobs/levels/entry-level.md) · 3,186   ·   [Apprenticeship](jobs/levels/apprenticeship.md) · 176   ·   [Graduate program](jobs/levels/graduate-program.md) · 151   ·   [Working student](jobs/levels/working-student.md) · 103   ·   [Remote roles](jobs/remote.md) · 28
 
 | By field | | |
 |---|---|---|
-| [Software Engineering](jobs/fields/software-engineering.md) · 1,826 | [AI & Machine Learning](jobs/fields/ai-machine-learning.md) · 1,312 | [Data Science & Analytics](jobs/fields/data-science-analytics.md) · 831 |
-| [Cybersecurity](jobs/fields/cybersecurity.md) · 548 | [DevOps, Cloud & Networks](jobs/fields/devops-cloud-networks.md) · 500 | [Other](jobs/fields/other.md) · 437 |
-| [Consulting & Strategy](jobs/fields/consulting-strategy.md) · 367 | [Industrial Engineering](jobs/fields/industrial-engineering.md) · 269 | [Sales & Business Development](jobs/fields/sales-business-development.md) · 238 |
-| [Mechanical & Electrical](jobs/fields/mechanical-electrical.md) · 220 | [Data Engineering](jobs/fields/data-engineering.md) · 220 | [Finance & Accounting](jobs/fields/finance-accounting.md) · 133 |
-| [Human Resources](jobs/fields/human-resources.md) · 87 | [Marketing](jobs/fields/marketing.md) · 77 | [Supply Chain & Logistics](jobs/fields/supply-chain-logistics.md) · 71 |
-| [Customer Success](jobs/fields/customer-success.md) · 63 | [Healthcare & Life Sciences](jobs/fields/healthcare-life-sciences.md) · 62 | [Banking & Insurance](jobs/fields/banking-insurance.md) · 51 |
-| [Legal & Compliance](jobs/fields/legal-compliance.md) · 43 | [Design](jobs/fields/design.md) · 42 | [Product Management](jobs/fields/product-management.md) · 35 |
-| [Communication & Media](jobs/fields/communication-media.md) · 22 | [Civil Engineering](jobs/fields/civil-engineering.md) · 9 |  |
+| [Software Engineering](jobs/fields/software-engineering.md) · 1,853 | [AI & Machine Learning](jobs/fields/ai-machine-learning.md) · 1,330 | [Other](jobs/fields/other.md) · 861 |
+| [Data Science & Analytics](jobs/fields/data-science-analytics.md) · 835 | [Cybersecurity](jobs/fields/cybersecurity.md) · 552 | [DevOps, Cloud & Networks](jobs/fields/devops-cloud-networks.md) · 514 |
+| [Consulting & Strategy](jobs/fields/consulting-strategy.md) · 435 | [Industrial Engineering](jobs/fields/industrial-engineering.md) · 302 | [Sales & Business Development](jobs/fields/sales-business-development.md) · 295 |
+| [Finance & Accounting](jobs/fields/finance-accounting.md) · 251 | [Mechanical & Electrical](jobs/fields/mechanical-electrical.md) · 247 | [Data Engineering](jobs/fields/data-engineering.md) · 225 |
+| [Human Resources](jobs/fields/human-resources.md) · 171 | [Marketing](jobs/fields/marketing.md) · 130 | [Supply Chain & Logistics](jobs/fields/supply-chain-logistics.md) · 89 |
+| [Banking & Insurance](jobs/fields/banking-insurance.md) · 73 | [Customer Success](jobs/fields/customer-success.md) · 73 | [Healthcare & Life Sciences](jobs/fields/healthcare-life-sciences.md) · 73 |
+| [Legal & Compliance](jobs/fields/legal-compliance.md) · 69 | [Design](jobs/fields/design.md) · 49 | [Product Management](jobs/fields/product-management.md) · 46 |
+| [Communication & Media](jobs/fields/communication-media.md) · 37 | [Civil Engineering](jobs/fields/civil-engineering.md) · 13 |  |
 
 ### Locations
 
-**[Browse every country](jobs/countries.md)**   ·   [United Kingdom](jobs/uk.md) · 771   ·   [France](jobs/france.md) · 1,276   ·   [Germany](jobs/germany.md) · 1,002   ·   [Rest of Europe](jobs/europe.md) · 1,642   ·   [Africa & Middle East](jobs/africa-mena.md) · 339   ·   [Asia](jobs/asia.md) · 1,652   ·   [Americas](jobs/americas.md) · 666   ·   [Oceania](jobs/oceania.md) · 2   ·   [Other locations](jobs/global.md) · 113
+**[Browse every country](jobs/countries.md)**   ·   [United Kingdom](jobs/uk.md) · 807   ·   [France](jobs/france.md) · 1,304   ·   [Germany](jobs/germany.md) · 1,114   ·   [Rest of Europe](jobs/europe.md) · 2,186   ·   [Africa & Middle East](jobs/africa-mena.md) · 499   ·   [Asia](jobs/asia.md) · 1,815   ·   [Americas](jobs/americas.md) · 677   ·   [Oceania](jobs/oceania.md) · 2   ·   [Other locations](jobs/global.md) · 119
 
 ## Latest additions
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Medius** | PFE 2027 – IT-05 Modernizing Power BI Reporting with Microsoft Fabric Apps · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8743939-pfe-2027-it-05-modernizing-power-bi-reporting-with-microsoft-fabric-apps) |
-| **SOTEFI SELECTA** | Apprentis Conducteurs Machine de Production · Apprenticeship | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250612/apprentis-conducteurs-machine-de-production) |
-| **KILANI GROUP** | Junior Finance &amp; Gestion Associative · Entry level | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/251346/junior-finance-gestion-associative) |
-| **ATTIJARI BANK** | Campagne de recrutement des stagiaires PFE · PFE | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250498/campagne-de-recrutement-des-stagiaires-pfe) |
-| **NeufCom** | Stage marketing digital (H/F) – 2 à 6 mois, télétravail ou hybride, Bac+2 à Bac+5 \| Ben Arous · Internship | Ben Arous, Ben Arous, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090572/stage-marketing-digital-h-f-2-%C3%A0-6-mois-t%C3%A9l%C3%A9travail-ou-hybride-bac-2-%C3%A0-bac-5-ben-arous) |
-| **FOBBEX** | Stage PFE en génie civil (H/F) – construction métallique, ROBOT Structural Analysis, Revit et Tekla \| Tunis · PFE | Tunis, Tunis, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090602/stage-pfe-en-g%C3%A9nie-civil-h-f-construction-m%C3%A9tallique-robot-structural-analysis-revit-et-tekla-tunis) |
-| **Databricks** | Software Engineering Intern (2027 Start) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
-| **Pinterest** | Machine Learning Intern 2027 (Zurich) · Internship | Zurich, CH | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214757) |
-| **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
-| **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
+| **Golden Ticket Advisors** | 🚀 GTA – Golden Ticket Advisors recrute un(e) Gestionnaire de Paie Junior à Tunis ! · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489446063) |
+| **Inetum** | Sujet 24 : Consultant SIRH Stagiaire · Internship | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811308) |
+| **TUI** | Process Engineering End-of-Studies Internship Process Excellence O2C · PFE | Sousse Metropolitan Area, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490316798) |
+| **Rossignol Agency** | Stagiaire en marketing et commerce · Internship | Sousse, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506604965) |
+| **Smartdoc Dental** | Stage Sales and Customer Success · Internship | Hammamet, Nabeul, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753128) |
+| **Atlas énergies** | Commercial junior - CIVP · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378471711) |
+| **AccorHotel** | Stagiaire Achats H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229484) |
+| **Bosch Group** | \[QMM\] Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) |
+| **ALTEN** | Stagiaire UAT - Recette · Internship | Fes, Fez-Meknès, Morocco | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000169252489) |
+| **Google** | Data Engineer, Users and Products Engineering · Entry level | Boulder, CO, USA | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering) |
 
 **[All listings →](jobs/all.md)**   ·   [Download offline search](offerlake.html?raw=true)
 
