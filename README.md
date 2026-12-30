@@ -10,8 +10,6 @@
 
 **Every offer, one lake.** Find internships, final-year projects and first jobs. Apply directly through the employer or the original job board.
 
-**[Download the searchable board](offerlake.html?raw=true)** and open the HTML file in your browser. Search, filter and save roles offline. Application links require an internet connection.
-
 Updated **29 December 2026**   ·   [Watch in HD](assets/brand/offerlake.mp4?raw=true)   ·   [Still image](assets/brand/offerlake.png)   ·   [Download listings](data/listings.json)
 
 ## Browse opportunities
