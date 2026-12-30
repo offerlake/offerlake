@@ -3,9 +3,9 @@
 **[Browse all 8,720 roles](jobs/all.md)**   ·   [Tunisia](jobs/countries/tunisia.md) · 68   ·   [PFE & thesis internships](jobs/pfe.md) · 253   ·   [Added today](jobs/today.md) · 201
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/offerlake.png">
-  <source type="image/webp" srcset="assets/brand/offerlake.webp">
-  <img src="assets/brand/offerlake.gif" width="960" alt="Offerlake merges duplicate listings and filters for a software PFE in Tunis. The application opens on the Medius career site.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/offerlake.png?v=camel-1">
+  <source type="image/webp" srcset="assets/brand/offerlake.webp?v=camel-1">
+  <img src="assets/brand/offerlake.gif?v=camel-1" width="960" alt="A camel drinks from a moonlit lake beneath the Offerlake wordmark.">
 </picture>
 
 **Every offer, one lake.** Find internships, final-year projects and first jobs. Apply directly through the employer or the original job board.
