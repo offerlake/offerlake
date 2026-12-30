@@ -5,7 +5,7 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/offerlake.png">
   <source type="image/webp" srcset="assets/brand/offerlake.webp">
-  <img src="assets/brand/offerlake.gif" width="960" alt="Offerlake merges duplicate listings and filters for a software PFE in Tunis. The application opens on the Medius career site.">
+  <img src="assets/brand/offerlake.gif" width="960" alt="Offerlake — A camel drinking from a moonlit lake. Every offer, one lake.">
 </picture>
 
 **Every offer, one lake.** Find internships, final-year projects and first jobs. Apply directly through the employer or the original job board.
