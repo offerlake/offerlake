@@ -1,11 +1,94 @@
 # Entry level
 
-3,186 listings   ·   Updated 29 December 2026
+3,268 listings   ·   Updated 30 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level.md)   ·   2 / 36   ·   [Next](entry-level-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level.md)   ·   2 / 37   ·   [Next](entry-level-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ENTER BV** | Trainee Recruitment &amp; (International) Onboarding · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373581) |
+| **McCain Foods** | (Junior) Payroll Officer · Entry level | Rilland, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473777949) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589514) |
+| **My Jewellery** | Junior Financial Accountant · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504669978) |
+| **Account Adviesgroep** | Junior Assistent Accountant · Entry level | Budel, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506814702) |
+| **FITZ** | Junior controller · Entry level | Heerenveen, Friesland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505968052) |
+| **Deloitte** | Junior Consultant Business of Technology Strategy · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505056469) |
+| **IG&amp;H** | Junior Consultant Retail &amp; Products · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214879) |
+| **Deloitte** | Junior Strategy Consultant at Customer Strategy (Monitor Deloitte) · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068000) |
+| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505242595) |
+| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Breda, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505255088) |
+| **BDO Nederland** | Junior Consultant Transformatie · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015858) |
+| **Inpact** | Junior Business &amp; IT Consultant · Entry level | Veenendaal, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506690565) |
+| **Sweco** | Junior adviseur stedelijk water en klimaatadaptatie · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497353385) |
+| **Sweco** | Junior adviseur stedelijk water en klimaatadaptatie · Entry level | Arnhem, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497353384) |
+| **Greenberg Traurig, LLP** | Junior kandidaat-notaris Real Estate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474339618) |
+| **DLA Piper** | Junior Assistant IP&amp;T · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465328015) |
+| **Ascension Executive Recruitment** | HR &amp; Talent Acquisition Graduate · Entry level | Waterford Metropolitan Area, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496913380) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498247054) |
+| **Vialto** | Global Mobility Tax Associate (Graduate) · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490511238) |
+| **OpenText** | Junior Technical Consultant - Cork · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495740227) |
+| **Douglas** | Iberia Junior Finance · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826149) |
+| **Universia España** | Junior Financial Transactions Analyst- EY GDS Spain - Hybrid · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504286404) |
+| **Deloitte** | Junior Contabilidad y Finanzas · Entry level | Greater Bilbao Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444591746) |
+| **Ebury** | Junior Operations Analyst · Entry level | León, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437839315) |
+| **CON&amp;SEL15, Consultoría y Selección** | Analista Funcional Junior Contabilidad · Entry level | Tres Cantos, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504780353) |
+| **Remote and Talent** | Consultor de innovación junior · Entry level | Greater Barcelona Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506815626) |
+| **KPMG España** | Junior Tax Consultant - IVA / Tributación Indirecta BCN · Entry level | L'Hospitalet De Llobregat, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495716288) |
+| **Atradius** | Analista de Riesgos Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495732672) |
+| **Sysmex España** | Public Tenders and Legal &amp; Compliance trainee · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506399831) |
+| **Deloitte** | Junior / Beca en Deloitte Legal - Málaga - Septiembre 2027 · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445508699) |
+| **Deloitte** | Junior/Beca en Deloitte Legal - Sevilla - Septiembre 2027 · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445512597) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220980) |
+| **EY** | Tax Consultant in Luzern oder Zug (Graduate) · Entry level | Zug, Zug, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471908127) |
+| **Implenia** | Junior Fachspezialist Bauphysik &amp; Akustik (m/w/d), Opfikon, 80-100% (Glattpark (Opfikon), Zürich, CH, 8152) · Entry level | Opfikon, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481161476) |
+| **Telenet group** | Recruiter (early career opportunity) · Entry level | Mechelen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495525257) |
+| **Belfius** | Job \| Collaborateur Junior Accountant ARP Support \| Bruxelles · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505050535) |
+| **Belfius** | Job \| Medewerker Junior Accountant ARP Support \| Brussel · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818803) |
+| **PwC Belgium** | M&amp;A Graduate Rotation Program - September 2027 · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485850029) |
+| **PwC Belgium** | Junior - Accounting, Audit, Tax &amp; Finance - September 2027 · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469325071) |
+| **liberoo** | junior dossierbeheerder · Entry level | Bertem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505023855) |
+| **Titeca Pro Accountants &amp; Experts** | Junior accountant · Entry level | Ypres, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3739547772) |
+| **Deutsche Bank** | Junior Banker - Corporate Coverage Belgium · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498227481) |
+| **Belgie Vacature** | Junior Beleggingsadviseur Bank - Bedrijfswagen I Asse · Entry level | Asse, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506371545) |
+| **PwC Belgium** | Junior - Legal Services - September 2027 · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469314558) |
+| **Michael Page** | Junior legal officer · Entry level | Mortsel, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696843) |
+| **Randstad Belgium** | Junior jurist rechtsbijstand · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697307) |
+| **Manpower Belgium** | Junior Juridisch medewerker schadebeheer · Entry level | Sint-Gillis, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498129267) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498578682) |
+| **Tate &amp; Lyle** | Junior transaction processing Analyst - Analyst · Entry level | Łódź, Łódzkie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4401412302) |
+| **Aon** | Junior Finance Operations Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498938436) |
+| **Westinghouse Electric Company** | Junior Accounts Payable Associate · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489838322) |
+| **Adecco** | Junior Controller · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000869) |
+| **KPMG Poland** | Consultant / Junior Consultant - Ryzyko Kredytowe · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504740301) |
+| **Societe Generale** | Trainee in Credit Analysis Department (Onshore Warsaw) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506862777) |
+| **AML RightSource** | Entry Level Anti-Money Laundering Analyst - Krakow, Poland · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451542156) |
+| **GetResponse** | Junior Lawyer · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506817511) |
+| **PwC Polska** | Junior Legal Analyst \| Centre of Excellence · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481123181) |
+| **PwC Polska** | Junior Legal Analyst for Mass Claims (Banking) \| Centre of Excellence · Entry level | Lublin, Lubelskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481935752) |
+| **TMF Group** | Junior Regulatory Services Officer · Entry level | Katowice, Śląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494143732) |
+| **BNP Paribas CIB** | Recruitment and Talent Sourcing Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506801207) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498222848) |
+| **BNP Paribas CIB** | Financial &amp; International Markets Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4388736585) |
+| **Lactalis Group** | Controller Trainee LES · Entry level | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504792683) |
+| **BNP Paribas** | Strategy and Strategic Investments Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809945) |
+| **BNP Paribas** | Relationship Officer Trainee · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506823414) |
+| **BNP Paribas CIB** | Investment Banking Trainee - M&amp;A Advisory · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4399794674) |
+| **Airbus** | Junior Accounts Payable - Payments · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498891106) |
+| **Veolia Portugal** | Técnico(a) Júnior de Contabilidade - Paço de Arcos · Entry level | Paço De Arcos, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803105) |
+| **Emma – The Sleep Company** | Junior Accounts Receivable Accountant · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497552420) |
+| **PwC Portugal** | Junior Fund Administration Accountant · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4299151907) |
+| **PwC Portugal** | Public Policy Analyst (Junior) - January 2027 · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489964599) |
+| **Inetum** | Junior SAP FI Consultant · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463347496) |
+| **Inetum** | Junior SAP HCM Consultant (German-Speaking) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469740291) |
+| **BNP Paribas** | Cash Management Client Support Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506852700) |
+| **BNP Paribas CIB** | Cash Management Client Support Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506884005) |
+| **Inetum** | Junior Banking Operations (Porto) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444425576) |
+| **Global Citizen Solutions** | Junior Lawyer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506669216) |
+| **Energetix SGPS** | Advogado(a) Júnior · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506810922) |
+| **MultiMind Bemanning AB** | Junior rekryteringskonsult till MultiMind Bemanning · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696156) |
+| **PostNord** | Junior ESG controller at PostNord, Stockholm · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214628) |
+| **PostNord Sverige** | Junior ESG controller at PostNord, Stockholm · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498227103) |
+| **Jobgether** | Junior Financial Controller · Entry level | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505533891) |
 | **Peab** | Trainee till Peabs CFO-funktion · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495718141) |
 | **Cushman &amp; Wakefield** | EIC Part-time trainee, Project &amp; Development Services · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498168863) |
 | **SEB** | SEB Tech Trainee Programme 2027-28: Solution Developer - Payments \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298464) |
@@ -13,88 +96,5 @@
 | **Buccellati** | HR Operations Trainee · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489294140) |
 | **McKinsey &amp; Company** | Junior Recruiter · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223469) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498593530) |
-| **Dauch** | (Junior) Controller (m/w/d) · Entry level | Bruneck, Trentino-Alto Adige, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505503802) |
-| **Andrea Bizzotto S.p.A.** | Junior Controller · Entry level | Romano D'Ezzelino, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506814693) |
-| **Grafton Recruitment** | Junior Fund Accountant / NAV Oversight – FIA · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010693) |
-| **Boston Consulting Group (BCG)** | Accounting Trainee · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497544722) |
-| **Nadara** | Financial Accounting Trainee · Entry level | Greater Milan Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411535181) |
-| **Nexia Audirevi** | Junior Consultant – Legal, Regulatory &amp; ESG · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862541) |
-| **KPMG Italy** | Junior Healthcare Consultant \| Milano · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489031932) |
-| **EY** | Junior Consultant Technology Risk · Entry level | Treviso, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462977187) |
-| **KPMG Italy** | Junior - Actuarial Services \| Roma · Entry level | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446965303) |
-| **KPMG Italy** | Junior - Treasury &amp; Payments \| Milan · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472338760) |
-| **BE-COME** | Legal Trainee – Venture Capital &amp; M&amp;A \| Milan · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506837352) |
-| **PwC Italy** | Trainee Lawyer - Indirect Tax &amp; Vat - Roma \[TAX\] · Entry level | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446399821) |
-| **Golden Ticket Advisors** | 🚀 GTA – Golden Ticket Advisors recrute un(e) Gestionnaire de Paie Junior à Tunis ! · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489446063) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Sfax, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589516) |
-| **Inetum** | IT Talent Sourcer Junior (H/F) – Marché Français · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500719592) |
-| **Deloitte** | Auditeur Junior H/F · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418518170) |
-| **Attijariwafa bank** | Auditeur junior/Auditrice junior · Entry level | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506371163) |
-| **Deloitte** | Billing Junior Analyst F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489509066) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498590424) |
-| **dubizzle Egypt** | Junior Talent Acquisition Specialist · Entry level | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473799103) |
-| **eyouth** | Junior Treasury Specialist · Entry level | El Maadi El Gadida, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507010865) |
-| **ReWorks Solutions** | Junior Recruiter · Entry level | South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504987352) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498578693) |
-| **Smollan** | HR Graduate - 2027 · Entry level | Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350730) |
-| **BDO South Africa** | 2027 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840748408) |
-| **BDO South Africa** | 2029 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840904411) |
-| **TMF Group** | Junior Fund Accountant · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498710331) |
-| **TMF Group** | Junior Accounting Officer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691340) |
-| **Genesys** | (Junior) Solution Consultant · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563699) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Abuja, Federal Capital Territory, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498596381) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Mombasa, Mombasa County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589535) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589530) |
-| **ByteDance** | Solution Architect Graduate (Enterprise Partnership And Solution-BytePlus) - 2027 Start · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475068035) |
-| **Baker Hughes** | Emerging Talent Trainee - Sales &amp; Commercial 2027 Opportunity · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506681988) |
-| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Junior Consultant, Communications and Digital Network Engagement · Entry level | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501089564) |
-| **Crewlia** | Human Data Manager, New Grad (Remote) · Entry level | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506894942) |
-| **Crewlia** | Junior Transactional Attorney (Remote) · Entry level | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507000597) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Jiddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498592523) |
-| **UCC Holding** | Accountant (Fresh Graduate) · Entry level | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506171510) |
-| **Abdulaziz Alsuhayman Law Firm** | Trainee Lawyer · Entry level | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504727535) |
-| **JTC Corporation** | Human Resource Trainee, HR Analytics \[GRIT@Gov\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505560808) |
-| **Anradus Pte Ltd** | Junior Accounts Executive #10476 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506883860) |
-| **KPMG Singapore** | Audit - Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456732207) |
-| **KPMG Singapore** | Consulting, Accounting Advisory Services (AAS) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456369083) |
-| **Xftech** | Junior Finance &amp; Tax Specialist · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683036) |
-| **KPMG Singapore** | Consulting, Cyber Strategy &amp; Governance \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362198) |
-| **KPMG Singapore** | Advisory - Consulting, ESG \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456372068) |
-| **Hanwha Ocean EPU** | Junior Legal Counsel \[SGP\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482437431) |
-| **KPMG Singapore** | Advisory - Consulting, Forensic (Non-Tech) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362193) |
-| **Societe Generale** | Credit Analyst Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350029) |
-| **Societe Generale** | Trainee - Financing and Advisory · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474337416) |
-| **Societe Generale** | Finance Control Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474349094) |
-| **Natixis Corporate &amp; Investment Banking** | Trainee Middle Office Specialist · Entry level | Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498685304) |
-| **State Street** | 2027 New Graduate, Corporate Actions, Associate 1 · Entry level | Fukuoka, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506640560) |
-| **ByteDance** | HR Operations Advisor Graduate (Lifecycle Operations) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064101) |
-| **Cheng &amp; Co Group** | Junior Executive Human Resources · Entry level | Cheras, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554222) |
-| **ByteDance** | Payroll Analyst - Graduate (APAC HR Operations) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475053615) |
-| **TotalEnergies** | Graduate HR Executive · Entry level | Greater Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474115328) |
-| **Beyondsoft** | Junior Recruitment Executive · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507007789) |
-| **Shangri-La Group** | Junior Account Receivable · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486856513) |
-| **KPMG Malaysia** | KPMG In Malaysia - Tax - Graduate · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505835621) |
-| **Arcadis** | Arcadis 2027 Graduate Consultant (Hong Kong) · Entry level | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465536762) |
-| **Arcadis** | Arcadis 2027 Graduate Project Manager (Hong Kong) · Entry level | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465531858) |
-| **Natixis Corporate &amp; Investment Banking** | Trainee, Client Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503671423) |
-| **Societe Generale** | TRAINEE: COO Team Assistant - Risk Management · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474348160) |
-| **Natixis Corporate &amp; Investment Banking** | Trainee, Global Markets Credit Risk Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500967206) |
-| **CHANG &amp; CO.** | Legal Executive / Paralegal / Trainee Solicitor / Assistant Solicitor · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818663) |
-| **Abound** | Graduate Talent Acquisition Partner – Business &amp; Operations · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498851680) |
-| **Secret Escapes** | Junior Group Accountant · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505001792) |
-| **Levy** | Junior Location Accountant- NEC · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506394208) |
-| **Roxwell Talent** | Junior Accounts Assistant · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499712308) |
-| **PKF Littlejohn** | Audit Associate – Graduate – September 2027 – CCM - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480050407) |
-| **Secret Escapes** | Junior Group Accountant- Finalist · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505020009) |
-| **PKF Littlejohn** | Audit Associate - Graduate – September 2027– FS - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480061092) |
-| **Roxwell Talent** | Junior Finance Assistant (Legal) · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499713422) |
-| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498156004) |
-| **GHD** | Graduate Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473362002) |
-| **Assystem** | Graduate Commercial Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497194463) |
-| **targetjobs UK** | Graduate Consultant · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260922) |
-| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498145464) |
-| **GHD** | Graduate Electrical Consultant · Entry level | Tyne And Wear, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490948536) |
-| **Arcadis** | Junior Hydrogeology Consultant · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495469767) |
-| **Arcadis** | Junior Hydrogeology Consultant · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495467784) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level.md)   ·   2 / 36   ·   [Next](entry-level-3.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level.md)   ·   2 / 37   ·   [Next](entry-level-3.md)

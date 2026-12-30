@@ -1,100 +1,100 @@
 # All opportunities
 
-8,523 listings   ·   Updated 29 December 2026
+8,720 listings   ·   Updated 30 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-29.md)   ·   30 / 95   ·   [Next](all-31.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-29.md)   ·   30 / 97   ·   [Next](all-31.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Devoteam** | Human Resources Trainee · Internship | Lisboa, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000161121719) |
-| **Devoteam** | (Junior) Software Developer – Compilerbau &amp; TTCN-3 (m/w/d) · Entry level | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000160868784) |
-| **Devoteam** | Becari@ Atlassian Consultant · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000159421154) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000156280695) |
-| **Devoteam** | Stage – Développeur Web (ServiceNow) F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000154641809) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150700010) |
-| **Devoteam** | Stage – Consultant technique ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150424089) |
-| **Devoteam** | Stage – ingénieur conseil en processus H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150337609) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108599) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108349) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108099) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107809) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107309) |
-| **Experian** | Junior Buyer · Entry level | Bogotá, , Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000168751039) |
-| **Experian** | Software Engineer I (Contract) · Entry level | Cyberjaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000168167249) |
-| **Experian** | Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167945629) |
-| **Experian** | Analista de Atendimento Jr - São Carlos/SP (Exclusiva para pessoas com Deficiencia) · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167941491) |
-| **Experian** | Assistente de Recursos Humanos Júnior - Vaga Exclusiva para Pessoa com Deficiência · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166735792) |
-| **Experian** | Analista de Infraestrutura Júnior · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166698428) |
-| **Experian** | Analista de Experiencia do Cliente Júnior - B2B \| São Carlos · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166503429) |
-| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
-| **Experian** | Analista de Desenvolvimento de Negócios Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000162390570) |
-| **Experian** | Software Engineering Intern · Internship | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161988609) |
-| **Experian** | Analista de Projetos em Dados Jr (Exclusiva para Pessoas com Deficiência) - São Carlos · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161093295) |
-| **Experian** | Junior Buyer, Procurement · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155980229) |
-| **Experian** | PV \| Executivo(a) de Vendas Externas Júnior - Goiânia/GO · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155526042) |
-| **Experian** | Agente Backoffice Jr.- Vaga Exclusiva para Pessoas Com Deficiência (PcD) · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000142670920) |
-| **Experian** | Software Engineer I - (12 months contract) · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000141870709) |
-| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168804152) |
-| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168805240) |
-| **KOSTAL Group** | Practicante de Ingenieria Industrial - Area de Compras · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167711319) |
-| **KOSTAL Group** | Abschlussarbeit mit vorgeschaltetem Praktikum im Bereich "Entwicklung smarter Konzepte für Montage- und Prüfanlagen" · PFE | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167102599) |
-| **KOSTAL Group** | Practicante de Nuevos Proyectos Logisticos · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167033199) |
-| **KOSTAL Group** | Estagiário em Qualidade de Fornecedores · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165243564) |
-| **KOSTAL Group** | Estagiário de Logística · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165116259) |
-| **KOSTAL Group** | Werkstudent Competence Centre Pre-Series (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165035174) |
-| **KOSTAL Group** | Werkstudent Elektronik (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041741) |
-| **KOSTAL Group** | Werkstudent Hardware-Entwicklung (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041762) |
-| **KOSTAL Group** | Finance Trainee (Accounts Receivable) · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000164772155) |
-| **KOSTAL Group** | Werkstudent Projektmanagement und Digitalisierung (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163977090) |
-| **KOSTAL Group** | Practicante de Seguridad e Higiene · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163920600) |
-| **KOSTAL Group** | Student Program Departamento Compras (all genders) · Internship | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163656119) |
-| **KOSTAL Group** | Werkstudent (m/w/d/k.A.) Industrial Engineering · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162690820) |
-| **KOSTAL Group** | Técnico/a Junior de Mejora Continua (All genders) · Entry level | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162021790) |
-| **KOSTAL Group** | Werkstudent (m/w/d) International Content &amp; Social Media · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161367060) |
-| **KOSTAL Group** | Estagiário de Controladoria · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139779) |
-| **KOSTAL Group** | Estagiário de Manufatura · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139679) |
-| **KOSTAL Group** | Estagiário de Qualidade - SGQ (Sistema de Gestão da Qualidade) · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139509) |
-| **KOSTAL Group** | Estagiário de Qualidade - AQA (Advanced Quality Assurance) · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139419) |
-| **KOSTAL Group** | PRACTICANTE LEAN MANUFACTURING - TPM (Mantenimiento Productivo Total) · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156047599) |
-| **KOSTAL Group** | Werkstudent (m/w/d/kA) Hardwareentwicklung · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156012249) |
-| **KOSTAL Group** | Ausbildung Werkzeugmechaniker (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146149308) |
-| **KOSTAL Group** | Ausbildung Fachkraft (m/w/d/kA) für Lagerlogistik, Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146148024) |
-| **KOSTAL Group** | Ausbildung Stanz- und Umformmechaniker (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146148958) |
-| **KOSTAL Group** | Ausbildung Mechatroniker (m/w/d/kA), Start 2027 · Apprenticeship | Schalksmühle, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146147618) |
-| **KOSTAL Group** | Ausbildung Kunststoff- und Kautschuktechnologe (m/w/d/kA), Start 2027 · Apprenticeship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000146146748) |
-| **KOSTAL Group** | Werkstudent HR Digital Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000143828479) |
-| **KOSTAL Group** | Werkstudent in Bereich Corporate Strategy &amp; Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000140889899) |
-| **KOSTAL Group** | Werkstudent Vorentwicklung Recherche Komfortelektronik (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000115433597) |
-| **KOSTAL Group** | Werkstudent (m/w/d/kA) - Weiterentwicklung im Umfeld CATIA für die Produktentwicklung · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000104880203) |
-| **KOSTAL Group** | Schülerpraktikant (m/w/d/kA) · Internship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000044641706) |
-| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Lisbon, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110) |
-| **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 · Internship | Moscavide, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
-| **Natixis in Portugal** | Junior Reporting Officer \| SG · Entry level | Portugal, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259) |
-| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699077) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699129) |
-| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699079) |
-| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159154169) |
-| **SGS** | ANALISTA DE RECEBIMENTO DE AMOSTRAS JR \| ABERTA A PcD \| SBC FOOD · Entry level | São Bernardo do Campo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168902429) |
-| **SGS** | Preparation Technician, Jr- Afternoon Shift · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168800168) |
-| **SGS** | Inspetor Jr. \| Porto \| Santos/SP · Entry level | Santos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168797019) |
-| **SGS** | Analista Junior del Laboratorio INIGQ · Entry level | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168618189) |
-| **SGS** | Preparador de Muestras Junior Concentrados · Entry level | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168617419) |
-| **SGS** | Graduate Mechatronics Engineer - Robotics · Entry level | Alexandria, NSW, Australia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168458080) |
-| **SGS** | Trainee Lading Inspecteur · Entry level | Spijkenisse, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168196775) |
-| **SGS** | Ausbildung Chemielaborant\*in (m/w/d) - Start 2027 · Apprenticeship | Hürth, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167840777) |
-| **SGS** | Ausbildung Kaufmann / Kauffrau für Büromanagement (m/w/d) - Start 2027 · Apprenticeship | Emstek, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167670849) |
-| **SGS** | IT Intern - IT Helpdesk · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167598929) |
-| **SGS** | Operator Trainee, MPR · Entry level | Alvin, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167513880) |
-| **SGS** | Marketing Intern-Six Months Project · Internship | Maadi, Cairo Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167381920) |
-| **SGS** | Junior Analist Microbiologie · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167379931) |
-| **SGS** | Aprendiz - Recursos Humanos y Gestión Humana (Para estudiantes de Sena en Etapa Practica) · Internship | Bogotá, Bogotá, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167303069) |
-| **SGS** | Mensajero/ Ayudante en general · Internship | Naucalpan de Juárez, Méx., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167279395) |
-| **SGS** | Junior Field Technician- Night Shift · Entry level | Portland, OR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167253191) |
-| **SGS** | Pasante de certificaciones · Internship | Guayaquil, Guayas, Ecuador | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167238697) |
-| **SGS** | Preparation Technician, Jr. · Entry level | Henderson, KY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167036183) |
-| **SGS** | Practicante de Licitaciones y Homologaciones · Internship | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000166534390) |
-| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Holambra · Internship | Holambra, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166935494) |
-| **Syngenta Group** | Apprentissage de Technologue en production chimique et pharmaceutique CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166585159) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Poland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) |
+| **Palantir** | Information Security Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
+| **Palantir** | Meritocracy Fellowship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3) |
+| **Palantir** | Product Designer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) |
+| **Palantir** | Product Designer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) |
+| **Palantir** | Product Designer, Internship - US Government · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) |
+| **Palantir** | Product Designer, Internship - US Government · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) |
+| **Palantir** | Product Designer, Internship - US Government · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) |
+| **Palantir** | Product Designer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e) |
+| **Palantir** | Product Designer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76161763-bafa-4ebb-a2ce-2a25e315b7d7) |
+| **Palantir** | Product Designer, New Grad - US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65) |
+| **Palantir** | Product Designer, New Grad - US Government · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) |
+| **Palantir** | Product Designer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) |
+| **Palantir** | Software Engineer, Internship · Internship | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) |
+| **Palantir** | Software Engineer, Internship · Internship | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) |
+| **Palantir** | Software Engineer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) |
+| **Palantir** | Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) |
+| **Palantir** | Software Engineer, Internship · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) |
+| **Palantir** | Software Engineer, Internship · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) |
+| **Palantir** | Software Engineer, Internship - Connectivity Platform and Product · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
+| **Palantir** | Software Engineer, Internship - Connectivity Platform and Product · Internship | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) |
+| **Palantir** | Software Engineer, Internship - Data Connectors · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) |
+| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) |
+| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) |
+| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) |
+| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) |
+| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) |
+| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) |
+| **Palantir** | Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
+| **Palantir** | Software Engineer, Internship - Query Engines · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) |
+| **Palantir** | Software Engineer, Internship - Query Engines · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
+| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) |
+| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
+| **Palantir** | Software Engineer, New Grad · Entry level | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) |
+| **Palantir** | Software Engineer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) |
+| **Palantir** | Software Engineer, New Grad · Entry level | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29) |
+| **Palantir** | Software Engineer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) |
+| **Palantir** | Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
+| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) |
+| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) |
+| **Palantir** | Year at Palantir - Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) |
+| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) |
+| **Perplexity** | Internship - Search Backend Infra Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) |
+| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d) |
+| **PointClickCare** | Canada- Jr Software Engineer (SRE) · Entry level | Remote or Mississauga | 2026-12-28 | [Employer ↗](https://jobs.lever.co/pointclickcare/e56d6df3-16fb-4652-9d97-c6140700d2e0) |
+| **Ramp** | Customer Experience Associate \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) |
+| **Ramp** | Sales Development Representative \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) |
+| **Ramp** | Applied Scientist Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) |
+| **Ramp** | Software Engineering Intern, Frontend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) |
+| **Ramp** | Software Engineering Intern, Backend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) |
+| **Ramp** | Software Engineering Intern, Android · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) |
+| **Ramp** | Risk Strategy Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) |
+| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) |
+| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
+| **Sierra** | APX (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) |
+| **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
+| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) |
+| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
+| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db) |
+| **Sierra** | Software Engineer Intern, Agent (London 2027) · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) |
+| **Sierra** | Strategist, Agent Development (MBA Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/6c3fa1ef-5eea-4afc-967e-2d3bb920ad96) |
+| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2) |
+| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
+| **Vanta** | Account Executive, Early Stage - DACH · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2) |
+| **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
+| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-29.md)   ·   30 / 95   ·   [Next](all-31.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-29.md)   ·   30 / 97   ·   [Next](all-31.md)

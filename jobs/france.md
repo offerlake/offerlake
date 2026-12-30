@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 15   ·   [Next](france-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AccorHotel** | Receptionniste (H/F/X) · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169387779) |
+| **AccorHotel** | Stagiaire Cuisine F/H/X · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169382899) |
+| **AccorHotel** | Stagiaire Banquets F/H/X · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169376049) |
+| **AccorHotel** | Stage Ingénieur Performance Énergétique et Sustainability Maritime (H/F/X) · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169271289) |
+| **BlaBlaCar** | Content Associate (6-Month Internship) · Internship | Paris, France | 2026-12-30 | [Employer ↗](https://jobs.lever.co/blablacar/793b1ba4-6f62-4730-88d4-8f9805a35f6b) |
+| **Devoteam** | Alternance - Chargé(e) de veille technologique &amp; animation de communautés – CTO Office (H/F) · Apprenticeship | Levallois-Perret, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000169418879) |
+| **SGS** | Technicien CND PT et ou RT junior Aero - Déplacement France entière - session février 2027 H/F · Entry level | Les Sorinières, Pays de la Loire, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169364480) |
+| **Matera** | Stage - Commercial·e / Sales / Business Developer · Internship | Paris, Île-de-France, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/matera/stage-commerciale-sales-business-developer-paris-490033) |
+| **Hi** | Stagiaire Préparation aux urgences humanitaires pour les Ressources Humaines H/F · Internship | Lyon, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hi/stagiaire-preparation-aux-urgences-humanitaires-pour-les-ressources-humaines-h-f-lyon-359718) |
+| **Le Fourgon** | Stage Supply Chain - Appro - Janvier 2027 · Internship | Wambrechies, Hauts-de-France, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/le-fourgon/stage-supply-chain-appro-janvier-2027-wambrechies-63409) |
+| **Exotec** | Stage - Technicien(ne) mise en service robotique (F/H) · Internship | Ajaccio, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510) |
 | **Schroders** | Internship: People &amp; Culture - 6 months (January - June 2027) · Internship | Paris, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464615282) |
 | **LIMAGRAIN** | Stage Assistant(e) Ressources Humaines Opérations (H/F) · Internship | Portes-Lès-Valence, Auvergne-Rhône-Alpes, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506808167) |
 | **SAUR** | Human Resources Intern · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497432965) |
@@ -85,16 +96,5 @@
 | **Egis Group** | Stage - Coût du cycle de vie des systèmes de transport - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168240929) |
 | **Egis Group** | Stage Ingénieur Qualité Nucléaire · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167846719) |
 | **Egis Group** | Stage Bac+5 - Etudes Amont en transports et mobilité - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167616979) |
-| **Egis Group** | Stage Biodiversité Faune - Sol · Internship | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167108642) |
-| **Egis Group** | Stage - Ingénieur d'étude maîtrise d’œuvre hydraulique urbaine - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167105759) |
-| **Egis Group** | Stagiaire PFE Etudes et travaux fluviaux - spécialité ingénierie des digues fluviales H/F · PFE | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167001704) |
-| **Egis Group** | Stage Bac+5 - Maîtrise d'Œuvre d'Exécution - H/F · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166622079) |
-| **Egis Group** | Stage Bac+5 - Ingénieur études de mobilités - H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165782939) |
-| **Egis Group** | Stage Bac+4/Bac+5 - Ingénieur OPC - H/F · Internship | Orly, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165781719) |
-| **Egis Group** | Stage BAC+5 - Etudes fonctionnelles et exploitation des transports - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165746899) |
-| **Egis Group** | Stage Analyste Compensation &amp; Benefits F/H · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165727190) |
-| **Egis Group** | Stage Bac+5 - Assistant Chef de Projet - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165034930) |
-| **Egis Group** | Stage - Chargé de projets Innovation H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164581369) |
-| **Egis Group** | Alternance - Ingénieur.e Maîtrise d'œuvre en hydraulique urbaine · Apprenticeship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164557080) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 15   ·   [Next](france-2.md)

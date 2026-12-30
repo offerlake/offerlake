@@ -1,100 +1,100 @@
 # All opportunities
 
-8,523 listings   ·   Updated 29 December 2026
+8,720 listings   ·   Updated 30 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 95   ·   [Next](all-29.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 97   ·   [Next](all-29.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Palantir** | Product Designer, New Grad - US Government · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) |
-| **Palantir** | Product Designer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) |
-| **Palantir** | Software Engineer, Internship · Internship | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) |
-| **Palantir** | Software Engineer, Internship · Internship | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) |
-| **Palantir** | Software Engineer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) |
-| **Palantir** | Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) |
-| **Palantir** | Software Engineer, Internship · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) |
-| **Palantir** | Software Engineer, Internship · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) |
-| **Palantir** | Software Engineer, Internship - Connectivity Platform and Product · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
-| **Palantir** | Software Engineer, Internship - Connectivity Platform and Product · Internship | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) |
-| **Palantir** | Software Engineer, Internship - Data Connectors · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) |
-| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) |
-| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) |
-| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) |
-| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) |
-| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) |
-| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) |
-| **Palantir** | Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) |
-| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
-| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
-| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
-| **Palantir** | Software Engineer, Internship - Query Engines · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) |
-| **Palantir** | Software Engineer, Internship - Query Engines · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
-| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) |
-| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
-| **Palantir** | Software Engineer, New Grad · Entry level | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) |
-| **Palantir** | Software Engineer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) |
-| **Palantir** | Software Engineer, New Grad · Entry level | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29) |
-| **Palantir** | Software Engineer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e) |
-| **Palantir** | Software Engineer, New Grad - Defense · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) |
-| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79) |
-| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3) |
-| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) |
-| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d) |
-| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) |
-| **Palantir** | Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
-| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) |
-| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) |
-| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) |
-| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
-| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019) |
-| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) |
-| **Palantir** | Year at Palantir - Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) |
-| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) |
-| **Perplexity** | Internship - Search Backend Infra Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) |
-| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d) |
-| **PointClickCare** | Canada- Jr Software Engineer (SRE) · Entry level | Remote or Mississauga | 2026-12-28 | [Employer ↗](https://jobs.lever.co/pointclickcare/e56d6df3-16fb-4652-9d97-c6140700d2e0) |
-| **Ramp** | Customer Experience Associate \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) |
-| **Ramp** | Sales Development Representative \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) |
-| **Ramp** | Applied Scientist Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) |
-| **Ramp** | Software Engineering Intern, Frontend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) |
-| **Ramp** | Software Engineering Intern, Backend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) |
-| **Ramp** | Software Engineering Intern, Android · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) |
-| **Ramp** | Risk Strategy Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) |
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
-| **Sierra** | APX (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) |
-| **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) |
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db) |
-| **Sierra** | Software Engineer Intern, Agent (London 2027) · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) |
-| **Sierra** | Strategist, Agent Development (MBA Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/6c3fa1ef-5eea-4afc-967e-2d3bb920ad96) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
-| **Vanta** | Account Executive, Early Stage - DACH · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2) |
-| **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
-| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
-| **Wayve** | Intern, FORGE · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) |
-| **Wayve** | Intern, Spatial AI · Internship | Office - Sunnyvale USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) |
-| **Asana** | Software Engineer Intern · Internship | Vancouver, BC | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| **Asana** | Software Engineer Intern · Internship | Reykjavík | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |
-| **Asana** | Software Engineer Intern · Internship | Warsaw | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
-| **Canonical** | Entry-level communications specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5152303) |
-| **Canonical** | Graduate Customer Success Manager · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6103331) |
-| **Canonical** | Graduate HR Generalist - Americas · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7048263) |
-| **Canonical** | Graduate HR Generalist - APAC · Entry level | Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5253092) |
-| **Canonical** | Graduate Partner Marketing Manager · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/4981249) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6464146) |
-| **Canonical** | Graduate Sales Development Representative · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5915299) |
-| **Canonical** | Graduate Sales Development Representative - Canada (Remote) · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7981854) |
-| **Canonical** | Graduate Sales Development Representative (UK) · Entry level | Office Based - London, UK | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7661586) |
-| **Canonical** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/8456286) |
-| **Canonical** | Junior Ads Specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6642933) |
-| **Canonical** | Junior Campaign Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6492597) |
-| **Canonical** | Junior Linux Kernel Engineer - Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5370815) |
-| **Canonical** | Junior Product Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6980706) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Ludwigshafen am Rhein · Internship | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167873074) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bad Neustadt · Internship | Bad Neustadt an der Saale, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874069) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bruckmühl · Apprenticeship | Bruckmühl, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167855589) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Dachau · Apprenticeship | Dachau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167854799) |
+| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167669889) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Oppenheim · Internship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167650249) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bensheim · Internship | Bensheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167648095) |
+| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
+| **JYSK** | Stage Retail · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167615319) |
+| **JYSK** | Stage Retail · Internship | Kampen, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167477259) |
+| **JYSK** | Store Manager Trainee · Entry level | Lebbeke, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167417922) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Neustadt an der Weinstraße · Internship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167406639) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Crailsheim · Internship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167405391) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Schlüchtern · Internship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404474) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Offenbach am Main · Internship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167402314) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Speyer · Internship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404709) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Weinheim · Internship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404218) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401336) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401331) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401061) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401779) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400684) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399662) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400319) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399440) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399679) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399269) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395152) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167398249) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397754) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397719) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397249) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167396789) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395949) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395449) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393540) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167391975) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167394189) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393699) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393339) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393039) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389614) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167392319) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390195) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167391469) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390393) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167388004) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389004) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389659) |
+| **MicroStrategy** | BDR Intern · Internship | Ciudad Autónoma de Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000161495070) |
+| **MicroStrategy** | Associate Sales Engineer Intern · Internship | Seoul, Seoul, Korea, republic of | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000155813838) |
+| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
+| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
+| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
+| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
+| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
+| **Red Bull** | Red Bull Student Marketeer - FUMEC · Internship | Belo Horizonte, MG, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169120555) |
+| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
+| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
+| **Red Bull** | Internship Global Partnerships · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168477269) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
+| **Red Bull** | Estágio em Vendas (Key Account) · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298999) |
+| **Red Bull** | Logistics Supply Chain Graduate · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298869) |
+| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
+| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
+| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
+| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
+| **Red Bull** | (Junior) Business Controller · Entry level | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168234521) |
+| **Red Bull** | Praktikum Kommunikation Red Bull Österreich · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168209430) |
+| **Red Bull** | Praktikum Culture Marketing Red Bull Österreich · Internship | Vienna, Vienna, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168202449) |
+| **Red Bull** | Internship AI Product Engineering · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168171900) |
+| **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
+| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
+| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
+| **Red Bull** | Field Marketing Events Intern · Internship | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167903619) |
+| **Red Bull** | Working Student Knowledge Management · Working student | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167881339) |
+| **Red Bull** | Internship International Revenue Management · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167861290) |
+| **Red Bull** | Internship Transactional Data &amp; Process Development - Procurement · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167817669) |
+| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 95   ·   [Next](all-29.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 97   ·   [Next](all-29.md)

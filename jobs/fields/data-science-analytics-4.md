@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-835 listings   ·   Updated 29 December 2026
+839 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-3.md)   ·   4 / 10   ·   [Next](data-science-analytics-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **GEODIS** | Stagiaire Data Scientist H/F · Internship | Levallois-Perret, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502926985) |
+| **Neoplants** | Data Scientist / Engineer Intern · Internship | St.-Ouen, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502956241) |
+| **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) - Massy · Internship | Massy, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504156252) |
+| **GRDF** | STAGE - Data Analyst - Power BI · Internship | Châtenoy-Le-Royal, Bourgogne-Franche-Comté, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503989638) |
 | **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Data Analyst - F/H · Internship | Charenton-Le-Pont, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486245280) |
 | **Lafarge France** | Stage Informatique / Data Analyst - Toulouse · Internship | Toulouse, Occitanie, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503987662) |
 | **MACIF** | Data Analyst (F/H) - STAGE · Internship | Niort, Nouvelle-Aquitaine, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502956550) |
@@ -92,9 +96,5 @@
 | **Singtel** | Data Analyst Intern (Reporting &amp; Insights) · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470925623) |
 | **U Mobile** | Internship - Data &amp; Product Analytics · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448526036) |
 | **Park Street People** | Data Science Intern · Internship | Uxbridge, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500737790) |
-| **National Physical Laboratory (NPL)** | Graduate Data Scientist · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501490658) |
-| **CRU** | Data Science Associate · Entry level | London, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500737957) |
-| **RedRock Resourcing** | Junior Data Analyst/Engineer - SQL/Python - Bristol - New Role · Entry level | City Of Bristol, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501451765) |
-| **SOCOTEC** | \[STAGE\] Data Scientist H/F · Internship | Palaiseau, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486124654) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-3.md)   ·   4 / 10   ·   [Next](data-science-analytics-5.md)

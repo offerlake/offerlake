@@ -1,11 +1,12 @@
 # Data Engineering
 
-225 listings   ·   Updated 29 December 2026
+226 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](data-engineering-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **IBM** | Data Engineer-Data Platforms-Databricks Internships · Internship | Giza, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505301672) |
 | **Google** | Data Engineer, Users and Products Engineering · Entry level | Boulder, CO, USA | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering) |
 | **Grainset Data** | Junior Data Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862477) |
 | **BMW Group** | Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496118925) |
@@ -95,6 +96,5 @@
 | **CoW Swap** | Junior Software/Data Engineer · Entry level | United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502706580) |
 | **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Développeur Big Data/Fullstack F/H · Internship | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476434464) |
 | **Mars** | Stage Royal Canin - Ingénieur Data Platform (H/F/X) – Janvier 2027 – Aimargues - 6 mois · Internship | Aimargues, Occitanie, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477989559) |
-| **TotalEnergies** | Data Engineer Débutant H/F · Entry level | Courbevoie, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503247158) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](data-engineering-2.md)

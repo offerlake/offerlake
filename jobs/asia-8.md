@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-7.md)   ·   8 / 21   ·   [Next](asia-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **FDM Group** | IT Production Engineering Graduate Programme (Feb 2027 Start Date) · Graduate program | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487675867) |
+| **Hays** | Cybersecurity Specialist (CTI), Open to Fresh Graduates · Entry level | Kowloon, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505917220) |
+| **MeeTri Infotech** | MERN Stack Developer Internship in Noida · Internship | Noida, Uttar Pradesh, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505123397) |
+| **Curriculum Associates** | Intern (Software Engineer) · Internship | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503108576) |
+| **Criclive.in** | Java Software Engineer Intern · Internship | Patna, Bihar, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503186825) |
+| **biolab.run** | Software Engineer Intern · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504023637) |
 | **College KakshA** | MERN Stack Developer Intern \| React.js \| Node.js \| MongoDB · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504404845) |
 | **Kaizenith Technologies** | Frontend Developer Intern · Internship | Greater Ahmedabad Area, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505172457) |
 | **Oracle** | Application Software Engineer 1 · Entry level | Chennai, Tamil Nadu, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503111639) |
@@ -90,11 +96,5 @@
 | **PwC Acceleration Center India** | MS - IT Infra/Cloud - Associate-Network- operate · Entry level | Bengaluru East, Karnataka, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502883222) |
 | **College KakshA** | Cyber Security Analyst Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503669706) |
 | **Jobgether** | Trainee Security Analyst · Entry level | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503651854) |
-| **Kroll** | Network Security Engineer I · Entry level | Mumbai Metropolitan Region, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477380543) |
-| **Thales** | Software Development and Integration Engineer (Intern) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461105646) |
-| **Tencent** | Backend Engineer Intern · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475594041) |
-| **EY** | Intern - Technology Consulting, AI &amp; Cybersecurity (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503629680) |
-| **BIT Official** | Graduate Hiring - Golang Engineer · Entry level | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503637326) |
-| **Tencent** | WeChat - Data Science Intern (Summer 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503650759) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-7.md)   ·   8 / 21   ·   [Next](asia-9.md)

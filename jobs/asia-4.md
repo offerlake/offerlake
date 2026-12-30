@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-3.md)   ·   4 / 21   ·   [Next](asia-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Western Digital** | Intern - Data Analytics · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) |
+| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
+| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
+| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
+| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
+| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
 | **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
 | **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
 | **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) · Internship | Singapore, Central, Singapore | 2026-12-28 | [Employer ↗](https://motional.com/open-positions?gh_jid=8223062003) |
@@ -90,11 +96,5 @@
 | **Google** | Data and AI Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) |
 | **Google** | Accelerated Growth Consultant, Google Customer Solutions (English, Chinese) · Entry level | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/120655791412650694-accelerated-growth-consultant-google-customer-solutions-english-chinese) |
 | **Google** | Silicon Manufacturing Intern, 2027 · Internship | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/102906012280726214-silicon-manufacturing-intern-2027) |
-| **Google** | Administrative Business Partner, Partnership Solution (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93844409748988614-administrative-business-partner-partnership-solution-japanese) |
-| **Google** | Data Center Technician, System and Network Engineering · Entry level | Nong Yai, Nong Yai District, Chon Buri, Thailand | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125659654872015558-data-center-technician-system-and-network-engineering) |
-| **Google** | Data Center Facilities Technician, Mechanical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83562320587825862-data-center-facilities-technician-mechanical) |
-| **Google** | Data Center Technician · Entry level | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/127039471903220422-data-center-technician) |
-| **Google** | Recruiting Operations Specialist, gReach Program (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/91120710067331782-recruiting-operations-specialist-greach-program-english-japanese) |
-| **Google** | Sales Administration Support Specialist, gReach Program (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93287979555922630-sales-administration-support-specialist-greach-program-japanese) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-3.md)   ·   4 / 21   ·   [Next](asia-5.md)

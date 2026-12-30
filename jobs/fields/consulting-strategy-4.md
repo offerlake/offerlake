@@ -1,11 +1,17 @@
 # Consulting & Strategy
 
-435 listings   ·   Updated 29 December 2026
+441 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-3.md)   ·   4 / 5   ·   [Next](consulting-strategy-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Tieto** | Junior Software Engineer, C embedded - Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479269946) |
+| **NTT DATA Europe &amp; Latam** | Data &amp; AI Consultant - New Graduate · Entry level | Rome, Latium, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479735147) |
+| **TTP plc** | Summer Internship - Software Engineering Consultant - 2027 · Internship | Melbourn, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502366427) |
+| **TTP plc** | Summer Internship - Cyber / AI Consultant - 2027 · Internship | Melbourn, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502371250) |
+| **TTP plc** | Graduate Consultant - Cyber / AI - 2027 · Entry level | Melbourn, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502362601) |
+| **Sopra Steria** | Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503216751) |
 | **Forvis Mazars en France** | Consultant Junior Cybersécurité - 2026 - Paris - H/F · Entry level | Levallois-Perret, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475442552) |
 | **Simon-Kucher** | Praktikum Associate Consultant Healthcare &amp; Life Sciences – Data Science (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4459298464) |
 | **mgm technology partners** | Junior Consultant Informationssicherheit (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502320251) |
@@ -90,11 +96,5 @@
 | **Sparta Global** | Graduate &amp; Career Changer Java Development Consultant · Entry level | Telford, England, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497948427) |
 | **Aiimi** | Consultant - Graduate Data Scientist · Entry level | Milton Keynes, England, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500447142) |
 | **Equal Teaching** | Graduate AI Consultant · Entry level | Swansea, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500295148) |
-| **Equal Teaching** | Graduate AI Consultant · Entry level | Wrexham, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500284615) |
-| **Equal Teaching** | Graduate AI Consultant · Entry level | Cardiff, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500276936) |
-| **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Cardiff, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500280032) |
-| **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Swansea, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500267781) |
-| **Sparta Global** | Graduate &amp; Career Changer Cyber Security Consultant · Entry level | Manchester, England, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497944524) |
-| **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Wrexham, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500265740) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-3.md)   ·   4 / 5   ·   [Next](consulting-strategy-5.md)

@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france.md)   ·   2 / 15   ·   [Next](france-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Egis Group** | Stage Biodiversité Faune - Sol · Internship | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167108642) |
+| **Egis Group** | Stage - Ingénieur d'étude maîtrise d’œuvre hydraulique urbaine - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167105759) |
+| **Egis Group** | Stagiaire PFE Etudes et travaux fluviaux - spécialité ingénierie des digues fluviales H/F · PFE | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167001704) |
+| **Egis Group** | Stage Bac+5 - Maîtrise d'Œuvre d'Exécution - H/F · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166622079) |
+| **Egis Group** | Stage Bac+5 - Ingénieur études de mobilités - H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165782939) |
+| **Egis Group** | Stage Bac+4/Bac+5 - Ingénieur OPC - H/F · Internship | Orly, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165781719) |
+| **Egis Group** | Stage BAC+5 - Etudes fonctionnelles et exploitation des transports - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165746899) |
+| **Egis Group** | Stage Analyste Compensation &amp; Benefits F/H · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165727190) |
+| **Egis Group** | Stage Bac+5 - Assistant Chef de Projet - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165034930) |
+| **Egis Group** | Stage - Chargé de projets Innovation H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164581369) |
+| **Egis Group** | Alternance - Ingénieur.e Maîtrise d'œuvre en hydraulique urbaine · Apprenticeship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164557080) |
 | **Egis Group** | Alternant - Ingénieur d’Études Traitement des Eaux H/F · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164556209) |
 | **Egis Group** | Internship / AI &amp; Automation Engineer – Innovation F/M · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
 | **Egis Group** | Stage BAC+5 - Ingénieur Géotechnique – Terrassement d’infrastructure linéaire ferroviaire H/F · Internship | Seyssins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164259599) |
@@ -85,16 +96,5 @@
 | **MAZARS** | Auditeur Financier Junior - Nantes - Septembre 2027 H/F · Entry level | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167648779) |
 | **MAZARS** | Alternant Auditeur Financier - Vannes - Septembre 2027 H/F · Internship | Vannes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167645358) |
 | **MAZARS** | Auditeur Financier Junior - Vannes - Septembre 2027 H/F · Entry level | Vannes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167641334) |
-| **MAZARS** | Auditeur Financier Junior - Rouen - Septembre 2027 H/F · Entry level | Rouen, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167634350) |
-| **MAZARS** | Stagiaire de fin d'étude Consultant(e) Transformation de la Fonction Finance - Paris - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166982940) |
-| **MAZARS** | Alternant- Auditeur Financier- Annecy- Septembre 2027 - H/F · Apprenticeship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166954800) |
-| **MAZARS** | Stage de Fin d'Etudes - Auditeur financier - Grenoble - Janvier 2028 - H/F · PFE | Seyssinet-Pariset, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166952094) |
-| **MAZARS** | Stage de Fin d'Etudes - Auditeur financier -Annecy / Chambéry - Janvier 2028 - H/F · PFE | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166944774) |
-| **MAZARS** | Auditeur financier junior- Lyon - Septembre/décembre 2027 - H/F · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166913109) |
-| **MAZARS** | Collaborateur comptable junior SEM - Reims - 2026 (H/F) · Entry level | Bezannes, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166887460) |
-| **MAZARS** | Stage de fin d'études - Auditeur financier - Lyon - Janvier 2028 - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166687084) |
-| **MAZARS** | Analyste Junior - Forward Deployed Software Engineer -2027 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166506090) |
-| **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
-| **MAZARS** | Auditeur financier - Stage de fin d'études -Strasbourg - Janvier 2028 H/F · PFE | Strasbourg, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165763125) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france.md)   ·   2 / 15   ·   [Next](france-3.md)

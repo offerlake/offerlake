@@ -1,11 +1,18 @@
 # Sales & Business Development
 
-295 listings   ·   Updated 29 December 2026
+302 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-2.md)   ·   3 / 4   ·   [Next](sales-business-development-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
+| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
+| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
+| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
+| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
 | **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
 | **Red Bull** | Junior Key Account Manager – Velkoobchody a specializované retailové sítě · Entry level | Prague, Prague, Czechia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167689120) |
 | **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
@@ -89,12 +96,5 @@
 | **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | **Taboola** | Junior Sales Manager · Entry level | Mumbai, India | 2026-12-28 | [Employer ↗](https://www.taboola.com/careers/job/8032366?gh_jid=8032366) |
 | **Google** | Account Executive, New Business Sales, UKI (English) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/94339189981487814-account-executive-new-business-sales-uki-english) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions · Entry level | Los Angeles, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/143709610341999302-account-strategist-midmarket-sales-google-customer-solutions) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/95064932080329414-account-strategist-midmarket-sales-google-customer-solutions-english-japanese) |
-| **Google** | Account Strategist, Mid-Market Sales, Belgium (English, Dutch) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch) |
-| **Google** | Account Strategist, SMB Sales, Google Customer Solutions (Dutch Market) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/89081098012631750-account-strategist-smb-sales-google-customer-solutions-dutch-market) |
-| **Google** | Account Strategist, Small Business Sales, Google Customer Solutions · Entry level | Ann Arbor, MI, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions) |
-| **Google** | Sales Administration Support Specialist, gReach Program (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93287979555922630-sales-administration-support-specialist-greach-program-japanese) |
-| **Google** | Account Executive, New Business Sales Central Europe, DACH (German, English) · Entry level | Hamburg, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76537061640676038-account-executive-new-business-sales-central-europe-dach-german-english) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-2.md)   ·   3 / 4   ·   [Next](sales-business-development-4.md)

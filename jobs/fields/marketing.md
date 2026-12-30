@@ -1,11 +1,21 @@
 # Marketing
 
-130 listings   ·   Updated 29 December 2026
+140 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](marketing-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
+| **PATO Pickleball** | Werkstudent:in (m/w/d) Content Creation &amp; Marketing · Working student | Munich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/pato-pickleball/werkstudentin-content-creation-marketing-munich-208841) |
+| **Deutsche Extrakt Kaffee GmbH** | Werkstudent (m/w/d) Business Development Management/Marketing · Working student | Hamburg, Hamburg, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/deutsche-extrakt-kaffee-gmbh/werkstudent-business-development-management-marketing-hamburg-372757) |
+| **Swiss Startup Association** | Marketing Intern (80-100%) · Internship | Zürich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.ch/jobs/companies/swiss-startup-association/marketing-intern-80-100-zurich-308729) |
+| **Heras B.V.** | Meewerk Stage Marketing &amp; Communicatie · Internship | Oirschot, Noord-Brabant, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-249085) |
+| **Signify** | Europe Marketing Communications internship · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024866) |
+| **WhitePress®** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048799) |
+| **WhitePress® Deutschland** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505307561) |
+| **Emma – The Sleep Company** | Marketing Intern · Internship | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505568693) |
+| **WPP Media** | LIA/Internship within SEO · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4296291310) |
 | **Logitech** | Marketing Intern (Young Professional Programme - 12 month contract) · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474364388) |
 | **Rossignol Agency** | Stagiaire en marketing et commerce · Internship | Sousse, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506604965) |
 | **Aajil \| عاجل** | Growth &amp; Operations Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845988) |
@@ -86,15 +96,5 @@
 | **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
 | **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
 | **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
-| **SQLI** | Stagiaire marketing B2B, support aux activités commerciales · Internship | Rabat, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000168729519) |
-| **BlaBlaCar** | Paid Acquisition Intern (Western Europe) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9) |
-| **BlaBlaCar** | Stagiaire Communication &amp; Marketing (6 mois) - Paris, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/517fe4e3-2611-4fed-933c-ef0455b46aad) |
-| **Match Group** | Product Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) |
-| **Match Group** | Social Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) |
-| **Match Group** | Social Media Marketing Intern - EMEA · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a) |
-| **Deliveroo** | Local Marketing Intern · Internship | Brussels, Belgium | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8236293) |
-| **Delivery Hero** | Growth Analyst - Romania · Internship | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163729815) |
-| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Ivry-sur-Seine, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168892009) |
-| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168891889) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](marketing-2.md)

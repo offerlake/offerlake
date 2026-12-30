@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-15.md)   ·   16 / 21   ·   [Next](software-engineering-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Julius Baer** | Junior Frontend Engineer 100% (f/m/d) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499408101) |
+| **MEERAB GROUP** | Junior Fullstack Developer · Entry level | Brussels, Brussels Region, Belgium | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499445743) |
+| **Techland** | Junior Audio Programmer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498689096) |
+| **Hirschmann Automotive** | Stage – Développement Informatique / Web · Internship | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499463555) |
+| **Oracle** | Application Software Engineer 1 · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495477) |
 | **Oracle** | Application Software Engineer 1 · Entry level | Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496496455) |
 | **Siemens** | SW QA Engineer Associate - Simcenter X (AltairOne Apps) · Entry level | Qesm 2Nd New Cairo, Cairo, Egypt | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483228626) |
 | **Hello Group** | Software Developer Grad Programme · Entry level | Centurion, Gauteng, South Africa | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499409312) |
@@ -91,10 +96,5 @@
 | **Randstad Digital Italia** | Junior Mobile Developer · Entry level | Latium, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493879465) |
 | **NOK Human Capital** | Junior Oracle EBS Developer · Entry level | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498971029) |
 | **Maxgen technologies Pvt. Ltd.** | Python Developer Internship in Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498937480) |
-| **Maxgen technologies Pvt. Ltd.** | ReactJS Development Internship in Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498941316) |
-| **College KakshA** | Full Stack Web Development Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497775728) |
-| **Crossing Infotech** | Web Development Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497738870) |
-| **Inspot IT** | Full Stack Developer Intern (Freshers) · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497786171) |
-| **7CodeArena** | Software Development Engineer Winter Internship · Internship | Greater Patna Area, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493071244) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-15.md)   ·   16 / 21   ·   [Next](software-engineering-17.md)

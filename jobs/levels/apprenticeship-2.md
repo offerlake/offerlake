@@ -1,11 +1,15 @@
 # Apprenticeship
 
-176 listings   ·   Updated 29 December 2026
+180 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](apprenticeship.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Freilassing, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167635399) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Kolbermoor, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167633453) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Passau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167628925) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Piding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167634599) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Pocking, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167630356) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167632164) |
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Mainz, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167633109) |

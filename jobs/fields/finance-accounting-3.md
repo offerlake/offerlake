@@ -1,11 +1,27 @@
 # Finance & Accounting
 
-251 listings   ·   Updated 29 December 2026
+267 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](finance-accounting-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159140299) |
+| **MAZARS** | Alternant Auditeur Financier - Lille - Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159132125) |
+| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Janvier 2028 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159129578) |
+| **MAZARS** | Auditeur Financier Junior - Lille - Septembre 2027 (H/F) · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159124677) |
+| **MAZARS** | Stage de fin d’études ou césure (6 mois) – Analyste Corporate Finance M&amp;A - début 2027 - H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158515130) |
+| **MAZARS** | Stage de fin d'études Auditeur Financier non sectorisé (H/F) - Casablanca - Janvier 2027 · PFE | Casablanca, CASABLANCA, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000157168769) |
+| **MAZARS** | Collaborateur Comptable - Junior - H/F - Bordeaux · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156830919) |
+| **MAZARS** | Stage de fin d'études - Audit SI - Forvis Mazars Collaborative Team Maroc Casablanca - Janvier 2027 H/F · PFE | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156270410) |
+| **MAZARS** | Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155802437) |
+| **MAZARS** | Stage Expertise Comptable - Caen - Janvier/février 2027 H/F · Internship | Bretteville-sur-Odon, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155426929) |
+| **MAZARS** | Stagiaire de fin d'études Ingénieur Analyste Financier Transaction Services -2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000152221119) |
+| **MAZARS** | Auditeur Financier Junior - septembre 2026 - Lons-le-Saunier · Entry level | Lons-le-Saunier, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000151650719) |
+| **MAZARS** | Stagiaire de Césure en Audit Financier - 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000149897450) |
+| **MAZARS** | Auditeur financier Junior - Le Puy en Velay - Disponibilité immédiate - H/F · Entry level | Le Puy-en-Velay, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000148252132) |
+| **MAZARS** | Stage de Fin d'Etudes Auditeur Financier Junior - Non Sectorisé - Janvier 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000140647449) |
+| **MAZARS** | Stage de fin d'études - Audit SI - Nantes - Janvier 2027 H/F · PFE | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000132820099) |
 | **MAZARS** | Alternant(e) DCG / DSCG Agricole - Champagnole - Maîche - Pontarlier - Vesoul 2026 H/F · Apprenticeship | Champagnole, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000124372880) |
 | **MAZARS** | Auditeur Financier Junior (H/F) – Octobre 2026 · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000122016563) |
 | **MAZARS** | Stagiaire Auditeur financier Ingénieur - Paris - Mars/Avril 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000121192887) |

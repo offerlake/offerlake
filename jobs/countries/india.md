@@ -1,11 +1,13 @@
 # India
 
-984 listings   ·   Updated 29 December 2026
+986 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **India's Future Investors - Money Entertainment Reality Show** | Software Developer Internship · Internship | India | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506231059) |
+| **TheWify Technologies Pvt Ltd** | Junior Cloud / DevOps Engineer (GCP) · Entry level | India | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506838908) |
 | **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506612805) |
 | **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Kurla, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506616699) |
 | **D Square Consulting Services Pvt Ltd** | Intern - Accountant · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505072276) |
@@ -94,7 +96,5 @@
 | **GEO Vibe** | Intern - AI Python React · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506610974) |
 | **College KakshA** | Frontend Developer Intern \| HTML \| CSS \| JavaScript \| React.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513567) |
 | **CittaAI** | Junior AI Developer - Computer Vision and Web · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504295966) |
-| **RecruitBots AI** | Associate AI Engineer · Entry level | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518221) |
-| **Accenture in India** | Web Developer New Associate · Entry level | Mumbai Metropolitan Region, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490048323) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)

@@ -1,11 +1,18 @@
 # Americas
 
-677 listings   ·   Updated 29 December 2026
+684 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-7.md)   ·   8 / 8
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rocket Lab Corporation** | Propulsion Analyst Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
+| **Rocket Lab Corporation** | Quality Engineer I · Entry level | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8221916003) |
+| **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
+| **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
+| **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
+| **Rocket Lab Corporation** | R&amp;D Engineering Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) |
+| **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
 | **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
 | **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
 | **Rocket Lab Corporation** | RF Trainee · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) |

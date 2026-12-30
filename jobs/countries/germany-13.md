@@ -1,11 +1,23 @@
 # Germany
 
-1,114 listings   ·   Updated 29 December 2026
+1,126 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-12.md)   ·   13 / 13
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Porsche AG** | Praktikum Produktions-IT Cloud-Engineering · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494539993) |
+| **Porsche AG** | Praktikum Data Science · Internship | Weissach, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494554459) |
+| **Porsche AG** | Praktikum KI &amp; Data Analytics · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494561168) |
+| **Objektkultur Software GmbH** | Praktikum, Werkstudierende - Data &amp; AI (m/w/d) · Internship | Kiel, Schleswig-Holstein, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494508966) |
+| **PHOENIX group - Integrated Healthcare Provider** | Intern (m/f/d) Operational Controlling Analytics · Internship | Mannheim, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494530011) |
+| **LBBW** | Trainee Data Analytics &amp; KI im Retail Banking · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495940323) |
+| **FZI Research Center for Information Technology** | Student\*in im Rahmen einer Abschlussarbeit zum Thema Computer Vision-basierte Vitaldatenanalyse mit Transformer-Modellen · PFE | Karlsruhe, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496344161) |
+| **Porsche AG** | Praktikum Prozessmanagement Produktion: Data Science &amp; Reporting · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494551571) |
+| **Porsche AG** | Praktikum Customer Insights &amp; Analytics · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494543877) |
+| **Porsche AG** | Praktikum Data Analytics &amp; Range Management · Internship | Weissach, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494557381) |
+| **AUDI AG** | Praktikum – Geometriedatenmanagement in der Virtuellen Fahrzeugentwicklung (w/m/d) · Internship | Neckarsulm, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494527228) |
+| **Porsche AG** | Praktikum Künstliche Intelligenz &amp; Data Science · Internship | Weissach, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494543871) |
 | **BCG Platinion** | Visiting Associate - AI Tech Consulting (all genders) - BCG Platinion · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4434633865) |
 | **Deloitte** | Praktikant AI &amp; Data Engineering (m/w/d) in Hannover · Internship | Hannover, Lower Saxony, Germany | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461539489) |
 | **EC Consulting GmbH** | Trainee ERP-Softwareentwicklung (m/w/d) · Entry level | Meerbusch, North Rhine-Westphalia, Germany | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494247932) |

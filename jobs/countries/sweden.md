@@ -1,11 +1,28 @@
 # Sweden
 
-116 listings   ·   Updated 29 December 2026
+133 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](sweden-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **DNB** | Full-time Internship within LCI at DNB (Aug-Dec 2027) · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499406386) |
+| **Praktikertjänst AB** | Verksamhetsutvecklare/rådgivare till Praktikertjänst. · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506619522) |
+| **Incluso** | Junior Product Safety &amp; Compliance Specialist · Entry level | Jönköping, Jönköping County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697073) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: Full Stack Developer – Financial Crime Prevention \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491292779) |
+| **Snellman** | Thesis Trainee till Public M&amp;A · PFE | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506805021) |
+| **Bird &amp; Bird** | Junior Trainee · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499403131) |
+| **Sharp Recruitment &amp; Consultants AB** | Paralegal / Junior jurist med inriktning mot kommersiella avtal · Entry level | Solna, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495156933) |
+| **Handelsbanken** | Spontanansökan för examensarbete, praktik &amp; internship hos Handelsbanken · Internship | Malmo, Skåne County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464222133) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: Junior Engineer – AI, Innovation &amp; Cross-Team Delivery \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491509061) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: Cloud Data Engineer \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298457) |
+| **LKAB** | Thesis work - Investigation of degradation in refractory materials in LKAB rotary kilns · PFE | Luleå, Norrbotten County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489725973) |
+| **Above** | Industrial Design Internship · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4348941512) |
+| **ASSA ABLOY Group** | Intern Mobility Engineer · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491148944) |
+| **WSP i Sverige** | Junior VVS-konstruktör · Entry level | Dalarna County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474288287) |
+| **LYKO** | Junior Product Manager (1-year temporary position) · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507027089) |
+| **WPP Media** | LIA/Internship within SEO · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4296291310) |
+| **Bird &amp; Bird** | Thesis Trainee på Bird &amp; Bird · PFE | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490296714) |
 | **MultiMind Bemanning AB** | Junior rekryteringskonsult till MultiMind Bemanning · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696156) |
 | **Kurppa Hosk** | Internship Spring 2027, Brand Design, Stockholm · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490746904) |
 | **PostNord** | Junior ESG controller at PostNord, Stockholm · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214628) |
@@ -79,22 +96,5 @@
 | **Hitachi Energy** | Thesis project - Operational data analysis of a multi-source power system using a combined knowledge of LLM and agentic AI · PFE | Ludvika, Dalarna County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503081344) |
 | **Spendrups Bryggeri AB** | Junior Data &amp; AI Engineer till Spendrups · Entry level | Grängesberg, Dalarna County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503208050) |
 | **Wolters Kluwer** | Associate Database Analysis Developer · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502153282) |
-| **Skatteverket** | Trainee Systemutvecklare Java · Entry level | Västerås, Västmanland County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500308371) |
-| **Skatteverket** | Trainee Systemutvecklare Java · Entry level | Umeå, Västerbotten County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499997885) |
-| **Cognizant** | Intern, AI &amp; Analytics · Internship | Stockholm, Stockholm County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501400095) |
-| **Capgemini** | Junior Software Engineer Cloud AI - AWS/GCP (Stockholm, Göteborg &amp; Malmö) · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501997787) |
-| **Skatteverket** | Trainee Javautvecklare · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499933497) |
-| **Lumera** | Master Thesis within Artificial Intelligence &amp; Machine Learning · PFE | Stockholm, Stockholm County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501288453) |
-| **Skatteverket** | Trainee Plattformutvecklare övervakning och cybersäkerhet · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499970186) |
-| **Nordea** | Junior Software Engineer - Cockpit · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501324887) |
-| **Ericsson** | Junior Developer - Packet Core · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189075) |
-| **Ericsson** | Junior Cloud RAN Layer 1 SW Developer · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500166940) |
-| **Ericsson** | AI &amp; Data Engineer \| Early Career Program · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500123952) |
-| **SSC Space** | REXUS/BEXUS Internship – Flight Systems Engineering &amp; Programme Support · Internship | Solna, Stockholm County, Sweden | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499704711) |
-| **Nordea** | Junior Platform Developer - Cockpit · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500838886) |
-| **SSC Space** | REXUS/BEXUS Programme Intern – Educational Impact &amp; Research · Internship | Solna, Stockholm County, Sweden | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499717013) |
-| **Kungsbacka kommun** | Praktik inom digital utveckling, data och AI – med möjlighet till anställning · Internship | Kungsbacka, Halland County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499368554) |
-| **The Shirt Factory International AB** | Internship: AI &amp; E-commerce (Textile background) · Internship | Stockholm County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497461339) |
-| **Volvo Group** | Master Thesis - AI &amp; Electromagnetic Simulation for RF Performance · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500278078) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](sweden-2.md)

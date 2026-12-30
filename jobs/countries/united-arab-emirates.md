@@ -1,11 +1,17 @@
 # United Arab Emirates
 
-121 listings   ·   Updated 29 December 2026
+127 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Revolut** | Internship Programme 2027: Software Engineer (iOS) · Internship | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419092695) |
+| **Parsons Corporation** | Data Science Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507070740) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419304313) |
+| **Revolut** | Internship Programme 2027: Product Owner (Technical) · Internship | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418835490) |
+| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475060299) |
+| **DXC Technology** | ServiceNow Technical Consultant (Fresh Graduate) · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490689913) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589530) |
 | **Kavak.com** | Business Intern – Marketing &amp; Finance · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504262491) |
 | **TotalEnergies** | Internship - Internal Control &amp; Finance Audits · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483107569) |
@@ -90,11 +96,5 @@
 | **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500159553) |
 | **Crewlia** | Software Engineer, New Grad (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501314496) |
 | **Crewlia** | Software Engineer, New Grad (Zara) (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501303108) |
-| **MedTourEasy Delhi** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498748498) |
-| **MedTourEasy Dwarka** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500118509) |
-| **Crewlia** | Junior Machine Learning Engineer (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501304129) |
-| **MedTourEasy Hyderabad** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497525854) |
-| **MedTourEasy Bengaluru** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500860025) |
-| **ByteDance** | AI Agent Engineering - Project Intern (CIS) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475052625) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)

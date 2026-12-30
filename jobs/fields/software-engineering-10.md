@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-9.md)   ·   10 / 21   ·   [Next](software-engineering-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Incluso** | Junior System Developer · Entry level | Malmo, Skåne County, Sweden | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503940912) |
+| **Esprimo S.r.l.** | Junior Java/Angular Developer · Entry level | Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502521199) |
+| **Cubbit** | Junior Frontend Developer · Entry level | Bari, Apulia, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502916591) |
+| **Renault Group** | PFE27 - Integration and Industrialization of an Automotive Diagnostic Stack on an Embedded Platform QNX/Android H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486702309) |
+| **Sofrecom Maroc** | Développeur junior en data visualisation (F/H) CDD · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733448) |
 | **Amazon** | 2027 Software Dev Engineer Intern - Cairo, Egypt · Internship | Cairo, Cairo, Egypt | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503742978) |
 | **Jumeirah** | Intern - Information &amp; Technology - Jumeirah Al Naseem · Internship | Dubai, United Arab Emirates | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502071623) |
 | **Script Studio Technology Private Limited** | Full Stack Development Internship in Delhi · Internship | Delhi, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503795847) |
@@ -91,10 +96,5 @@
 | **Motorola Solutions** | Software Test Engineer (Fresh Graduate) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479269957) |
 | **DV Trading LLC** | Quantitative Developer (Graduate) · Entry level | Hong Kong, Hong Kong | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503459043) |
 | **Databricks** | Software Engineer - New Grad (2027 Start) - London · Entry level | London, United Kingdom | 2026-12-16 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) |
-| **One Big Circle** | Junior Application Software Engineer · Entry level | Greater Bristol Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500728330) |
-| **Indra Group UK &amp; Ireland** | Junior .NET Software Engineer · Entry level | Reading, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502644706) |
-| **National Physical Laboratory (NPL)** | Graduate Software and Platforms Engineer · Entry level | Teddington, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501495529) |
-| **One Big Circle** | Junior Platform Software Developer · Entry level | City Of Bristol, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500724463) |
-| **Hunter Bond** | Graduate Software Engineer / Quant Developer / Quant Researcher - Up to £150,000 + Bonus + Package · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500331023) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-9.md)   ·   10 / 21   ·   [Next](software-engineering-11.md)

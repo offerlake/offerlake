@@ -1,11 +1,21 @@
 # Americas
 
-677 listings   ·   Updated 29 December 2026
+684 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-2.md)   ·   3 / 8   ·   [Next](americas-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167741019) |
+| **Intuitive** | Manufacturing Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
+| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
+| **Intuitive** | Product Management MBA Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
+| **Intuitive** | Learning Experience Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000162406479) |
+| **Intuitive** | Clinical Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000161532709) |
+| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
+| **Claylabs** | Early Career Recruiter · Entry level | New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/claylabs/49be9f38-09e2-4b89-8d06-eeac07c30f55) |
+| **Match Group** | Android Engineer Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d) |
+| **Match Group** | Backend Engineer Intern · Internship | Palo Alto, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3) |
 | **Match Group** | Data Scientist Intern · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) |
 | **Match Group** | iOS Engineer Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef) |
 | **Match Group** | Machine Learning Engineer Intern · Internship | Palo Alto, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) |
@@ -20,12 +30,10 @@
 | **AppLovin** | Platform Partnerships Intern · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006) |
 | **Coinbase** | Accounting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | **Coinbase** | Forward Deployed Engineer Intern (HR Technology) · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
-| **Coinbase** | Institutional Operations Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) |
 | **Coinbase** | Internal Audit Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
 | **Coinbase** | Machine Learning Engineer Intern · Internship | Hybrid - San Francisco, CA | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
 | **Coinbase** | Payment Risk Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
 | **Coinbase** | Policy Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
-| **Coinbase** | Sales Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) |
 | **Coinbase** | Security Engineer Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
 | **Coinbase** | Strategic Sourcing Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
 | **Coinbase** | Tax Information Reporting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
@@ -88,13 +96,5 @@
 | **SpaceX** | New Graduate Engineer, Launch &amp; Test (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002) |
 | **SpaceX** | New Graduate Engineer, Manufacturing (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002) |
 | **SpaceX** | New Graduate Engineer, Manufacturing (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002) |
-| **SpaceX** | New Graduate Engineer, Mechanical · Entry level | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002) |
-| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002) |
-| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002) |
-| **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002) |
-| **SpaceX** | New Graduate Engineer, Mechanical Design (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002) |
-| **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) |
-| **SpaceX** | New Graduate Engineer, Mechanical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002) |
-| **SpaceX** | New Graduate Engineer, Power Generation (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-2.md)   ·   3 / 8   ·   [Next](americas-4.md)

@@ -1,11 +1,18 @@
 # Sales & Business Development
 
-295 listings   ·   Updated 29 December 2026
+302 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development-3.md)   ·   4 / 4
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions · Entry level | Los Angeles, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/143709610341999302-account-strategist-midmarket-sales-google-customer-solutions) |
+| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/95064932080329414-account-strategist-midmarket-sales-google-customer-solutions-english-japanese) |
+| **Google** | Account Strategist, Mid-Market Sales, Belgium (English, Dutch) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch) |
+| **Google** | Account Strategist, SMB Sales, Google Customer Solutions (Dutch Market) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/89081098012631750-account-strategist-smb-sales-google-customer-solutions-dutch-market) |
+| **Google** | Account Strategist, Small Business Sales, Google Customer Solutions · Entry level | Ann Arbor, MI, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions) |
+| **Google** | Sales Administration Support Specialist, gReach Program (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93287979555922630-sales-administration-support-specialist-greach-program-japanese) |
+| **Google** | Account Executive, New Business Sales Central Europe, DACH (German, English) · Entry level | Hamburg, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76537061640676038-account-executive-new-business-sales-central-europe-dach-german-english) |
 | **multimerx GmbH** | Ausbildung / Kauffrau (m/w/d) für eCommerce · Apprenticeship | Herten | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/multimerx-gmbh/ausbildung-kauffrau-fur-ecommerce-herten-275584) |
 | **My Jewellery** | Stage Sales Backoffice · Internship | 's-Hertogenbosch, Noord-Brabant, Nederland | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-sales-backoffice-s-hertogenbosch-296533) |
 | **Tencent** | Tencent Cloud – Business Development Intern (Gen AI &amp; Cloud, 3 months), Malaysia · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446572986) |

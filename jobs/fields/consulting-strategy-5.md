@@ -1,11 +1,17 @@
 # Consulting & Strategy
 
-435 listings   ·   Updated 29 December 2026
+441 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-4.md)   ·   5 / 5
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Equal Teaching** | Graduate AI Consultant · Entry level | Wrexham, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500284615) |
+| **Equal Teaching** | Graduate AI Consultant · Entry level | Cardiff, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500276936) |
+| **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Cardiff, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500280032) |
+| **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Swansea, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500267781) |
+| **Sparta Global** | Graduate &amp; Career Changer Cyber Security Consultant · Entry level | Manchester, England, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497944524) |
+| **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Wrexham, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500265740) |
 | **Wavestone** | Stage de fin d'études - Consultant.e Cybersécurité - Lyon · PFE | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497947009) |
 | **Devoteam** | Stage - Consultant technico-fonctionnel ServiceNow - Autonomous Security H/F · Internship | Levallois-Perret, IDF, France | 2026-12-09 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000166273760) |
 | **BLACKFIELD AI** | Junior AI Strategy Consultant (m/w/d) · Entry level | Bremen, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500267281) |

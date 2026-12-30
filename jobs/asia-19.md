@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-18.md)   ·   19 / 21   ·   [Next](asia-20.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Maxgen technologies Pvt. Ltd.** | AWS Devops Internship in Pune · Internship | Yavatmal, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497607583) |
+| **College KakshA** | Cyber Security Analyst Intern – Ethical Hacking, VAPT, SOC &amp; Network Security · Internship | India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497604425) |
+| **Maxgen technologies Pvt. Ltd.** | Cyber Security Internship in Ahmedavad · Internship | Rajkot, Gujarat, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497296811) |
+| **Maxgen technologies Pvt. Ltd.** | Cyber Security Internship in Ahmedavad · Internship | Junagadh, Gujarat, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497295831) |
+| **ComplySec360™ by ENGAIZ** | Info Security &amp; Compliance Analyst (Fresher / Entry Level) · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496905321) |
+| **General Mills** | Associate D&amp;T Analyst – Cyber Security, Incident Response · Entry level | Mumbai Metropolitan Region, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496929468) |
 | **TikTok** | Machine Learning Engineer Intern (TikTok Shop - SEA) - 2027 Start · Internship | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447997577) |
 | **TikTok** | Multimodal LLM Algorithm Engineer Graduate (Global E-Commerce, Knowledge Graph) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447911220) |
 | **TikTok** | Machine Learning Engineer Graduate (TikTok Shop - SEA) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447674738) |
@@ -90,11 +96,5 @@
 | **EbuzzAI** | Software Engineer Intern · Internship | India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495903453) |
 | **College KakshA** | MERN Stack Developer Intern \| MongoDB, Express.js, React.js, Node.js, REST APIs &amp; Full Stack Development · Internship | India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495642929) |
 | **Code to Couture** | Backend Developer Intern · Internship | Greater Delhi Area, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495017387) |
-| **SyncSaS Technologies** | Graduate Software Engineer Trainee · Entry level | Nagpur, Maharashtra, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494291151) |
-| **Aarushi Infotech** | Junior PHP Developer · Entry level | Noida, Uttar Pradesh, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495931102) |
-| **Saaki Argus and Averil Consulting** | Associate Software Engineer / Junior Software Developer · Entry level | Thiruvananthapuram, Kerala, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496345488) |
-| **Comline Auto Parts Ltd** | Graduate Dynamics 365 &amp; AI Engineer · Entry level | Vadodara, Gujarat, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494561187) |
-| **5G Infotech** | Web Development Internship in Rohtak · Internship | Rohtak, Haryana, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496088770) |
-| **Uplers** | Junior Software Developer (MES Support) · Entry level | India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496353048) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-18.md)   ·   19 / 21   ·   [Next](asia-20.md)

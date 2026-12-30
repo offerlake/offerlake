@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-10.md)   ·   11 / 15   ·   [Next](france-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Brest · Internship | Guipavas, Brittany, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501333712) |
+| **CGI** | Stage : Ingénieur(e) IA Agentique secteur énergie F/H · Internship | Paris, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501379854) |
+| **Alstom** | Internship 6 Months - Product Cybersecurity - Cyber Attack Chain (F/M) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499130818) |
+| **Alstom** | Stage 6 mois - Ingénieur.e Cybersécurité Produit - Chaînes d'attaque cyber (F/H) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499132748) |
+| **CS GROUP** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501384429) |
+| **Schneider Electric** | Stage - Développeur fullstack - F/H · Internship | Eybens, Auvergne-Rhône-Alpes, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500679750) |
+| **Schneider Electric** | Stage – Développement d’une application web – F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500692540) |
+| **Impactiva** | Stage - Développeur(se) logiciel - Génération de rapports techniques (F/H) · Internship | Courbevoie, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499729639) |
+| **Eviden** | Stage Développement Logiciel - Forces Armées (H/F) · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473651427) |
+| **Schneider Electric** | Stage - Développement d'une plateforme Web de gestion et de visualisation de capteurs Zigbee – F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500693270) |
+| **Eviden** | Stage Développement Logiciel - Défense (H/F) · Internship | Six-Fours-Les-Plages, Provence-Alpes-Côte D'Azur, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473656191) |
 | **Alphalyr ✨** | Stage Data Scientist R&amp;D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité · Internship | Greater Paris Metropolitan Region, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500803345) |
 | **CNP Assurances** | STAGE 6 MOIS - DATA SCIENCE H/F · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500855304) |
 | **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) · Internship | Massy, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500886629) |
@@ -85,16 +96,5 @@
 | **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498698892) |
 | **Schneider Electric** | Stage - Business Data Analyst Intern – Corporate Strategy - H/F · Internship | Rueil-Malmaison, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498690243) |
 | **TotalEnergies** | Assistance analyse dépenses et gestion de l'information débutant H/F · Entry level | La Défense, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499406343) |
-| **Sopra Steria** | Stage - Data Engineer - Services Publics - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500023034) |
-| **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Ingénierie des Données - Conversion de Messages et Ontologies F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498694570) |
-| **DEEP** | Stage de fin d’études – IA appliquée à l’observabilité et à la performance des bases de données F/H · PFE | Levallois-Perret, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497403435) |
-| **ALTEN** | Stage Innovation : Ingénieur Intelligence Artificielle / Computer Vision · Internship | Sèvres, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498691973) |
-| **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Cybersécurité - Classification de Documents F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498689825) |
-| **Sopra Steria Next** | Stage - Ingénieur IA Générative - AI4B - Strasbourg · Internship | Schiltigheim, Grand Est, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500022041) |
-| **Comutitres** | STAGE \_Développeur de Solutions d’Intelligence Artificielle Générative · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498602626) |
-| **Stellantis** | Stage : Déploiement et fiabilisation des configurations logicielles sur véhicules en développement · Internship | Poissy, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497428688) |
-| **Sopra Steria** | Stage - Ingénieur(e) systèmes - Infrastructure - Rennes · Internship | Cesson-Sévigné, Brittany, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499856201) |
-| **Homerez** | Stage - Full-stack engineer · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497416339) |
-| **NTT DATA, Inc.** | Junior Cloud OpenStack Engineer - Cloud Souverain F/H · Entry level | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496810140) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-10.md)   ·   11 / 15   ·   [Next](france-12.md)

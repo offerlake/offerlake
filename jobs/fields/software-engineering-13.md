@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-12.md)   ·   13 / 21   ·   [Next](software-engineering-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **HCLTech** | Junior SAP ABAP Developer · Entry level | Greater Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501234328) |
+| **Malaysia Debt Ventures Berhad** | Intern, Information Systems · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500947288) |
+| **targetjobs UK** | Internship, Software Engineering and Quantitative Development · Internship | London Area, United Kingdom | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500909927) |
+| **targetjobs UK** | BGC &amp; Cantor 2027 UK Technology Summer Internship Programme - Development · Internship | London Area, United Kingdom | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500926263) |
+| **Jacobs** | Information Management Intern (Birmingham or Manchester) · Internship | Birmingham, England, United Kingdom | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485234301) |
 | **targetjobs UK** | Software Engineer Internship · Internship | Oxford, England, United Kingdom | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500910839) |
 | **Capgemini** | Développeuse / Développeur Fullstack - Stage · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501779180) |
 | **Capgemini** | Développeuse / Développeur fullstack - Stage · Internship | Nancy, Grand Est, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501766760) |
@@ -91,10 +96,5 @@
 | **InsERT** | Junior Java Developer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501342131) |
 | **Mercedes-Benz.io** | Backend Engineer Internship (f/m/x) · Internship | Lisboa, Lisbon, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189248) |
 | **Global Partner HR Solutions** | Junior Full Stack Engineer (m/f) · Entry level | Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501327765) |
-| **Dellent** | Junior Angular Frontend Developer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499770218) |
-| **Nordea** | Junior Software Engineer - Cockpit · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501324887) |
-| **Ericsson** | Junior Developer - Packet Core · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189075) |
-| **PwC Italy** | Full Stack Developer - Associate · Entry level | Milan, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501517150) |
-| **NHOA Energy** | Junior Software &amp; SCADA Developer · Entry level | Cosio Valtellino, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500115713) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-12.md)   ·   13 / 21   ·   [Next](software-engineering-14.md)

@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-835 listings   ·   Updated 29 December 2026
+839 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-5.md)   ·   6 / 10   ·   [Next](data-science-analytics-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Nord Security** | Data Scientist \| Junior-Mid\| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502250651) |
+| **Saily** | Data Scientist \| Junior-Mid \| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502246684) |
+| **Innovations for Poverty Action** | Data Scientist I · Entry level | Nigeria | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501252401) |
+| **Innovations for Poverty Action** | Data Scientist I · Entry level | Kenya | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250450) |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501278280) |
 | **DP World** | Business Analytics &amp; PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953622) |
 | **MedTourEasy Dwarka** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499961387) |
@@ -92,9 +96,5 @@
 | **Rolls-Royce** | Intern - Data Analytics · Internship | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499707143) |
 | **JobSPhere** | Junior Data Scientist · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499707580) |
 | **Dexterz Technology** | Data Analyst Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500675714) |
-| **ThinkNovaa** | Data Analyst Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498711013) |
-| **College KakshA** | Data Analytics Intern – Excel, SQL &amp; Power BI · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499692491) |
-| **College KakshA** | Data Analytics Intern – Data Insights &amp; Reporting · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499709004) |
-| **GatherGov** | Data Analyst Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500644802) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-5.md)   ·   6 / 10   ·   [Next](data-science-analytics-7.md)

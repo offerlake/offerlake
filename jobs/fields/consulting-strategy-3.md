@@ -1,11 +1,17 @@
 # Consulting & Strategy
 
-435 listings   ·   Updated 29 December 2026
+441 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-2.md)   ·   3 / 5   ·   [Next](consulting-strategy-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **KOSTAL Group** | Werkstudent in Bereich Corporate Strategy &amp; Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000140889899) |
+| **Lucid Motors** | Business Analyst Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) |
+| **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
+| **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
+| **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) |
+| **Lucid Motors** | PMO &amp; Strategic Projects Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007) |
 | **Google** | Account Strategist, Scaled Team, Google Customer Solutions (English, Chinese) · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/75758916645855942-account-strategist-scaled-team-google-customer-solutions-english-chinese) |
 | **Google** | Associate Account Strategist, SBS Scaled · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/110099499459715782-associate-account-strategist-sbs-scaled) |
 | **Google** | Account Strategist, Engage, GCS, DACH Market (English, German) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/140871266172052166-account-strategist-engage-gcs-dach-market-english-german) |
@@ -90,11 +96,5 @@
 | **MHP – A Porsche Company** | Junior Consultant im Bereich Information Security (all genders) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503760445) |
 | **Accenture the Netherlands** | Junior Consultant AI Strategy – Industry &amp; Enterprise · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502491461) |
 | **NTT DATA, Inc.** | Consultor/a Junior Banca JAVA/Python · Entry level | Alicante, Valencian Community, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502461615) |
-| **Tieto** | Junior Software Engineer, C embedded - Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479269946) |
-| **NTT DATA Europe &amp; Latam** | Data &amp; AI Consultant - New Graduate · Entry level | Rome, Latium, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479735147) |
-| **TTP plc** | Summer Internship - Software Engineering Consultant - 2027 · Internship | Melbourn, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502366427) |
-| **TTP plc** | Summer Internship - Cyber / AI Consultant - 2027 · Internship | Melbourn, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502371250) |
-| **TTP plc** | Graduate Consultant - Cyber / AI - 2027 · Entry level | Melbourn, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502362601) |
-| **Sopra Steria** | Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503216751) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-2.md)   ·   3 / 5   ·   [Next](consulting-strategy-4.md)

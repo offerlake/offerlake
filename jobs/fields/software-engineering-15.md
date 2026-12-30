@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-14.md)   ·   15 / 21   ·   [Next](software-engineering-16.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Ethereal Labs** | Mobile Developer Intern – React Native · Internship | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498742580) |
+| **MilegiJob.com** | Software Developer – Intern · Internship | Gurgaon, Haryana, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500455664) |
+| **Azentrix** | Full Stack Engineer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500851927) |
+| **Dexterz Technology** | Full Stack Web Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500692338) |
+| **Jobs4PanIndia** | Back End Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500670939) |
 | **MilegiJob.com** | Full Stack Developer Intern · Internship | Pune Division, Maharashtra, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500460566) |
 | **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer Associate · Entry level | Noida, Uttar Pradesh, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499726236) |
 | **Simpro Business Solutions Private Limited** | Junior Software Engineer · Entry level | Cuttack, Odisha, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499675919) |
@@ -91,10 +96,5 @@
 | **HENSOLDT** | Praktikum Software-Entwicklung C# / .NET (w/m/d) · Internship | Immenstaad, Baden-Württemberg, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499479634) |
 | **SMBC Aviation Capital** | SMBC Aviation Capital - 2027 Graduate Programme · Graduate program | Dublin, County Dublin, Ireland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496493657) |
 | **Glovo** | Backend Engineer I (They/She/He) · Entry level | Barcelona, Catalonia, Spain | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499005238) |
-| **Julius Baer** | Junior Frontend Engineer 100% (f/m/d) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499408101) |
-| **MEERAB GROUP** | Junior Fullstack Developer · Entry level | Brussels, Brussels Region, Belgium | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499445743) |
-| **Techland** | Junior Audio Programmer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498689096) |
-| **Hirschmann Automotive** | Stage – Développement Informatique / Web · Internship | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499463555) |
-| **Oracle** | Application Software Engineer 1 · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495477) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-14.md)   ·   15 / 21   ·   [Next](software-engineering-16.md)

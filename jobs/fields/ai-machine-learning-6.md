@@ -1,11 +1,18 @@
 # AI & Machine Learning
 
-1,330 listings   ·   Updated 29 December 2026
+1,337 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-5.md)   ·   6 / 15   ·   [Next](ai-machine-learning-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Renault Group** | PFE27- Modernization of DDT Applications &amp; AI H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486777354) |
+| **Renault Group** | PFE27 - Smart factory test campaign automation using AI H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487323272) |
+| **Stellantis Middle East &amp; Africa** | IT Data &amp; AI Intern - PFE · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502542754) |
+| **MediNex Workforce** | Machine Learning Intern · Internship | India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502443765) |
+| **Amelia It Services** | AI Developer Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504335051) |
+| **Garena** | AI Engineer Intern (Model &amp; Product Evaluation) · Internship | Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479088052) |
+| **AITG** | AI / Tech Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503307709) |
 | **Microsoft** | Research Intern - AI Agents, LLM Efficiency &amp; GPU Optimization · Internship | Cambridge, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503700979) |
 | **Oxford Nanopore Technologies** | Machine Learning Research Intern (3-months) · Internship | Oxford, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502453197) |
 | **Microsoft** | Applied Scientist Intern - AI Agent Safety · Internship | Cambridge, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503717586) |
@@ -89,12 +96,5 @@
 | **Kirey España** | Desarrollador/a Junior - Proyecto Gobierno del Dato e IA ⚽ · Entry level | Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501613066) |
 | **EY** | Technology Risk - Junior Data &amp; IA · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501489067) |
 | **Belimo** | Internship - AI Agentic Engineering (100%) · Internship | Hinwil, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502185180) |
-| **Climeworks** | Intern in Data and AI Products (80-100%) · Internship | Zurich, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503216850) |
-| **Apple** | Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding · PFE | Zurich, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502322603) |
-| **Belimo** | Internship - Data Protection and AI Regulatory Readiness (100%) · Internship | Hinwil, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502174584) |
-| **Space Applications Services NV/SA** | Internship - Sensor Data Processing and AI/ML · Internship | Brussels, Brussels Region, Belgium | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502361297) |
-| **Spendrups Bryggeri AB** | Junior Data &amp; AI Engineer · Entry level | Grängesberg, Dalarna County, Sweden | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502189761) |
-| **Hitachi Energy** | Thesis project - Operational data analysis of a multi-source power system using a combined knowledge of LLM and agentic AI · PFE | Greater Västerås Metropolitan Area, Sweden | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503071779) |
-| **NTT DATA Europe &amp; Latam** | New Graduate - Physical AI Internship · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479218942) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-5.md)   ·   6 / 15   ·   [Next](ai-machine-learning-7.md)

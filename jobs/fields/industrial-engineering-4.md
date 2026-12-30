@@ -1,11 +1,21 @@
 # Industrial Engineering
 
-302 listings   ·   Updated 29 December 2026
+312 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-3.md)   ·   4 / 4
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Forterro** | Devops &amp; Process Engineer intern · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499245185) |
+| **IDEMIA Public Security** | Internship - System Integration &amp; AI Automation (M/F) · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499276747) |
+| **IDEMIA Public Security** | Internship - Mobile Automation Testing (M/F) · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499281703) |
+| **IDEMIA Public Security** | Internship - Web Test Automation (M/F) · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499296046) |
+| **Trimble Inc.** | AI Automation Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498492271) |
+| **College KakshA** | Python Automation Developer Intern · Internship | India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498472560) |
+| **SmileAI** | (Entry Level) AI Automation Engineer · Entry level | United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498919241) |
+| **GE Vernova** | STAGIAIRE - Ingénieur Digitalisation de la traçabilité Qualité - Access VBA SQL &amp; Python Industrie 4.0- H/F · Internship | Aix-Les-Bains, Auvergne-Rhône-Alpes, France | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489814096) |
+| **ING Nederland** | Internship - Innovation - AI &amp; Automation · Internship | Amsterdam, North Holland, Netherlands | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496168625) |
+| **ASML** | Computer Science \| Software Engineering internship: workflow automation framework · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498510689) |
 | **Danieli Automation DIGI&amp;MET** | Automation Software Engineer - Junior · Entry level | Buttrio, Friuli-Venezia Giulia, Italy | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308783) |
 | **Thames Valley Police** | Junior Digital Intelligent Automation Developer · Entry level | Kidlington, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497130710) |
 | **DODIN CAMPENON BERNARD** | Stagiaire Systèmes &amp; Informatique Industrielle F/H · Internship | Chevilly-Larue, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497629389) |

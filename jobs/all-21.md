@@ -1,100 +1,100 @@
 # All opportunities
 
-8,523 listings   ·   Updated 29 December 2026
+8,720 listings   ·   Updated 30 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-20.md)   ·   21 / 95   ·   [Next](all-22.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-20.md)   ·   21 / 97   ·   [Next](all-22.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Bosch Group** | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
-| **Bosch Group** | Junior Sales Manager (w/m/div.) für sicherheitstechnische Anlagen (Brandmelde- sowie Sprachalarmierungssysteme) · Entry level | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168466718) |
-| **Bosch Group** | Masterarbeit Integrierte Multiskalen-Simulation des Einflusses von Prozessparametern auf die Mikrostruktur von Einsatzstählen · PFE | Renningen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168463969) |
-| **Bosch Group** | Abschlussarbeit im Bereich der Fertigungsplanung mit Fokus auf nachhaltiges Lackierkonzept. · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168461029) |
-| **Bosch Group** | \[EMN\] Hardware Internship for High-Performance Computing Platform (3–6 Months) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
-| **Bosch Group** | \[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain) · Internship | Ho Chi Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
-| **Bosch Group** | \[Internship\] Planning Support Intern (Logistics Planning - Japanese speaking) · Internship | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168372724) |
-| **Bosch Group** | AI/ML: Foundation Models - Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| **Bosch Group** | Praktikum im Bereich Prozess Integration / Technologie · Internship | Dresden, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168293749) |
-| **Bosch Group** | Process Engineer I · Entry level | Lincolnshire, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268623) |
-| **Bosch Group** | Werkstudent Business Unit Controlling (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268419) |
-| **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
-| **Bosch Group** | Praktikum - Fertigungsplanung im Automobilbereich · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168255199) |
-| **Bosch Group** | AI-Native Software Engineering Intern · Internship | Tranås, Jönköpings län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Bosch Group** | Pflichtpraktikum im Bereich Sales · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168246960) |
-| **Bosch Group** | Mobility Aftermarket Workshop Sales Smart Start · Internship | İstanbul, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168230089) |
-| **Bosch Group** | Working Student at Bosch Sales Mobility Aftermarket · Working student | Solna, Stockholms län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226240) |
-| **Bosch Group** | Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- &amp; Lenksysteme Vehicle Motion (w/m/div) · Working student | Abstatt, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226829) |
-| **Bosch Group** | Sales Logistics Smart Start · Internship | Manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168225765) |
-| **Bosch Group** | Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168225699) |
-| **Bosch Group** | Development Engineer Smart Start · Internship | Manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168224668) |
-| **Bosch Group** | Jogi gyakornok · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220892) |
-| **Bosch Group** | Estágio Extracurricular: Implementação de Estratégia de Manutenção para Laboratórios de Engenharia (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220279) |
-| **Bosch Group** | Praktikum im Bereich Bosch Classic · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168218874) |
-| **Bosch Group** | Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.) · Internship | Braga, Braga, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168209124) |
-| **Bosch Group** | PreMaster Programm I Produktmanagement Batterie · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168204449) |
-| **Bosch Group** | Demand planning intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168200619) |
-| **Bosch Group** | Paid Internship in AI Application Team (f/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
-| **Bosch Group** | Pflichtpraktikum im Konzerncontrolling · Internship | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168193939) |
-| **Bosch Group** | Werkstudent im Bereich Ramp-Up und Produktbetreuung (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168185719) |
-| **Bosch Group** | Werkstudent Produktmanagement MEMS-Sensoren (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168181249) |
-| **Bosch Group** | Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168179679) |
-| **Endava** | Junior Developer (C++/ Python) · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000168903620) |
-| **Endava** | Software Developer Intern (C++) · Internship | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000168170694) |
-| **Endava** | Junior Service Desk Analyst · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000167589710) |
-| **Endava** | Fresher/Junior C Developers (Network, Linux) · Entry level | Hanoi, Hanoi, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166485250) |
-| **Endava** | Junior Infrastructure Engineer · Entry level | Hanoi, Hanoi, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166416819) |
-| **Endava** | Junior Infrastructure Engineer · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166414201) |
-| **Endava** | Finance Trainee · Entry level | Cluj-Napoca, CJ, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166226475) |
-| **Endava** | JUNIOR DEVOPS ENGINEER · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165940049) |
-| **Endava** | Endava Internship Opportunities · Internship | Kuala Lumpur, Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165217469) |
-| **Endava** | Junior Software Engineer (C/C++, Linux) · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000163611539) |
-| **Endava** | Junior Cloud Native Developer · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000162003605) |
-| **Endava** | Junior C/C++ Software Engineer · Entry level | Ho Chi Minh City, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000160785749) |
-| **Intuitive** | Reinforcement Learning Engineer Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
-| **Intuitive** | Computer Vision Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
-| **Intuitive** | Brand and Content Strategy Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168325879) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Mumbai, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168239479) |
-| **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
-| **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167741019) |
-| **Intuitive** | Manufacturing Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Chandigarh, CH, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165945660) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Ahmedabad, GJ, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165724739) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Kolkata, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165684569) |
-| **Intuitive** | Junior Import-Export Coordinator · Entry level | Parvomay, BULGARIA, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165256112) |
-| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
-| **Intuitive** | Product Management MBA Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
-| **Intuitive** | Learning Experience Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000162406479) |
-| **Intuitive** | Clinical Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000161532709) |
-| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
-| **MAZARS** | Collaborateur Comptable Junior - Rennes - Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193239) |
-| **MAZARS** | Collaborateur Comptable Junior - Rennes - 2026 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193139) |
-| **MAZARS** | Alternance - Collaborateur Expertise Comptable - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193029) |
-| **MAZARS** | Auditeur Financier Junior Gestion d'Actifs financiers et immobiliers - Rennes - Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168192949) |
-| **MAZARS** | Alternant Auditeur Financier Gestion d'Actifs financiers et immobiliers - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168189919) |
-| **MAZARS** | Alternant Auditeur Financier - Rennes- Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168188710) |
-| **MAZARS** | Auditeur Financier Junior - Rennes- Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168187592) |
-| **MAZARS** | Actuaire Junior - 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167841949) |
-| **MAZARS** | Collaborateur Comptable Junior - Nantes- 2026 H/F · Entry level | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649449) |
-| **MAZARS** | Alternant Auditeur Financier - Nantes - Septembre 2027 H/F · Internship | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649249) |
-| **MAZARS** | Auditeur Financier Junior - Nantes - Septembre 2027 H/F · Entry level | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167648779) |
-| **MAZARS** | Alternant Auditeur Financier - Vannes - Septembre 2027 H/F · Internship | Vannes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167645358) |
-| **MAZARS** | Auditeur Financier Junior - Vannes - Septembre 2027 H/F · Entry level | Vannes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167641334) |
-| **MAZARS** | Auditeur Financier Junior - Rouen - Septembre 2027 H/F · Entry level | Rouen, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167634350) |
-| **MAZARS** | Stagiaire de fin d'étude Consultant(e) Transformation de la Fonction Finance - Paris - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166982940) |
-| **MAZARS** | Alternant- Auditeur Financier- Annecy- Septembre 2027 - H/F · Apprenticeship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166954800) |
-| **MAZARS** | Stage de Fin d'Etudes - Auditeur financier - Grenoble - Janvier 2028 - H/F · PFE | Seyssinet-Pariset, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166952094) |
-| **MAZARS** | Stage de Fin d'Etudes - Auditeur financier -Annecy / Chambéry - Janvier 2028 - H/F · PFE | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166944774) |
-| **MAZARS** | Auditeur financier junior- Lyon - Septembre/décembre 2027 - H/F · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166913109) |
-| **MAZARS** | Collaborateur comptable junior SEM - Reims - 2026 (H/F) · Entry level | Bezannes, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166887460) |
-| **MAZARS** | Stage de fin d'études - Auditeur financier - Lyon - Janvier 2028 - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166687084) |
-| **MAZARS** | Analyste Junior - Forward Deployed Software Engineer -2027 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166506090) |
-| **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
-| **MAZARS** | Auditeur financier - Stage de fin d'études -Strasbourg - Janvier 2028 H/F · PFE | Strasbourg, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165763125) |
-| **MAZARS** | Collaborateur(trice) Expertise Comptable Junior 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165536089) |
-| **MAZARS** | Apprenti Collaborateur Expertise Comptable 2027 (H/F) · Apprenticeship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165535949) |
-| **MAZARS** | Stagiaire en Evaluation Immobilière - Janvier 2027 H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165535829) |
-| **MAZARS** | Alternant Auditeur Financier - Rouen - Septembre 2027 H/F · Internship | Rouen, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164996664) |
-| **MAZARS** | Alternance Expertise Comptable - Le Havre - Septembre 2027 H/F · Internship | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164998534) |
+| **Talan** | Stage de fin d'études - Consultant IT– Assurance &amp; Santé (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682030) |
+| **Talan** | Stage de fin d'études - Consultant - Banque (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682494) |
+| **Talan** | Stage - Consultant EPM - H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000160823942) |
+| **Talan** | Ingénieur d'étude F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000158488295) |
+| **Talan** | Stage de fin d’études – Consultant EPM / F/H · PFE | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000157459486) |
+| **Talan** | STAGE - Consultant ERP Finance Sage x3 - H/F · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155927173) |
+| **Talan** | Stage de fin d'études - Consultant MDM (H/F) · PFE | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155766021) |
+| **Talan** | Ingénieur DevOps F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155493579) |
+| **Talan** | Talan - Alternant Conseil en Management en Transport &amp; Mobilités · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000127837085) |
+| **Western Digital** | Summer 2027 Internship - Information Technology · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000168625309) |
+| **Western Digital** | Summer 2027 Intern - Signal Processing Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
+| **Western Digital** | Intern, Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167364669) |
+| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813459) |
+| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813359) |
+| **Western Digital** | Research Intern, Hardware Development Engineering (Studying Master's Degree) · Internship | Phra Nakhon Si Ayutthaya,, BangPa-in, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166809988) |
+| **Western Digital** | Summer 2027 Intern - Global Supply Chain &amp; Procurement · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165141479) |
+| **Western Digital** | Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR) · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
+| **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer · Internship | Fremont, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
+| **Western Digital** | Internship - Test Equipment Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000164960570) |
+| **Western Digital** | Intern - Manufacturing Engineer · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) |
+| **Western Digital** | Intern - Data Analytics · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) |
+| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
+| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
+| **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
+| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
+| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
+| **Western Digital** | Summer/Fall 2027 Co-Op: Channel Integration · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
+| **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
+| **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate &amp; MBA · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148348049) |
+| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
+| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
+| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
+| **Western Digital** | Werkstudent (m/w/d) im Bereich Wafermessplätze · Internship | Ulm, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000120610097) |
+| **Ciandt** | \[Job 32917\] - Advogado de Contratos Júnior · Entry level | Campinas, SP | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/f22899d7-ad9a-40a1-b62e-dbbbc4412de7) |
+| **Ciandt** | \[Job 32948\] Analista Administrativo de Facilities Júnior · Entry level | Belo Horizonte, MG | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7b20ecd1-acf0-4c67-9cc0-362bc3ee54bf) |
+| **Ciandt** | \[Job-32770\] Junior IT Support Analyst · Entry level | London | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7ee2c955-700f-433c-afed-519c6f3ec720) |
+| **Crusoe** | Legal Intern · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6) |
+| **Crusoe** | Procurement / Strategic Sourcing Intern, Summer 2027 · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
+| **Crusoe** | FP&amp;A Intern, Summer 2027 · Internship | San Francisco, CA - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) |
+| **Glide** | Full Stack Engineer - Early Career · Entry level | New York City | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d) |
+| **LangChain** | Deployed Engineer (Early Career- SF) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) |
+| **Malt** | HR Internship - Talent Acquisition Specialist (January 2027) · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/malt/2ed4df4e-f6dc-469f-ba40-52dc5b5c508d) |
+| **Modal** | ML Research Intern · Internship | New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) |
+| **Notion** | Software Engineer, Early Career (AI) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) |
+| **Notion** | Software Engineer, Growth (Early Career) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
+| **Notion** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) |
+| **Notion** | Software Engineer, New Grad (Dec 2026) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) |
+| **Notion** | Software Engineering Intern, Full Stack (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
+| **Notion** | Software Engineering Intern, iOS (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
+| **Notion** | Product Design Intern (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) |
+| **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) · Entry level | Remote - Multiple Locations | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
+| **Replit** | Support Engineer I (FC, Weekend Shift) · Entry level | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4) |
+| **Replit** | Cohort 0 · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c) |
+| **Vestiaire Collective** | Process and Tools Engineer Intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/vestiairecollective/cdd8e2ec-5539-45e0-9a84-91d87443ecbf) |
+| **Zoox** | AI Engineering Intern, Operational Safety \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
+| **Zoox** | Data Science Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
+| **Zoox** | Data Scientist Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
+| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
+| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
+| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
+| **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
+| **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
+| **Zoox** | Process Improvement - Customer Support \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
+| **Zoox** | Process Improvement Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
+| **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
+| **Zoox** | Service Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
+| **Zoox** | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
+| **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
+| **Zoox** | Supply Chain AI Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
+| **Zoox** | Systems &amp; Safety Engineering Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
+| **Zoox** | UX Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) |
+| **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |
+| **Airbnb** | Brand Marketing Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
+| **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
+| **Airbnb** | Legal Intern, General Counsel · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
+| **Airbnb** | Legal Intern, Policy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
+| **Airbnb** | Legal Intern, Privacy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
+| **Airbnb** | Legal Intern, Tax · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
+| **Airbnb** | Partnerships Enablement Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) |
+| **Airbnb** | Sales Development Intern, Services, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) |
+| **Airbnb** | Sales Development Intern, Services, Italy · Internship | Milan, Italy | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) |
+| **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
+| **Carta** | Junior Inbound Compliance Analyst (KYC) · Entry level | Sandy, Utah; Seattle, Washington; New York, NY | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/7904721003) |
+| **Carta** | Junior Paralegal, Compliance (Analyst) · Entry level | Hamilton, NJ; Seattle,WA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8231365003) |
+| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
+| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
+| **Dataiku** | Finance Intern, Tax, Treasury and Accounts Payable · Internship | United States, New York | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
+| **Dataiku** | Software Engineer Intern - France, Paris · Internship | France, Paris | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
+| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-20.md)   ·   21 / 95   ·   [Next](all-22.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-20.md)   ·   21 / 97   ·   [Next](all-22.md)

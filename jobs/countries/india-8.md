@@ -1,11 +1,13 @@
 # India
 
-984 listings   ·   Updated 29 December 2026
+986 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-7.md)   ·   8 / 11   ·   [Next](india-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Onified.ai** | Backend Developer Intern · Internship | Gurugram, Haryana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499320191) |
+| **Butler AI** | Software Engineer Intern · Internship | India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499374744) |
 | **Pronnel** | Backend Developer Intern · Internship | Noida, Uttar Pradesh, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499302107) |
 | **CLO Virtual Fashion** | Software Development Engineer – Intern · Internship | Bengaluru, Karnataka, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499329798) |
 | **Unisys** | Associate Engineer Software Applications Engineer · Entry level | Bengaluru East, Karnataka, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246767) |
@@ -94,7 +96,5 @@
 | **eSec Forte® Technologies** | SOC Trainee · Entry level | Gurugram, Haryana, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498098180) |
 | **Maxgen technologies Pvt. Ltd.** | Python Developer Internship in Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498937480) |
 | **Maxgen technologies Pvt. Ltd.** | ReactJS Development Internship in Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498941316) |
-| **College KakshA** | Full Stack Web Development Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497775728) |
-| **Crossing Infotech** | Web Development Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497738870) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-7.md)   ·   8 / 11   ·   [Next](india-9.md)

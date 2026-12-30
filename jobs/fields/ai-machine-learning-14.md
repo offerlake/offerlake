@@ -1,11 +1,18 @@
 # AI & Machine Learning
 
-1,330 listings   ·   Updated 29 December 2026
+1,337 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-13.md)   ·   14 / 15   ·   [Next](ai-machine-learning-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch** | Praktikum Softwareentwicklung - Computer Vision und AI · Internship | Abstatt, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496642468) |
+| **Munich Re** | AI Engineer - Operations &amp; Process Intern (m/f/d)\* · Internship | Munich, Bavaria, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496760744) |
+| **BCG X** | Visiting Forward Deployed AI Engineer, Internship, Germany &amp; Austria - BCG X · Internship | Berlin, Berlin, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495991971) |
+| **BCG X** | Visiting Forward Deployed AI Engineer, Internship, Germany &amp; Austria - BCG X · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496202554) |
+| **Würth Deutschland** | Praktikum Forschung und Entwicklung - IoT-Systeme und KI (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479378652) |
+| **BCG X** | Visiting Forward Deployed AI Engineer, Internship, Germany &amp; Austria - BCG X · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495996792) |
+| **Bayer** | Behavioral Data Science Intern – Agentic AI &amp; People Analytics (m/f/d) · Internship | Leverkusen, North Rhine-Westphalia, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496783527) |
 | **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Germany &amp; Austria - BCG X · Internship | Berlin, Berlin, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495993869) |
 | **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Germany &amp; Austria - BCG X · Internship | Hamburg, Hamburg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495991969) |
 | **STIHL** | Praktikum KI-basierte Auswertung von Simulationsdaten · Internship | Waiblingen, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497090599) |
@@ -89,12 +96,5 @@
 | **Project Ora** | AI and Research intern · Internship | Mumbai, Maharashtra, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495616638) |
 | **Bain &amp; Company** | Associate- PEG (AI Solutions Engineer) · Entry level | Gurugram, Haryana, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437122147) |
 | **AINSERS** | Fullstack AI Engineering - Internship · Internship | Pune Division, Maharashtra, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494548763) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, Data/AI Engineering (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494297092) |
-| **Banyan Group** | Junior AI Driven Engineer · Entry level | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494502476) |
-| **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, AI Platform (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494293328) |
-| **Sendri Ai** | AI &amp; Software Engineering Research Interns · Internship | Petaling Jaya, Selangor, Malaysia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495924579) |
-| **HR Plus** | AI Intern · Internship | Hong Kong, Hong Kong | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496304803) |
-| **Ambition** | AI &amp; Data Governance Associate · Entry level | Hong Kong, Hong Kong | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494480000) |
-| **targetjobs UK** | Software Engineer, Internship - Sovereign AI Systems · Internship | London Area, United Kingdom | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495372888) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-13.md)   ·   14 / 15   ·   [Next](ai-machine-learning-15.md)

@@ -1,11 +1,12 @@
 # Cybersecurity
 
-552 listings   ·   Updated 29 December 2026
+553 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-2.md)   ·   3 / 7   ·   [Next](cybersecurity-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sea** | Security Operations Intern (6 months) · Internship | Singapore, Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501581768) |
 | **targetjobs UK** | Network Security - Intern Placement 12 Months - Summer 27 · Internship | London Area, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502319583) |
 | **Haystack** | Junior Cyber Security Engineer · Entry level | Scotland, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501897793) |
 | **QinetiQ** | Cyber Year in Industry Placement - UKI 2027 · Internship | Great Malvern, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502153906) |
@@ -95,6 +96,5 @@
 | **Jacobs** | Junior Security Operations Center Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501999755) |
 | **Skatteverket** | Trainee Plattformutvecklare övervakning och cybersäkerhet · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499970186) |
 | **ABB** | Internship - Process Cyber Security Specialist · Internship | Frosinone, Latium, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501267035) |
-| **VMWay** | Network Security Engineer Junior · Entry level | Settimo Milanese, Lombardy, Italy | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499997818) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-2.md)   ·   3 / 7   ·   [Next](cybersecurity-4.md)

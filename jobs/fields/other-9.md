@@ -1,11 +1,91 @@
 # Other
 
-861 listings   ·   Updated 29 December 2026
+941 listings   ·   Updated 30 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-8.md)   ·   9 / 10   ·   [Next](other-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-8.md)   ·   9 / 11   ·   [Next](other-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
+| **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
+| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
+| **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
+| **Eurofins** | Stage - Chef de projets (H/F) - Sainte-Croix-en-Plaine (68) · Internship | Sainte-Croix-en-Plaine, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896329) |
+| **JYSK** | Vendeur Alternant (H/F) - CDI · Apprenticeship | Saint Pierre du Mont, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169099680) |
+| **JYSK** | Store Manager Trainee · Entry level | Menen, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168735558) |
+| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Ludwigshafen (18 Std) · Working student | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168713509) |
+| **JYSK** | Store Manager Trainee (a) 100% für die Region Limmattal/Aargau · Entry level | Limmattal, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168491259) |
+| **JYSK** | Store Manager Trainee · Entry level | Utrecht, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168002309) |
+| **JYSK** | Store Manager Trainee · Entry level | Weert, LI, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167888499) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Alzenau · Internship | Alzenau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874240) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Ludwigshafen am Rhein · Internship | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167873074) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bad Neustadt · Internship | Bad Neustadt an der Saale, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874069) |
+| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167669889) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Oppenheim · Internship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167650249) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bensheim · Internship | Bensheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167648095) |
+| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
+| **JYSK** | Stage Retail · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167615319) |
+| **JYSK** | Stage Retail · Internship | Kampen, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167477259) |
+| **JYSK** | Store Manager Trainee · Entry level | Lebbeke, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167417922) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Neustadt an der Weinstraße · Internship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167406639) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Crailsheim · Internship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167405391) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Schlüchtern · Internship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404474) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Offenbach am Main · Internship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167402314) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Speyer · Internship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404709) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Weinheim · Internship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404218) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401336) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401061) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400684) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400319) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399679) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395152) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397754) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397249) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395949) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393540) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167394189) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393339) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389614) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390195) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390393) |
+| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389004) |
+| **Red Bull** | Red Bull Student Marketeer - FUMEC · Internship | Belo Horizonte, MG, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169120555) |
+| **Red Bull** | Praktikum Kommunikation Red Bull Österreich · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168209430) |
+| **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
+| **Red Bull** | Working Student Knowledge Management · Working student | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167881339) |
+| **Red Bull** | Internship International Revenue Management · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167861290) |
+| **Red Bull** | 2027 Internship, Summer - Control Room Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524060) |
+| **Red Bull** | 2027 Internship, Summer - Event Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524519) |
+| **Red Bull** | 2027 Internship, Summer - RBII Team Analysis · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| **Red Bull** | Internship Project- and Portfoliomanagement · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167508109) |
+| **Red Bull** | 2027 Internship, Summer - Academy Strength &amp; Conditioning · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090879) |
+| **Red Bull** | 2027 Internship, Summer - RDS Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090869) |
+| **Red Bull** | Internship International Category · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165305179) |
+| **Red Bull** | Internship Transactional Data &amp; Process Development · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164750379) |
+| **Red Bull** | Internship International Q-Commerce · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164306409) |
+| **Ubisoft** | Stage - 6 mois - Level Artist (F/H/NB) \[AAA Project\] - Janvier 2027 · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163854970) |
+| **Ubisoft** | Junior 2D Artist · Entry level | Da Nang, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163140529) |
+| **Ubisoft** | Level Artist Assistant - Stage 6 mois (F/M/NB) · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000155698619) |
+| **Ubisoft** | Junior QC Specialist (PC Requirements Team) · Entry level | Odesa, Odesa Oblast, Ukraine | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000136462818) |
+| **Ubisoft** | Junior QC Specialist (PC Requirements Team) · Entry level | Kyiv, Kyiv city, Ukraine | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000136457501) |
+| **Brevo** | CSR &amp; Philanthropy Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/brevo/4eae3061-4509-4af2-9cfd-9247aefb6180) |
+| **Sierra** | APX (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) |
+| **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
+| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
+| **Wayve** | Intern, FORGE · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) |
+| **Canonical** | Junior Ads Specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6642933) |
+| **Canonical** | Junior Campaign Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6492597) |
+| **Canonical** | Junior Linux Kernel Engineer - Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5370815) |
+| **Canonical** | Junior Project Manager · Entry level | Home Based - Americas; Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5861481) |
+| **Epic Games** | Level Design Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) |
+| **HelloFresh** | Junior Facility Employee (f/m/x) · Entry level | Bleiswijk, South Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8128063?gh_jid=8128063) |
+| **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
+| **Waymo** | 2027 Summer Intern, MBA, Operations Planning · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8165014) |
+| **Samsara** | Collections Analyst I · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610) |
 | **Avery Dennison** | Stage EHS - 4 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000162112719) |
 | **Avery Dennison** | Stage Ingénieur.e Innovation EHS – Cartographie Dynamique &amp; Micro-Learning · Internship | Rodange, , Luxembourg | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000155175209) |
 | **Avery Dennison** | Stage - Ingénieur Amélioration Continue (H/F) · Internship | Rodange, , Luxembourg | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000149860125) |
@@ -16,85 +96,5 @@
 | **Experian** | Agente Backoffice Jr.- Vaga Exclusiva para Pessoas Com Deficiência (PcD) · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000142670920) |
 | **KOSTAL Group** | Estagiário em Qualidade de Fornecedores · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165243564) |
 | **KOSTAL Group** | Werkstudent Elektronik (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041741) |
-| **KOSTAL Group** | Werkstudent Projektmanagement und Digitalisierung (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163977090) |
-| **KOSTAL Group** | Técnico/a Junior de Mejora Continua (All genders) · Entry level | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162021790) |
-| **KOSTAL Group** | Estagiário de Controladoria · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139779) |
-| **KOSTAL Group** | Estagiário de Qualidade - SGQ (Sistema de Gestão da Qualidade) · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139509) |
-| **Natixis in Portugal** | Junior Reporting Officer \| SG · Entry level | Portugal, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699129) |
-| **SGS** | Inspetor Jr. \| Porto \| Santos/SP · Entry level | Santos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168797019) |
-| **SGS** | Trainee Lading Inspecteur · Entry level | Spijkenisse, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168196775) |
-| **SGS** | Operator Trainee, MPR · Entry level | Alvin, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167513880) |
-| **SGS** | Mensajero/ Ayudante en general · Internship | Naucalpan de Juárez, Méx., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167279395) |
-| **SGS** | Junior Field Technician- Night Shift · Entry level | Portland, OR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167253191) |
-| **SGS** | Preparation Technician, Jr. · Entry level | Henderson, KY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167036183) |
-| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Holambra · Internship | Holambra, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166935494) |
-| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 São Paulo · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164358296) |
-| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Paulínia · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164359286) |
-| **Veolia** | Stage - Ingénieur Méthodes H/F · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168758773) |
-| **Veolia** | Assistente Comercial - Alverca · Internship | Alverca do Ribatejo, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168739111) |
-| **Veolia** | VIE/PANGEO Junior Operations Engineer M/W · Entry level | Killkenny, IRELAND, Ireland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168727735) |
-| **Veolia** | Stagiaire - Conduite du Changement SAP Consolidation F/H · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168534077) |
-| **Veolia** | Stage - Ingénieur hydraulique (H/F) · Internship | Sainte-Maxime, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168209629) |
-| **Veolia** | Water Quality Intern · Internship | West Nyack, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167963420) |
-| **Veolia** | Process Innovation Co-op · Internship | Oakville, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167957834) |
-| **Veolia** | Project Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167901359) |
-| **Veolia** | STAGE Procédés du traitement de l'eau F/H · Internship | La Garde, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167673454) |
-| **Veolia** | Stagiaire QHSE (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621470) |
-| **Veolia** | Field Engineering Intern · Internship | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584120) |
-| **Veolia** | Field Engineering Intern · Internship | Commerce City, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167583904) |
-| **Veolia** | Field Engineering Intern · Internship | Warren, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584470) |
-| **Veolia** | Stagiaire - ingénieur méthodes (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167403242) |
-| **Parloa** | Founder's Associate Intern · Internship | Berlin | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/parloa/fbf471a9-8c89-4db0-a531-c6ac94ec82aa) |
-| **Zeta** | Intern - People Partner · Internship | Bangalore - DD | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
-| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
-| **Axon** | DSP Engineer - Werkstudent · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7779874003) |
-| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
-| **Axon** | R&amp;D Werkstudent, Kassel · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/6307547003) |
-| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
-| **Brex** | Operations Intern · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
-| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
-| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
-| **Dropbox** | Global Collections Analyst Intern (Summer 2027) · Internship | Remote - Ireland | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
-| **Flexport** | Area Manager - New Grad · Entry level | Phillipsburg Warehouse | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8070269) |
-| **GoCardless** | Integration Engineer I · Entry level | Riga, Latvia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gocardless/jobs/8346105) |
-| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
-| **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
-| **Lucid Motors** | Fleet Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306660007?gh_jid=5306660007) |
-| **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| **Lucid Motors** | Intern, ADAS Systems, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
-| **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
-| **Lucid Motors** | Intern, Simulation &amp; Virtualization Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) |
-| **Lucid Motors** | Intern, Vehicle Motion Controls Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007) |
-| **Lucid Motors** | Jr. Metal Finisher · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299439007?gh_jid=5299439007) |
-| **Lucid Motors** | Jr. Paint Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299397007?gh_jid=5299397007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5261793007?gh_jid=5261793007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | King Abdullah Economic City, 02 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299689007?gh_jid=5299689007) |
-| **Lucid Motors** | Jr. Underbody Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299425007?gh_jid=5299425007) |
-| **Lucid Motors** | Project Management &amp; Reporting Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306687007?gh_jid=5306687007) |
-| **Lucid Motors** | Salesforce Engineer Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) |
-| **Riot Games** | Animation Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) |
-| **Riot Games** | Community Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416) |
-| **Riot Games** | Concept Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866) |
-| **Riot Games** | Illustration Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) |
-| **Riot Games** | Insights Analyst Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) |
-| **Riot Games** | Motion Graphics Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815) |
-| **Riot Games** | Rendering Technical Art Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) |
-| **Riot Games** | Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807) |
-| **Riot Games** | Technical Game Design Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) |
-| **Rocket Lab Corporation** | Avionics Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003) |
-| **Rocket Lab Corporation** | Composite Apprentice · Apprenticeship | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7900063003) |
-| **Rocket Lab Corporation** | Fluid Component Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) |
-| **Rocket Lab Corporation** | Government Operations Intern Summer 2027 · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Stennis Space Center, MS | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
-| **Rocket Lab Corporation** | Harness Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) |
-| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
-| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
-| **Rocket Lab Corporation** | Junior Development Engineer - Neutron · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7994943003) |
-| **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-8.md)   ·   9 / 10   ·   [Next](other-10.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-8.md)   ·   9 / 11   ·   [Next](other-10.md)

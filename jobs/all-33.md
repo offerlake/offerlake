@@ -1,100 +1,100 @@
 # All opportunities
 
-8,523 listings   ·   Updated 29 December 2026
+8,720 listings   ·   Updated 30 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-32.md)   ·   33 / 95   ·   [Next](all-34.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-32.md)   ·   33 / 97   ·   [Next](all-34.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Rocket Lab Corporation** | Fluid Component Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) |
-| **Rocket Lab Corporation** | Government Operations Intern Summer 2027 · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Stennis Space Center, MS | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
-| **Rocket Lab Corporation** | Harness Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) |
-| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
-| **Rocket Lab Corporation** | Indirect Procurement Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) |
-| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
-| **Rocket Lab Corporation** | Junior Development Engineer - Neutron · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7994943003) |
-| **Rocket Lab Corporation** | Junior Manufacturing Engineer · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8032172003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8198332003) |
-| **Rocket Lab Corporation** | Mechanical Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7836127003) |
-| **Rocket Lab Corporation** | Mechanical Engineering Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989904003) |
-| **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
-| **Rocket Lab Corporation** | Propulsion Analyst Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
-| **Rocket Lab Corporation** | Quality Engineer I · Entry level | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8221916003) |
-| **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
-| **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
-| **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
-| **Rocket Lab Corporation** | R&amp;D Engineering Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) |
-| **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
-| **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
-| **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
-| **Rocket Lab Corporation** | RF Trainee · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) |
-| **Rocket Lab Corporation** | Spacecraft GNC Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8214652003) |
-| **Rocket Lab Corporation** | Spacecraft Operations Automation Intern · Internship | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058075003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058356003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058455003) |
-| **Rocket Lab Corporation** | Spacecraft Structural Analysis Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7784244003) |
-| **Rocket Lab Corporation** | Spacecraft Thermal Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008852003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990063003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) |
-| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8054797003) |
-| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) |
-| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Chantilly, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
-| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
-| **Rocket Lab Corporation** | Test and Launch Operations Engineer I - Vehicle · Entry level | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8197832003) |
-| **Rocket Lab Corporation** | Test Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) |
-| **Rocket Lab Corporation** | Total Rewards Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) |
-| **Rocket Lab Corporation** | Turbomachinery Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987208003) |
-| **Rocket Lab Corporation** | Vehicle Integration Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7561114003) |
-| **Scale AI** | Machine Learning Research Intern (Summer 2027) · Internship | New York, NY; San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
-| **Scale AI** | Software Engineering Intern (Summer 2027) · Internship | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) |
-| **Scale AI** | Software Engineer - New Grad · Entry level | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) |
-| **Scale AI** | Software Engineer - New Grad · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) |
-| **Taboola** | Junior Sales Manager · Entry level | Mumbai, India | 2026-12-28 | [Employer ↗](https://www.taboola.com/careers/job/8032366?gh_jid=8032366) |
-| **Tripadvisor** | Jr Software Engineer · Entry level | Reykjavik, Iceland | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/tripadvisor/jobs/8221273) |
-| **Samsung Semiconductor** | Intern, AI Storage Systems Engineering · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) |
-| **Samsung Semiconductor** | Intern, AI System Architecture Research Scientist · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003) |
-| **Samsung Semiconductor** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) |
-| **Samsung Semiconductor** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003) |
-| **Samsung Semiconductor** | Intern, Compiler Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
-| **Samsung Semiconductor** | Intern, Generative AI Software Engineer · Internship | San Diego, California, United States (9868 Scranton) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
-| **Samsung Semiconductor** | Intern, HBM Memory Architecture · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003) |
-| **Samsung Semiconductor** | Intern, LLM Inference Acceleration Architecture (MoE &amp; Attention–FFN Disaggregation) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003) |
-| **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) |
-| **Samsung Semiconductor** | Intern, RF Analog Circuit Design Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003) |
-| **Samsung Semiconductor** | Intern, Serdes Analog Design Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) |
-| **Samsung Semiconductor** | Intern, SSD Firmware Development · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
-| **Samsung Semiconductor** | Intern, SSD Firmware Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
-| **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside · Entry level | San Francisco, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76400863932752582-associate-partner-solutions-engineer-gtech-ads-sellside) |
-| **Google** | Account Executive, New Business Sales, UKI (English) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/94339189981487814-account-executive-new-business-sales-uki-english) |
-| **Google** | Data Center Technician I · Entry level | Hutto, TX, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/108727308948251334-data-center-technician-i) |
-| **Google** | Account Strategist, Scaled Team, Google Customer Solutions (English, Chinese) · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/75758916645855942-account-strategist-scaled-team-google-customer-solutions-english-chinese) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions · Entry level | Los Angeles, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/143709610341999302-account-strategist-midmarket-sales-google-customer-solutions) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/95064932080329414-account-strategist-midmarket-sales-google-customer-solutions-english-japanese) |
-| **Google** | Account Strategist, Mid-Market Sales, Belgium (English, Dutch) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch) |
-| **Google** | Logistics Operations Specialist · Entry level | Fort Wayne, IN, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93613099990295238-logistics-operations-specialist) |
-| **Google** | Administrative Business Partner Support Assistant, gReach Program (Japanese, English) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88877500188238534-administrative-business-partner-support-assistant-greach-program-japanese-english) |
-| **Google** | Search and PMAX Specialist, LCS India · Entry level | Gurugram, Haryana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/80720527290704582-search-and-pmax-specialist-lcs-india) |
-| **Google** | Data and AI Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) |
-| **Google** | Associate Account Strategist, SBS Scaled · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/110099499459715782-associate-account-strategist-sbs-scaled) |
-| **Google** | Accelerated Growth Consultant, Google Customer Solutions (English, Chinese) · Entry level | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/120655791412650694-accelerated-growth-consultant-google-customer-solutions-english-chinese) |
-| **Google** | Silicon Manufacturing Intern, 2027 · Internship | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/102906012280726214-silicon-manufacturing-intern-2027) |
-| **Google** | Data Center Facilities Technician · Entry level | Richmond, VA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/77812276085564102-data-center-facilities-technician) |
-| **Google** | Account Strategist, SMB Sales, Google Customer Solutions (Dutch Market) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/89081098012631750-account-strategist-smb-sales-google-customer-solutions-dutch-market) |
-| **Google** | Data Center Technician, Third-Party Data Center (English) · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/79004967028826822-data-center-technician-thirdparty-data-center-english) |
-| **Google** | Administrative Business Partner, Partnership Solution (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93844409748988614-administrative-business-partner-partnership-solution-japanese) |
-| **Google** | Data Center Technician, System and Network Engineering · Entry level | Nong Yai, Nong Yai District, Chon Buri, Thailand | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125659654872015558-data-center-technician-system-and-network-engineering) |
+| **SGS** | Analista Junior del Laboratorio INIGQ · Entry level | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168618189) |
+| **SGS** | Preparador de Muestras Junior Concentrados · Entry level | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168617419) |
+| **SGS** | Graduate Mechatronics Engineer - Robotics · Entry level | Alexandria, NSW, Australia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168458080) |
+| **SGS** | Trainee Lading Inspecteur · Entry level | Spijkenisse, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168196775) |
+| **SGS** | Ausbildung Chemielaborant\*in (m/w/d) - Start 2027 · Apprenticeship | Hürth, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167840777) |
+| **SGS** | Ausbildung Kaufmann / Kauffrau für Büromanagement (m/w/d) - Start 2027 · Apprenticeship | Emstek, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167670849) |
+| **SGS** | IT Intern - IT Helpdesk · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167598929) |
+| **SGS** | Operator Trainee, MPR · Entry level | Alvin, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167513880) |
+| **SGS** | Marketing Intern-Six Months Project · Internship | Maadi, Cairo Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167381920) |
+| **SGS** | Junior Analist Microbiologie · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167379931) |
+| **SGS** | Aprendiz - Recursos Humanos y Gestión Humana (Para estudiantes de Sena en Etapa Practica) · Internship | Bogotá, Bogotá, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167303069) |
+| **SGS** | Mensajero/ Ayudante en general · Internship | Naucalpan de Juárez, Méx., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167279395) |
+| **SGS** | Junior Field Technician- Night Shift · Entry level | Portland, OR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167253191) |
+| **SGS** | Pasante de certificaciones · Internship | Guayaquil, Guayas, Ecuador | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167238697) |
+| **SGS** | Preparation Technician, Jr. · Entry level | Henderson, KY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167036183) |
+| **SGS** | Practicante de Licitaciones y Homologaciones · Internship | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000166534390) |
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Holambra · Internship | Holambra, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166935494) |
+| **Syngenta Group** | Apprentissage de Technologue en production chimique et pharmaceutique CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166585159) |
+| **Syngenta Group** | Employer Brand Campaigns &amp; Paid Media Intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166446879) |
+| **Syngenta Group** | Estagiário Técnico \| Eletrotécnica (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000165310592) |
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 São Paulo · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164358296) |
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Paulínia · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164359286) |
+| **Syngenta Group** | Ausbildung Pflanzentechnolog/in (m/w/d) · Apprenticeship | Bad Salzuflen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164026650) |
+| **Syngenta Group** | PIBS - Bachelorstudium in Biotechnologie an der ZHAW mit integrierten Praktika bei der Syngenta · Internship | Stein, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000161505242) |
+| **Syngenta Group** | Estágio Técnico \| Química/Embalagem (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000154748869) |
+| **Syngenta Group** | Apprentissage d’Employé-e de commerce CFC · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146912039) |
+| **Syngenta Group** | Apprentissage de Laborantin-e en chimie CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146910194) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | New Orleans, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132459) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | Baton Rouge, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132268) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | LaPlace, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169131299) |
+| **Veolia** | Estágio em Laboratório · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168793507) |
+| **Veolia** | Manufacturing Software Engineer Intern · Internship | Boulder, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto/Braga · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168770274) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168772689) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769869) |
+| **Veolia** | Técnico(a) de Manutenção AVAC - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769069) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168765057) |
+| **Veolia** | Chefe de Equipa de Manutenção - Porto · Internship | Leça do Balio, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168764960) |
+| **Veolia** | Stage - Ingénieur Méthodes H/F · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168758773) |
+| **Veolia** | Stage - Assistant chargé d'affaires CVC H/F · Internship | Rillieux-la-Pape, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168748989) |
+| **Veolia** | Assistente Comercial - Alverca · Internship | Alverca do Ribatejo, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168739111) |
+| **Veolia** | VIE/PANGEO Junior Operations Engineer M/W · Entry level | Killkenny, IRELAND, Ireland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168727735) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Lisboa · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168717271) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Cascais · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168714445) |
+| **Veolia** | Stagiaire - Conduite du Changement SAP Consolidation F/H · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168534077) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168211489) |
+| **Veolia** | Stage - Ingénieur hydraulique (H/F) · Internship | Sainte-Maxime, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168209629) |
+| **Veolia** | Water Quality Intern · Internship | West Nyack, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167963420) |
+| **Veolia** | Process Innovation Co-op · Internship | Oakville, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167957834) |
+| **Veolia** | Alternance - Marketing opérationnel &amp; communication (H/F) · Apprenticeship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167923561) |
+| **Veolia** | Stage Prévention Santé Sécurité (H/F) · Internship | Truyes, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167906587) |
+| **Veolia** | Stage Prévention Santé Sécurité (H/F) · Internship | Saint-Eusèbe, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167907749) |
+| **Veolia** | Project Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167901359) |
+| **Veolia** | Stage - Marketing opérationnel &amp; communication (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167880659) |
+| **Veolia** | Stagiaire marketing stratégique &amp; communication commerciale (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167852979) |
+| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167722867) |
+| **Veolia** | STAGE Procédés du traitement de l'eau F/H · Internship | La Garde, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167673454) |
+| **Veolia** | Stagiaire Méthode et Suivi Travaux (6 mois) · Internship | Nice, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167626129) |
+| **Veolia** | Stagiaire QHSE (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621470) |
+| **Veolia** | Eletricista Industrial - Loures · Internship | Loures, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621049) |
+| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584969) |
+| **Veolia** | Field Engineering Intern · Internship | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584120) |
+| **Veolia** | Field Engineering Intern · Internship | Commerce City, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167583904) |
+| **Veolia** | Field Engineering Intern · Internship | Warren, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584470) |
+| **Veolia** | Field Service Representative -Apprentice/Intern · Internship | Philadelphia, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167514709) |
+| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167491584) |
+| **Veolia** | Alternant Technicien de maintenance Poids-Lourds F/H · Internship | Roncq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167432846) |
+| **Veolia** | Estágio em FP&amp;A · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167426179) |
+| **Veolia** | Stagiaire - ingénieur méthodes (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167403242) |
+| **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
+| **Mistral AI** | Applied Scientist (Internship), EMEA · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) |
+| **Parloa** | Founder's Associate Intern · Internship | Berlin | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/parloa/fbf471a9-8c89-4db0-a531-c6ac94ec82aa) |
+| **Zeta** | Intern - People Partner · Internship | Bangalore - DD | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
+| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
+| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
+| **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
+| **Affirm** | Internal Auditor I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8206173003) |
+| **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
+| **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
+| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
+| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
+| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
+| **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
+| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
+| **Axon** | DSP Engineer - Werkstudent · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7779874003) |
+| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
+| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
+| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-32.md)   ·   33 / 95   ·   [Next](all-34.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-32.md)   ·   33 / 97   ·   [Next](all-34.md)

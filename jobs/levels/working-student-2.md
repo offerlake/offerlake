@@ -1,11 +1,19 @@
 # Working student
 
-103 listings   ·   Updated 29 December 2026
+111 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](working-student.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **KOSTAL Group** | Werkstudent Hardware-Entwicklung (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041762) |
+| **KOSTAL Group** | Werkstudent Projektmanagement und Digitalisierung (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163977090) |
+| **KOSTAL Group** | Werkstudent (m/w/d/k.A.) Industrial Engineering · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000162690820) |
+| **KOSTAL Group** | Werkstudent (m/w/d) International Content &amp; Social Media · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161367060) |
+| **KOSTAL Group** | Werkstudent (m/w/d/kA) Hardwareentwicklung · Working student | Hagen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156012249) |
+| **KOSTAL Group** | Werkstudent HR Digital Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000143828479) |
+| **KOSTAL Group** | Werkstudent in Bereich Corporate Strategy &amp; Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000140889899) |
+| **KOSTAL Group** | Werkstudent Vorentwicklung Recherche Komfortelektronik (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000115433597) |
 | **KOSTAL Group** | Werkstudent (m/w/d/kA) - Weiterentwicklung im Umfeld CATIA für die Produktentwicklung · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000104880203) |
 | **Axon** | DSP Engineer - Werkstudent · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7779874003) |
 | **Axon** | R&amp;D Werkstudent, Kassel · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/6307547003) |

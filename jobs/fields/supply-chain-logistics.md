@@ -1,11 +1,15 @@
 # Supply Chain & Logistics
 
-89 listings   ·   Updated 29 December 2026
+93 listings   ·   Updated 30 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](supply-chain-logistics-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **CYBERTEC** | Junior Supply Chain Application Consultant · Entry level | Trieste, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506509288) |
+| **Bosch Group** | Praktikum in der Logistikplanung · Internship | Ludwigsburg, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169393519) |
+| **Joinrs** | Junior Supply Chain (Logistics, Procurement, Operations) - Da €28k a €80k · Entry level | Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507364023) |
+| **Le Fourgon** | Stage Supply Chain - Appro - Janvier 2027 · Internship | Wambrechies, Hauts-de-France, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/le-fourgon/stage-supply-chain-appro-janvier-2027-wambrechies-63409) |
 | **AccorHotel** | Stagiaire Achats H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229484) |
 | **Bosch Group** | Intern for Direct Delivery Transport · Internship | Beograd, , Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206670) |
 | **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
@@ -92,8 +96,5 @@
 | **Bergman Clinics Germany** | Praktikum Business Intelligence / Data Warehouse (m/w/d) – Power-BI-Migration · Internship | Hamburg, Hamburg, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499123937) |
 | **BSH Home Appliances Group** | Intern AI Cost Modeling Purchasing Electronics (m/f/d) · Internship | Regensburg, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499654391) |
 | **Joinrs** | Junior Engineering (Logistica, AI, Data, Production, Quality) - Da €29,8k a €85k · Entry level | Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500665923) |
-| **Grainset Data** | Junior Data Warehouse Developer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498014031) |
-| **Digitec Galaxus AG** | (Junior) Software Engineer - Logistik (w/m/d) · Entry level | Zurich, Zurich, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494849788) |
-| **Grainset Data** | Junior Data Warehouse Developer · Entry level | Munich, Bavaria, Germany | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495379324) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](supply-chain-logistics-2.md)

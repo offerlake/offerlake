@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-4.md)   ·   5 / 21   ·   [Next](asia-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Google** | Administrative Business Partner, Partnership Solution (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93844409748988614-administrative-business-partner-partnership-solution-japanese) |
+| **Google** | Data Center Technician, System and Network Engineering · Entry level | Nong Yai, Nong Yai District, Chon Buri, Thailand | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125659654872015558-data-center-technician-system-and-network-engineering) |
+| **Google** | Data Center Facilities Technician, Mechanical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83562320587825862-data-center-facilities-technician-mechanical) |
+| **Google** | Data Center Technician · Entry level | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/127039471903220422-data-center-technician) |
+| **Google** | Recruiting Operations Specialist, gReach Program (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/91120710067331782-recruiting-operations-specialist-greach-program-english-japanese) |
+| **Google** | Sales Administration Support Specialist, gReach Program (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93287979555922630-sales-administration-support-specialist-greach-program-japanese) |
 | **Google** | Data Center Facilities Technician I, Electrical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/82544827266147014-data-center-facilities-technician-i-electrical) |
 | **Google** | Account Strategist, Engage, Google Customer Solutions (English, Cantonese) · Entry level | Hong Kong | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/72950602618806982-account-strategist-engage-google-customer-solutions-english-cantonese) |
 | **India's Future Investors - Money Entertainment Reality Show** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297240) |
@@ -90,11 +96,5 @@
 | **ByteDance** | Backend Applied Machine Learning Engineer Graduate (AML Efficiency Tool) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475059300) |
 | **ByteDance** | Machine Learning Engineer Intern (Global E-Commerce, Search) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474563010) |
 | **ByteDance** | Site Reliability Engineer System Graduate (System Service Global (Infrastructure Engineering)) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474563019) |
-| **ByteDance** | Backend Software Engineer Graduate (Foundational Technology) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473973955) |
-| **ByteDance** | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474544792) |
-| **Marina Bay Sands** | Intern, Cyber Security · Internship | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482458497) |
-| **KPMG Singapore** | Consulting, Cyber Response \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456368120) |
-| **A\*STAR - Agency for Science, Technology and Research** | Associate, Network Administration and Compliance · Entry level | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472704507) |
-| **NVIDIA** | Developer Technology Engineer Intern · Internship | Tokyo, Japan | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489095143) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-4.md)   ·   5 / 21   ·   [Next](asia-6.md)

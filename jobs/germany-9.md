@@ -1,11 +1,23 @@
 # Germany
 
-1,114 listings   ·   Updated 29 December 2026
+1,126 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-8.md)   ·   9 / 13   ·   [Next](germany-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **mgm technology partners** | Junior Consultant Informationssicherheit (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502320251) |
+| **Doctario GmbH** | Software Engineering Intern: AI &amp; Fullstack (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500745469) |
+| **moverloop** | Praktikum Product &amp; Software – Energiemanagement für Batteriespeicher (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502643009) |
+| **BMW Group** | Praktikant Softwareentwicklung und KI im Produktdatenmanagement (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500759047) |
+| **Airbus** | Praktikum/Abschlussarbeit "Softwareentwicklung für Druckprüfstand" (d/m/w) · PFE | Stuttgart, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500777218) |
+| **PIMCO Prime Real Estate** | Intern - Software and Data Engineering (m/f/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502739423) |
+| **BMW Group** | Praktikant KI-basierte Computer Vision für industrielle Fehlererkennung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500705623) |
+| **IBM** | Internship - AI Performance on IBM Z (f/m/x) · Internship | Ehningen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500744714) |
+| **STIHL** | Praktikum Embedded Software &amp; Machine Learning · Internship | Waiblingen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502763263) |
+| **Epic Brands** | (Junior) Software Developer (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500740623) |
+| **Linro** | Junior Backend Engineer (all genders) - Berlin (hybrid) · Entry level | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502633935) |
+| **Epic Brands** | (Junior) Software Developer (m/w/d) · Entry level | Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502705513) |
 | **T.CON GmbH &amp; Co. KG** | Junior MES Entwickler (m/w/d) · Entry level | Hamburg, Hamburg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501492926) |
 | **T.CON GmbH &amp; Co. KG** | Junior MES Entwickler (m/w/d) · Entry level | Stadt Passau, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501811182) |
 | **Horváth** | Praktikum als Fellow Consultant (w/m/d) Data Science &amp; AI · Internship | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500741666) |
@@ -84,17 +96,5 @@
 | **Tchibo** | Praktikum Business Intelligence &amp; Data Analyitics - BI Reporting maxingvest (m/w/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501995768) |
 | **MACHINES LIKE ME** | Junior AI Consultant (m/w/d) · Entry level | Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501963901) |
 | **Bosch** | Pflichtpraktikum Digitalisierung in der Prozessentwicklung für elektrische Antriebe · Internship | Bühl, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501251774) |
-| **FUTRUE** | Trainee Digital Transformation &amp; AI · Entry level | Munich, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489770994) |
-| **THRYVE** | Junior Artificial Intelligence Engineer · Entry level | Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501926771) |
-| **FINN** | Support Operations Intern – Automation &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501946553) |
-| **BearingPoint** | (Junior) Consultant Datenmanagement &amp; Informationssicherheit (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501936639) |
-| **Mercedes-Benz AG** | Praktikant\*in Data Analytics &amp; AI Entwicklungsbereich (Pflicht-Praktikum) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499914018) |
-| **Körber Supply Chain** | Junior SAP Berater/Entwickler (m/w/d) · Entry level | Bad Nauheim, Hesse, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3668598746) |
-| **BAADER** | Abschlussarbeit in der Produktion: KI-gestützte Arbeitsplanerstellung · PFE | Lübeck, Schleswig-Holstein, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501529941) |
-| **Airbus Aircraft** | Master Thesis - in the field of master of science with focus on AI · PFE | Hamburg, Hamburg, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499526134) |
-| **Avanade** | Kronberg AI Workforce Junior Academy - AI Consultant (m/w/x) · Entry level | Kronberg, Hesse, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483132321) |
-| **Mercedes-Benz AG** | Student\*in für Masterarbeit zur anforderungsbasierten Testautomatisierung mit LLM für ADAS-Systeme · PFE | Sindelfingen, Baden-Württemberg, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499598689) |
-| **BECK Stellenmarkt** | Associate (m/w/d) mit zwei bis vier Jahren Berufserfahrung im Bereich Cybersecurity, AI &amp; Privacy · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501762927) |
-| **KnowWay** | AI / Data Engineering Intern (m/w/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499560563) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-8.md)   ·   9 / 13   ·   [Next](germany-10.md)

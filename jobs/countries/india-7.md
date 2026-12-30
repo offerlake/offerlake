@@ -1,11 +1,13 @@
 # India
 
-984 listings   ·   Updated 29 December 2026
+986 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-6.md)   ·   7 / 11   ·   [Next](india-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **PriceSenz** | Junior Python Developer · Entry level | Kochi, Kerala, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500521141) |
+| **PFI Innovation Centre India** | Associate, Software Engineering · Entry level | Gurugram, Haryana, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501539430) |
 | **Mydbops** | Associate Software Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500152394) |
 | **Sophos** | Software Engineer 1 (Java Developer) · Entry level | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487346252) |
 | **Maxgen technologies Pvt. Ltd.** | Data Scientist Internship in Pune · Internship | Dhule, Maharashtra, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500119283) |
@@ -94,7 +96,5 @@
 | **IDX™** | Associate SOC Engineer · Entry level | Vadodara, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498714046) |
 | **Maxgen technologies Pvt. Ltd.** | Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar · Internship | Ahmedabad, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500082811) |
 | **Maxgen technologies Pvt. Ltd.** | Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar · Internship | Gandhinagar, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500097378) |
-| **Onified.ai** | Backend Developer Intern · Internship | Gurugram, Haryana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499320191) |
-| **Butler AI** | Software Engineer Intern · Internship | India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499374744) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-6.md)   ·   7 / 11   ·   [Next](india-8.md)

@@ -1,11 +1,14 @@
 # DevOps, Cloud & Networks
 
-514 listings   ·   Updated 29 December 2026
+517 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **The Ninth Seat** | Associate DevOps Engineer · Entry level | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496942827) |
+| **NTT DATA, Inc.** | IT-Techniker / Junior Network Engineer - Staging (m/w/d) · Entry level | Bad Homburg, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496936168) |
+| **The Ninth Seat** | Junior Network Engineer · Entry level | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496952421) |
 | **Lely** | Internship Point Cloud Driven Camera Placement Tool Zeta · Internship | Maassluis, South Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497675113) |
 | **BSI** | Junior Cloud Operations Engineer (all genders) · Entry level | Zurich, Zurich, Switzerland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496919772) |
 | **Vistasys AG** | Junior Cloud Engineer (Microsoft Azure &amp; M365) 80% -100% · Entry level | Schafisheim, Aargau, Switzerland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497656601) |

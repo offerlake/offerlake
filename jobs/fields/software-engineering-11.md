@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-10.md)   ·   11 / 21   ·   [Next](software-engineering-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **One Big Circle** | Junior Application Software Engineer · Entry level | Greater Bristol Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500728330) |
+| **Indra Group UK &amp; Ireland** | Junior .NET Software Engineer · Entry level | Reading, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502644706) |
+| **National Physical Laboratory (NPL)** | Graduate Software and Platforms Engineer · Entry level | Teddington, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501495529) |
+| **One Big Circle** | Junior Platform Software Developer · Entry level | City Of Bristol, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500724463) |
+| **Hunter Bond** | Graduate Software Engineer / Quant Developer / Quant Researcher - Up to £150,000 + Bonus + Package · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500331023) |
 | **MONKHOUSE &amp; COMPANY** | Junior Full-Stack Developer · Entry level | United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502658545) |
 | **Triple Point** | Junior Developer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501989113) |
 | **Elite Talent Consultants** | Junior Software Engineer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500739043) |
@@ -91,10 +96,5 @@
 | **Haeger Consulting GmbH** | Trainee Softwareentwicklung – Java, Spring\* · Entry level | Bonn, North Rhine-Westphalia, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501151149) |
 | **Deutsche Bahn** | Praktikum Agile Softwareentwicklung (w/m/d) · Internship | Augsburg, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503040353) |
 | **TNO** | Graduation Internship \| Automated Performance Diagnostics for Complex Software Systems · Internship | Eindhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502729405) |
-| **Pluxbox** | Web developer intern · Internship | Hilversum, North Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501173542) |
-| **Incentro** | Junior Mendix Developer · Entry level | Utrecht, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503043943) |
-| **Flanderijn** | Stage bij Flanderijn \| IT - HBO Informatica \| afstudeer- of meewerkstage · Internship | Rotterdam, South Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503088557) |
-| **Nexthink** | Java Software Engineer (Intern) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486884267) |
-| **Paul Marlex** | Software Developer (Graduate) · Entry level | Girona, Catalonia, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503073263) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-10.md)   ·   11 / 21   ·   [Next](software-engineering-12.md)

@@ -1,11 +1,18 @@
 # AI & Machine Learning
 
-1,330 listings   ·   Updated 29 December 2026
+1,337 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-11.md)   ·   12 / 15   ·   [Next](ai-machine-learning-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **targetjobs UK** | 2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship · Internship | London Area, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497783143) |
+| **targetjobs UK** | Undergraduate - Data &amp; AI Governance · Entry level | Bracknell, England, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497763877) |
+| **Sanofi** | stage 6 mois développement logiciel intelligence artificielle · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497749244) |
+| **MBDA** | Stage Ingénierie Système : Développement de solutions de Data et d'Intelligence Artificielle F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473903148) |
+| **Occitanie.jobs** | Stage d'ingénieur - IA pour l’holographie (h/f) · Internship | Grabels, Occitanie, France | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496170632) |
+| **Labrigart.Design GmbH** | Praktikum Künstliche Intelligenz &amp; Automatisierung \| AI Innovation · Internship | Biberach An Der Riß, Baden-Württemberg, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496195297) |
+| **Lane One** | AI Associate - Voice-Agents (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496185653) |
 | **College KakshA** | Data Science &amp; Machine Learning Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497792113) |
 | **Future Interns** | Machine Learning Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496198863) |
 | **MediNex Workforce** | Artificial Intelligence Intern \| Entry-Level \| Freshers Welcome · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497789584) |
@@ -89,12 +96,5 @@
 | **BMW Group** | Intern Artificial Intelligence and Multi-Agent Systems (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495721006) |
 | **BPM Company** | Traineeship Low-Code &amp; GenAI Developer (Pega Launchpad) · Internship | Utrecht, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447266921) |
 | **Haskoning** | Stage: Praktische toepassing van AI in hydrologisch en hydraulisch modelleren · Internship | Nijmegen, Gelderland, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495721022) |
-| **Haskoning** | Stage: Praktische toepassing van AI in hydrologisch en hydraulisch modelleren · Internship | Zwolle, Overijssel, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495706481) |
-| **Pretrain** | Junior AI Engineer · Entry level | Utrecht, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498123715) |
-| **The Adecco Group** | IA Engineer Junior · Entry level | Greater Bilbao Metropolitan Area, Spain | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497184896) |
-| **Hitachi Energy** | Internship in AI-Assisted Power Systems Development (f/m/d) · Internship | Baden, Aargau, Switzerland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498213194) |
-| **NVIDIA** | AI Compiler Formal Verification Intern · Internship | Zurich, Zurich, Switzerland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480736628) |
-| **EPFL CED Centre d'Employabilité et de Développement / Employability and Development Center** | Praktikant/-in für die Entwicklung eines KI-basierten Flechtenbestimmungs-Tools, 80-100% (w/m/d) · Internship | Zurich, Zurich, Switzerland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495494433) |
-| **NVIDIA** | Research Scientist Intern - 2027 · Internship | Zurich, Zurich, Switzerland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497116570) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-11.md)   ·   12 / 15   ·   [Next](ai-machine-learning-13.md)

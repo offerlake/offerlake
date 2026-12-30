@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-13.md)   ·   14 / 21   ·   [Next](asia-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **IMESH** | AI Engineering Intern (Stipend Based) · Internship | Bhubaneswar, Odisha, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499127027) |
+| **Acadia** | Product Engineer Intern (Full-stack)Applied ML Intern: Model Evaluation and Fine-tuning · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501514917) |
+| **Maxgen technologies Pvt. Ltd.** | Generative AI Internship in Rajkot, Ahmedabad · Internship | Rajkot, Gujarat, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501064732) |
+| **SunsysTechsol Pvt. Ltd.** | DevOps Intern · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500183593) |
+| **IMESH** | Kubernetes Engineer Intern (Stipend Based) · Internship | Bhubaneswar, Odisha, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499119491) |
+| **Honest Cyber** | 🚀 We're Hiring: GRC &amp; Cloud Platform Engineering Intern · Internship | Bengaluru, Karnataka, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500144714) |
 | **Wityliti** | Cybersecurity Software Intern · Internship | Bengaluru, Karnataka, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501323539) |
 | **TraceLink** | Cloud Engineer I · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499158140) |
 | **slice** | Site Reliability Engineer - 1 · Entry level | Greater Bengaluru Area, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501311709) |
@@ -90,11 +96,5 @@
 | **MilegiJob.com** | DevOps Intern / Trainee · Internship | Indore, Madhya Pradesh, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500463453) |
 | **Maxgen technologies Pvt. Ltd.** | Python Django Internship in Ahmedabad, Rajkot · Internship | Ahmedabad, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500620159) |
 | **IDX™** | Associate SOC Engineer · Entry level | Vadodara, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498714046) |
-| **Skills &amp; Workforce Development Agency (SWDA)** | Software Engineer Intern – Career &amp; Skills Passport (CSP) (DX.WOC) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498371615) |
-| **Skills &amp; Workforce Development Agency (SWDA)** | Software Engineer Intern – SWDA OurWorkforce (DX.EC) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498372591) |
-| **Shopee** | Backend Engineer Intern, Marketplace Order Operations (Spring 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498383719) |
-| **Shopee** | Backend Engineer Intern, Marketplace Buyer (Spring 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498394315) |
-| **Schneider Electric** | Ecommerce Data Analyst Intern · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500690494) |
-| **PwC Singapore** | Consulting - (Data) Cloud, Engineering, Data &amp; Analytics Off Cycle Internship (July to December 2027) · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500800300) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-13.md)   ·   14 / 21   ·   [Next](asia-15.md)

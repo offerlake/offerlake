@@ -1,11 +1,12 @@
 # Cybersecurity
 
-552 listings   ·   Updated 29 December 2026
+553 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-6.md)   ·   7 / 7
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | Stage – Ingénieur Administration Système, Réseau et Sécurité - H/F · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488159251) |
 | **Innovate IT Media Pvt Ltd.** | Cyber Security Fresher Intern · Internship | India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495603468) |
 | **NTT DATA, Inc.** | Associate cloud Security Engineer · Entry level | Greater Hyderabad Area, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494265380) |
 | **targetjobs UK** | Junior Cyber Security Engineer - Manchester · Entry level | Manchester, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495362022) |

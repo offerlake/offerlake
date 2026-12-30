@@ -1,11 +1,12 @@
 # Cybersecurity
 
-552 listings   ·   Updated 29 December 2026
+553 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-5.md)   ·   6 / 7   ·   [Next](cybersecurity-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sorint.SEC** | Cyber Risk Analyst - Stage · Internship | Osio Sotto, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497603942) |
 | **OVS S.p.A.** | Junior Security (Stage curricolare) · Internship | Mestre, Veneto, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495499780) |
 | **Deloitte** | Junior - Cloud and AI Security · Entry level | Rome, Latium, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498138340) |
 | **Econocom Italia** | Junior Cybersecurity Governance Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497199760) |
@@ -95,6 +96,5 @@
 | **Keppel Ltd.** | \[Keppel Internship Programme 2027\] Intern, Cyber Security (June - Dec 2027) · Internship | Singapore, Singapore | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494294308) |
 | **Leonardo** | Graduate Product Security Engineer · Entry level | Basildon, England, United Kingdom | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479314619) |
 | **MBDA** | Stage Logiciel : Automatisation d'autotests pour OS cybersécurisés F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472021714) |
-| **Thales** | Stage – Ingénieur Administration Système, Réseau et Sécurité - H/F · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488159251) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-5.md)   ·   6 / 7   ·   [Next](cybersecurity-7.md)

@@ -1,11 +1,94 @@
 # Entry level
 
-3,186 listings   ·   Updated 29 December 2026
+3,268 listings   ·   Updated 30 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-3.md)   ·   4 / 36   ·   [Next](entry-level-5.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-3.md)   ·   4 / 37   ·   [Next](entry-level-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **JYSK** | Store Manager Trainee · Entry level | Leuven, Vlaanderen, Belgium | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169205179) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169248663) |
+| **Red Bull** | Sales Trainee · Entry level | Kalamazoo, MI, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169238865) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169233479) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169179590) |
+| **Lucid Motors** | Jr. Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-29 | [Employer ↗](https://lucidmotors.com/careers/search/5300338007?gh_jid=5300338007) |
+| **Rocket Lab Corporation** | Electrical Engineer I · Entry level | Tempe, AZ | 2026-12-29 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) |
+| **Google** | Account Strategist, Engage, Google Customer Solutions (Vietnamese) · Entry level | Ho Chi Minh City, Ho Chi Minh, Vietnam | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/86474516451992262-account-strategist-engage-google-customer-solutions-vietnamese) |
+| **Google** | Data Engineer, Users and Products Engineering · Entry level | Boulder, CO, USA | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering) |
+| **Grainset Data** | Junior Data Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862477) |
+| **Grainset Data** | Junior Data Platform Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505865389) |
+| **Brenntag** | Trainee AI in Finance (m/w/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499242324) |
+| **ErasmusTalent** | Junior Data Analist · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697615) |
+| **ErasmusTalent** | Junior Data Consultant · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506811018) |
+| **Future Impact** | Junior Machine Learning Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507003726) |
+| **Northwave Cyber Security** | Jr/Medior Information Security Officer · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505808213) |
+| **Flynth** | Junior manager cyber advisory · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4376964934) |
+| **GamblingCareers.com** | Junior Product Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506881630) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498586535) |
+| **hiberus** | Ingeniero o ingeniera de Ciberseguridad Junior · Entry level | Greater Madrid Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691402) |
+| **Digital Profiles** | Consultor/a júnior en ciberseguridad e IA · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505005862) |
+| **Johnson &amp; Johnson Innovative Medicine** | Epidemiology Trainee · Entry level | Allschwil, Basel-Country, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490595944) |
+| **Emil Frey Gruppe Schweiz** | Junior Treasury Assistant · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506823481) |
+| **JTI** | IWS TRAINEE · Entry level | Dagmersellen, Lucerne, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462961228) |
+| **PastaHR** | Product Engineer, AI (Junior to Mid-Level) · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504263861) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498219967) |
+| **Orise** | (Junior) Engineer (m/f/d) · Entry level | Leuven, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481950571) |
+| **Perrigo Company plc** | Junior Sales Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495709283) |
+| **Nestlé** | Junior Supply Chain Modelling Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506661679) |
+| **NielsenIQ** | Junior Research Analyst · Entry level | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505557639) |
+| **Marsh** | Junior Investments Performance Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490770047) |
+| **BNP Paribas CIB** | Risk Quantitative Analyst Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473907472) |
+| **PrimeIT** | Junior Business Analyst · Entry level | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007999) |
+| **JTA: The Data Scientists** | Junior Analytics Engineer · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586892) |
+| **InnoWave** | Junior SOC Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505827134) |
+| **act digital** | Junior Data Loss Prevention Analyst · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816102) |
+| **Väderstad AB** | Väderstad Junior Engineering Team · Entry level | Väderstad, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486062713) |
+| **Uppsala universitet (Uppsala University)** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566393) |
+| **Uppsala University** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506692409) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498576846) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: AI Engineer with passion of AIOps \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491290920) |
+| **SEB** | SEB Tech Trainee Programme Data Engineer with GCP developer skills 2027-28: \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491503277) |
+| **Openjobmetis SpA** | Junior HR Data Analyst &amp; Reward Specialist · Entry level | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497328010) |
+| **Deloitte** | Categorie Protette - Junior Fondi Strutturali Pubblica Amministrazione - Nexthub Palermo · Entry level | Palermo, Sicily, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469577915) |
+| **Var Group** | Incident Responder Entry Level · Entry level | Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499579320) |
+| **Alexandria Business Association- SME Project)** | Junior Red Team &amp; Penetration Testing Engineer · Entry level | Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803441) |
+| **Alexandria Business Association- SME Project)** | Junior Oracle Database Administrator · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803510) |
+| **Gaming Laboratories International, LLC** | Math Analyst I - South Africa · Entry level | Midrand, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308804) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
+| **BETSoftware** | Junior Product Specialist · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495785796) |
+| **Amana Healthcare** | Junior Financial Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504798608) |
+| **Parsons Corporation** | Junior AI Specialist (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845183) |
+| **Honeywell Technologies** | Cyber Security Architect/Engineer I - UAE National Only · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490305782) |
+| **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
+| **iDWTeam** | JUNIOR AI ENGINEERS · Entry level | Thiruvananthapuram, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018260) |
+| **Infosys** | EDA Data Replication Platform (Junior Level) · Entry level | Hyderabad, Telangana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505814550) |
+| **KPMG Singapore** | Tax - Tax Reimagined \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456370077) |
+| **ByteDance** | Solutions Architect Graduate (BytePlus, Japan) - 2027 Start · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435849659) |
+| **GAIDOOR RECRUIT** | Data Architect (Junior / Mid-Level) \| Fintech SQL &amp; Data Management \| Tokyo Hybrid · Entry level | Greater Tokyo Area, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500099715) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480755500) |
+| **Vertiv** | Graduate Sales Pricing Analytics Analyst (Bid Management Track) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498520542) |
+| **Motorola Solutions** | Junior Chemical Data Analyst · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498289169) |
+| **Boost &amp; People** | Junior Supply Chain Specialist · Entry level | The Hague, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795317) |
+| **Boost &amp; People** | Junior Supply Chain Specialist · Entry level | Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786712) |
+| **Jobster** | Junior Mechanical Engineer - jouwtechniekbaan.nl · Entry level | Sassenheim, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505292891) |
+| **TWD** | TWD - Graduate Marine Engineer · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488956729) |
+| **Uptec** | Junior CAD Engineer · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507011498) |
+| **Uptec** | Junior Manufacturing Engineer · Entry level | Eindhoven Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507008582) |
+| **Sweco** | (Junior) civiele engineer · Entry level | Middelburg, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444896302) |
+| **Arcadis** | Junior Rail Engineer · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486219775) |
+| **Arcadis** | Junior Engineer Ondergrondse Infra Rail · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492311186) |
+| **Sweco** | (Junior) constructeur kunstwerken · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498418427) |
+| **Arup** | Junior Bridge Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489743622) |
+| **PepsiCo** | Global Procurement Graduate 2027 · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496146791) |
+| **Arcadis** | Graduate Semiconductor Process Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502509409) |
+| **Arup** | Graduate Bridge &amp; Civil Structures · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489760112) |
+| **Arup** | Graduate Roads and Streets Engineer · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489742782) |
+| **Stantec** | Graduate Civil Engineer - 2027 (ROI) · Entry level | Galway, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457437131) |
+| **Stantec** | Graduate Environmental Engineer - 2027 · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457415599) |
+| **SLR Consulting** | Graduate Hydrologist · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497563856) |
+| **Arcadis** | Graduate Civil &amp; Structural Rail Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502506511) |
+| **ProPharma** | German Speaking Medical Information Specialist - Graduate Opportunity · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483104340) |
+| **SKLUM** | Planificador/a de aprovisionamiento junior · Entry level | Gandía, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505868802) |
 | **Michael Page** | Administrativo de Logistica Junior con Inglés alto · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786940) |
 | **Ecolab** | Supply Planning Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490366835) |
 | **Empowering Knowledge Automotive S.L.U** | Ingeniero/a Junior - Automoción · Entry level | Martorell, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009841) |
@@ -13,88 +96,5 @@
 | **Serveo** | Ingeniera/o de Mantenimiento Junior - Madrid · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505881126) |
 | **Amazon** | Graduate Engineering Manager · Entry level | Figueres, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506835876) |
 | **CONSTRUCCIONES HISPANO GERMANAS SA** | Ingeniero/a o Arquitecto/a Junior – Obra Residencial · Entry level | Oliva, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505181540) |
-| **Grupo Lantania** | TÉCNICO OFERTAS JUNIOR OBRA CIVIL DG ENERGÍA · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505073817) |
-| **WSP en España** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505870474) |
-| **AniCura** | Veterinario/a Junior - AniCura Alhaurín (Málaga) · Entry level | Alhaurín El Grande, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478987692) |
-| **Onyx Circle** | Junior Projektmanager Hochbau 80-100% (m/w/d) · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482460574) |
-| **Katoen Natie** | Supply Chain Trainee (m/v) Ghent · Entry level | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4309619164) |
-| **Jet Import** | Young graduate supply chain · Entry level | Lauwe, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4460494887) |
-| **ExxonMobil** | Graduate Engineer Belgium · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473922255) |
-| **Joris Ide** | Junior Technical Support Engineer · Entry level | Zwevezele, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4371299197) |
-| **Antwerp Maritime Academy** | Junior Project ingenieur · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505285792) |
-| **MindGap** | Junior Project Analyst · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696159) |
-| **IQVIA** | Junior Medisch Afgevaardigde, Voedingsproducten - Oost-Vlaanderen &amp; Vlaams-Brabant · Entry level | Zaventem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505281924) |
-| **Pauwels Consulting** | Junior MBR Qualification Engineer - CAR-T Cell Therapy · Entry level | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495837752) |
-| **TalentQuest BeNeLux** | Apotheker/Junior Life Sciences Consultant · Entry level | Limburg, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504783890) |
-| **Sherwin-Williams** | Junior SC Analyst · Entry level | Rzeszów, Podkarpackie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506671342) |
-| **Motorola Solutions** | Junior Returns Order Management Coordinator (mixed shift) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499274583) |
-| **Amazon** | Graduate Engineering Manager · Entry level | Sosnowiec, Śląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506854083) |
-| **Selvita** | Junior Computerized Systems Validation Specialist (m/f/d)/ Młodszy Specjalista ds. Walidacji Systemów Skomputeryzowanych (m/k/d) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507021649) |
-| **Sport Zone** | Buying Assistant Trainee · Entry level | Maia, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507032274) |
-| **BNP Paribas CIB** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024790) |
-| **Hikma Pharmaceuticals** | Trainee, Engineering - IEFP (6 meses) · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504279044) |
-| **Hikma Pharmaceuticals** | Trainee, Validation - IEFP (6 meses) · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504276155) |
-| **Hikma Pharmaceuticals** | Engineer I, Packaging · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504268548) |
-| **COMSA Corporación** | Engenheiro/a Júnior de Gestão de Contratos AVAC (M/F) \| Porto · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880453) |
-| **COMSA Corporación** | Engenheiro/a Júnior de Gestão de Contratos AVAC (M/F) \| Zona Sul de Portugal · Entry level | Faro, Faro, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505865933) |
-| **Hikma Pharmaceuticals** | Trainee, Health &amp; Safety - IEFP · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504273293) |
-| **AstraZeneca** | Operations Global Graduate Associates Programme · Entry level | Södertälje, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498488544) |
-| **Kirby Group Engineering** | Graduate Mechanical Engineer \| Europe · Entry level | Gävle, Gävleborg County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473755934) |
-| **BERDIZ CONSULTING AB** | Junior Rörberäkningsing - Teknisk Fysik, Teknisk Matematik, Maskin, VoV · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505531900) |
-| **BERDIZ CONSULTING AB** | Radiofysiker/Sjukhusfysiker - Junior · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552077) |
-| **Michael Page** | Junior Buyer · Entry level | Segrate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505012424) |
-| **SEGULA Technologies** | Junior Material Planner · Entry level | Quiliano, Liguria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505975295) |
-| **TECNIMONT** | Material Supply Management Junior Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495792791) |
-| **Regal Rexnord** | Materials Planner Junior · Entry level | Stezzano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496112818) |
-| **Adecco** | Junior Buyer · Entry level | Lomagna, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505011882) |
-| **SEGULA Technologies** | Ingegnere Gestionale Junior · Entry level | Atessa, Abruzzi, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502264386) |
-| **G.Composites Italy** | Junior Engineer – Produzione e Qualità di Processo · Entry level | Adro, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683607) |
-| **Taramelli srl** | Geometra di Cantiere Junior - Settore Edile · Entry level | Bonate Sopra, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505065825) |
-| **Eight Sleep** | New Grad - Engineering (full-time) · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262535) |
-| **Team opportunity** | Operatore/trice Accoglienza Junior \| Laboratorio Medico · Entry level | Genoa, Liguria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588599) |
-| **SEGULA Technologies** | Ingénieur Junior – Génie Industriel / Génie Mécanique · Entry level | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496382083) |
-| **SEGULA Technologies** | Offre d’emploi : Technicien Génie Mécanique Junior (H/F) · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491587789) |
-| **Silvernova GmbH** | Junior Marketing Manager (m/w/d) · Entry level | Munich | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/silvernova-gmbh/junior-marketing-manager-munich-304228) |
-| **OPUS ONE Recruitment GmbH** | (Junior) Anlageberater (m/w/d) · Entry level | Munich | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/junior-anlageberater-munich-228041) |
-| **The Trainee Company** | Junior GIS/GEO Ontwikkelaar · Entry level | Assen, Drenthe, Nederland | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-gis-geo-ontwikkelaar-assen-213697) |
-| **mika AI** | (Junior-) Sales Development Representative (all genders) Outbound &amp; Messen, B2B SaaS für KMU · Entry level | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504734766) |
-| **Stacvalley Amasulting Group** | Junior Key Account Manager Amazon (m/w/d), Remote · Entry level | Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034388) |
-| **Picnic Technologies** | Graduate Product Manager - Picnic App · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4331347194) |
-| **Supermicro** | Associate Product Manager - Key Components · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446870413) |
-| **ENTER BV** | Trainee Recruitment &amp; Marketing · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373578) |
-| **&amp;Olives Travel** | (Junior) Marketingmedewerker · Entry level | Alkmaar, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504810128) |
-| **Polestar** | Young Graduate \| Inside Sales Representative \| Fleet Sales Netherlands · Entry level | Beesd, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571521) |
-| **Meltwater** | Junior Account Executive · Entry level | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505253565) |
-| **Grantific** | Junior Business Development Representative · Entry level | Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505067118) |
-| **Arup** | Graduate BIM Infrastructures - Dublin · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489756046) |
-| **Anduril Industries** | 2027 Early Career Mechanical Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482128327) |
-| **Arup** | Graduate Structural Engineer · Entry level | Limerick, County Limerick, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489747609) |
-| **Arcadis** | Graduate Structural Engineer APM · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469326048) |
-| **Arcadis** | Graduate Electrical Engineer APM · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462214491) |
-| **Green Flamingo Social** | Junior Videographer / Editor · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505078254) |
-| **SEGULA Technologies** | Project Manager Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483588526) |
-| **BETWEEN Group** | Diseñador/a Mecánico/a Junior – Catia V5 · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471511289) |
-| **SEGULA Technologies** | Ingeniero/a Junior de Diseño NX · Entry level | Aranjuez, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470908444) |
-| **SEGULA Technologies** | Diseñador/a Junior Catia V5 · Entry level | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472153881) |
-| **WSP in Canada** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862708) |
-| **WSP in Canada** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862707) |
-| **Enhol Group** | TRAINEE GESTOR/A DE CONTENIDOS DIGITALES · Entry level | Tudela, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505040413) |
-| **JDE Peet's** | Trade Marketing Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495794551) |
-| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505846553) |
-| **Mediaschneider AG** | Junior Digital Operations Specialist (80-100%) · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504588339) |
-| **Helvetia Schweiz** | Junior Kundenberater (w/m/d) Region Emmental - Sales Excellence Program · Entry level | Burgdorf, Berne, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466346494) |
-| **Peakmile AG** | Junior Sales Manager – Kids Fashion (m/w/d) · Entry level | Baar, Zug, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691520) |
-| **PlaynVoice** | Junior Business Developer Romandie – Healthtech · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504774662) |
-| **Rocken®** | Junior Network Engineer (m/w/d) · Entry level | Solothurn, Solothurn, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505807430) |
-| **JACOPS NV** | JUNIOR STUDIE-INGENIEUR / ONTWERPLEIDER · Entry level | Deerlijk, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489746957) |
-| **Whirlpool Corporation** | Junior E-commerce Webmaster · Entry level | Grimbergen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498974356) |
-| **Deutsche Bank** | Junior Campaign Management Specialist (f/m/x) · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495750519) |
-| **Beobank NV/SA** | Junior commercial talent · Entry level | Tienen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507023302) |
-| **Odoo** | Junior Business Analyst · Entry level | Berchem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507019495) |
-| **TalentQuest BeNeLux** | Junior Life Sciences Consultant/Master Farmaceutische Wetenschappen · Entry level | Flemish Brabant, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504787795) |
-| **Evergreen Garden Care** | Junior Category Manager · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506368518) |
-| **United Imaging Healthcare Europe** | Site Planning Junior Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505871274) |
-| **Benefit Systems SA** | Junior Account Manager · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497521338) |
-| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505848452) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-3.md)   ·   4 / 36   ·   [Next](entry-level-5.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-3.md)   ·   4 / 37   ·   [Next](entry-level-5.md)

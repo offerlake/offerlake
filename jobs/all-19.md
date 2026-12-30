@@ -1,100 +1,100 @@
 # All opportunities
 
-8,523 listings   ·   Updated 29 December 2026
+8,720 listings   ·   Updated 30 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-18.md)   ·   19 / 95   ·   [Next](all-20.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-18.md)   ·   19 / 97   ·   [Next](all-20.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
-| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
-| **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
-| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
-| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
-| **Western Digital** | Summer/Fall 2027 Co-Op: Channel Integration · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
-| **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
-| **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate &amp; MBA · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148348049) |
-| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
-| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
-| **Western Digital** | Werkstudent (m/w/d) im Bereich Wafermessplätze · Internship | Ulm, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000120610097) |
-| **Ciandt** | \[Job 32917\] - Advogado de Contratos Júnior · Entry level | Campinas, SP | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/f22899d7-ad9a-40a1-b62e-dbbbc4412de7) |
-| **Ciandt** | \[Job 32948\] Analista Administrativo de Facilities Júnior · Entry level | Belo Horizonte, MG | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7b20ecd1-acf0-4c67-9cc0-362bc3ee54bf) |
-| **Ciandt** | \[Job-32770\] Junior IT Support Analyst · Entry level | London | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7ee2c955-700f-433c-afed-519c6f3ec720) |
-| **Crusoe** | Legal Intern · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6) |
-| **Crusoe** | Procurement / Strategic Sourcing Intern, Summer 2027 · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
-| **Crusoe** | FP&amp;A Intern, Summer 2027 · Internship | San Francisco, CA - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) |
-| **Glide** | Full Stack Engineer - Early Career · Entry level | New York City | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d) |
-| **LangChain** | Deployed Engineer (Early Career- SF) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) |
-| **Malt** | HR Internship - Talent Acquisition Specialist (January 2027) · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/malt/2ed4df4e-f6dc-469f-ba40-52dc5b5c508d) |
-| **Modal** | ML Research Intern · Internship | New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) |
-| **Notion** | Software Engineer, Early Career (AI) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) |
-| **Notion** | Software Engineer, Growth (Early Career) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
-| **Notion** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) |
-| **Notion** | Software Engineer, New Grad (Dec 2026) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) |
-| **Notion** | Software Engineering Intern, Full Stack (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
-| **Notion** | Software Engineering Intern, iOS (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
-| **Notion** | Product Design Intern (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) |
-| **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) · Entry level | Remote - Multiple Locations | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
-| **Replit** | Support Engineer I (FC, Weekend Shift) · Entry level | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4) |
-| **Replit** | Cohort 0 · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c) |
-| **Vestiaire Collective** | Process and Tools Engineer Intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/vestiairecollective/cdd8e2ec-5539-45e0-9a84-91d87443ecbf) |
-| **Zoox** | AI Engineering Intern, Operational Safety \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
-| **Zoox** | Data Science Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
-| **Zoox** | Data Scientist Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
-| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
-| **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
-| **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
-| **Zoox** | Process Improvement - Customer Support \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
-| **Zoox** | Process Improvement Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
-| **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
-| **Zoox** | Service Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
-| **Zoox** | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
-| **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
-| **Zoox** | Supply Chain AI Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
-| **Zoox** | Systems &amp; Safety Engineering Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
-| **Zoox** | UX Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) |
-| **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |
-| **Airbnb** | Brand Marketing Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
-| **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
-| **Airbnb** | Legal Intern, General Counsel · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
-| **Airbnb** | Legal Intern, Policy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
-| **Airbnb** | Legal Intern, Privacy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
-| **Airbnb** | Legal Intern, Tax · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
-| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
-| **Airbnb** | Partnerships Enablement Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) |
-| **Airbnb** | Sales Development Intern, Services, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) |
-| **Airbnb** | Sales Development Intern, Services, Italy · Internship | Milan, Italy | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) |
-| **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
-| **Carta** | Junior Inbound Compliance Analyst (KYC) · Entry level | Sandy, Utah; Seattle, Washington; New York, NY | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/7904721003) |
-| **Carta** | Junior Paralegal, Compliance (Analyst) · Entry level | Hamilton, NJ; Seattle,WA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8231365003) |
-| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
-| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
-| **Dataiku** | Finance Intern, Tax, Treasury and Accounts Payable · Internship | United States, New York | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
-| **Dataiku** | Software Engineer Intern - France, Paris · Internship | France, Paris | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
-| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
-| **Duolingo** | Motion Designer Thrive Intern · Internship | Detroit, MI | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) |
-| **Duolingo** | Technical Animator, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) |
-| **Figma** | Product Design Intern (2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) |
-| **Figma** | Software Engineer Intern (London, United Kingdom) (Summer 2027) · Internship | London, England | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
-| **Figma** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
-| **Lyft** | Content Design Intern (Summer 2027) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
-| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
-| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
-| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
-| **Lyft** | Hardware Field Quality Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
-| **Lyft** | Industrialization Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
-| **Lyft** | Software Engineer Intern, Frontend (Summer 2027) · Internship | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002) |
-| **Lyft** | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
-| **Lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
-| **Lyft** | Stagiaire en ingénierie de la qualité terrain, matériel (été 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
-| **Lyft** | Stagiaire en ingénierie d'industrialisation (été 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) |
-| **Lyft** | UX Research Intern (Summer 2027) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
-| **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) · Internship | Singapore, Central, Singapore | 2026-12-28 | [Employer ↗](https://motional.com/open-positions?gh_jid=8223062003) |
-| **Pinterest** | Machine Learning Intern 2027 (Dublin) · Internship | Dublin, IE | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8244922) |
-| **Pinterest** | Master's Data Science Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138097) |
-| **Pinterest** | Master's Machine Learning Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138090) |
+| **Egis Group** | Stage BAC+5 - Etudes fonctionnelles et exploitation des transports - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165746899) |
+| **Egis Group** | Stage Analyste Compensation &amp; Benefits F/H · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165727190) |
+| **Egis Group** | Junior Intern Architect or Designer · Internship | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165060127) |
+| **Egis Group** | Stage Bac+5 - Assistant Chef de Projet - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165034930) |
+| **Egis Group** | Junior ATM Analyst · Entry level | Pasig, NCR, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) |
+| **Egis Group** | Stage - Chargé de projets Innovation H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164581369) |
+| **Egis Group** | Intern, Transportation · Internship | Indianapolis, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164561510) |
+| **Egis Group** | Alternance - Ingénieur.e Maîtrise d'œuvre en hydraulique urbaine · Apprenticeship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164557080) |
+| **Egis Group** | Alternant - Ingénieur d’Études Traitement des Eaux H/F · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164556209) |
+| **Egis Group** | Internship / AI &amp; Automation Engineer – Innovation F/M · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
+| **Egis Group** | Projetista Júnior - Engenharia civil \| Projetos Geotecnicos Infraestrutura viária (Curitiba-PR) · Entry level | Curitiba, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164370729) |
+| **Egis Group** | Engenheiro Civil Junior - Projetos de Geotecnia - Infraestrutura Viária (Curitiba-PR) · Entry level | Curitiba, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164370050) |
+| **Egis Group** | Contador Junior-Tesorería · Entry level | Mexico City, CDMX, Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164323949) |
+| **Egis Group** | Stage BAC+5 - Ingénieur Géotechnique – Terrassement d’infrastructure linéaire ferroviaire H/F · Internship | Seyssins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164259599) |
+| **Egis Group** | Mechanical Engineer Intern - Saudi National · Internship | Riyadh, Riyadh Province, Saudi Arabia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164237249) |
+| **Grab** | Intern \[GIP\] - Marketing Execution and Partnership · Internship | Pekanbaru, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169078709) |
+| **Grab** | Intern, Talent Acquisition · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168705989) |
+| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168675879) |
+| **Grab** | Intern \[GIP\] - Software Engineer, Android · Internship | Jakarta, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291669) |
+| **Grab** | Intern \[GIP\] - Marketing (Batam) · Internship | Batam, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291109) |
+| **Grab** | Intern \[GIP\]- Marketing &amp; Partnership Execution (Manado) · Internship | Manado, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168290879) |
+| **Grab** | Intern \[GIP\] - Marketing &amp; Partnership Execution (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168137832) |
+| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774779) |
+| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774104) |
+| **Grab** | Intern, People Experience · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000164490899) |
+| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
+| **Grab** | Intern, Product Support · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000161037244) |
+| **Grab** | Intern, Commercial Enablement, Sales Enablement · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000149795174) |
+| **Lesaffre** | Stage - Scientist · Internship | Desio, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168886199) |
+| **Lesaffre** | Data Assessment &amp; Governance Internship in Product Compliance Department (6 months starting from February / March 2027) - M/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168244515) |
+| **Lesaffre** | STAGE MARKETING DE 3 à 6 MOIS - MAISONS-ALFORT · Internship | Maisons-Alfort, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168201359) |
+| **Lesaffre** | Stage R&amp;D (3 mois à partir de février 2026) – H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167728779) |
+| **Lesaffre** | Stage : Assistant Qualité (H/F) - 4 à 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167273175) |
+| **Lesaffre** | Automated Benchmarking of a DIA Proteomics Pipeline \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000166439159) |
+| **Lesaffre** | Junior Accountant · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165931654) |
+| **Lesaffre** | STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165772899) |
+| **Lesaffre** | Chargé(e) de missions RH Talent Management – stage 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164749469) |
+| **Lesaffre** | Stage R&amp;D - Développement de méthodes de caractérisation de probiotiques (6 mois à partir de février / mars 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164253709) |
+| **Lesaffre** | BOOST Internship Program (Ceyhan) · Internship | Ceyhan, Adana, Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000163973819) |
+| **Lesaffre** | Junior Network Engineer (M/W) (V.I.E Contract) · Entry level | Headland, AL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000163237050) |
+| **Lesaffre** | INSTRUCTIONAL DESIGN INTERNSHIP (M/F) 6 months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161523689) |
+| **Lesaffre** | CRM &amp; Lesaffre &amp; Me Internship (6 months) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161515768) |
+| **Lesaffre** | Stage Qualification composé agro-alimentaire (6 mois) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000160257549) |
+| **Lesaffre** | Stage Recherche en biologie cellulaire (6 mois à partir de janvier 2027) - H/F · Internship | Seysses, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000159692176) |
+| **Lesaffre** | Stage Ingénieur – Sécurité industrielle, consignation &amp; performance maintenance – F/H · Internship | Loches, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000158748689) |
+| **Lesaffre** | Genome-Scale Metabolic Modelling of Industrial Microbes \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000157867139) |
+| **Lesaffre** | Stage - Chargé(e) de Mission Marketing (H/F) · Internship | Beaucouzé, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154418500) |
+| **Lesaffre** | Internship - Strategy and M&amp;A Analyst (6 months starting January 2027) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154051230) |
+| **Lesaffre** | STAGE ASSISTANT CHEF DE PRODUITS/MARQUES (H/F) - 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000153797629) |
+| **Lesaffre** | Stagiaire R&amp;D - Caractérisation fonctionnelle de parois et extraits de levures - 6 mois (H/F) · Internship | Marquette-lez-Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000152858282) |
+| **Lesaffre** | Stage Recherche en Immunologie du porc (6 mois à partir de janvier/février 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000151910000) |
+| **Lesaffre** | Alternance Chargé(e) de Produit Marketing – Santé Globale (F/H) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000149061799) |
+| **Lesaffre** | Data Analyst Internship (M/F) - 6 Months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
+| **Lesaffre** | Stagiaire en Marketing · Internship | Khemis El-Khechna, Boumerdès Province, Algeria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133323939) |
+| **Lesaffre** | Health &amp; Safety Digitalization Intern – NextGen Talent Internship Program 2026 · Internship | El Sheikh Zayed City, Giza Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133220428) |
+| **Lesaffre** | Electromechanical Engineering Intern - Equipment Data Management · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133184393) |
+| **Lesaffre** | Lean Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031778) |
+| **Lesaffre** | Human Resources Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031678) |
+| **Lesaffre** | BOOST 2.0 for Baking Center · Internship | Istanbul, İstanbul, Turkey | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000121220387) |
+| **Lesaffre** | BOOST Internship Program (Amasya) · Internship | Amasya, Amasya, Turkey | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000037604026) |
+| **NielsenIQ** | Estagiário de Employee Experience · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168768079) |
+| **NielsenIQ** | Junior, CS Insights Analytics · Entry level | Lisbon, 11, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168315099) |
+| **NielsenIQ** | Junior Customer Success Consultant (with Dutch Language) · Entry level | AMSTELVEEN, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168258982) |
+| **NielsenIQ** | Junior Market Data Operations Analyst · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168232197) |
+| **NielsenIQ** | NIQ Early Career Program: Internship - Retail Vertical Analytic Consultant (6 to 12 months) · Internship | Lisbon, Avenida Fontes Pereira de Melo 32, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167823399) |
+| **NielsenIQ** | Estágio em Inteligência de Mercado · Internship | Rio de Janeiro, RJ, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167760751) |
+| **NielsenIQ** | Junior Customer Service Associate, Data Analysis · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000166219559) |
+| **NielsenIQ** | Intern - Operations · Internship | Mexico City, CDMX, Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000163928175) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161496269) |
+| **NielsenIQ** | Aprendiz · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161082329) |
+| **NielsenIQ** | Estágio em Processos Comerciais · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161077260) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (French and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096295) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Italian and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096729) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159095560) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region Südwest · Graduate program | Mannheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167826079) |
+| **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region West · Graduate program | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167825929) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Freiburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167821801) |
+| **SIXT** | Werkstudent Steuern (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167679445) |
+| **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region Süd-West · Graduate program | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167673937) |
+| **SIXT** | Werkstudent Accounting (m/w/d) · Working student | Rostock, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167671109) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Münster, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167610629) |
+| **SIXT** | Management Trainee (Jersey City) · Graduate program | Jersey City, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167529170) |
+| **SIXT** | Management Trainee (New York) · Graduate program | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167525469) |
+| **SIXT** | Werkstudent EHS (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167234306) |
+| **SIXT** | Management Trainee (Fort Myers Airport RSW) · Graduate program | Fort Myers, , United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166254459) |
+| **SIXT** | Werkstudent Arbeitsschutz &amp; Sicherheitsmanagement (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166140539) |
+| **SIXT** | Management Trainee · Graduate program | West Palm Beach, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165812609) |
+| **SIXT** | Trainee (m/w/d) - Start 01.10.2027 · Entry level | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165724360) |
+| **SIXT** | Management Trainee · Graduate program | Honolulu, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338329) |
+| **SIXT** | Management Trainee · Graduate program | San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338219) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-18.md)   ·   19 / 95   ·   [Next](all-20.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-18.md)   ·   19 / 97   ·   [Next](all-20.md)

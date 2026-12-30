@@ -1,11 +1,19 @@
 # Sales & Business Development
 
-295 listings   ·   Updated 29 December 2026
+302 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development.md)   ·   2 / 4   ·   [Next](sales-business-development-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedrichshafen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642914) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Kaufbeuren, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641234) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642108) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hameln, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640535) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Neunkirchen, SL, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641000) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640891) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Walldorf, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167639731) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640054) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Schneverdingen, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167638592) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Bad Hersfeld, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637754) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Gießen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167638271) |
@@ -45,7 +53,6 @@
 | **Pennylane** | Junior Sales Manager (m/w/d) – 100 % Inbound, SaaS \| Berlin (Hybrid) · Entry level | Berlin Office | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/pennylane/a1502a37-ef9c-4ca0-98ed-1468e52effd0) |
 | **Airtable** | Junior Sales and Account Manager · Entry level | Austin, TX | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/airtable/jobs/8970447002) |
 | **AppLovin** | Platform Partnerships Intern · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006) |
-| **Coinbase** | Sales Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) |
 | **MongoDB** | 2027 - Sales Intern, Toronto · Internship | Toronto | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446170) |
 | **MongoDB** | 2027 - Sales Intern, US · Internship | Austin; New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446166) |
 | **SumUp** | Junior Inbound Sales Representative · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8476738002?gh_jid=8476738002) |
@@ -89,12 +96,5 @@
 | **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
 | **Red Bull** | Estágio em Vendas (Key Account) · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298999) |
 | **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
-| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
-| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
-| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
-| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
-| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
-| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
-| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](sales-business-development.md)   ·   2 / 4   ·   [Next](sales-business-development-3.md)

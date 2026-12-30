@@ -1,11 +1,19 @@
 # Sales & Business Development
 
-295 listings   ·   Updated 29 December 2026
+302 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](sales-business-development-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Sales Admin Intern · Internship | South Jakarta, DKI Jakarta, Indonesia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169362975) |
+| **Red Bull** | On-Premise Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169278898) |
+| **Red Bull** | Sales Trainee · Entry level | Evansville, IN, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169266404) |
+| **Matera** | Stage - Commercial·e / Sales / Business Developer · Internship | Paris, Île-de-France, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/matera/stage-commerciale-sales-business-developer-paris-490033) |
+| **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506268879) |
+| **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506277662) |
+| **Hikvision Poland** | Sales Support Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505351879) |
+| **Ericsson** | Technical Sales Support Intern · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489596496) |
 | **JPMorganChase** | 2027 - Firmwide - Switzerland Working Student - Asset Management Sales Support - Geneva · Working student | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498885798) |
 | **Tamara** | Merchant Acquisition Intern · Internship | Sharjah Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506636329) |
 | **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506634361) |
@@ -88,13 +96,5 @@
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedberg (Hessen), HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643755) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Fulda, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643680) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Wehr, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641732) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedrichshafen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642914) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Kaufbeuren, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641234) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642108) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hameln, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640535) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Neunkirchen, SL, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641000) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640891) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Walldorf, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167639731) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640054) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](sales-business-development-2.md)

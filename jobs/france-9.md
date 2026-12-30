@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-8.md)   ·   9 / 15   ·   [Next](france-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Free-Work** | Azure DevOps Junior (IT) / Freelance · Entry level | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501633867) |
+| **Sopra Steria** | Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503216751) |
+| **Hager** | Stage Ingénieur Gouvernance Cybersécurité Produits IoT H/F/X · Internship | Obernai, Grand Est, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478785723) |
+| **French cyber command** | Stage - Gestion de projet en cyberprotection · Internship | Saint-Jacques-De-La-Lande, Brittany, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487143708) |
+| **Warren Walter** | CDI client Analyste Cyberdéfense &amp; GRC Junior (H/F) · Entry level | Puteaux, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502152499) |
+| **Forvis Mazars en France** | Consultant Junior Cybersécurité - 2026 - Paris - H/F · Entry level | Levallois-Perret, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475442552) |
+| **ALTEN** | Stage Innovation : Ingénieur Génie Logiciel / Fullstack · Internship | Toulouse, Occitanie, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501487868) |
+| **La Banque Postale** | Stage - Développeur Python F/H · Internship | Gradignan, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502706655) |
+| **Worldline** | Stage - Développement d'applications de paiement inter-bancaires et de signature électronique (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502744046) |
+| **Atos** | STAGE Développeur C# C++ H/F · Internship | Rennes, Brittany, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500708187) |
+| **Askeal** | Stage - Software Engineer Full-Stack &amp; DevOps · Internship | France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501980171) |
 | **ArianeGroup** | STAGE - Ingénieure / Ingénieur Développement Software - Logiciel de validation · Internship | St.-Médard-En-Jalles, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479958244) |
 | **La Banque Postale** | Stage - Développeur Augmenté par l'IA F/H · Internship | Gradignan, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502698904) |
 | **Enedis** | Stage Développeur d'applications web F/H · Internship | Nantes, Pays De La Loire, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502643405) |
@@ -85,16 +96,5 @@
 | **Sopra Steria** | Stage - Développeur(se) JAVA - Transport - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501985852) |
 | **SOCOTEC** | \[STAGE\] AI Engineer H/F · Internship | Palaiseau, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486121879) |
 | **Cdiscount** | STAGE DATA SCIENTIST - R&amp;D F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500324293) |
-| **Renault Group** | CS27 BAC+5 - Stage - Data Scientist (H/F) · Internship | Guyancourt, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501260134) |
-| **GreenYellow** | Stage – Data, BI et IA appliqués à la performance des actifs photovoltaïques, BESS et Efficacité énergétique (H/F) · Internship | Puteaux, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500972491) |
-| **Merck Life Science** | Stagiaire Validation Automatisée d'un algorithme de comptage par IA f/h · Internship | Molsheim, Grand Est, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502239910) |
-| **FFR - Fédération Française de Rugby** | Stage 6 mois - Assistant Data et IA (H/F) · Internship | Marcoussis, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953746) |
-| **GIXALOC** | STAGE &amp; CDD (6 mois + 12 mois) – Industrialisation d’une IA classifiant les signatures Micro-Doppler connues et inconnues · Internship | Beauzelle, Occitanie, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500308998) |
-| **Centre Lasers Intenses et Applications** | Doctorant en intelligence artificielle appliquée à la synthèse des polymères (H/F) · PFE | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501968117) |
-| **SUEZ** | Stage Développement d'outils d'analyse d'images vidéométriques en zone littorale (H/F) · Internship | France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501960289) |
-| **Covivio** | Stage – Data Analyst / Power BI et IA H/F · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500974852) |
-| **Kickmaker** | Stage - CRM Data Analyst (H/F) · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501242212) |
-| **Syndicat des Eaux et de l’Assainissement Alsace-Moselle** | STAGE - Data Analyst / Business Intelligence · Internship | Schiltigheim, Grand Est, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501263016) |
-| **PIMCO Prime Real Estate** | Internship - European Sustainability and ESG Data Analytics (H/F) - Paris (February 2027) · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502216675) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-8.md)   ·   9 / 15   ·   [Next](france-10.md)

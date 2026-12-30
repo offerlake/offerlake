@@ -1,11 +1,17 @@
 # United States
 
-555 listings   ·   Updated 29 December 2026
+560 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-4.md)   ·   5 / 7   ·   [Next](united-states-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) |
+| **Palantir** | Year at Palantir - Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) |
+| **Ramp** | Customer Experience Associate \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) |
+| **Ramp** | Sales Development Representative \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) |
+| **Ramp** | Applied Scientist Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) |
 | **Ramp** | Software Engineering Intern, Frontend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) |
 | **Ramp** | Software Engineering Intern, Backend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) |
 | **Ramp** | Software Engineering Intern, Android · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) |
@@ -90,11 +96,5 @@
 | **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
 | **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
 | **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
-| **Lucid Motors** | Intern, Infotainment Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| **Lucid Motors** | Intern, Infotainment SW Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007) |
-| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
-| **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
-| **Lucid Motors** | Intern, IT Help Desk Level 3, Summer 2027 · Internship | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
-| **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-4.md)   ·   5 / 7   ·   [Next](united-states-6.md)

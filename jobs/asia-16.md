@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-15.md)   ·   16 / 21   ·   [Next](asia-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Disaster Care Capital** | Junior AI &amp; Automation Specialist · Entry level | India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499848783) |
+| **peopleHum** | DevOps Intern (AI Infrastructure) · Internship | Bengaluru, Karnataka, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497441097) |
+| **MarsAscend Technologies** | Business Development Interns, DevOps Intern (AWS) · Internship | Bangalore Urban, Karnataka, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496830981) |
+| **Waila Technology** | Junior DevOps Engineer · Entry level | Nagercoil, Tamil Nadu, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497457497) |
+| **Expleo Group** | Jr Devops Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496889669) |
+| **ZEISS India** | Associate Cloud Analyst · Entry level | Bengaluru, Karnataka, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497409321) |
 | **Secure Info Solution (Secinfos™)** | Cybersecurity Internship &amp; Professional Training Program – 2026 · Internship | India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497443821) |
 | **Amgen** | Associate Cybersecurity Ops - T1 Analyst · Entry level | Hyderabad, Telangana, India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497422380) |
 | **Marshall Wace** | Technology Intern (Software/ Data/ Security Engineering) · Internship | Singapore, Singapore | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466319665) |
@@ -90,11 +96,5 @@
 | **Crossing Infotech** | Web Development Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497738870) |
 | **Inspot IT** | Full Stack Developer Intern (Freshers) · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497786171) |
 | **7CodeArena** | Software Development Engineer Winter Internship · Internship | Greater Patna Area, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493071244) |
-| **MediNex Workforce** | Python Developer Intern \| Entry-Level \| Freshers Welcome · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497781953) |
-| **College KakshA** | Backend Engineering Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497785383) |
-| **Brudite Private Limited** | Associate Software Engineer · Entry level | Jaipur, Rajasthan, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496401695) |
-| **College KakshA** | Data Science &amp; Machine Learning Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497792113) |
-| **Inspot IT** | Data Science Intern (Freshers) · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497773658) |
-| **Future Interns** | Machine Learning Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496198863) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-15.md)   ·   16 / 21   ·   [Next](asia-17.md)

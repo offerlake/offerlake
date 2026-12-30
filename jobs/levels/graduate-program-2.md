@@ -1,11 +1,14 @@
 # Graduate program
 
-151 listings   ·   Updated 29 December 2026
+154 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](graduate-program.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **FDM Group** | IT Production Engineering Graduate Programme (Feb 2027 Start Date) · Graduate program | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487675867) |
+| **Archer** | 2027 Customer and Digital - Data Science Graduate Programme London · Graduate program | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504427344) |
+| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity Graduate Program (German Speaker) · Graduate program | Cairo, Cairo, Egypt | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487165027) |
 | **Colchester Global Investors Limited** | Graduate Trainee Systems Developer · Graduate program | London Area, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503681269) |
 | **HypoVereinsbank - UniCredit - Deutschland** | Trainee Data Driven Information Provider (m/w/d) - UniCredit Graduate Program · Graduate program | Munich, Bavaria, Germany | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503373839) |
 | **Revolut** | Graduate Programme 2027: Applied AI Engineer · Graduate program | Spain | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478431984) |

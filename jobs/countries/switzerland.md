@@ -1,11 +1,12 @@
 # Switzerland
 
-223 listings   ·   Updated 29 December 2026
+224 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](switzerland-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Swiss Startup Association** | Marketing Intern (80-100%) · Internship | Zürich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.ch/jobs/companies/swiss-startup-association/marketing-intern-80-100-zurich-308729) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220980) |
 | **Nestlé** | Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1) · Internship | Orbe, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506636675) |
 | **Marriott International** | Stagiaire Ressources Humaines · Internship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593591) |
@@ -95,6 +96,5 @@
 | **Syngenta Group** | Apprentissage de Technologue en production chimique et pharmaceutique CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166585159) |
 | **Syngenta Group** | PIBS - Bachelorstudium in Biotechnologie an der ZHAW mit integrierten Praktika bei der Syngenta · Internship | Stein, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000161505242) |
 | **Syngenta Group** | Apprentissage d’Employé-e de commerce CFC · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146912039) |
-| **Syngenta Group** | Apprentissage de Laborantin-e en chimie CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146910194) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](switzerland-2.md)

@@ -1,11 +1,18 @@
 # AI & Machine Learning
 
-1,330 listings   ·   Updated 29 December 2026
+1,337 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 15   ·   [Next](ai-machine-learning-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | \[SX/EIT-MM\] Data &amp; AI / AI Agent Engineer Intern · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169357939) |
+| **SEB** | SEB Tech Trainee Programme 2027-28: Junior Engineer – AI, Innovation &amp; Cross-Team Delivery \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491509061) |
+| **Intesa Sanpaolo** | Junior Machine Learning · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505098325) |
+| **IT Nunweiler GmbH** | Werkstudent KI &amp; Prozessautomatisierung (m/w/d) \| Teilzeit · Working student | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/werkstudent-ki-prozessautomatisierung-teilzeit-hannover-453163) |
+| **IT Nunweiler GmbH** | Ausbildung Fachinformatiker Anwendungsentwicklung (m/w/d) - KI \| Start 2027 · Apprenticeship | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-anwendungsentwicklung-ki-start-2027-hannover-477999) |
+| **IT Nunweiler GmbH** | Junior AI Engineer (m/w/d) \| Vollzeit · Entry level | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822) |
+| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475060299) |
 | **Julius Baer** | IT Working Student – Junior Machine Learning Engineer (6-months internship) 60 - 100% (f/m/d) · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506834466) |
 | **BCG X** | Forward Deployed AI Engineer, Internship, Sweden - BCG X · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4389301624) |
 | **Future Impact** | Junior Machine Learning Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507003726) |
@@ -89,12 +96,5 @@
 | **Epic Games** | Machine Learning Intern · Internship | Montreal,Quebec,Canada | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | **Epic Games** | Machine Learning Intern · Internship | London,England,United Kingdom | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004) |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
-| **ASOS** | Junior Ai Stylist (6 month FTC) · Entry level | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ASOS/744000163435548) |
-| **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
-| **Mistral AI** | Applied Scientist (Internship), EMEA · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) |
-| **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
-| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
-| **Scale AI** | Machine Learning Research Intern (Summer 2027) · Internship | New York, NY; San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 15   ·   [Next](ai-machine-learning-2.md)

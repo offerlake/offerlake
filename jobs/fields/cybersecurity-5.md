@@ -1,11 +1,12 @@
 # Cybersecurity
 
-552 listings   ·   Updated 29 December 2026
+553 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **DHL Express** | Cybersecurity Intern – Red Team · Internship | Diegem, Flemish Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500282605) |
 | **DHL Express** | Cybersecurity Intern – CSIRT · Internship | Diegem, Flemish Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500293284) |
 | **Lufthansa Group Business Services** | Information Security Internship (m/f/diverse) · Internship | Cracow, Małopolskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497464675) |
 | **Randstad Digital Italia** | Operatore NOC/SOC Junior (M/F/NB) · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940473) |
@@ -95,6 +96,5 @@
 | **Level Recruitment** | Junior Cyber Security Specliast · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497301632) |
 | **Deloitte** | Junior - Cloud and AI Security · Entry level | Turin, Piedmont, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498145145) |
 | **Deloitte** | Junior - Cloud and AI Security · Entry level | Milan, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498133680) |
-| **Sorint.SEC** | Cyber Risk Analyst - Stage · Internship | Osio Sotto, Lombardy, Italy | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497603942) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)

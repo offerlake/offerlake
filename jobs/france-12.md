@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-11.md)   ·   12 / 15   ·   [Next](france-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sopra Steria** | Stage - Data Engineer - Services Publics - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500023034) |
+| **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Ingénierie des Données - Conversion de Messages et Ontologies F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498694570) |
+| **DEEP** | Stage de fin d’études – IA appliquée à l’observabilité et à la performance des bases de données F/H · PFE | Levallois-Perret, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497403435) |
+| **ALTEN** | Stage Innovation : Ingénieur Intelligence Artificielle / Computer Vision · Internship | Sèvres, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498691973) |
+| **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Cybersécurité - Classification de Documents F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498689825) |
+| **Sopra Steria Next** | Stage - Ingénieur IA Générative - AI4B - Strasbourg · Internship | Schiltigheim, Grand Est, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500022041) |
+| **Comutitres** | STAGE \_Développeur de Solutions d’Intelligence Artificielle Générative · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498602626) |
+| **Stellantis** | Stage : Déploiement et fiabilisation des configurations logicielles sur véhicules en développement · Internship | Poissy, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497428688) |
+| **Sopra Steria** | Stage - Ingénieur(e) systèmes - Infrastructure - Rennes · Internship | Cesson-Sévigné, Brittany, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499856201) |
+| **Homerez** | Stage - Full-stack engineer · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497416339) |
+| **NTT DATA, Inc.** | Junior Cloud OpenStack Engineer - Cloud Souverain F/H · Entry level | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496810140) |
 | **NTT DATA, Inc.** | Junior Storage Engineer - Cloud Souverain F/H · Entry level | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496812033) |
 | **Socomec Group** | Stage ingénieur cybersécurité F/H/X · Internship | Benfeld, Grand Est, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496899495) |
 | **Crédit Agricole d'Aquitaine** | Stagiaire Cybersécurité et Maintenance Applicative (MCO) H/F · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498491959) |
@@ -85,16 +96,5 @@
 | **Trickstr** | Stage – Ingénieur(e) IA appliquée / LLM (6 mois) · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497519511) |
 | **OntraaK** | STAGE - Ingénieur IA système agentique · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498549670) |
 | **Wiremind** | Gen AI Engineer (H/F) - Stage - Paris · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497539720) |
-| **Esker** | Stage - Ingénieure IA / Ingénieur IA - Skills, Tools &amp; Agents IA · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497320161) |
-| **Eurofins** | Stage Ingénieur.e Projets Intelligence Artificielle - Traitement du langage naturel (NLP) · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498518268) |
-| **Arm** | CPU DevOps Intern for Verification · Internship | Sophia Antipolis, Provence-Alpes-Côte D'Azur, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480464396) |
-| **PPT Consulting** | Final year internship - DevOps / Platform Engineer · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497700418) |
-| **I-TRACING** | Analyste SOC - Stage PFE - F/H/X · PFE | Courbevoie, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498834435) |
-| **Wavestone** | Stage - Comment l’IA peut-elle piloter et accélérer la transformation de la résilience des organisations ? · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465228612) |
-| **Deloitte** | Junior – Analyste Cybersécurité &amp; Gestion des Risques F/H · Entry level | La Défense, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497585333) |
-| **MICHELIN Connected Fleet** | Administrateur Réseau et Sécurité Junior (H/F) · Entry level | Val-De-Reuil, Normandy, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497538514) |
-| **Green Method Technologies** | Cyber Security Analyst - Junior - greenmethod · Entry level | Job, Auvergne-Rhône-Alpes, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497710213) |
-| **Bigblue** | Software Engineer Intern · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498169483) |
-| **Pennylane** | Software Engineering Internship (CI, AI Security &amp; Engineering Factory) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497871653) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-11.md)   ·   12 / 15   ·   [Next](france-13.md)

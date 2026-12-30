@@ -1,11 +1,13 @@
 # India
 
-984 listings   ·   Updated 29 December 2026
+986 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-9.md)   ·   10 / 11   ·   [Next](india-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **YASH Technologies Middle East** | Associate Data Engineer - MDM Job · Entry level | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497374473) |
+| **Dun &amp; Bradstreet** | Data Engineer I (R-19281) · Entry level | Hyderabad, Telangana, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498144973) |
 | **Anaxee Digital Runners Private Limited** | Agentic AI Engineer Intern · Internship | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497302867) |
 | **Inspot IT** | Agentic AI Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497119210) |
 | **SydanticIQ** | Internship: GRC, AI and Full-Stack · Internship | Bangalore Urban, Karnataka, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497305002) |
@@ -94,7 +96,5 @@
 | **Rolls-Royce** | Intern- Software Testing &amp; Diagnostic-2027 · Internship | Pune District, Maharashtra, India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496270750) |
 | **Circles** | Software Engineer 1 - DevOps · Entry level | Bengaluru, Karnataka, India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496273823) |
 | **Applied AI Consulting (AAIC)** | Junior Cloud Engineer · Entry level | India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494828963) |
-| **First Citizens India** | Software Engineer I (Devops) · Entry level | Bengaluru, Karnataka, India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496746050) |
-| **Penthara Technologies** | Cloud Administrator Associate · Entry level | Sahibzada Ajit Singh Nagar, Punjab, India | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496281200) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-9.md)   ·   10 / 11   ·   [Next](india-11.md)

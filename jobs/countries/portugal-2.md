@@ -1,11 +1,28 @@
 # Portugal
 
-198 listings   ·   Updated 29 December 2026
+215 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal.md)   ·   2 / 3   ·   [Next](portugal-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259) |
+| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699077) |
+| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699129) |
+| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699079) |
+| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159154169) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto/Braga · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168770274) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168772689) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769869) |
+| **Veolia** | Técnico(a) de Manutenção AVAC - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769069) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168765057) |
+| **Veolia** | Chefe de Equipa de Manutenção - Porto · Internship | Leça do Balio, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168764960) |
+| **Veolia** | Assistente Comercial - Alverca · Internship | Alverca do Ribatejo, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168739111) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Lisboa · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168717271) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Cascais · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168714445) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168211489) |
+| **Veolia** | Eletricista Industrial - Loures · Internship | Loures, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621049) |
+| **Inetum** | Telecommunications &amp; Cybersecurity Operations \| Internship Program · Internship | Açores, Aveiro, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485388914) |
 | **iCapital** | UiPath - RPA Developer (Python) - Associate · Entry level | Lisbon, Lisbon, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472177008) |
 | **McKinsey &amp; Company** | Business Analyst Intern - Tech &amp; AI · Internship | Lisbon, Lisbon, Portugal | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437433043) |
 | **McKinsey &amp; Company** | Associate - Tech &amp; AI · Entry level | Lisbon, Lisbon, Portugal | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437410990) |
@@ -79,22 +96,5 @@
 | **Dellent** | Junior Angular Frontend Developer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499770218) |
 | **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | Porto, Porto, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500165198) |
 | **Crossjoin Solutions** | Junior DevOps Engineer · Entry level | Almada, Setúbal, Portugal | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499709326) |
-| **Claranet Portugal** | Junior Security Engineer Analyst (24x7) · Entry level | Porto, Porto, Portugal | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499692704) |
-| **Affinity** | Junior Java Developer · Entry level | Lisbon, Portugal | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246700) |
-| **Intermedia Intelligent Communications** | DevOps Engineer 1 (Infrastructure &amp; Deployment) · Entry level | Coimbra, Coimbra, Portugal | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497489232) |
-| **Siemens Healthineers** | Platform Engineering Academy - Trainee (m/f/d) · Entry level | Lisboa, Lisbon, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496821314) |
-| **SHORE** | Junior Oracle Database Administrator (DevOps) · Entry level | Porto, Porto, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498659343) |
-| **Claranet Portugal** | Dynamics 365 Developer Trainee · Entry level | Porto, Porto, Portugal | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498474654) |
-| **IRIUM Portugal** | Java Back End – Junior · Entry level | Lisbon, Lisbon, Portugal | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499264386) |
-| **IRIUM Portugal** | Java Back End - Junior · Entry level | Lisbon, Lisbon, Portugal | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498975149) |
-| **Synopsys Inc** | AI for Analog Design Internship · Internship | Porto Salvo, Lisbon, Portugal | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498520615) |
-| **Crossjoin Solutions** | Junior Software Engineer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497539315) |
-| **SAP** | Agent Tooling Junior Developer · Entry level | Oeiras, Lisbon, Portugal | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495740441) |
-| **Unlimit** | Software Engineer (Early Career) · Entry level | Lisbon, Lisbon, Portugal | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498138890) |
-| **7Graus** | Junior Full Stack Developer · Entry level | Matosinhos, Porto, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496958503) |
-| **7Graus** | Junior Full Stack Developer · Entry level | Porto, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495440600) |
-| **Zendesk** | Junior Software Engineer I · Entry level | Lisbon, Lisbon, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495429910) |
-| **Dellent** | Junior Firmware Developer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496986106) |
-| **7.1 Tech Hub - a ProSiebenSat.1 Media SE company** | Associate Data Scientist (m/f/d) · Entry level | Porto, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496940538) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal.md)   ·   2 / 3   ·   [Next](portugal-3.md)

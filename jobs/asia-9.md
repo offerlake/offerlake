@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-8.md)   ·   9 / 21   ·   [Next](asia-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Kroll** | Network Security Engineer I · Entry level | Mumbai Metropolitan Region, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477380543) |
+| **Thales** | Software Development and Integration Engineer (Intern) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461105646) |
+| **Tencent** | Backend Engineer Intern · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475594041) |
+| **EY** | Intern - Technology Consulting, AI &amp; Cybersecurity (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503629680) |
+| **BIT Official** | Graduate Hiring - Golang Engineer · Entry level | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503637326) |
+| **Tencent** | WeChat - Data Science Intern (Summer 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503650759) |
 | **EY** | Intern - Technology Consulting, Data and Artificial Intelligence (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503640210) |
 | **Confidential** | AI &amp; Algorithms Engineer, Early Career Talent Programme · Entry level | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504580290) |
 | **Tencent** | Data Science Intern (Data Analytics &amp; AI) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475584506) |
@@ -90,11 +96,5 @@
 | **Garena** | AI Engineer Intern (Model &amp; Product Evaluation) · Internship | Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479088052) |
 | **Trayport** | Junior Platform Engineer · Entry level | Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4449890245) |
 | **Arrowpoint Investment Partners** | Cybersecurity and GRC Intern (Security Analyst) - Singapore · Internship | Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503992422) |
-| **KPMG Singapore** | Consulting, Cyber Transformation \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480341025) |
-| **Mercari, Inc.** | Class of 2028, 28卒対象 / Software Engineer Internship - Mercari Group · Internship | Minato, Tokyo, Japan | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4375628884) |
-| **Mercari, Inc.** | Class of 2028 / Security Engineer Internship- Mercari Group · Internship | Minato, Tokyo, Japan | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4407185352) |
-| **Bybit** | Java Backend Development Intern - Monitoring Platform · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502934802) |
-| **AITG** | AI / Tech Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503307709) |
-| **Bybit** | Infrastructure Operations Intern · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502946371) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-8.md)   ·   9 / 21   ·   [Next](asia-10.md)

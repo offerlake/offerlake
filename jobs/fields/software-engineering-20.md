@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-19.md)   ·   20 / 21   ·   [Next](software-engineering-21.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sim&amp;Cure** | Stage - Full Stack Web Developer H/F · Internship | Montpellier, Occitanie, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494540770) |
+| **Inetum** | Développeur Full Stack Java / Angular junior (H/F) · Entry level | Rennes, Brittany, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494555050) |
+| **LUSIS** | Ingénieur de Projet Informatique Junior H/F · Entry level | Brest, Brittany, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495915817) |
+| **Averna Powered by Spherea** | STAGE Développeur Logiciel Python Qt (H/F) · Internship | Toulouse, Occitanie, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496337971) |
+| **Diehl Aviation** | Stage - Développeur applications métiers et automatisation des processus (H/F) · Internship | Colomiers, Occitanie, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494918946) |
 | **UN Environment Programme** | Associate Programme Management Officer, P2 · Entry level | Paris, Île-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496360071) |
 | **GE HealthCare** | Stagiaire ingénieur(e) de recherche &amp; développement - Modèle génératif agentique : Assistant virtuel d'intégration · Internship | Buc, Île-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496375104) |
 | **Memority** | Stagiaire Support Logiciel IAM · Internship | Puteaux, Île-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494520486) |
@@ -91,10 +96,5 @@
 | **Thundertribes** | Full-stack Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494282196) |
 | **robotservices** | SI &amp; Software Engineering Intern \| India 🇮🇳 · Internship | India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495395415) |
 | **Criclive.in** | App Developer Intern · Internship | Janakpuri, Delhi, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494276873) |
-| **ARTIQULUS TECHNOLOGIES PVT LTD** | Full Stack Engineer Internship Role · Internship | Pune Division, Maharashtra, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494279449) |
-| **RemissionRoute** | Mobile App Development Intern · Internship | Greater Bengaluru Area, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495399549) |
-| **Bhawani Estates** | Junior Developer · Entry level | Mumbai, Maharashtra, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494244699) |
-| **Generac** | Software QA Engineer I · Entry level | Ramban, Jammu &amp; Kashmir, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463305970) |
-| **Harmonic** | Junior C++ Engineer · Entry level | Bengaluru, Karnataka, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4434985321) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-19.md)   ·   20 / 21   ·   [Next](software-engineering-21.md)

@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-835 listings   ·   Updated 29 December 2026
+839 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-2.md)   ·   3 / 10   ·   [Next](data-science-analytics-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Allphins** | Data Scientist (H/F) - Core platform - Stage 6 mois (stage de fin d'études) · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504065810) |
+| **Bel** | STAGE - Data Scientist (H/F/X) - ASAP · Internship | Suresnes, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487177491) |
+| **Parfums Christian Dior** | Stage - Data Scientist - Mars 2027 · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488848444) |
+| **CHANEL** | Stage - Data Scientist - Parfums Beauté - H/F/X - Mars 2027 · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031692) |
 | **Servier France** | Stage Data Scientist (H / F) · Internship | Suresnes, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504846249) |
 | **AXA en France** | Data Scientist (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503111764) |
 | **Natixis Investment Managers** | Data Scientist Junior - CDD H/F · Entry level | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474058620) |
@@ -92,9 +96,5 @@
 | **Criteo** | Product Data Scientist Intern · Internship | Paris, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504143009) |
 | **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) - Massy · Internship | Paris, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504143629) |
 | **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) - Rennes · Internship | Massy, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504150462) |
-| **GEODIS** | Stagiaire Data Scientist H/F · Internship | Levallois-Perret, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502926985) |
-| **Neoplants** | Data Scientist / Engineer Intern · Internship | St.-Ouen, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502956241) |
-| **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) - Massy · Internship | Massy, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504156252) |
-| **GRDF** | STAGE - Data Analyst - Power BI · Internship | Châtenoy-Le-Royal, Bourgogne-Franche-Comté, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503989638) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-2.md)   ·   3 / 10   ·   [Next](data-science-analytics-4.md)

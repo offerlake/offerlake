@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-6.md)   ·   7 / 21   ·   [Next](asia-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sea** | Intern, Data Analyst · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506152124) |
+| **Lenovo** | Business Analytics Intern · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488665542) |
+| **Stripe** | Financial Data Analyst Intern, Technical Operations · Internship | Singapore | 2026-12-24 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8186442) |
+| **TikTok** | Data Warehouse Engineer Intern (Data Platform, TikTok LIVE) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504901637) |
+| **TikTok** | Data Warehouse Engineer Intern (Data Platform, TikTok PGC) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504695882) |
+| **Jurong Port** | Intern, AI Engineer · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4294452285) |
 | **TikTok** | Data Engineer Graduate (Monetization Data) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504908366) |
 | **TikTok** | Data Warehouse Engineer Graduate (Data Platform, TikTok PGC) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504904547) |
 | **TikTok** | Data Warehouse Engineer Graduate (Data Platform, TikTok User Growth) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504905509) |
@@ -90,11 +96,5 @@
 | **Futu Holdings Limited** | 2027 Fresh Grad Hire - Intelligent R&amp;D and Operations Platform Engineer · Entry level | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503559494) |
 | **AXA Hong Kong and Macau** | (Associate) Data Science Analyst- Fresh Graduates are welcome · Entry level | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494100676) |
 | **WeLab Bank** | WeLab Bank - Intern, GBA Programme · Internship | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504674698) |
-| **FDM Group** | IT Production Engineering Graduate Programme (Feb 2027 Start Date) · Graduate program | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487675867) |
-| **Hays** | Cybersecurity Specialist (CTI), Open to Fresh Graduates · Entry level | Kowloon, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505917220) |
-| **MeeTri Infotech** | MERN Stack Developer Internship in Noida · Internship | Noida, Uttar Pradesh, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505123397) |
-| **Curriculum Associates** | Intern (Software Engineer) · Internship | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503108576) |
-| **Criclive.in** | Java Software Engineer Intern · Internship | Patna, Bihar, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503186825) |
-| **biolab.run** | Software Engineer Intern · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504023637) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-6.md)   ·   7 / 21   ·   [Next](asia-8.md)

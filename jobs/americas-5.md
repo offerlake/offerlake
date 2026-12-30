@@ -1,11 +1,19 @@
 # Americas
 
-677 listings   ·   Updated 29 December 2026
+684 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | Sales Trainee · Entry level | Harrisburg, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017029) |
+| **Red Bull** | Sales Trainee - Bronx, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017018) |
+| **Red Bull** | Community Manager Intern · Internship | Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166938826) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166750650) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166717687) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166692502) |
+| **Red Bull** | Sales Trainee · Entry level | Dover, NH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166515854) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166437665) |
 | **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166436920) |
 | **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166438809) |
 | **Red Bull** | Sales Trainee · Entry level | Irwindale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166298160) |
@@ -88,13 +96,5 @@
 | **Sierra** | Strategist, Agent Development (MBA Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/6c3fa1ef-5eea-4afc-967e-2d3bb920ad96) |
 | **Epic Games** | AI Programmer Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) |
 | **Epic Games** | Level Design Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) |
-| **Epic Games** | Machine Learning Intern · Internship | Montreal,Quebec,Canada | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
-| **Epic Games** | Player Marketing Intern (MBA) · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004) |
-| **Roblox** | \[2027\] Analytics Data Product Intern · Internship | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
-| **Roblox** | \[2027\] Engine Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
-| **Roblox** | \[2027\] Frontend Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
-| **Roblox** | \[2027\] Machine Learning Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
-| **Roblox** | \[2027\] Security Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
-| **Roblox** | \[2027\] Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-4.md)   ·   5 / 8   ·   [Next](americas-6.md)

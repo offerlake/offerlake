@@ -1,11 +1,92 @@
 # Other
 
-861 listings   ·   Updated 29 December 2026
+941 listings   ·   Updated 30 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-7.md)   ·   8 / 10   ·   [Next](other-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-7.md)   ·   8 / 11   ·   [Next](other-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Werkstudent Business Unit Controlling (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268419) |
+| **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
+| **Bosch Group** | Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- &amp; Lenksysteme Vehicle Motion (w/m/div) · Working student | Abstatt, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226829) |
+| **Bosch Group** | Development Engineer Smart Start · Internship | Manisa, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168224668) |
+| **Bosch Group** | Jogi gyakornok · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220892) |
+| **Bosch Group** | Praktikum im Bereich Bosch Classic · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168218874) |
+| **Bosch Group** | Demand planning intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168200619) |
+| **Bosch Group** | Pflichtpraktikum im Konzerncontrolling · Internship | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168193939) |
+| **Bosch Group** | Werkstudent im Bereich Ramp-Up und Produktbetreuung (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168185719) |
+| **Endava** | Junior Service Desk Analyst · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000167589710) |
+| **Endava** | Endava Internship Opportunities · Internship | Kuala Lumpur, Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165217469) |
+| **Intuitive** | Reinforcement Learning Engineer Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Mumbai, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168239479) |
+| **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
+| **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Chandigarh, CH, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165945660) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Ahmedabad, GJ, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165724739) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Kolkata, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165684569) |
+| **Intuitive** | Junior Import-Export Coordinator · Entry level | Parvomay, BULGARIA, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165256112) |
+| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
+| **Intuitive** | Learning Experience Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000162406479) |
+| **MAZARS** | AMOA SIRH Junior 2026-27 - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000163707778) |
+| **MAZARS** | Forvis Mazars Avocats - Stage de fin d'études - Mobilité internationale et fiscalité individuelle– Début 2027 - Lyon - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158493129) |
+| **MAZARS** | Stage final élève/avocat - Droit Fiscal - 26/27 - F/H · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000153786144) |
+| **MAZARS** | Stagiaire chargé de projets RSE – Septembre 2026 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000147468599) |
+| **Alan** | CEO Founder Associate - Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/9c4eb7ab-2297-4981-ac31-ef57a349f9c9) |
+| **Alan** | General Secretary Associate intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/142ad7db-6962-43d9-90f7-b69f0b66261f) |
+| **Alan** | CTO Founder Associate - internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16) |
+| **Match Group** | Product Internship · Internship | Ghent, Belgium | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1) |
+| **2K** | Junior Game Capture Artist · Entry level | Los Angeles, California, United States; Novato, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/2k/jobs/8225674003) |
+| **AppLovin** | Creator Operations Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
+| **Coinbase** | Payment Risk Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
+| **Coinbase** | Policy Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
+| **MongoDB** | 2027 - Tax Intern, New York City · Internship | New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462947) |
+| **Robinhood** | Capital Markets Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
+| **Robinhood** | Corporate Systems Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
+| **Robinhood** | Crypto Partnership Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) |
+| **Robinhood** | Enterprise Risk Management Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
+| **Robinhood** | External Affairs Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) |
+| **Robinhood** | Government Affairs Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
+| **Robinhood** | Investor Relations Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
+| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
+| **Robinhood** | Product Regulatory and Privacy Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
+| **SpaceX** | Apprentice Controls Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8676188002?gh_jid=8676188002) |
+| **SpaceX** | Jr. Sous Chef · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8875741002?gh_jid=8875741002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Bastrop) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994505002?gh_jid=8994505002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Starbase) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994503002?gh_jid=8994503002) |
+| **SpaceX** | Machining Technician (Starlink) - Entry Level · Entry level | Woodinville, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002) |
+| **SpaceX** | NDE Inspector Trainee (Starship) - Temporary · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731136002?gh_jid=8731136002) |
+| **SpaceX** | New Graduate Engineer, Chemical &amp; Materials - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) |
+| **SpaceX** | New Graduate Engineer, Civil/Structural (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731991002?gh_jid=8731991002) |
+| **SpaceX** | New Graduate Engineer, GNC- '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
+| **SpaceX** | New Graduate Engineer, Launch &amp; Test (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002) |
+| **SpaceX** | New Graduate Engineer, Power Generation (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002) |
+| **SpaceX** | New Graduate Engineer, Propulsion (Raptor) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) |
+| **SpaceX** | New Graduate Engineer, Propulsion (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002) |
+| **SpaceX** | New Graduate Engineer, Starship Components · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002) |
+| **SpaceX** | Propulsion Engineer, Stage Systems (Starship) · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8901004002?gh_jid=8901004002) |
+| **SpaceX** | Spring 2027 Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002) |
+| **SpaceX** | Spring 2027 Graduate Engineer Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002) |
+| **SpaceX** | Spring 2027 Silicon Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) |
+| **SpaceX** | Summer 2027 Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002) |
+| **SpaceX** | Summer 2027 Graduate Engineer Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002) |
+| **SpaceX** | Summer 2027 Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) |
+| **SpaceX** | Summer 2027 Silicon Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) |
+| **SumUp** | Junior Credit Management Analyst w/ German · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8899634002?gh_jid=8899634002) |
+| **SumUp** | SumUp Next - Estágio em FP&amp;A · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8907468002?gh_jid=8907468002) |
+| **SumUp** | SumUp Next - Estágio em Operações · Internship | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8969828002?gh_jid=8969828002) |
+| **SumUp** | SumUp Next - FP&amp;A Intern · Internship | Santiago, Chile | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8931718002?gh_jid=8931718002) |
+| **ALTEN** | Ingénieur méthodes produit (H/F) · Internship | Étrelles, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168481310) |
+| **ALTEN** | Junior Inbetriebnahmeingenieur IQ (all gender) · Entry level | Berlin, BE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168478375) |
+| **ALTEN** | Junior Gas Turbine Performance Engineer · Entry level | Derby, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168472341) |
+| **CERN** | Junior Materials Engineer (HSE-OHS-2026-261-GRAE) · Entry level | Geneva, GENEVA, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000162291952) |
+| **CERN** | Short Term Internship 2027 - Administration · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159634601) |
+| **CERN** | Short Term Internship 2027 - Health, Safety, Environment &amp; Sustainability · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159633159) |
+| **CERN** | Short Term Internship 2027 - Experimental Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159619519) |
+| **CERN** | Short Term Internship 2027 - Applied Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159422712) |
+| **CERN** | Early Career Professionals - Technical Field – Spontaneous Applications · Entry level | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000139041215) |
+| **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
+| **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
 | **Delivery Hero** | Q-Commerce Intern · Internship | Bishkek, , Kyrgyzstan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499248) |
 | **Delivery Hero** | Intern, Paid Social &amp; Paid Search · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168167322) |
 | **Delivery Hero** | Junior Occupational Health and Safety · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451674) |
@@ -15,86 +96,5 @@
 | **Delivery Hero** | Intern, FBS (O2C Processes) · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165901939) |
 | **Delivery Hero** | Intern, People Partner · Internship | Bangsar South, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165689344) |
 | **Delivery Hero** | Intern, Workplace · Internship | Phnom Penh, Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164291270) |
-| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
-| **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
-| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
-| **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
-| **Eurofins** | Stage - Chef de projets (H/F) - Sainte-Croix-en-Plaine (68) · Internship | Sainte-Croix-en-Plaine, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896329) |
-| **JYSK** | Vendeur Alternant (H/F) - CDI · Apprenticeship | Saint Pierre du Mont, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169099680) |
-| **JYSK** | Store Manager Trainee · Entry level | Menen, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168735558) |
-| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Ludwigshafen (18 Std) · Working student | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168713509) |
-| **JYSK** | Store Manager Trainee (a) 100% für die Region Limmattal/Aargau · Entry level | Limmattal, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168491259) |
-| **JYSK** | Store Manager Trainee · Entry level | Utrecht, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168002309) |
-| **JYSK** | Store Manager Trainee · Entry level | Weert, LI, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167888499) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Alzenau · Internship | Alzenau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874240) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Ludwigshafen am Rhein · Internship | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167873074) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bad Neustadt · Internship | Bad Neustadt an der Saale, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874069) |
-| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167669889) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Oppenheim · Internship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167650249) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bensheim · Internship | Bensheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167648095) |
-| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
-| **JYSK** | Stage Retail · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167615319) |
-| **JYSK** | Stage Retail · Internship | Kampen, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167477259) |
-| **JYSK** | Store Manager Trainee · Entry level | Lebbeke, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167417922) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Neustadt an der Weinstraße · Internship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167406639) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Crailsheim · Internship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167405391) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Schlüchtern · Internship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404474) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Offenbach am Main · Internship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167402314) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Speyer · Internship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404709) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Weinheim · Internship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167404218) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Oppenheim · Apprenticeship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401336) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Neustadt an der Weinstraße · Apprenticeship | Neustadt an der Weinstraße, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167401061) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Mutterstadt · Apprenticeship | Mutterstadt, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400684) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Würzburg · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167400319) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Eschborn · Apprenticeship | Eschborn, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167399679) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Hanau · Apprenticeship | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395152) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Bad Rappenau · Apprenticeship | Bad Rappenau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397754) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Crailsheim · Apprenticeship | Crailsheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167397249) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schlüchtern · Apprenticeship | Schlüchtern, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167395949) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Kitzingen · Apprenticeship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393540) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Offenbach · Apprenticeship | Offenbach am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167394189) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Gelnhausen · Apprenticeship | Gelnhausen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167393339) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Öhringen · Apprenticeship | Öhringen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389614) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Speyer · Apprenticeship | Speyer, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390195) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Schwäbisch Hall · Apprenticeship | Schwäbisch Hall, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167390393) |
-| **JYSK** | AUSBILDUNG VERKÄUFER/IN (M/W/D) – Weinheim · Apprenticeship | Weinheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167389004) |
-| **Red Bull** | Red Bull Student Marketeer - FUMEC · Internship | Belo Horizonte, MG, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169120555) |
-| **Red Bull** | Praktikum Kommunikation Red Bull Österreich · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168209430) |
-| **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
-| **Red Bull** | Working Student Knowledge Management · Working student | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167881339) |
-| **Red Bull** | Internship International Revenue Management · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167861290) |
-| **Red Bull** | 2027 Internship, Summer - Control Room Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524060) |
-| **Red Bull** | 2027 Internship, Summer - Event Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167524519) |
-| **Red Bull** | 2027 Internship, Summer - RBII Team Analysis · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
-| **Red Bull** | Internship Project- and Portfoliomanagement · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167508109) |
-| **Red Bull** | 2027 Internship, Summer - Academy Strength &amp; Conditioning · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090879) |
-| **Red Bull** | 2027 Internship, Summer - RDS Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090869) |
-| **Red Bull** | Internship International Category · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165305179) |
-| **Red Bull** | Internship Transactional Data &amp; Process Development · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164750379) |
-| **Red Bull** | Internship International Q-Commerce · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164306409) |
-| **Ubisoft** | Stage - 6 mois - Level Artist (F/H/NB) \[AAA Project\] - Janvier 2027 · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163854970) |
-| **Ubisoft** | Junior 2D Artist · Entry level | Da Nang, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163140529) |
-| **Ubisoft** | Level Artist Assistant - Stage 6 mois (F/M/NB) · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000155698619) |
-| **Ubisoft** | Junior QC Specialist (PC Requirements Team) · Entry level | Odesa, Odesa Oblast, Ukraine | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000136462818) |
-| **Ubisoft** | Junior QC Specialist (PC Requirements Team) · Entry level | Kyiv, Kyiv city, Ukraine | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000136457501) |
-| **Brevo** | CSR &amp; Philanthropy Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/brevo/4eae3061-4509-4af2-9cfd-9247aefb6180) |
-| **Sierra** | APX (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) |
-| **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
-| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
-| **Wayve** | Intern, FORGE · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) |
-| **Canonical** | Junior Ads Specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6642933) |
-| **Canonical** | Junior Campaign Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6492597) |
-| **Canonical** | Junior Linux Kernel Engineer - Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5370815) |
-| **Canonical** | Junior Project Manager · Entry level | Home Based - Americas; Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5861481) |
-| **Epic Games** | Level Design Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) |
-| **HelloFresh** | Junior Facility Employee (f/m/x) · Entry level | Bleiswijk, South Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8128063?gh_jid=8128063) |
-| **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
-| **Waymo** | 2027 Summer Intern, MBA, Operations Planning · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8165014) |
-| **Samsara** | Collections Analyst I · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610) |
-| **Avery Dennison** | Internship: Chemical/Polymer Engineering · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000164239475) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-7.md)   ·   8 / 10   ·   [Next](other-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-7.md)   ·   8 / 11   ·   [Next](other-9.md)

@@ -1,6 +1,6 @@
 # Singapore
 
-400 listings   ·   Updated 29 December 2026
+400 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](singapore-4.md)   ·   5 / 5
 

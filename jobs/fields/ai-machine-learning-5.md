@@ -1,11 +1,18 @@
 # AI & Machine Learning
 
-1,330 listings   ·   Updated 29 December 2026
+1,337 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-4.md)   ·   5 / 15   ·   [Next](ai-machine-learning-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Epic Brands** | Praktikum AI Software Engineer im eCommerce (m/w/d) · Internship | Berlin, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502879318) |
+| **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - Robotik &amp; Computer Vision (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479387359) |
+| **Vidia Equity** | AI Intern (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502879416) |
+| **Würth Deutschland** | Praktikum Qualitätssicherung - Data Analytics &amp; KI (Abschlussarbeit möglich) (m/w/d) · PFE | Künzelsau, Baden-Württemberg, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479396030) |
+| **BMW Group** | Praktikant Computational Design und KI-gestützte Designprozesse (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502873601) |
+| **BCG Platinion** | AI Associate (all genders) - BCG Platinion · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435540994) |
+| **BCG Platinion** | AI Associate (all genders) - BCG Platinion · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435548722) |
 | **BCG Platinion** | Visiting Associate - AI Tech Consulting (all genders) - BCG Platinion · Entry level | Hamburg, Hamburg, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4434652174) |
 | **WayNew** | Stage AI &amp; Data Science · Internship | Amsterdam, North Holland, Netherlands | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504800197) |
 | **Jobster** | Junior AI Specialist Apeldoorn - Uitzendbureau.nl · Entry level | Apeldoorn, Gelderland, Netherlands | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503693520) |
@@ -89,12 +96,5 @@
 | **Banca Sella** | Conversational AI - Internship · Internship | Milan, Lombardy, Italy | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502992816) |
 | **Accenture Italia** | Junior Software Engineer AI Enabled · Entry level | Naples, Campania, Italy | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502958875) |
 | **ION** | AI Engineer - Graduate Development Program · Entry level | Trento, Trentino-Alto Adige, Italy | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4415397250) |
-| **Renault Group** | PFE27- Modernization of DDT Applications &amp; AI H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486777354) |
-| **Renault Group** | PFE27 - Smart factory test campaign automation using AI H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487323272) |
-| **Stellantis Middle East &amp; Africa** | IT Data &amp; AI Intern - PFE · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502542754) |
-| **MediNex Workforce** | Machine Learning Intern · Internship | India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502443765) |
-| **Amelia It Services** | AI Developer Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504335051) |
-| **Garena** | AI Engineer Intern (Model &amp; Product Evaluation) · Internship | Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479088052) |
-| **AITG** | AI / Tech Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503307709) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-4.md)   ·   5 / 15   ·   [Next](ai-machine-learning-6.md)

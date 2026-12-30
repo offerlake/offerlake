@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-835 listings   ·   Updated 29 December 2026
+839 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 10   ·   [Next](data-science-analytics-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Internship in International Mobility - Digitalization &amp; Analytics · Internship | Bayan Lepas, Pulau Pinang, Malaysia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169352509) |
+| **Old Mutual South Africa** | Junior Data Scientist · Entry level | Pinelands, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507083313) |
+| **Athora Netherlands** | Werkstudent Pricing &amp; Data Analytics · Working student | Amsterdam, Noord-Holland, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598) |
+| **Parsons Corporation** | Data Science Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507070740) |
 | **Bosch Group** | \[QMM\] Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) |
 | **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
 | **Motorola Solutions** | Junior Chemical Data Analyst · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498289169) |
@@ -92,9 +96,5 @@
 | **S&amp;P Global** | Summer Intern - Client Analytics and Insights \| Totem · Internship | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505212179) |
 | **Deluxe** | Junior Data Scientist · Entry level | England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505975785) |
 | **CHANEL** | Stage - Assistant(e) Chef de Projet Digital Analytics (H/F/X) - Mode – Janvier/Février 2027 · Internship | Paris, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504999719) |
-| **Metyis** | Data Science Associate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462927153) |
-| **Kraft Heinz** | Data Analyst Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489022477) |
-| **HP** | Business Intelligence &amp; Data Analytics Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506193479) |
-| **The HEINEKEN Company** | Business Intelligence Trainee Off Trade · Entry level | Sesto San Giovanni, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481107021) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 10   ·   [Next](data-science-analytics-2.md)

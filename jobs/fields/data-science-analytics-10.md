@@ -1,11 +1,15 @@
 # Data Science & Analytics
 
-835 listings   ·   Updated 29 December 2026
+839 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-9.md)   ·   10 / 10
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Metyis** | Associate Data Scientist · Entry level | Bengaluru, Karnataka, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479346046) |
+| **Inspot IT** | Data Analyst Intern (Junior/Fresher) · Internship | India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495389879) |
+| **CBTS** | Jr Data Analyst - Data Visualization · Entry level | Chennai, Tamil Nadu, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479385078) |
+| **Baker Hughes** | Intern - Modelling and Data Analytics - 2027 · Internship | Farnborough, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495834494) |
 | **CEA** | Stage Bac+4/5 – Développement Angular, ASP .net core, openAPI et Business Intelligence · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486998978) |
 | **Decathlon Digital** | Stage Data Scientist - Forecast &amp; Foundation Models (f/h/d) · Internship | Villeneuve-D’Ascq, Hauts-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495351040) |
 | **Renault Canteleu** | Data Science - Bac+5 - Stage (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495823561) |

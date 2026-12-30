@@ -1,11 +1,25 @@
 # Human Resources
 
-171 listings   ·   Updated 29 December 2026
+185 listings   ·   Updated 30 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](human-resources.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](human-resources.md)   ·   2 / 3   ·   [Next](human-resources-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Auto1Group** | Talent Acquisition Internship (m/w/d) · Internship | HQ Berlin - Bergmannstr 214\|Bergmannstr | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/auto1group/talent-acquisition-internship-hq-berlin-bergmannstr-214bergmannstr-302610) |
+| **ENTER BV** | Trainee Recruitment &amp; Marketing · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373578) |
+| **AXA** | HR &amp; Communication Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492063154) |
+| **Beobank NV/SA** | Junior commercial talent · Entry level | Tienen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507023302) |
+| **Unit4** | People Experience Advisor Intern · Internship | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498568159) |
+| **VNTRS** | Praktik - AI Sales VT 2027 och HR 2027 · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505577164) |
+| **Zutari** | Junior Civil Engineer (Geometric, Roads &amp; Highways Design) \| Talent Pool Expression of Interest · Entry level | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490583544) |
+| **SOQUIBAT** | Chargé(e) RH Junior · Entry level | Tunisia | 2026-12-29 | [Keejob ↗](https://www.keejob.com/offres-emploi/250466/charg%C3%A9e-rh-junior) |
+| **Bitdeer (NASDAQ: BTDR)** | AI Engineering Graduate Talent Trainee · Entry level | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445707494) |
+| **Bitdeer (NASDAQ: BTDR)** | AI Engineering Graduate Talent Trainee · Entry level | Penang, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445704496) |
+| **Continental** | HR Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168557553) |
+| **Continental** | Praktikum - HR Ausbildung, Recruiting &amp; Personalentwicklung - REF98048S · Internship | Korbach, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637023) |
+| **Continental** | Mandatory Internship – People and Culture Development / Learning Team - REF101402T · Internship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167394105) |
+| **Continental** | Internship HR Systems (8h) · Internship | Timișoara, TM, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166292699) |
 | **Continental** | Product and Training Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000162460270) |
 | **Continental** | 2027 Internship - Human Resources (Hoosier Racing Tire) · Internship | Plymouth, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000160211959) |
 | **Egis Group** | Stage Analyste Compensation &amp; Benefits F/H · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165727190) |
@@ -82,10 +96,5 @@
 | **EY** | EY GDS Poland NextGen Talent Internship - Junior Python Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498800149) |
 | **EY** | EY GDS Poland NextGen Talent Internship - Junior .Net Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498581629) |
 | **EY** | EY GDS Poland NextGen Talent Internship - Junior AI Automation Developer · Internship | Katowice, Śląskie, Poland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498580655) |
-| **AXA en France** | Stagiaire - Data Scientist -Soft Retraining et recalibration de modèles machine learning actuariels F/H · Internship | Suresnes, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495720486) |
-| **Cyber Security Agency of Singapore (CSA)** | Workforce &amp; Strategic Partnerships Division (SG Cyber Talent) Intern, CSA · Internship | Singapore, Singapore | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494854555) |
-| **Aon** | Aon Graduate Programme 2027 - Talent Advisory Consulting · Graduate program | London, England, United Kingdom | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480173768) |
-| **OCBC** | Internship: Group Human Resources, AI Development, Microsoft Copilot Studio \[Jan to Jun 2027\] · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487702874) |
-| **Intel** | Graduate Talent (Software Enabling Engineer) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495026700) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](human-resources.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](human-resources.md)   ·   2 / 3   ·   [Next](human-resources-3.md)

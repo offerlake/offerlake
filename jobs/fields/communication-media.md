@@ -1,11 +1,13 @@
 # Communication & Media
 
-37 listings   ·   Updated 29 December 2026
+39 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AstraZeneca** | Junior Internal Communications Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506233326) |
+| **QN Media** | Junior Social Media Editor · Entry level | Greater Milan Metropolitan Area, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507054028) |
 | **International Federation of Red Cross and Red Crescent Societies - IFRC** | Junior Consultant, Communications and Digital Network Engagement · Entry level | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501089564) |
 | **Svea Solar** | Praktik - Social media &amp; community · Internship | Bromma, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506646340) |
 | **bamtoo GmbH** | Werkstudent:in Social Media &amp; Creator Management (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/werkstudentin-social-media-creator-management-berlin-362652) |

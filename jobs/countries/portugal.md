@@ -1,11 +1,28 @@
 # Portugal
 
-198 listings   ·   Updated 29 December 2026
+215 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](portugal-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Eurofirms Group \| People first** | Estágio Recrutamento &amp; Seleção (m/f) – Porto · Internship | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507073094) |
+| **QUANTEAM - Portugal (RAINBOW PARTNERS Group)** | Talent Acquisition - Internship IEFP · Internship | Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504706616) |
+| **Boston Consulting Group (BCG)** | HR Shared Services Intern - Spanish Speaker · Internship | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490606273) |
+| **BNP Paribas** | Recruitment and Talent Sourcing Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694559) |
+| **Laboratórios Atral, S.A.** | Estágio Curricular Recursos Humanos - Comunicação Interna e Cultura Organizacional M/F · Internship | Vila Franca De Xira, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504299884) |
+| **Marriott International** | HR Trainee - Estágio Curricular · Internship | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506253960) |
+| **BNP Paribas CIB** | Finance Capital Markets Products Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507069513) |
+| **Ytech** | Junior - Técnico/a de Tesouraria · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083230) |
+| **Oliveira, Reis &amp; Associados, SROC, Lda.** | Auditor Júnior - Lisboa · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025768) |
+| **BNP Paribas CIB** | COO - BM US Global Markets Trainee Academy · Entry level | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507067539) |
+| **BNP Paribas** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507055711) |
+| **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418823867) |
+| **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418835524) |
+| **BNP Paribas** | COO - BM US Global Markets Trainee Academy · Entry level | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507067133) |
+| **Emma – The Sleep Company** | Marketing Intern · Internship | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505568693) |
+| **Nestlé** | E-Content Account Junior Specialist · Entry level | Linda-A-Velha, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507327202) |
+| **GuestWorld Lda** | Junior Digital Operations · Entry level | Porto Salvo, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506297087) |
 | **BNP Paribas CIB** | Recruitment and Talent Sourcing Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506801207) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498222848) |
 | **Danone** | HR Intern Portugal · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498238096) |
@@ -79,22 +96,5 @@
 | **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Lisbon, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110) |
 | **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 · Internship | Moscavide, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
 | **Natixis in Portugal** | Junior Reporting Officer \| SG · Entry level | Portugal, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259) |
-| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699077) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699129) |
-| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699079) |
-| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159154169) |
-| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto/Braga · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168770274) |
-| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168772689) |
-| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769869) |
-| **Veolia** | Técnico(a) de Manutenção AVAC - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769069) |
-| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168765057) |
-| **Veolia** | Chefe de Equipa de Manutenção - Porto · Internship | Leça do Balio, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168764960) |
-| **Veolia** | Assistente Comercial - Alverca · Internship | Alverca do Ribatejo, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168739111) |
-| **Veolia** | Técnico(a) de Manutenção Eletricista - Lisboa · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168717271) |
-| **Veolia** | Técnico(a) de Manutenção Polivalente - Cascais · Internship | Lisboa, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168714445) |
-| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168211489) |
-| **Veolia** | Eletricista Industrial - Loures · Internship | Loures, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621049) |
-| **Inetum** | Telecommunications &amp; Cybersecurity Operations \| Internship Program · Internship | Açores, Aveiro, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485388914) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](portugal-2.md)

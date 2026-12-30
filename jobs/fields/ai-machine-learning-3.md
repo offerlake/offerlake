@@ -1,11 +1,18 @@
 # AI & Machine Learning
 
-1,330 listings   ·   Updated 29 December 2026
+1,337 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-2.md)   ·   3 / 15   ·   [Next](ai-machine-learning-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Machine learning (F/H) · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464094112) |
+| **VINCI Energies** | Stage IA F/H F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505960940) |
+| **Caisse d'Epargne Languedoc-Roussillon** | Assistant chef de projets DATA/IA (H/F) - Stage · Internship | Montpellier, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495426293) |
+| **Sogeti** | Développeuse / Développeur IA - Stage · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489671134) |
+| **Dassault Systèmes** | STAGE - Ingénieur R&amp;D Generative IA Surfacique - Aix-en-Provence (F/H) · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464095148) |
+| **Thales** | STAGE - Ingénieur IA &amp; Développement Logiciel (H/F) · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481750647) |
+| **Thales** | STAGE – Développeur IA – H/F · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506174395) |
 | **Valeo** | Stagiaire Ingénieur(e) AI Safety - F/H · Internship | Créteil, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628949) |
 | **Mobility Care Group BV** | Junior AI Engineer · Entry level | Oosterhout, North Brabant, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505203427) |
 | **bol** | Stage AI-innovatie &amp; creatieve technologie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482066185) |
@@ -89,12 +96,5 @@
 | **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Deep learning et 3D (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464096105) |
 | **Framatome** | Stage - IA et optimisation du supportage des tuyauteries nucléaires par machine learning et calcul F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504486596) |
 | **Equancy \| Groupe EDG** | Stage AI Engineer – IA générative &amp; agentique – Paris – 1 500 €/mois \| 6 mois · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503501738) |
-| **Thales** | STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480975582) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464301072) |
-| **NAVAL GROUP** | STAGE - Développeur/développeuse outillage IA (H/F) · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503114464) |
-| **John Deere** | Praktikum im AI Software Engineering (m/w/d) · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488396622) |
-| **Capgemini Invent** | (Associate) Consultant Customer Data Science &amp; AI Strategy (w/m/d) · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503133258) |
-| **NXP Semiconductors** | AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504470162) |
-| **SPIEGEL-Gruppe** | Junior AI-Engineer /-Developer (m/w/d) · Entry level | Hamburg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503804326) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-2.md)   ·   3 / 15   ·   [Next](ai-machine-learning-4.md)

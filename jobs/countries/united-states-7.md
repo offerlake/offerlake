@@ -1,11 +1,16 @@
 # United States
 
-555 listings   ·   Updated 29 December 2026
+560 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-6.md)   ·   7 / 7
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Samsung Semiconductor** | Intern, AI System Architecture Research Scientist · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003) |
+| **Samsung Semiconductor** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) |
+| **Samsung Semiconductor** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003) |
+| **Samsung Semiconductor** | Intern, Compiler Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
+| **Samsung Semiconductor** | Intern, Generative AI Software Engineer · Internship | San Diego, California, United States (9868 Scranton) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 | **Samsung Semiconductor** | Intern, HBM Memory Architecture · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003) |
 | **Samsung Semiconductor** | Intern, LLM Inference Acceleration Architecture (MoE &amp; Attention–FFN Disaggregation) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003) |
 | **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) |

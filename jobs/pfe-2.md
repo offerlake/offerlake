@@ -1,11 +1,20 @@
 # PFE & thesis internships
 
-244 listings   ·   Updated 29 December 2026
+253 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](pfe.md)   ·   2 / 3   ·   [Next](pfe-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TRUMPF** | Praktikum oder Abschlussarbeit KI &amp; Datenfusion in der Laserapplikationsentwicklung (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473971975) |
+| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Secteur Public - Theodo GovTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506318948) |
+| **Wavestone** | Cloud : Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté ? (Stage de fin d'études) · PFE | Paris, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504222159) |
+| **WIRTGEN GROUP** | Bachelor- oder Masterthesis im Bereich Customer Support zum Thema "Entwicklung eines datenbasierten Konzepts zur Optimierung der Ersatzteilplanung" · PFE | Göppingen, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503873083) |
+| **UM6P - University Mohammed VI Polytechnic** | CBS - Postdoctoral Position, Artificial Intelligence Applied to Retrosynthesis Reaction Prediction · PFE | Morocco | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506320812) |
+| **Groupe Philippe Marraud** | STAGE PFE - IA Ingénieur H/F · PFE | Boé, Nouvelle-Aquitaine, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505928983) |
+| **Ateme** | Stage de fin d'études - Ingénieur(e) FullStack (Go/K8s/VueJS) · PFE | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487857478) |
+| **TKMS** | Abschlussarbeit / Pflichtpraktikum im Bereich: Entwicklung Software Simulationsumgebung (m/w/d) · PFE | Bremen, Bremen, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503830396) |
+| **ABB** | Thesis Work on Vision based adaptive latency aware Cloud-Fog contro · PFE | Västerås, Västmanland County, Sweden | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503830409) |
 | **AstraZeneca** | Thesis Work, 15 Credits (two students) - The 30% Challenge: Reinventing Industrial Maintenance with AI · PFE | Södertälje, Stockholm County, Sweden | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504474512) |
 | **Renault Group** | Stage PFE/PFA \| Process Engineering \| Bac+5 en préparation : Génie industriel / Génie mécanique / IA / Automatisme · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504491090) |
 | **Dashdoc** | End of studies Software Engineer Intern - Shippers Team - Paris · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504057608) |
@@ -87,14 +96,5 @@
 | **NXP Semiconductors** | Internship/Thesis – Signal Processing and AI for autonomous driving · PFE | Eindhoven, North Brabant, Netherlands | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491185352) |
 | **Banque Centrale Populaire - BCP** | STAGE PFE - Développement d'outils et automatisation (H/F) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500678641) |
 | **CA Immobilier** | Stage de fin d'études - Analyste Cybersécurité / SSI H/F · PFE | Montrouge, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499033141) |
-| **Wavestone** | Stage de fin d'études - Consultant.e Cybersécurité - Lyon · PFE | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497947009) |
-| **KOSTAL Group** | Masterarbeit im Bereich DevOps / Toolentwicklung · PFE | Dortmund, North Rhine-Westphalia, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500260587) |
-| **Volvo Group** | Master Thesis - AI &amp; Electromagnetic Simulation for RF Performance · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500278078) |
-| **HUBER+SUHNER** | PFE Intern –Design and Development of a Power BI Defect Dashboard (4-5 Months) · PFE | Sousse, Tunisia | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497920185) |
-| **SQLI** | Développeur Web Fullstack Angular / React / Node.js - Stage de fin d'études F/H · PFE | Levallois-Perret, IDF, France | 2026-12-08 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166017680) |
-| **SQLI** | Développeur Mobile - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-08 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166017189) |
-| **DEEP** | Stage de fin d’études – IA appliquée à l’observabilité et à la performance des bases de données F/H · PFE | Levallois-Perret, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497403435) |
-| **Advens** | STAGE PFE 2027 - Consultant Cybersécurité - GRC (F/H) - Lille · PFE | Lille, Hauts-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499857848) |
-| **Freudenberg Group** | Master Thesis in AI for fiber technologies (f/m/d) · PFE | Weinheim, Baden-Württemberg, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499877248) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](pfe.md)   ·   2 / 3   ·   [Next](pfe-3.md)

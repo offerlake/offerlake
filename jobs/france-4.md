@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Ubisoft** | Stage - 6 mois - Level Artist (F/H/NB) \[AAA Project\] - Janvier 2027 · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163854970) |
+| **Ubisoft** | Stage - 6 mois - Level Designer (F/H/NB) \[AAA Project\] - Janvier 2027 · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163855239) |
+| **Ubisoft** | Level Artist Assistant - Stage 6 mois (F/M/NB) · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000155698619) |
+| **Brevo** | CSR &amp; Philanthropy Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/brevo/4eae3061-4509-4af2-9cfd-9247aefb6180) |
+| **Brevo** | Forward Deployed Engineer Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae) |
+| **Kpler** | Product Analyst Intern – Price &amp; Transaction · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661) |
+| **Lemlist** | BDR intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06) |
+| **Palantir** | Deployment Strategist, Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) |
+| **Palantir** | Forward Deployed Software Engineer, Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a) |
+| **HelloFresh** | Delivery Operations Business Analyst Intern France et Benelux(M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/7741137?gh_jid=7741137) |
+| **HelloFresh** | Junior Supply Chain Planner (M/F/X) · Entry level | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8508746?gh_jid=8508746) |
 | **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
 | **Avery Dennison** | Graduate Program Européen – Opérations &amp; Production (H/F) · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) |
 | **Avery Dennison** | Graduate Program - Operations / Manufacturing · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169132979) |
@@ -85,16 +96,5 @@
 | **Crédit Agricole** | Stage - Data Scientist H/F · Internship | Montrouge, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482467713) |
 | **Danone** | INTERNSHIP - Quality &amp; Food Safety Data Analytics &amp; Digitalization - February 2027 - (W/M) · Internship | Gif-Sur-Yvette, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490158818) |
 | **Pfeiffer Vacuum+Fab Solutions** | Stage Ingénieur IA / Data Science (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482479955) |
-| **Thales** | STAGE - Ingénieur mathématiques appliquées : analyse topologique des données TDA pour la quantification de réseaux de neurones - F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482104177) |
-| **Stellantis** | Stage : Data Analytics &amp; Reporting · Internship | Poissy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472917415) |
-| **Mobilize Financial Services** | Data Analyst - Bac+5- Stage (H/F) · Internship | Fontenay-Sous-Bois, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497511720) |
-| **Stellantis** | STAGE : Purchasing Data Analyst · Internship | Poissy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472912584) |
-| **Thales** | STAGE - Gestion de la performance fournisseurs, Risques et Développement durable F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481566678) |
-| **TotalEnergies** | STAGE - Digitalisation et automatisation des processus supply par l’IA et la Power Platform H/F · Internship | Courbevoie, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498522599) |
-| **mc2i** | Stage l Consultant DATA / IA H/F · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4356649688) |
-| **Sogeti** | Développeuse / Développeur IA - Stage · Internship | Nantes, Pays De La Loire, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489668149) |
-| **Esker** | Stagiaire F/H – Développement d'outils IA pour le Support Technique - 6 mois · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497326128) |
-| **GE HealthCare** | Stage Benchmarking IA au sein l'équipe Générateur rayons-X · Internship | Buc, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497685015) |
-| **Thales** | STAGE – Ingénieur Développement d’un agent IA pour l’analyse d’événements GNSS – F/H · Internship | Toulouse, Occitanie, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480979319) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)

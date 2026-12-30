@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-14.md)   ·   15 / 15
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Extia** | STAGE de 6 mois - Ingénieur(e) Études et Développement vers l'IA (H/F) · Internship | Paris, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477210126) |
+| **Zefire AI** | Stage de fin d'études - AI Engineer · PFE | Paris, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495873336) |
+| **Thales** | STAGE - Ingénieur Développement d'Agents IA – F/H · Internship | Cholet, Pays De La Loire, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480354961) |
+| **MBDA** | Stage Logiciel : Automatisation d'autotests pour OS cybersécurisés F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472021714) |
+| **Thales** | Stage – Ingénieur Administration Système, Réseau et Sécurité - H/F · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488159251) |
+| **MBDA** | Stage Logiciel : Développement d'un outil de test d'API en Golang F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472024315) |
+| **Framatome** | Stage - Tests et logiciel embarqué pour l'inspection et caractérisation radiologique F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495327419) |
+| **EDF** | Stage - Tests et logiciel embarqué pour l'inspection et caractérisation radiologique F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496009689) |
+| **Thales** | STAGE - Ingénieur en développement d'une solution intelligente de suivi et d'analyse des tests de non-régression - F/H · Internship | Toulouse, Occitanie, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488410463) |
+| **Y STRATEGIE** | Stage PFE - Développeur Full Stack Go / Next.js - Paris, Station F · PFE | Paris, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495347775) |
+| **MBDA** | Stage Logiciel : Développement d'un outil de modélisation 3D F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469244142) |
 | **Atos** | Stage - Ingénieur Logiciel - Calcul et Restitution d'Orbites (F/H) · Internship | Toulouse, Occitanie, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477371960) |
 | **MKS Inc.** | Stagiaire Ingénieur Logiciel h/f · Internship | Beaune-La-Rolande, Centre-Val De Loire, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486247785) |
 | **Framatome** | Stage - Ingénieur Développement d'une plateforme logicielle pour l'IA appliquée aux CND F/H · Internship | Chalon-Sur-Saône, Bourgogne-Franche-Comté, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468789891) |

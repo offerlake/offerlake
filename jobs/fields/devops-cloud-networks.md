@@ -1,11 +1,14 @@
 # DevOps, Cloud & Networks
 
-514 listings   ·   Updated 29 December 2026
+517 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 6   ·   [Next](devops-cloud-networks-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SEB** | SEB Tech Trainee Programme 2027-28: Cloud Data Engineer \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298457) |
+| **AnyVan** | Junior DevOps Engineer · Entry level | City Of Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068872) |
+| **TheWify Technologies Pvt Ltd** | Junior Cloud / DevOps Engineer (GCP) · Entry level | India | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506838908) |
 | **Grainset Data** | Junior Data Platform Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505865389) |
 | **HEMERIA** | Stage: DevOps et processus CI/CD (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-devops-et-processus-ci-cd-f-h-16000-angouleme-259164) |
 | **Arup** | Graduate BIM Infrastructures - Dublin · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489756046) |
@@ -93,8 +96,5 @@
 | **ByteDance** | Site Reliability Engineer System Graduate (System Service Global (Infrastructure Engineering)) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474563019) |
 | **ByteDance** | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474544792) |
 | **A\*STAR - Agency for Science, Technology and Research** | Associate, Network Administration and Compliance · Entry level | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472704507) |
-| **SLB** | Cloud Software Engineer Intern (12 months) · Internship | Abingdon-On-Thames, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504224466) |
-| **targetjobs UK** | BGC &amp; Cantor 2027 UK Technology Summer Internship Programme - Infrastructure · Internship | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505241010) |
-| **Goldman Sachs** | Foundation Engineering - SRE Platforms - Site Reliability Engineer – Associate - London · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471346413) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 6   ·   [Next](devops-cloud-networks-2.md)

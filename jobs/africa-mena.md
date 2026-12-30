@@ -1,11 +1,51 @@
 # Africa & Middle East
 
-499 listings   ·   Updated 29 December 2026
+539 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 6   ·   [Next](africa-mena-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ODDO BHF** | Stagiaire RH · Internship | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506225292) |
+| **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
+| **Scatec ASA** | Junior Legal Counsel · Entry level | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880480) |
+| **KPMG au Maroc** | Consultant Junior – People Strategy &amp; Transformation F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495277441) |
+| **KADIRI MEDIA FLOW** | Stage pré-embauche rémunéré – Vidéaste (H/F) · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507044259) |
+| **Forvis Mazars Group** | Junior ERP Support Specialist (NetSuite ERP) · Entry level | Casablanca Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505092600) |
+| **Ecole Hassania des Travaux Publics (EHTP), Site Officiel** | Stagiaire Projet De Fin D’Études En Mathématiques Appliquées Et Calcul Scientifique · PFE | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507317294) |
+| **Percall Group** | STAGE PFE -Développeur java- (H/F) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505870462) |
+| **Lucid Motors** | Jr. Sealer Manual Application Autonomous Technician - PAINT · Entry level | Saudi Arabia | 2026-12-30 | [Employer ↗](https://lucidmotors.com/careers/search/5299405007?gh_jid=5299405007) |
+| **Breadfast** | Junior Category Manager · Entry level | Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048211) |
+| **IBM** | Data Engineer-Data Platforms-Databricks Internships · Internship | Giza, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505301672) |
+| **Amazon Web Services (AWS)** | Data Center Engineering Operations - 2027 Internship · Internship | Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048075) |
+| **Old Mutual South Africa** | Junior Data Scientist · Entry level | Pinelands, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507083313) |
+| **DHL Express** | IT Security Graduate (12-month FTC) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507081766) |
+| **Pursuit Aerospace** | Manufacturing Engineer I · Entry level | Tunis, Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474299473) |
+| **Hertz Maroc** | 📣 OFFRES DE STAGE \| Hertz Maroc 📣 · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507360765) |
+| **ALTEN MAROC** | Stagiaire UAT - Recette · Internship | Fez, Fès-Meknès, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505301460) |
+| **ALTEN** | Stagiaire UAT - Recette · Internship | Fez, Fès-Meknès, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505308243) |
+| **TE Connectivity** | Stagiaire PFE Système de Management de la Qualité · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507088063) |
+| **Deloitte** | Stage PFE contrôle de gestion sociale · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491192479) |
+| **AWLERS** | Architecte en bâtiment H/F junior – Rabat · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372000) |
+| **SEGULA Technologies** | Offre de stage – Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448469065) |
+| **PROMETEON TYRE GROUP** | Domestic Distribution Internship - Graduates · Internship | Alexandria, Alexandria, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505590248) |
+| **Hitachi Energy** | Intern · Internship | Cairo, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507077202) |
+| **Hitachi Energy** | Intern · Internship | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507065839) |
+| **Sheraton Hotels &amp; Resorts** | Engineer I · Entry level | Al Bahr Al Ahmar, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505809007) |
+| **Minapharm Pharmaceuticals** | Pharmacist Entry Level · Entry level | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506638354) |
+| **Vylor** | Safety Intern · Internship | Kroonstad, Free State, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505310202) |
+| **Amazon** | Graduate Shift Manager:in Raum Hamburg · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506882478) |
+| **Driven and Directed Limited** | Operations Intern · Internship | Osun State, Nigeria | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507351331) |
+| **Career Doctor** | Junior Architect · Entry level | Federal Capital Territory, Nigeria | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505351956) |
+| **MarketiQ agency** | Vidéaste junior à Monastir · Entry level | Monastir, Monastir, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505306845) |
+| **AnyVan** | Junior DevOps Engineer · Entry level | City Of Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068872) |
+| **Revolut** | Internship Programme 2027: Software Engineer (iOS) · Internship | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419092695) |
+| **Parsons Corporation** | Data Science Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507070740) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419304313) |
+| **Revolut** | Internship Programme 2027: Product Owner (Technical) · Internship | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418835490) |
+| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475060299) |
+| **DXC Technology** | ServiceNow Technical Consultant (Fresh Graduate) · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490689913) |
+| **Confidential Government** | System Analyst -Trainee · Entry level | Riyadh, Saudi Arabia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507026133) |
 | **Golden Ticket Advisors** | 🚀 GTA – Golden Ticket Advisors recrute un(e) Gestionnaire de Paie Junior à Tunis ! · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489446063) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Sfax, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589516) |
 | **Inetum** | Sujet 24 : Consultant SIRH Stagiaire · Internship | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811308) |
@@ -22,7 +62,7 @@
 | **BIOCODEX** | Stagiaire des Affaires Réglementaires · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465819345) |
 | **Games Station Commercial Brokers** | Localization &amp; Community Operations Intern · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505064377) |
 | **SEGULA Technologies** | Stagiaire RH · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431117960) |
-| **Inetum** | IT Talent Sourcer Junior (H/F) – Marché Français · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500719592) |
+| **Inetum** | IT Talent Sourcer Junior (H/F) – Marché Français · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500719592) |
 | **Deloitte** | Auditeur Junior H/F · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418518170) |
 | **Expleo Group** | PFE Finance 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496149007) |
 | **KPMG au Maroc** | Stagiaire Tax – GMS \| Stage PFE \| F/H · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505036177) |
@@ -56,45 +96,5 @@
 | **Genesys** | (Junior) Solution Consultant · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563699) |
 | **Network International** | Application Support Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506621026) |
 | **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |
-| **Choice Talents LTD** | NYSC Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005942) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Abuja, Federal Capital Territory, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498596381) |
-| **Social Savvy Mediapadi** | videographer intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507022202) |
-| **Choice Talents LTD** | Graduate Accounting Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005937) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Mombasa, Mombasa County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589535) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589530) |
-| **Kavak.com** | Business Intern – Marketing &amp; Finance · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504262491) |
-| **TotalEnergies** | Internship - Internal Control &amp; Finance Audits · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483107569) |
-| **Brevan Howard** | 2027 Summer Internship Program – Trading, Abu Dhabi · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465636282) |
-| **Hilton** | Finance Intern / Trainee · Internship | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506358122) |
-| **Tamara** | Merchant Acquisition Intern · Internship | Sharjah Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506636329) |
-| **Mace** | 2027 Graduate Programme - UAE · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489990090) |
-| **ByteDance** | Solution Architect Graduate (Enterprise Partnership And Solution-BytePlus) - 2027 Start · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475068035) |
-| **Baker Hughes** | Emerging Talent Trainee - Sales &amp; Commercial 2027 Opportunity · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506681988) |
-| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Junior Consultant, Communications and Digital Network Engagement · Entry level | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501089564) |
-| **Crewlia** | Human Data Manager, New Grad (Remote) · Entry level | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506894942) |
-| **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506634361) |
-| **Accertify, Inc.** | Early Talent &amp; Internships \| Talent Community · Internship | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506834484) |
-| **Crewlia** | Junior Transactional Attorney (Remote) · Entry level | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507000597) |
-| **JD.COM** | Talent Acquisition Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505855108) |
-| **JD.COM** | Talent Acquisition (JD YOUNG Internship Program) · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566965) |
-| **Procter &amp; Gamble** | P&amp;G LEADgen Internship Program 2027 (Jeddah) · Internship | Jiddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463067987) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Jiddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498592523) |
-| **UCC Holding** | Accountant (Fresh Graduate) · Entry level | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506171510) |
-| **Savills Middle East** | Savills Graduate Trainee - KSA · Graduate program | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490702884) |
-| **BlackRock** | 2027 Summer Internship Program - EMEA · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482427978) |
-| **Aajil \| عاجل** | Growth &amp; Operations Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845988) |
-| **Bayut KSA - بيوت السعودية** | Legal Coordinator (تدريب تعاوني) · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504730543) |
-| **Abdulaziz Alsuhayman Law Firm** | Trainee Lawyer · Entry level | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504727535) |
-| **ALTEN** | Stagiaire UAT - Recette · Internship | Fes, Fez-Meknès, Morocco | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000169252489) |
-| **Lucid Motors** | Jr. Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-29 | [Employer ↗](https://lucidmotors.com/careers/search/5300338007?gh_jid=5300338007) |
-| **SentinelFlow** | Marketing Intern · Internship | Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804197) |
-| **JTI** | SALES ANALYST INTERN · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497507558) |
-| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593732) |
-| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505803483) |
-| **SEGULA Technologies** | Campagne PFE 2026-2027 · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485636052) |
-| **Glovo** | Catalog Operations Intern Q-Commerce · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472143840) |
-| **IBM** | AI Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034839) |
-| **AtlaCyber** | Stagiaire · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506868004) |
-| **Alexandria Business Association- SME Project)** | Junior Red Team &amp; Penetration Testing Engineer · Entry level | Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803441) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 6   ·   [Next](africa-mena-2.md)

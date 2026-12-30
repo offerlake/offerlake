@@ -1,11 +1,22 @@
 # France
 
-1,304 listings   ·   Updated 29 December 2026
+1,315 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-5.md)   ·   6 / 15   ·   [Next](france-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | STAGE – Ingénieur logiciel QEMU – H/F · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481557943) |
+| **Niji** | Stage - Développeur Node.JS IA - F/H · Internship | Nantes, Pays De La Loire, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503558002) |
+| **Extia** | Développeur Java Junior (H/F) · Entry level | Metz, Grand Est, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4039342661) |
+| **CN Amirault - Recrutements Tech** | Développeur C++ Junior H/F (CNA-0388) · Entry level | Montpellier, Occitanie, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505926096) |
+| **SCC France** | Junior Agentic AI Engineer (H/F) · Entry level | Nanterre, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503503742) |
+| **Sopra Steria** | Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501329952) |
+| **Sogeti** | Développeuse / Développeur Fullstack - Stage · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4458146186) |
+| **TotalEnergies** | Stage – Développeur d’Application Interne H/F – AS 24 · Internship | Saint-Herblain, Pays De La Loire, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505428594) |
+| **SkillCorner** | Data Science Intern, American Football · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504668454) |
+| **Equancy \| Groupe EDG** | Stage Data Scientist — Paris/IDF – Gratification 1500€ \| 6 mois · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505431811) |
+| **Enedis** | Stage - Data Scientist F/H · Internship | Puteaux, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505428173) |
 | **Servier France** | Stage Data Scientist IA (H / F) · Internship | Suresnes, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505437375) |
 | **ENGIE** | Stagiaire Data Science · Internship | La Garenne-Colombes, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472714853) |
 | **Renaissance Fusion** | R&amp;D Engineering Intern: Optical Characterization &amp; Data Science W/M · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505940242) |
@@ -85,16 +96,5 @@
 | **ALTEN** | Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP · Internship | Sèvres, IDF, France | 2026-12-22 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168478253) |
 | **Magellan** | Stage - DevOps / Ingénierie Systèmes : automatisation, monitoring et IA (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505162837) |
 | **Outsight** | Platform Engineering Intern · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505117567) |
-| **NAVAL GROUP** | STAGE – Ingénieur Logiciel ou DevOps – Tests de robustesse (Fuzz &amp; Chaos Testing) H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503117287) |
-| **Capital Fund Management (CFM)** | Internship - Quant Platform : Infrastructure visualisation · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502898675) |
-| **Devoteam** | Stage - API Management, Event-Driven et IA Agentique · Internship | Levallois-Perret, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504010841) |
-| **SAP** | Stage: Développement de tests automatisés assistés par IA pour SAP Build Experience F/H · Internship | Levallois-Perret, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504056055) |
-| **GE HealthCare** | Stage Ingénieur(e) : Conception d’une infrastructure de tests intelligente et évolutive pour l’imagerie médicale · Internship | Buc, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504818716) |
-| **Aplim / EcoleDirecte** | Chargé de la Sécurité des Systèmes d'Information (H/F) – Stage · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505188693) |
-| **STMicroelectronics France** | STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H · Internship | Rousset, Provence-Alpes-Côte D'Azur, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505195569) |
-| **La Banque Postale** | Stage - Chargé.e de conformité Réglementaire en Cybersécurité - F/H · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504815942) |
-| **Thales** | Ingénieur Cybersécurité Junior – VOC (H/F) · Entry level | Élancourt, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505109983) |
-| **BrainPower** | Ingenieur Securite R&amp;D Junior · Entry level | Massy, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505103799) |
-| **MBDA** | Stage Logiciel : Développement d'outils Golang pour simulateurs F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472017895) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-5.md)   ·   6 / 15   ·   [Next](france-7.md)

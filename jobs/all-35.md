@@ -1,100 +1,100 @@
 # All opportunities
 
-8,523 listings   ·   Updated 29 December 2026
+8,720 listings   ·   Updated 30 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 95   ·   [Next](all-36.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 97   ·   [Next](all-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Stellantis** | Stage : Creative AI &amp; Generative Design · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472922244) |
-| **Thales** | STAGE – Ingénieur DevOps F/H · Internship | Brest, Brittany, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482751036) |
-| **Wavestone** | Stage de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux &amp; Workplace - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485004330) |
-| **MBDA** | Stage Logiciel : Détection d'emprunte OS moderne en mode boîte noire via le réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474765635) |
-| **VINCI Construction** | STAGE PREVENTION SECURITE - DIAGWAY F/H · Internship | Montigny-Le-Bretonneux, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492441014) |
-| **KNDS France** | lngénieur Gouvernance Cybersécurité de Systèmes Embarqués Junior F/H · Entry level | Versailles, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488941716) |
-| **BMW Group** | Praktikant Webentwicklung und Business Intelligence (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488527896) |
-| **mbi** | Praktikum / Abschlussarbeit Softwareentwicklung (m/w/d) · PFE | Wetzlar, Hesse, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296259) |
-| **Avelios Medical** | Intern Machine Learning (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444527141) |
-| **BASF** | Praktikum Automatisierungs- und Informationstechnik (m/w/d) · Internship | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473129794) |
-| **Endress+Hauser Group** | Schülerpraktikum als Fachinformatiker für Anwendungsentwicklung (w/m/d) · Internship | Maulburg, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369442229) |
-| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack · Entry level | Hamburg, Hamburg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490540089) |
-| **Comarch** | Junior Systementwickler (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408103085) |
-| **Good in Cart** | Junior Full-stack Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505295596) |
-| **Good in Cart** | Junior E-commerce Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501838) |
-| **TRUMPF** | Praktikum Data driven Machine Diagnosis in Python (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473985455) |
-| **McKinsey &amp; Company** | Praktikum als Fellow Intern - Tech &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475002098) |
-| **McKinsey &amp; Company** | Junior Fellow - Tech &amp; AI (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474792518) |
-| **Grainset Data** | Junior BI Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505522305) |
-| **TRUMPF** | Praktikum im Bereich Data Engineering für eine Maschinendiagnoseplattform (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473995053) |
-| **Grainset Data** | Junior Data Engineer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505509862) |
-| **Grainset Data** | Associate Data Engineer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515543) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Düsseldorf · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490531349) |
-| **TRUMPF** | Abschlussarbeit oder Praktikum in der SW-Vorentwicklung zum Aufbau eines AI-Agenten Benchmark zur Evaluation der Leistungsfähigkeit (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473982774) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490532345) |
-| **Rowtide SQL** | Junior DevOps Engineer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505514613) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Hamburg · Entry level | Hamburg, Hamburg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490535196) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in München · Entry level | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490517912) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Hannover · Entry level | Hannover, Lower Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490524591) |
-| **Materna** | Junior Technical Security Consultant (m/w/d) · Entry level | Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465690414) |
-| **Itility** | Junior Agentic AI Engineer · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472213766) |
-| **Jobster** | Junior Software Engineer / PLC Programmeur - jouwtechniekbaan.nl · Entry level | Maasdijk, South Holland, Netherlands | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505299476) |
-| **Axians NL** | Trainee BI Consultant · Entry level | Groningen, Groningen, Netherlands | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335382806) |
-| **Pinterest** | Software Engineering Intern 2027 (Dublin) · Internship | Dublin, IE | 2026-12-27 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138034) |
-| **Anduril Industries** | 2027 Early Career Software Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482774485) |
-| **Data Science Jobs UK** | Junior Data Scientist · Entry level | Arm, County Roscommon, Ireland | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505298643) |
-| **Monolithic Power Systems** | Software Engineer - New Grad · Entry level | Barcelona, Catalonia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464477941) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Health Management and Predictive Analytics Engineer Internship · Internship | Getafe, Community Of Madrid, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488590967) |
-| **CAF (Construcciones y Auxiliar de Ferrocarriles)** | Prácticas Ingeniería \| IA · Internship | San Sebastián, Basque Country, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481393010) |
-| **Devoteam** | Data &amp; BI Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481685449) |
-| **Lutech** | Junior Cloud &amp; Software Operations Analyst · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497538765) |
-| **Crisalix** | Ai Automation &amp; Prototyping Intern ( Location: -Barcelona-Spain/ Dubai-Uae /Lausanne- Switzerland) · Internship | Málaga, Andalusia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501371) |
-| **Pinterest** | Software Engineering Intern 2027 (Zurich) · Internship | Zurich, CH | 2026-12-27 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214745) |
-| **Inetum** | Telecommunications &amp; Cybersecurity Operations \| Internship Program · Internship | Açores, Aveiro, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485388914) |
-| **iCapital** | UiPath - RPA Developer (Python) - Associate · Entry level | Lisbon, Lisbon, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472177008) |
-| **Diskuto** | AI Engineering Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504711344) |
-| **Arm** | 2027 Master Thesis Projects in ML Hardware Verification Lund · PFE | Lund, Skåne County, Sweden | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481677607) |
-| **Caleffi SpA** | Junior software engineer · Entry level | Viadana, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506643432) |
-| **TeamSystem** | Junior Full-stack Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478874313) |
-| **Saipem** | HSE Digital &amp; AI STAGE - FANO · Internship | Fano, Marche, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474777483) |
-| **Neulabs** | Business analyst - Strategy, Analytics &amp; Growth (stage) · Internship | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498873111) |
-| **NTT DATA Europe &amp; Latam** | New Graduate - Network Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443277475) |
-| **Digi-Tell-Co** | Data analyst Intern · Internship | Egypt | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719997) |
-| **Flashing Lites Studios** | AI Creative Intern — FLAI Campus, Dreamers 1 · Internship | Johannesburg Metropolitan Area, South Africa | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504737188) |
-| **Lesaka Technologies Inc.** | Junior Data Engineer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438872943) |
-| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455467747) |
-| **India's Future Investors - Money Entertainment Reality Show** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297240) |
-| **AI Startup Impact** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505504642) |
-| **College KakshA** | MERN Stack Developer Intern \| MongoDB \| Express.js \| React.js \| Node.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518359) |
-| **Deckoviz Space Labs** | React Native Mobile Developer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504707126) |
-| **GEO Vibe** | Intern - AI Python React · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506610974) |
-| **College KakshA** | Frontend Developer Intern \| HTML \| CSS \| JavaScript \| React.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513567) |
-| **CittaAI** | Junior AI Developer - Computer Vision and Web · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504295966) |
-| **RecruitBots AI** | Associate AI Engineer · Entry level | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518221) |
-| **Accenture in India** | Web Developer New Associate · Entry level | Mumbai Metropolitan Region, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490048323) |
-| **College KakshA** | Data Science Intern \| Python \| Machine Learning \| Data Analytics · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505506959) |
-| **College KakshA** | Data Analyst Intern \| Python \| Data Visualization \| Business Intelligence · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505517413) |
-| **College KakshA** | Data Analyst Intern \| SQL \| Power BI \| Advanced Excel · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505521219) |
-| **Vena Group** | Associate, CoE Analytics · Entry level | Greater Bengaluru Area, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418727837) |
-| **College KakshA** | Data Analyst Intern \| Python \| SQL \| Data Visualization · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505507750) |
-| **College KakshA** | AI &amp; Prompt Engineering Intern \| Generative AI \| Prompt Design \| AI Tools · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505941) |
-| **PwC Acceleration Center India** | AI Engineers (AI coding) - Associate 2 · Entry level | Bengaluru East, Karnataka, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488921931) |
-| **Goldman Sachs** | The Core Engineering-L2-Hyderabad-Associate-Software Engineering · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489561642) |
-| **GEO Vibe** | Intern - AI Nextjs Devops · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506614883) |
-| **College KakshA** | Cyber Security Intern \| Network Security \| Ethical Hacking · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505940) |
-| **Tower Research Capital** | Quantitative Developer Intern · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455718088) |
-| **MediaTek** | \[2027 Internship\] Machine Learning Algorithm Engineer Intern · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456235490) |
-| **ExxonMobil** | Internship - Trading Developer (1H2027) · Internship | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473920280) |
-| **ByteDance** | Software Engineer Graduate (Global Payment-Payment Product and Solution) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475059328) |
-| **ByteDance** | Data Science Intern (Global Payment) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475044974) |
-| **Coherent Corp.** | AI Intern - Digitalization &amp; AI team · Internship | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473588977) |
-| **KPMG Singapore** | Advisory - Consulting, Forensic Data Analytics \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456366131) |
-| **ByteDance** | Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475061247) |
-| **JPMorganChase** | Quantitative Trading &amp; Research - AI Scientist, Quantitative Research - Associate · Entry level | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466026299) |
-| **Simular** | Data Analyst Intern · Internship | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444147213) |
-| **ByteDance** | Data AI Engineer Intern (Global Payment) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475053591) |
-| **ByteDance** | Backend Inference Framework Engineer Graduate (AML Inference) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475045948) |
-| **ByteDance** | Machine Learning Backend Engineer Graduate (AML MLdev) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545738) |
-| **ByteDance** | Backend Software Engineer (SRE) Intern (Technical Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064145) |
-| **ByteDance** | Site Reliability Engineer Intern (Video and Edge, CDN Platform) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475050672) |
+| **Riot Games** | Illustration Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) |
+| **Riot Games** | Insights Analyst Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) |
+| **Riot Games** | Motion Graphics Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815) |
+| **Riot Games** | Rendering Technical Art Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) |
+| **Riot Games** | Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807) |
+| **Riot Games** | Social Media Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358) |
+| **Riot Games** | Technical Game Design Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) |
+| **Rocket Lab Corporation** | Additive Manufacturing Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) |
+| **Rocket Lab Corporation** | Avionics Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003) |
+| **Rocket Lab Corporation** | Business Development Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8196889003) |
+| **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
+| **Rocket Lab Corporation** | Composite Apprentice · Apprenticeship | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7900063003) |
+| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
+| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
+| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
+| **Rocket Lab Corporation** | Export Compliance Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
+| **Rocket Lab Corporation** | Flight Software Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
+| **Rocket Lab Corporation** | Flight Software Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
+| **Rocket Lab Corporation** | Fluid Component Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) |
+| **Rocket Lab Corporation** | Government Operations Intern Summer 2027 · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
+| **Rocket Lab Corporation** | Ground Systems Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
+| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Stennis Space Center, MS | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
+| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
+| **Rocket Lab Corporation** | Harness Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) |
+| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
+| **Rocket Lab Corporation** | Indirect Procurement Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) |
+| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
+| **Rocket Lab Corporation** | Junior Development Engineer - Neutron · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7994943003) |
+| **Rocket Lab Corporation** | Junior Manufacturing Engineer · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8032172003) |
+| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
+| **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8198332003) |
+| **Rocket Lab Corporation** | Mechanical Engineering Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989904003) |
+| **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
+| **Rocket Lab Corporation** | Propulsion Analyst Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
+| **Rocket Lab Corporation** | Quality Engineer I · Entry level | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8221916003) |
+| **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
+| **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
+| **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
+| **Rocket Lab Corporation** | R&amp;D Engineering Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) |
+| **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
+| **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
+| **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
+| **Rocket Lab Corporation** | RF Trainee · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) |
+| **Rocket Lab Corporation** | Spacecraft GNC Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8214652003) |
+| **Rocket Lab Corporation** | Spacecraft Operations Automation Intern · Internship | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) |
+| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058075003) |
+| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058356003) |
+| **Rocket Lab Corporation** | Spacecraft Propulsion Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058455003) |
+| **Rocket Lab Corporation** | Spacecraft Structural Analysis Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7784244003) |
+| **Rocket Lab Corporation** | Spacecraft Thermal Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008852003) |
+| **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
+| **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) |
+| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
+| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990063003) |
+| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) |
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8054797003) |
+| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) |
+| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Chantilly, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
+| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
+| **Rocket Lab Corporation** | Test and Launch Operations Engineer I - Vehicle · Entry level | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8197832003) |
+| **Rocket Lab Corporation** | Test Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) |
+| **Rocket Lab Corporation** | Total Rewards Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) |
+| **Rocket Lab Corporation** | Turbomachinery Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987208003) |
+| **Rocket Lab Corporation** | Vehicle Integration Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7561114003) |
+| **Scale AI** | Machine Learning Research Intern (Summer 2027) · Internship | New York, NY; San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
+| **Scale AI** | Software Engineering Intern (Summer 2027) · Internship | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) |
+| **Scale AI** | Software Engineer - New Grad · Entry level | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) |
+| **Scale AI** | Software Engineer - New Grad · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) |
+| **Taboola** | Junior Sales Manager · Entry level | Mumbai, India | 2026-12-28 | [Employer ↗](https://www.taboola.com/careers/job/8032366?gh_jid=8032366) |
+| **Tripadvisor** | Jr Software Engineer · Entry level | Reykjavik, Iceland | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/tripadvisor/jobs/8221273) |
+| **Samsung Semiconductor** | Intern, AI Storage Systems Engineering · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) |
+| **Samsung Semiconductor** | Intern, AI System Architecture Research Scientist · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003) |
+| **Samsung Semiconductor** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) |
+| **Samsung Semiconductor** | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003) |
+| **Samsung Semiconductor** | Intern, Compiler Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
+| **Samsung Semiconductor** | Intern, Generative AI Software Engineer · Internship | San Diego, California, United States (9868 Scranton) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
+| **Samsung Semiconductor** | Intern, HBM Memory Architecture · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8206036003) |
+| **Samsung Semiconductor** | Intern, LLM Inference Acceleration Architecture (MoE &amp; Attention–FFN Disaggregation) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003) |
+| **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) |
+| **Samsung Semiconductor** | Intern, RF Analog Circuit Design Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003) |
+| **Samsung Semiconductor** | Intern, Serdes Analog Design Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) |
+| **Samsung Semiconductor** | Intern, SSD Firmware Development · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
+| **Samsung Semiconductor** | Intern, SSD Firmware Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
+| **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside · Entry level | San Francisco, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76400863932752582-associate-partner-solutions-engineer-gtech-ads-sellside) |
+| **Google** | Account Executive, New Business Sales, UKI (English) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/94339189981487814-account-executive-new-business-sales-uki-english) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 95   ·   [Next](all-36.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 97   ·   [Next](all-36.md)

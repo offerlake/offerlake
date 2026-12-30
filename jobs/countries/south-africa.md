@@ -1,11 +1,17 @@
 # South Africa
 
-64 listings   ·   Updated 29 December 2026
+70 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Amazon Web Services (AWS)** | Data Center Engineering Operations - 2027 Internship · Internship | Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048075) |
+| **Old Mutual South Africa** | Junior Data Scientist · Entry level | Pinelands, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507083313) |
+| **DHL Express** | IT Security Graduate (12-month FTC) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507081766) |
+| **Vylor** | Safety Intern · Internship | Kroonstad, Free State, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505310202) |
+| **Amazon** | Graduate Shift Manager:in Raum Hamburg · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506882478) |
+| **AnyVan** | Junior DevOps Engineer · Entry level | City Of Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068872) |
 | **ReWorks Solutions** | Junior Recruiter · Entry level | South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504987352) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498578693) |
 | **Smollan** | HR Graduate - 2027 · Entry level | Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350730) |

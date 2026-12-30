@@ -1,11 +1,13 @@
 # Saudi Arabia
 
-53 listings   ·   Updated 29 December 2026
+55 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Lucid Motors** | Jr. Sealer Manual Application Autonomous Technician - PAINT · Entry level | Saudi Arabia | 2026-12-30 | [Employer ↗](https://lucidmotors.com/careers/search/5299405007?gh_jid=5299405007) |
+| **Confidential Government** | System Analyst -Trainee · Entry level | Riyadh, Saudi Arabia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507026133) |
 | **JD.COM** | Talent Acquisition Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505855108) |
 | **JD.COM** | Talent Acquisition (JD YOUNG Internship Program) · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566965) |
 | **Procter &amp; Gamble** | P&amp;G LEADgen Internship Program 2027 (Jeddah) · Internship | Jiddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463067987) |

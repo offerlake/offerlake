@@ -1,11 +1,21 @@
 # Industrial Engineering
 
-302 listings   ·   Updated 29 December 2026
+312 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](industrial-engineering-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AccorHotel** | Job étudiant - Maintenance · Internship | Brussels, Brussels, Belgium | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169375450) |
+| **SGS** | Technicien CND PT et ou RT junior Aero - Déplacement France entière - session février 2027 H/F · Entry level | Les Sorinières, Pays de la Loire, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169364480) |
+| **Veolia** | Entry Level Wastewater Technician · Entry level | Madison, SD, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169283579) |
+| **Veolia** | Entry Level Wastewater Technician · Entry level | Sioux Falls, SD, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169283349) |
+| **Intesa Sanpaolo** | Junior AI &amp; Automation Engineer · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505088762) |
+| **Above** | Industrial Design Internship · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4348941512) |
+| **Pursuit Aerospace** | Manufacturing Engineer I · Entry level | Tunis, Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474299473) |
+| **TE Connectivity** | Stagiaire PFE Système de Management de la Qualité · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507088063) |
+| **SEGULA Technologies** | Offre de stage – Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448469065) |
+| **Exotec** | Stage - Technicien(ne) mise en service robotique (F/H) · Internship | Ajaccio, France | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/exotec/stage-technicienne-mise-en-service-robotique-f-h-ajaccio-414510) |
 | **TUI** | Process Engineering End-of-Studies Internship Process Excellence O2C · PFE | Sousse Metropolitan Area, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490316798) |
 | **Bosch Group** | 设备维护工程师（电气/自动化方向）/Junior Maintenance Engineer\_PT · Entry level | Hangzhou, Zhejiang, China | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169183594) |
 | **SpaceX** | Entry Level Laser Production Technician · Entry level | Redmond, WA | 2026-12-29 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8997827002?gh_jid=8997827002) |
@@ -86,15 +96,5 @@
 | **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
 | **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
 | **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
-| **HelloFresh** | Junior Maintenance Engineer · Entry level | Derby, England, United Kingdom | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8146919?gh_jid=8146919) |
-| **Avery Dennison** | Graduate Program Européen – Opérations &amp; Production (H/F) · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) |
-| **Avery Dennison** | Graduate Program - Operations / Manufacturing · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169132979) |
-| **Avery Dennison** | Stage Qualité - Champ-sur-Drac - 3 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168757285) |
-| **Avery Dennison** | Stage Qualité - 1 à 3 mois (H/F) · Internship | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167098459) |
-| **Avery Dennison** | European Graduate Program - Operations / Manufacturing · Graduate program | Oegstgeest, , Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000153195775) |
-| **KOSTAL Group** | Practicante de Ingenieria Industrial - Area de Compras · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167711319) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](industrial-engineering-2.md)

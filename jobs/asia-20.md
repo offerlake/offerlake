@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-19.md)   ·   20 / 21   ·   [Next](asia-21.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SyncSaS Technologies** | Graduate Software Engineer Trainee · Entry level | Nagpur, Maharashtra, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494291151) |
+| **Aarushi Infotech** | Junior PHP Developer · Entry level | Noida, Uttar Pradesh, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495931102) |
+| **Saaki Argus and Averil Consulting** | Associate Software Engineer / Junior Software Developer · Entry level | Thiruvananthapuram, Kerala, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496345488) |
+| **Comline Auto Parts Ltd** | Graduate Dynamics 365 &amp; AI Engineer · Entry level | Vadodara, Gujarat, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494561187) |
+| **5G Infotech** | Web Development Internship in Rohtak · Internship | Rohtak, Haryana, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496088770) |
+| **Uplers** | Junior Software Developer (MES Support) · Entry level | India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496353048) |
 | **Crossing Infotech** | Data Science Intern · Internship | India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495934081) |
 | **Twimbit** | Data Analyst Intern · Internship | India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495911384) |
 | **Bluebex** | AI/ML Intern · Internship | Bengaluru, Karnataka, India | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495697749) |
@@ -90,11 +96,5 @@
 | **Energy Alternatives India** | Full Stack Development Internship in Chennai · Internship | Chennai, Tamil Nadu, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495889716) |
 | **Navadrishti** | ( Unpaid ) Software Developer intern - Founding Tech Team · Internship | Gautam Buddha Nagar, Uttar Pradesh, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495363989) |
 | **Moonwidth LLC** | Software Development Intern (Web &amp; App) – Remote · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495084522) |
-| **StatusNeo** | Junior Backend Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495086133) |
-| **Bluvin Solutions Private Limited** | Mobile Application Developer Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495085250) |
-| **StatusNeo** | Junior Mobile App Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495068837) |
-| **TalentConnect** | Data Science Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496026481) |
-| **Weskill** | Machine Learning Intern · Internship | Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495364295) |
-| **Teleradiology Solutions** | Junior AI Engineer – Applied AI (Non-Clinical) · Entry level | Bengaluru, Karnataka, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493898159) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-19.md)   ·   20 / 21   ·   [Next](asia-21.md)

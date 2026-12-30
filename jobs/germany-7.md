@@ -1,11 +1,23 @@
 # Germany
 
-1,114 listings   ·   Updated 29 December 2026
+1,126 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-6.md)   ·   7 / 13   ·   [Next](germany-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **STACKIT** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505412633) |
+| **Schwarz Digits** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504648065) |
+| **Tipico** | (Junior) Full Stack Developer (m/f/x) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505913271) |
+| **SSV-Kroschke GmbH** | Junior Low-Code Developer (m/w/d) · Entry level | Wutha-Farnroda, Thuringia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503564111) |
+| **Good in Cart** | Junior Full-stack Developer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504463512) |
+| **The Relevance Group** | (Junior) Data Analyst · Entry level | Hamburg, Hamburg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503573892) |
+| **Capgemini Invent** | (Associate) Consultant Customer Data Science &amp; AI Strategy (w/m/d) · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503133258) |
+| **NXP Semiconductors** | AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504470162) |
+| **Deutsche Telekom** | Praktikum Financial Controlling &amp; Analytics · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504449955) |
+| **Deutsche Telekom Services Europe SE** | Internship Financial Controlling &amp; Analytics · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414405) |
+| **Media Impact GmbH &amp; Co. KG** | (Junior) Data Analyst Advertising (m/w/d) · Entry level | Berlin, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505438415) |
+| **Visa** | Consulting &amp; Analytics Graduate · Entry level | Frankfurt, Hesse, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505430709) |
 | **Lidl in Germany** | Junior Spezialist BI Analytics (m/w/d) · Entry level | Neckarsulm, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505477464) |
 | **SPIEGEL-Gruppe** | Junior AI-Engineer /-Developer (m/w/d) · Entry level | Hamburg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503804326) |
 | **DHL** | Associate MLOps Engineer (d/f/m) · Entry level | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505616172) |
@@ -84,17 +96,5 @@
 | **Amazon Web Services (AWS)** | Software Dev Engineer Internship, Amazon Linux · Internship | Dresden, Saxony, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503750546) |
 | **KPMG Deutschland** | Praktikum Fullstack Development (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502963654) |
 | **KPMG Deutschland** | Praktikum Fullstack Development (w/m/d) · Internship | Munich, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502972329) |
-| **Primion** | Intern (m/f/d) Solution Management - AI &amp; Emerging Technologies · Internship | Berlin, Berlin, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504145054) |
-| **Danfoss** | Intern IT Programming (m/f/d) · Internship | Nuremberg, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504124670) |
-| **BASF** | Internship - Data Science &amp; AI Development (m/f/d) · Internship | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502534811) |
-| **TRUMPF** | Praktikum in der Softwareentwicklung Systemmaschinen (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479812755) |
-| **Havas Media Germany** | Junior Software Engineer (all gender) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504118149) |
-| **ResolveOps** | Junior Software Developer, Integrations · Entry level | Munich, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504339059) |
-| **KPMG Deutschland** | Fachinformatiker Junior Developer / Cloud Engineer (w/m/d) · Entry level | Leipzig, Saxony, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502956859) |
-| **KPMG Deutschland** | Fachinformatiker Junior Developer / Cloud Engineer (w/m/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502976167) |
-| **KPMG Deutschland** | Praktikum Fullstack Development (w/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502962749) |
-| **Danfoss** | Pflichtpraktikant IT Programmierung (m/w/d) · Internship | Nuremberg, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502518759) |
-| **Simon-Kucher** | Praktikum Associate Consultant Healthcare &amp; Life Sciences – Data Science (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4459292746) |
-| **EY** | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) · Internship | Eschborn, Hesse, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4320249074) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-6.md)   ·   7 / 13   ·   [Next](germany-8.md)

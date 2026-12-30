@@ -1,11 +1,23 @@
 # Germany
 
-1,114 listings   ·   Updated 29 December 2026
+1,126 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-5.md)   ·   6 / 13   ·   [Next](germany-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Avelios Medical** | Intern Machine Learning (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444527141) |
+| **BASF** | Praktikum Automatisierungs- und Informationstechnik (m/w/d) · Internship | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473129794) |
+| **Endress+Hauser Group** | Schülerpraktikum als Fachinformatiker für Anwendungsentwicklung (w/m/d) · Internship | Maulburg, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369442229) |
+| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack · Entry level | Hamburg, Hamburg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490540089) |
+| **Comarch** | Junior Systementwickler (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408103085) |
+| **Good in Cart** | Junior Full-stack Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505295596) |
+| **Good in Cart** | Junior E-commerce Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501838) |
+| **TRUMPF** | Praktikum Data driven Machine Diagnosis in Python (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473985455) |
+| **McKinsey &amp; Company** | Praktikum als Fellow Intern - Tech &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475002098) |
+| **McKinsey &amp; Company** | Junior Fellow - Tech &amp; AI (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474792518) |
+| **Grainset Data** | Junior BI Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505522305) |
+| **TRUMPF** | Praktikum im Bereich Data Engineering für eine Maschinendiagnoseplattform (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473995053) |
 | **Grainset Data** | Junior Data Engineer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505509862) |
 | **Grainset Data** | Associate Data Engineer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515543) |
 | **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Düsseldorf · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490531349) |
@@ -84,17 +96,5 @@
 | **Schwarz Corporate Solutions** | Praktikant Engineering - Agentic AI &amp; Robotics (m/w/d) · Internship | Heilbronn, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414315) |
 | **Reply** | Junior Software Developer – Java, Cloud &amp; Enterprise Solutions (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503199730) |
 | **Eurofins** | Junior Software Developer (with German and English) · Entry level | Dresden, SN, Germany | 2026-12-23 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168744309) |
-| **STACKIT** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505412633) |
-| **Schwarz Digits** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504648065) |
-| **Tipico** | (Junior) Full Stack Developer (m/f/x) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505913271) |
-| **SSV-Kroschke GmbH** | Junior Low-Code Developer (m/w/d) · Entry level | Wutha-Farnroda, Thuringia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503564111) |
-| **Good in Cart** | Junior Full-stack Developer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504463512) |
-| **The Relevance Group** | (Junior) Data Analyst · Entry level | Hamburg, Hamburg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503573892) |
-| **Capgemini Invent** | (Associate) Consultant Customer Data Science &amp; AI Strategy (w/m/d) · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503133258) |
-| **NXP Semiconductors** | AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504470162) |
-| **Deutsche Telekom** | Praktikum Financial Controlling &amp; Analytics · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504449955) |
-| **Deutsche Telekom Services Europe SE** | Internship Financial Controlling &amp; Analytics · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414405) |
-| **Media Impact GmbH &amp; Co. KG** | (Junior) Data Analyst Advertising (m/w/d) · Entry level | Berlin, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505438415) |
-| **Visa** | Consulting &amp; Analytics Graduate · Entry level | Frankfurt, Hesse, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505430709) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-5.md)   ·   6 / 13   ·   [Next](germany-7.md)

@@ -1,11 +1,16 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 29 December 2026
+1,858 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-7.md)   ·   8 / 21   ·   [Next](software-engineering-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Mayflower Recruitment Ltd** | Junior and Mid-Level Software / Full Stack Developers - Bournemouth / Hybrid · Entry level | Bournemouth, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502851926) |
+| **MBDA** | Stage Logiciel : Développement d'outils Golang pour simulateurs F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472017895) |
+| **MBDA** | Stage Logiciel : Développement d'un simulateur de munition F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472024311) |
+| **ArianeGroup** | STAGE - Ingénieure / Ingénieur Développement Software - Evolution de logiciel de simulation · Internship | St.-Médard-En-Jalles, Nouvelle-Aquitaine, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479960214) |
+| **MBDA** | Stage Logiciel : Intégration de Linux sur plateforme RISC‑V F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472019742) |
 | **MBDA** | Stage Logiciel : Conception d'une IHM d'identification F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472020512) |
 | **Tesla Automation SE &amp; Co. KG** | Factory Planning Intelligence - Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg · Internship | Grünheide, Brandenburg, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504801381) |
 | **BMW Group** | Praktikant Entwicklung innovativer Apps für die Fahrzeugmontage (w/m/x) · Internship | Regensburg, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486255539) |
@@ -91,10 +96,5 @@
 | **RedTech Recruitment** | Graduate R&amp;D Software Engineer · Entry level | Greater Cambridge Area, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502522472) |
 | **targetjobs UK** | Graduate Software Engineer · Entry level | Loudwater, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502434199) |
 | **BPCE Solutions informatiques** | STAGE - Développeur - Evolution de la brique amont de téléphonie (F/H) - RENNES · Internship | Saint-Jacques-De-La-Lande, Brittany, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486265493) |
-| **KNDS France** | STAGE - Développement logiciel balistique : interfaçage RUST et ADA F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502543401) |
-| **BASSETTI Group** | Stage - Assistant Ingénieur Développer FULL-FRONT-BACK (H/F) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468601261) |
-| **BASSETTI Group** | Stage - Assistant Ingélieur Développer FULL-FRONT-BACK (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468395835) |
-| **Capgemini Engineering** | Développeuse / Développeur Full Stack C# .NET Angular - Stage · Internship | Blagnac, Occitanie, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504123342) |
-| **Hitachi Rail** | Stagiaire développement mobile Android / C++ H/F · Internship | Brétigny-Sur-Orge, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502527295) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-7.md)   ·   8 / 21   ·   [Next](software-engineering-9.md)

@@ -1,11 +1,18 @@
 # Egypt
 
-53 listings   ·   Updated 29 December 2026
+60 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Breadfast** | Junior Category Manager · Entry level | Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048211) |
+| **IBM** | Data Engineer-Data Platforms-Databricks Internships · Internship | Giza, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505301672) |
+| **PROMETEON TYRE GROUP** | Domestic Distribution Internship - Graduates · Internship | Alexandria, Alexandria, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505590248) |
+| **Hitachi Energy** | Intern · Internship | Cairo, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507077202) |
+| **Hitachi Energy** | Intern · Internship | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507065839) |
+| **Sheraton Hotels &amp; Resorts** | Engineer I · Entry level | Al Bahr Al Ahmar, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505809007) |
+| **Minapharm Pharmaceuticals** | Pharmacist Entry Level · Entry level | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506638354) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498590424) |
 | **dubizzle Egypt** | Junior Talent Acquisition Specialist · Entry level | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473799103) |
 | **eyouth** | Junior Treasury Specialist · Entry level | El Maadi El Gadida, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507010865) |

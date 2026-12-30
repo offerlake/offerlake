@@ -1,11 +1,12 @@
 # Vietnam
 
-24 listings   ·   Updated 29 December 2026
+25 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | \[SX/EIT-MM\] Data &amp; AI / AI Agent Engineer Intern · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169357939) |
 | **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
 | **Bosch Group** | \[QMM\] Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) |
 | **Google** | Account Strategist, Engage, Google Customer Solutions (Vietnamese) · Entry level | Ho Chi Minh City, Ho Chi Minh, Vietnam | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/86474516451992262-account-strategist-engage-google-customer-solutions-vietnamese) |

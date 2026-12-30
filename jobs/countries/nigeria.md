@@ -1,11 +1,13 @@
 # Nigeria
 
-9 listings   ·   Updated 29 December 2026
+11 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Driven and Directed Limited** | Operations Intern · Internship | Osun State, Nigeria | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507351331) |
+| **Career Doctor** | Junior Architect · Entry level | Federal Capital Territory, Nigeria | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505351956) |
 | **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |
 | **Choice Talents LTD** | NYSC Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005942) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Abuja, Federal Capital Territory, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498596381) |

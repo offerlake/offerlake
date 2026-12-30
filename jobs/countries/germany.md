@@ -1,11 +1,23 @@
 # Germany
 
-1,114 listings   ·   Updated 29 December 2026
+1,126 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 13   ·   [Next](germany-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Praktikum in der Logistikplanung · Internship | Ludwigsburg, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169393519) |
+| **Bosch Group** | Masterarbeit Smart Temperature Estimation in High Performance Brake Systems · PFE | Abstatt, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169371249) |
+| **WerraEnergie GmbH** | Werkstudent (m/w/d) · Working student | Bad Salzungen, Thüringen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-bad-salzungen-363971) |
+| **PATO Pickleball** | Werkstudent:in (m/w/d) Content Creation &amp; Marketing · Working student | Munich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/pato-pickleball/werkstudentin-content-creation-marketing-munich-208841) |
+| **FENKA Robotics GmbH** | Junior HR Admin · Entry level | Berlin | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/fenka-robotics-gmbh/junior-hr-admin-berlin-384048) |
+| **IT Nunweiler GmbH** | Ausbildung Fachinformatiker Systemintegration (m/w/d) \| Start 2027 · Apprenticeship | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-systemintegration-start-2027-hannover-329175) |
+| **IT Nunweiler GmbH** | Werkstudent KI &amp; Prozessautomatisierung (m/w/d) \| Teilzeit · Working student | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/werkstudent-ki-prozessautomatisierung-teilzeit-hannover-453163) |
+| **IT Nunweiler GmbH** | Ausbildung Fachinformatiker Anwendungsentwicklung (m/w/d) - KI \| Start 2027 · Apprenticeship | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-anwendungsentwicklung-ki-start-2027-hannover-477999) |
+| **IT Nunweiler GmbH** | Junior AI Engineer (m/w/d) \| Vollzeit · Entry level | Hannover, Niedersachsen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822) |
+| **LIGANOVA GmbH** | Junior Project Manager (all genders) - Retail Kampagnen · Entry level | Berlin | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/liganova-gmbh/junior-project-manager-all-genders-retail-kampagnen-berlin-362894) |
+| **NICO Europe GmbH** | Werkstudent E-Commerce / Marketplaces (m/w/d) 20 Stunden / Woche \| Flexible Arbeitszeiten · Working student | Berlin | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/nico-europe-gmbh/werkstudent-e-commerce-marketplaces-20-stunden-woche-flexible-arbeitszeiten-berlin-139396) |
+| **Deutsche Extrakt Kaffee GmbH** | Werkstudent (m/w/d) Business Development Management/Marketing · Working student | Hamburg, Hamburg, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/deutsche-extrakt-kaffee-gmbh/werkstudent-business-development-management-marketing-hamburg-372757) |
 | **Grant Thornton Germany** | Praktikant Wirtschaftsprüfung – US GAAP/US GAAS (m/w/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4412767420) |
 | **EY** | Praktikant FAAS Accounting Specialists Group (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378400165) |
 | **EY** | Praktikant Financial Accounting und Transaction Accounting Beratung (FAAS) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378279698) |
@@ -84,17 +96,5 @@
 | **The Social Hub (B Corp™)** | Summer Sales Intern · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223940) |
 | **Adobe** | 2027 Intern - Business Development Representative (Adobe Sales Academy) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497555215) |
 | **BidFix** | Founders Associate Sales, Praktikum (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795129) |
-| **FINN** | Internship - B2B Sales (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4204769449) |
-| **Daimler Buses Solutions GmbH** | Praktikant / Werkstudent (m/w/d) Vertrieb – Ladeinfrastruktur für Busdepots – Mannheim · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504793817) |
-| **TRUMPF** | Praktikum Vertrieb Services &amp; Software (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474175986) |
-| **Snowflake** | SDR Intern - Munich · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438802015) |
-| **Stacvalley Amasulting Group** | Junior Key Account Manager Amazon (m/w/d), Remote · Entry level | Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034388) |
-| **bunch** | Customer Success Internship (f/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826279) |
-| **MeisterPfad** | GTM - Founder's Associate Intern, Vertical AI Startup · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296326) |
-| **Mammotion Tech** | After-Sales Operations Intern · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505550554) |
-| **TRUMPF** | Praktikum Business Development Technical Sales und Global Key Account Management (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473980884) |
-| **WMF** | Praktikant (m/w/d) E-Commerce / Key Account Management · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490353981) |
-| **TRUMPF** | Praktikum Global Customer Center (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473986417) |
-| **A. Lange &amp; Söhne** | Praktikant / Werksstudent im Bereich Business Operations &amp; Customer Care (m/w/d) · Internship | Glashütte, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489556852) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 13   ·   [Next](germany-2.md)

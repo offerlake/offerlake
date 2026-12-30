@@ -1,6 +1,6 @@
 # United Kingdom
 
-807 listings   ·   Updated 29 December 2026
+807 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-5.md)   ·   6 / 9   ·   [Next](united-kingdom-7.md)
 

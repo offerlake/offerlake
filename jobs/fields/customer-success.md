@@ -1,11 +1,18 @@
 # Customer Success
 
-73 listings   ·   Updated 29 December 2026
+80 listings   ·   Updated 30 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Abound** | Graduate Customer Care Advisor · Entry level | Milton Keynes | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/abound/graduate-customer-care-advisor-milton-keynes-361043) |
+| **Flora Food Group** | Customer Service Trainee (f/m/d) · Entry level | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507086654) |
+| **Ceres** | Customer Service Intern · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506682739) |
+| **Cerved** | Customer Support Internship · Internship | San Donato Milanese, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444588166) |
+| **Cerved** | Customer Support Internship · Internship | Rome, Latium, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444565856) |
+| **Eurofins BioPharma Product Testing Italy** | Stage Customer Care · Internship | Vimodrone, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786558) |
+| **UL Solutions** | Customer Services Internship · Internship | Cabiate, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463480457) |
 | **Smartdoc Dental** | Stage Sales and Customer Success · Internship | Hammamet, Nabeul, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753128) |
 | **Richemont** | Customer Service Operations &amp; Project - Internship · Internship | Plan-Les-Ouates, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481675686) |
 | **bunch** | Customer Success Internship (f/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826279) |

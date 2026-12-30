@@ -1,11 +1,17 @@
 # Asia
 
-1,815 listings   ·   Updated 29 December 2026
+1,821 listings   ·   Updated 30 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-20.md)   ·   21 / 21
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **StatusNeo** | Junior Backend Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495086133) |
+| **Bluvin Solutions Private Limited** | Mobile Application Developer Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495085250) |
+| **StatusNeo** | Junior Mobile App Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495068837) |
+| **TalentConnect** | Data Science Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496026481) |
+| **Weskill** | Machine Learning Intern · Internship | Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495364295) |
+| **Teleradiology Solutions** | Junior AI Engineer – Applied AI (Non-Clinical) · Entry level | Bengaluru, Karnataka, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493898159) |
 | **TalentConnect** | Data Analyst Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496034244) |
 | **PwC Acceleration Center India** | TOT - Power BI Associate · Entry level | Bengaluru East, Karnataka, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494212372) |
 | **PwC Acceleration Center India** | Snowflake+Databricks+AI - Associate 2 · Entry level | Gurugram, Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477096818) |

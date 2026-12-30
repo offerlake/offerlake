@@ -1,0 +1,67 @@
+# Internship
+
+5,007 listings   ·   Updated 30 December 2026
+
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-55.md)   ·   56 / 56
+
+| Company | Opportunity | Location | Found | Apply |
+|:---|:---|:---|:---|:---|
+| **nyka Technologies** | Praktikum Product &amp; Software Engineering · Internship | Wuppertal, North Rhine-Westphalia, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496035364) |
+| **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - IoT-Systeme &amp; Testautomatisierung (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479393216) |
+| **Deloitte** | Praktikant AI &amp; Data Engineering (m/w/d) in Frankfurt (Main) · Internship | Frankfurt, Hesse, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461537510) |
+| **Würth Deutschland** | Abschlussarbeit Big Data &amp; AI: Industrielle digitale Zwillinge für Physical AI (m/w/d) · PFE | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479329689) |
+| **Munich Re** | Intern LLM Access and agent platform (m/f/d)\* · Internship | Munich, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495833316) |
+| **Volkswagen Group** | Praktikum Räder-/Reifenentwicklung (w/m/d) · Internship | Wolfsburg, Lower Saxony, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495324361) |
+| **BMW Group** | Praktikant GenAI, Digitalisierung und KI-Agenten (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494209420) |
+| **ProSiebenSat.1 Media SE** | Praktikum Corporate Security (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486988101) |
+| **Velocity AI** | Full-Stack AI Developer Internship – Remote · Internship | Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494255281) |
+| **Procter &amp; Gamble** | Analytics &amp; Insights Internship · Internship | Rotterdam, South Holland, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486256396) |
+| **Vanderlande** | Internship: IT Infrastructure &amp; systems · Internship | Veghel, North Brabant, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469773051) |
+| **Abbott** | Internship Statistician · Internship | County Donegal, Ireland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836730) |
+| **Celonis** | Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey) · Internship | Madrid, Community Of Madrid, Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494215423) |
+| **Procter &amp; Gamble España** | Data Engineer Internship (m/f/x) · Internship | Jijona, Valencian Community, Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494216114) |
+| **Procter &amp; Gamble** | Data Engineer Internship (m/f/x) · Internship | Jijona, Valencian Community, Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495821958) |
+| **Hilti Group** | Internship – AI Solutions Developer (Business Intelligence Solutions) (m/f/x) · Internship | Buchs (Sg), St Gallen, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494207932) |
+| **Roche** | AI Research Internship – Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel) · Internship | Basel, Basel, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495845103) |
+| **sportglobe gmbh** | Praktikum Wirtschaftsinformatik (Datenanalyse &amp; E-Commerce) · Internship | Speicher, Appenzell Outer-Rhoden, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494240627) |
+| **Climate Action Accelerator** | Health Programme Intern 2027 · Internship | Geneva, Geneva, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495505889) |
+| **ING Belgium** | Intern IT Risk &amp; Application Security Analyst · Internship | Brussels, Brussels Region, Belgium | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495354727) |
+| **UBS** | Internship Software Engineer · Internship | Wrocław, Dolnośląskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495309873) |
+| **TomTom** | Software Engineering Intern · Internship | Łódź, Łódzkie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495306851) |
+| **BVI Medical** | Global Sourcing Data Analyst Intern · Internship | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836858) |
+| **Dassault Systèmes** | Software Consultant Intern · Internship | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495852279) |
+| **Revolut** | Internship Programme 2027: Technology Services Specialist (IT Systems Engineer) · Internship | Porto, Porto, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461929706) |
+| **Voodoo** | Product Data Analyst - Midcore &amp; Puzzle Games - Internship · Internship | Lisbon, Lisbon, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495833406) |
+| **Gazelle Technologies** | AI Engineer - Master Thesis Project or Internship · PFE | Stockholm, Stockholm County, Sweden | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494259067) |
+| **Siemens Healthineers** | Master’s Thesis Opportunity in Healthcare AI: Bridging diagnostics and intervention in Cardiovascular and Stroke care · PFE | Solna, Stockholm County, Sweden | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494203604) |
+| **Siemens Healthineers** | Master’s Thesis Opportunity in Healthcare AI: Bridging diagnostics and intervention in Cardiovascular and Stroke care · PFE | Stockholm, Stockholm County, Sweden | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494209391) |
+| **PwC Italy** | GenAI Adoption Intern - Milano \[DIG\] · Internship | Milan, Lombardy, Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4333857414) |
+| **Kamka IT** | PFE 2027 · Solutions Developer (Internal &amp; Client Solutions) · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495053218) |
+| **Kamka IT** | PFE 2027 · QA &amp; Cybersecurity Tester · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495044613) |
+| **Renault Group** | PFE27 - AI-Powered Test Automation system H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487313620) |
+| **Renault Group** | PFE27 - AI-Driven SW Update Test Management H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487304692) |
+| **TRIGO** | Stage PFE – AI Engineer ( Possibilité d'embauche) · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494217007) |
+| **CGI** | Stagiaire PFE – Systèmes Embarqués, Automobile &amp; IA (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495822934) |
+| **CGI** | Stagiaire PFE – Infrastructure IT, Cloud &amp; Transformation Digitale (H/F) · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495826779) |
+| **Danone** | Stagiaire PFE Business Intelligence (H/F) · PFE | Morocco | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495856225) |
+| **Africa Specialty Risks** | Internship - Environmental Data Scientist (Earthquakes) · Internship | City Of Johannesburg, Gauteng, South Africa | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495835146) |
+| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Information and Communications Technology (ICT) Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495301767) |
+| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Undergraduate Internship Programme, Jan - March 2027 · Internship | Molo, Nakuru, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495098977) |
+| **Internshala** | Software Development Engineering (App) Internship in Gurgaon · Internship | Gurgaon, Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496003162) |
+| **Energy Alternatives India** | Full Stack Development Internship in Chennai · Internship | Chennai, Tamil Nadu, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495889716) |
+| **Navadrishti** | ( Unpaid ) Software Developer intern - Founding Tech Team · Internship | Gautam Buddha Nagar, Uttar Pradesh, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495363989) |
+| **Moonwidth LLC** | Software Development Intern (Web &amp; App) – Remote · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495084522) |
+| **Bluvin Solutions Private Limited** | Mobile Application Developer Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495085250) |
+| **TalentConnect** | Data Science Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496026481) |
+| **Weskill** | Machine Learning Intern · Internship | Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495364295) |
+| **TalentConnect** | Data Analyst Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496034244) |
+| **SecNode** | Application Security Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494242853) |
+| **TalentConnect** | Cyber Security Analyst Intern · Internship | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496029479) |
+| **Thales** | Embedded Mobile Software Engineer Intern · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443339839) |
+| **Seagate Technology** | GFIT Intern, Computer Vision Machine Learning · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494202732) |
+| **Club Med** | Data Analysis Intern · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453652573) |
+| **Cushman &amp; Wakefield** | EIC Intern - Pricing &amp; Analytics, SGP · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471429020) |
+| **Seagate Technology** | GFIT Intern, Generative AI and Application Modernization · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494214251) |
+| **OCBC** | Internship: Group Human Resources, AI Development, Microsoft Copilot Studio \[Jan to Jun 2027\] · Internship | Singapore, Singapore | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487702874) |
+
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-55.md)   ·   56 / 56
