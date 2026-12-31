@@ -1,11 +1,21 @@
 # Software Engineering
 
-1,858 listings   ·   Updated 30 December 2026
+1,868 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-18.md)   ·   19 / 21   ·   [Next](software-engineering-20.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bidovate** | Full Stack Engineering Intern · Internship | India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495163369) |
+| **Adamanture** | Software Engineer Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494884508) |
+| **Tyler Technologies** | Associate Software Engineering · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496937783) |
+| **Cornerstone OnDemand** | Associate Software Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497819189) |
+| **Orange Business** | Associate Software Engineer · Entry level | Gurgaon, Haryana, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496911309) |
+| **CareerXperts Consulting** | Associate Software Engineer · Entry level | India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495130941) |
+| **TalentRabbit** | Associate Software Engineer · Entry level | Delhi, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495184967) |
+| **Light &amp; Wonder** | Associate Back-End Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497677801) |
+| **Jeppesen ForeFlight** | Software Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495184261) |
+| **UsedBookR.com** | Junior PHP Developer – QA &amp; Technical Operations · Entry level | Coimbatore, Tamil Nadu, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497677674) |
 | **College KakshA** | MERN Stack Developer Intern – MongoDB, Express.js, React.js &amp; Node.js · Internship | India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497297542) |
 | **Codentix Tech LLP** | Mobile App Developer ( FLutter, Firebase) Intern (NON PAID) · Internship | Lucknow, Uttar Pradesh, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495149306) |
 | **Vehere** | Associate Software Engineer · Entry level | Kolkata, West Bengal, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495443989) |
@@ -86,15 +96,5 @@
 | **IBM** | Software Developer Intern 2027 (12 month Placement) · Internship | Hursley, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494535178) |
 | **Theodo** | Graduate Software Engineer · Entry level | London Area, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496331694) |
 | **Byteful** | Graduate Software Engineer · Entry level | Manchester, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494290404) |
-| **Third Bridge Group** | Associate Software Engineer · Entry level | London, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495971268) |
-| **Hunter Bond** | Software Engineer (2-4 years exp Computer Science grad) Quant Trading : C++, Python, C#, Rust : £100k · Entry level | London Area, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494283892) |
-| **Undisclosed** | Associate C# Developer - Trading Tech \| Hedge Fund - London · Entry level | London Area, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473742089) |
-| **Liberty Mutual Insurance** | Supply Placement Student Programme 2027 · Internship | London, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496363066) |
-| **Oxford Economics** | 2027 UK Graduate Programme (London &amp; Belfast) · Graduate program | London, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494521829) |
-| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo · PFE | Greater Paris Metropolitan Region, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461562914) |
-| **Capgemini** | Développeuse/Développeur Java - Stage · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496359557) |
-| **CGI** | Stage : Développeur(euse) fullstack Java F/H · Internship | Lille, Hauts-De-France, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496380162) |
-| **SERMA Ingénierie** | STAGE Ingénineur Développement SW (F/H) 122026 · Internship | Cornebarrieu, Occitanie, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491326093) |
-| **ALTEN** | Stage Innovation : Ingénieur Génie logiciel Frontend / Blockchain · Internship | Rennes, Brittany, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495918613) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-18.md)   ·   19 / 21   ·   [Next](software-engineering-20.md)

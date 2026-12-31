@@ -1,11 +1,19 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-15.md)   ·   16 / 26   ·   [Next](europe-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Qualcomm** | FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam · Internship | Amsterdam, North Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486061595) |
+| **Accenture the Netherlands** | Junior Consultant AI Strategy – Industry &amp; Enterprise · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502491461) |
+| **BessQ** | IT &amp; Security Engineer (graduate, m/f/x) – smart energy, Nijmegen · Entry level | Nijmegen, Gelderland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503959403) |
+| **Belastingdienst** | Junior system engineer mainframe security · Entry level | Apeldoorn, Gelderland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503795711) |
+| **Delta Solutions** | Trainee Informatieveiligheid en Bedrijfscontinuïteitsmanagement · Entry level | The Hague, South Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502075027) |
+| **OverheidZZP** | Trainee Informatieveiligheid en Bedrijfscontinuïteitsmanagement · Entry level | Alphen Aan Den Rijn, South Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502057632) |
+| **All About Work** | Trainee Informatieveiligheid en Bedrijfscontinuïteitsmanagement · Entry level | Alphen Aan Den Rijn, South Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503780554) |
+| **Nexthink** | Software Engineer (Intern) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487273662) |
 | **Marvell Technology** | Software Engineer Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469320478) |
 | **Microsoft** | Software Engineering INTERN · Internship | Barcelona, Catalonia, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503714592) |
 | **Akamai Technologies** | Intern - Software Engineering Operations · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503730318) |
@@ -88,13 +96,5 @@
 | **Rockwell Automation** | Paid Embedded Software, Intern · Internship | Katowice, Śląskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503281973) |
 | **State Street** | Junior Software Engineer - SA · Entry level | Krakowski, Małopolskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503234651) |
 | **State Street** | Junior Software Engineer - SA · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503242396) |
-| **Jobgether** | Junior Fullstack Engineer (Java and React) · Entry level | Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502347496) |
-| **Procter &amp; Gamble** | Data Science Trainee · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503462760) |
-| **Hitachi Energy** | Internship - FPGA Developer · Internship | Cracow Metropolitan Area, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503228635) |
-| **Bosch Home Comfort Portugal** | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) · Internship | Aveiro, Aveiro, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503217921) |
-| **Celfocus** | Curricular Internship \| Analytics Engineer · Internship | Lisbon, Lisbon, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502150997) |
-| **Celfocus** | Curricular Internship \| Analytics Engineer · Internship | Porto, Porto, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502159583) |
-| **eXalt** | Junior Developer – Get Trained on Avaloq Core Banking (Java, Python or PL/SQL) · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502364088) |
-| **CoW Swap** | Junior Software/Data Engineer · Entry level | Lisbon, Lisbon, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502706579) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-15.md)   ·   16 / 26   ·   [Next](europe-17.md)

@@ -1,11 +1,20 @@
 # United Kingdom
 
-807 listings   ·   Updated 30 December 2026
+816 listings   ·   Updated 31 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-8.md)   ·   9 / 9
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-8.md)   ·   9 / 10   ·   [Next](united-kingdom-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Compare the Market** | Software Engineering Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496768565) |
+| **Radius** | Graduate C# Developer · Entry level | Crewe, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496758965) |
+| **Client Server** | Graduate Software Engineer · Entry level | Cambridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496745899) |
+| **Explore Group** | Junior Full Stack Engineer · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494570541) |
+| **Pareto** | Graduate Software Developer · Entry level | Redhill, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496295398) |
+| **Women in Tech** | Graduate Software Engineer · Entry level | Cambridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497048214) |
+| **TPP** | Graduate AI and Machine Learning Software Engineer · Entry level | Horsforth, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496616622) |
+| **Acturis Limited** | Graduate Integration Developer, Birmingham · Entry level | Birmingham, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494822679) |
+| **RaptorTech Recruitment** | Junior PHP Developer · Entry level | Ipswich, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496599765) |
 | **Defence Infrastructure Organisation (DIO)** | Junior Software Developer · Entry level | Hereford, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496505800) |
 | **Leonardo** | Graduate Test Software Engineer · Entry level | Newcastle Upon Tyne, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479916009) |
 | **targetjobs UK** | Graduate AI and Machine Learning Software Engineer · Entry level | Leeds, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496608478) |
@@ -87,11 +96,5 @@
 | **Aon** | Aon Summer Internship Programme 2027- Strategic Consulting · Internship | London, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480181411) |
 | **targetjobs UK** | Graduate Machine Learning Researcher · Entry level | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495356420) |
 | **algo1** | Graduate Machine Learning Engineer · Entry level | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495890174) |
-| **Information Tech Consultants** | Junior Machine Learning Engineer · Entry level | England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494205889) |
-| **targetjobs UK** | Quantitative Trader/Researcher Graduate Programme 2027 · Graduate program | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495339941) |
-| **Royal London** | Graduate - Enterprise Leadership Programme - Technology &amp; AI · Entry level | Alderley Edge, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495832446) |
-| **Royal London** | Graduate - Enterprise Leadership Programme - Technology &amp; AI · Entry level | Edinburgh, Scotland, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495819983) |
-| **Cisco** | Graduate Site Reliability Engineer · Entry level | London, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836674) |
-| **targetjobs UK** | Junior Cyber Security Engineer - Manchester · Entry level | Manchester, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495362022) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-8.md)   ·   9 / 9
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-8.md)   ·   9 / 10   ·   [Next](united-kingdom-10.md)

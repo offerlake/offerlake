@@ -1,11 +1,26 @@
 # United States
 
-560 listings   ·   Updated 30 December 2026
+574 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states.md)   ·   2 / 7   ·   [Next](united-states-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Zoox** | AI Engineering Intern, Operational Safety \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
+| **Zoox** | Data Science Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
+| **Zoox** | Data Scientist Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
+| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
+| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
+| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
+| **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
+| **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
+| **Zoox** | Process Improvement - Customer Support \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
+| **Zoox** | Process Improvement Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
+| **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
+| **Zoox** | Service Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
+| **Zoox** | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
+| **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
+| **Zoox** | Supply Chain AI Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
 | **Zoox** | Systems &amp; Safety Engineering Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
 | **Zoox** | UX Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) |
 | **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |
@@ -81,20 +96,5 @@
 | **GitLab** | Junior Talent Operations Specialist · Entry level | Remote, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gitlab/jobs/8950794002) |
 | **MongoDB** | 2027 - Finance Intern, San Francisco · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462946) |
 | **MongoDB** | 2027 - Sales Intern, US · Internship | Austin; New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446166) |
-| **MongoDB** | 2027 - Tax Intern, New York City · Internship | New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462947) |
-| **Robinhood** | Associate Product Manager · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) |
-| **Robinhood** | Capital Markets Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
-| **Robinhood** | Corporate and Commercial Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
-| **Robinhood** | Corporate Finance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) |
-| **Robinhood** | Corporate Systems Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
-| **Robinhood** | Corporate Treasury Operations Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
-| **Robinhood** | Crypto Compliance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
-| **Robinhood** | Crypto Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) |
-| **Robinhood** | Crypto Partnership Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) |
-| **Robinhood** | Enterprise Risk Management Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
-| **Robinhood** | Enterprise Security Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
-| **Robinhood** | External Affairs Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) |
-| **Robinhood** | Finance and Strategy Intern (Summer 2027) · Internship | Menlo Park, CA; New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
-| **Robinhood** | Financial Analyst Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states.md)   ·   2 / 7   ·   [Next](united-states-3.md)

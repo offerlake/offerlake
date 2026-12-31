@@ -1,11 +1,13 @@
 # Banking & Insurance
 
-76 listings   ·   Updated 30 December 2026
+78 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Acturis** | Graduate Technical Business Analyst, Insurance Products, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661) |
+| **Sea** | System Automation &amp; Assurance Internship (6 months) · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506149269) |
 | **Kraft Heinz** | Trade Investment Intern · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463834265) |
 | **Linklaters Italy** | Junior Associate - Antitrust &amp; Foreign Investment · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488950530) |
 | **AccorHotel** | Stagiaire Banquets F/H/X · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169376049) |

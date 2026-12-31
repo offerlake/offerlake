@@ -1,11 +1,14 @@
 # India
 
-986 listings   ·   Updated 30 December 2026
+989 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, , India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
+| **Plum** | SDE Intern – Backend &amp; AI Engineering · Internship | Bengaluru, Karnataka, India | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505385304) |
+| **Quick Alert Ai** | Full Stack Development Internship in Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507544303) |
 | **India's Future Investors - Money Entertainment Reality Show** | Software Developer Internship · Internship | India | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506231059) |
 | **TheWify Technologies Pvt Ltd** | Junior Cloud / DevOps Engineer (GCP) · Entry level | India | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506838908) |
 | **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506612805) |
@@ -93,8 +96,5 @@
 | **AI Startup Impact** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505504642) |
 | **College KakshA** | MERN Stack Developer Intern \| MongoDB \| Express.js \| React.js \| Node.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518359) |
 | **Deckoviz Space Labs** | React Native Mobile Developer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504707126) |
-| **GEO Vibe** | Intern - AI Python React · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506610974) |
-| **College KakshA** | Frontend Developer Intern \| HTML \| CSS \| JavaScript \| React.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513567) |
-| **CittaAI** | Junior AI Developer - Computer Vision and Web · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504295966) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)

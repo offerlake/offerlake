@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-10.md)   ·   11 / 15   ·   [Next](ai-machine-learning-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rconsoft Solution** | Gen AI Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497967519) |
 | **Mente Consultancies** | Paid internship - Machine Learning and Programming · Internship | New Delhi, Delhi, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499314540) |
 | **ROVA AI** | AI Engineering Intern · Internship | Gurugram, Haryana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499327681) |
 | **Linearloop** | AI/ML Developer (Junior) · Entry level | Ahmedabad, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499349562) |
@@ -95,6 +96,5 @@
 | **Infineon Technologies** | Internship - AI Software Engineering · Internship | Singapore | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499253075) |
 | **Infineon Technologies** | Internship - Facilities Management AI Data Analytics · Internship | Singapore | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499241636) |
 | **Milian Group** | AI Application Engineer (Internship- Master Degree and above) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499203665) |
-| **Bybit** | Backend and AI Agent Development Intern · Internship | Hong Kong, Hong Kong | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498462771) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-10.md)   ·   11 / 15   ·   [Next](ai-machine-learning-12.md)

@@ -1,11 +1,59 @@
 # Entry level
 
-3,268 listings   ·   Updated 30 December 2026
+3,314 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-8.md)   ·   9 / 37   ·   [Next](entry-level-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MAZARS** | Consultant Junior Cybersécurité - 2026 - Paris - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159433489) |
+| **MAZARS** | Junior Expertise Comptable - Lille – Sept / Nov 2027 - H/F · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159144599) |
+| **MAZARS** | Auditeur Financier Junior - Lille - Septembre 2027 (H/F) · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159124677) |
+| **MAZARS** | Collaborateur Comptable - Junior - H/F - Bordeaux · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156830919) |
+| **MAZARS** | Auditeur Financier Junior - septembre 2026 - Lons-le-Saunier · Entry level | Lons-le-Saunier, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000151650719) |
+| **MAZARS** | Auditeur financier Junior - Le Puy en Velay - Disponibilité immédiate - H/F · Entry level | Le Puy-en-Velay, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000148252132) |
+| **MAZARS** | Auditeur Financier Junior (H/F) – Octobre 2026 · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000122016563) |
+| **MAZARS** | Auditeur SI Junior - Forvis Mazars Collaborative Team Casablanca - Septembre 2026 H/F · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000119101577) |
+| **MAZARS** | Consultant Comptable Junior - Paris -2026 H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000106060307) |
+| **MAZARS** | Junior Expertise Comptable - Lille – Sept / Nov 2026 - H/F · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000094658014) |
+| **Alan** | Security Engineer Junior - GRC · Entry level | Anywhere in France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/41224533-6e1c-45a5-9c18-7b1c3104c92d) |
+| **Claylabs** | Early Career Recruiter · Entry level | New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/claylabs/49be9f38-09e2-4b89-8d06-eeac07c30f55) |
+| **Pennylane** | Junior SDR – Sales Development Representative (m/w/d) – SME / KMU \| Berlin (Hybrid) · Entry level | Berlin Office | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/pennylane/765a07bb-4df4-4025-9250-f4246c62b5b3) |
+| **Pennylane** | Junior Sales Manager (m/w/d) – 100 % Inbound, SaaS \| Berlin (Hybrid) · Entry level | Berlin Office | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/pennylane/a1502a37-ef9c-4ca0-98ed-1468e52effd0) |
+| **2K** | Junior Game Capture Artist · Entry level | Los Angeles, California, United States; Novato, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/2k/jobs/8225674003) |
+| **Airtable** | Junior Sales and Account Manager · Entry level | Austin, TX | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/airtable/jobs/8970447002) |
+| **Databricks** | Product Design New Grad (2027 Start) · Entry level | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002) |
+| **Databricks** | Product Manager, New Grad (2027) - Amsterdam · Entry level | Amsterdam, Netherlands | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002) |
+| **Databricks** | Product Manager, New Grad (2027) - Belgrade · Entry level | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002) |
+| **Databricks** | Product Manager, New Grad (2027) - Berlin · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002) |
+| **Databricks** | Software Engineer - New Grad (2027 Start) - Aarhus · Entry level | Aarhus, Denmark | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002) |
+| **Deliveroo** | Graduate Product Designer 2027 (London) · Entry level | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8331619) |
+| **GitLab** | Junior Talent Operations Specialist · Entry level | Remote, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gitlab/jobs/8950794002) |
+| **Qualtrics** | Software Engineer I - OXM · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://www.qualtrics.com/careers/us/en/job/8264793?gh_jid=8264793) |
+| **Robinhood** | Associate Product Manager · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) |
+| **SpaceX** | Entry-Level Production Technician, PCBA · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002) |
+| **SpaceX** | Jr. Sous Chef · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8875741002?gh_jid=8875741002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Bastrop) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994505002?gh_jid=8994505002) |
+| **SpaceX** | Jr. Sous Chef - Temporary (Starbase) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994503002?gh_jid=8994503002) |
+| **SpaceX** | Machining Technician (Starlink) - Entry Level · Entry level | Woodinville, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002) |
+| **SpaceX** | NDE Inspector Trainee (Starship) - Temporary · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731136002?gh_jid=8731136002) |
+| **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) |
+| **SpaceX** | New Graduate Engineer, Chemical &amp; Materials - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) |
+| **SpaceX** | New Graduate Engineer, Civil/Structural (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731991002?gh_jid=8731991002) |
+| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002) |
+| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) |
+| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
+| **SpaceX** | New Graduate Engineer, Electrical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) |
+| **SpaceX** | New Graduate Engineer, GNC- '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
+| **SpaceX** | New Graduate Engineer, Infrastructure · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) |
+| **SpaceX** | New Graduate Engineer, Launch &amp; Test (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002) |
+| **SpaceX** | New Graduate Engineer, Manufacturing (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002) |
+| **SpaceX** | New Graduate Engineer, Manufacturing (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002) |
+| **SpaceX** | New Graduate Engineer, Mechanical · Entry level | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002) |
+| **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002) |
 | **SpaceX** | New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002) |
 | **SpaceX** | New Graduate Engineer, Mechanical (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002) |
 | **SpaceX** | New Graduate Engineer, Mechanical Design (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002) |
@@ -48,53 +96,5 @@
 | **Delivery Hero** | Junior PRL · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
 | **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989) |
 | **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
-| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
-| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
-| **Delivery Hero** | Junior Finance Analyst Serbia · Entry level | Belgrade, , Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162090624) |
-| **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
-| **Eurofins** | Scientist I - LC/MS- Environment Testing · Entry level | South Bend, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168847034) |
-| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing - Lima, OH · Entry level | Lima, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168839699) |
-| **Eurofins** | Chef de projet Supply Chain junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168758539) |
-| **Eurofins** | Chef de projet performance junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168757220) |
-| **Eurofins** | Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water &amp; Wastewater Southeast - Orlando (Altamonte Springs) FL · Entry level | Altamonte Springs, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168249932) |
-| **Eurofins** | Scientist I · Entry level | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167969274) |
-| **Eurofins** | Analista de Laboratório Júnior · Entry level | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167965282) |
-| **Eurofins** | Junior Financial Controller · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893719) |
-| **Eurofins** | Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc. · Entry level | Toronto, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167735919) |
-| **JYSK** | Store Manager Trainee · Entry level | Menen, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168735558) |
-| **JYSK** | Junior Accounting Controller · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168714599) |
-| **JYSK** | Store Manager Trainee (a) 100% für die Region Limmattal/Aargau · Entry level | Limmattal, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168491259) |
-| **JYSK** | Junior Accountant – Goods Settlements (AP) · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168219969) |
-| **JYSK** | Store Manager Trainee · Entry level | Utrecht, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168002309) |
-| **JYSK** | Store Manager Trainee · Entry level | Weert, LI, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167888499) |
-| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
-| **JYSK** | Store Manager Trainee · Entry level | Lebbeke, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167417922) |
-| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
-| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
-| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
-| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
-| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
-| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
-| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
-| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
-| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
-| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
-| **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
-| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
-| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
-| **Red Bull** | Logistics Supply Chain Graduate · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298869) |
-| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
-| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
-| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
-| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
-| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
-| **Red Bull** | (Junior) Business Controller · Entry level | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168234521) |
-| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
-| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
-| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
-| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
-| **Red Bull** | Junior Key Account Manager – Velkoobchody a specializované retailové sítě · Entry level | Prague, Prague, Czechia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167689120) |
-| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
-| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-8.md)   ·   9 / 37   ·   [Next](entry-level-10.md)

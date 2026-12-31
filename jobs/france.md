@@ -1,11 +1,20 @@
 # France
 
-1,315 listings   ·   Updated 30 December 2026
+1,324 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 15   ·   [Next](france-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AccorHotel** | Stagiaire RSE H/F/X · Internship | Paris, IDF, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169529779) |
+| **AccorHotel** | Apprenti Réservation F/H/X · Apprenticeship | Paris, IDF, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169528919) |
+| **AccorHotel** | Stagiaire Guest Relation F/H/X · Internship | Paris, IDF, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169528242) |
+| **AccorHotel** | Stagiaire Room Service F/H/X · Internship | Paris, IDF, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169412284) |
+| **AccorHotel** | Stage Ressources Humaines (à partir de février 2027 - 6 mois) (H/F) · Internship | Paris, IDF, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169410089) |
+| **MAZARS** | Auditeur Financier Junior - Nice - Sept 2027 H/F · Entry level | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000169528819) |
+| **Eurofins** | Stage - Chef de projets Qualité (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169496909) |
+| **Karl Lagerfeld** | Stage de Vente - Paris Saint Germain · Internship | Paris, Île-de-France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-paris-saint-germain-paris-ile-de-france-101428) |
+| **Pigment** | Business Development/Sales &amp; Growth Marketing North America (6-month Internship) · Internship | Paris | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/pigment/business-development-sales-growth-marketing-north-america-6-month-internship-paris-453373) |
 | **AccorHotel** | Receptionniste (H/F/X) · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169387779) |
 | **AccorHotel** | Stagiaire Cuisine F/H/X · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169382899) |
 | **AccorHotel** | Stagiaire Banquets F/H/X · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169376049) |
@@ -87,14 +96,5 @@
 | **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
 | **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
 | **Believe** | Assistant.e marketing label - Stage · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
-| **Continental** | Offre de stage – Chargé(e) de Communication (H/F/N) 6-12 mois · Internship | Lacroix-Saint-Ouen, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000163430289) |
-| **Egis Group** | Stage 3A - Ingénieur Projet - Suivi Contractuel - Transport H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000169083061) |
-| **Egis Group** | Stage BAC+5 - Chargé de mission Qualité Environnementale du Bâtiment - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470952) |
-| **Egis Group** | Stagiaire - Contrôleur Interne Junior H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470412) |
-| **Egis Group** | Stage BAC+3 - Maitrise d'œuvre travaux - Infrastructures et Aménagements Urbains - H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168469780) |
-| **Egis Group** | Stage BAC+5 - Infrastructures et Aménagement Urbain, Technique et écoconception – H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470099) |
-| **Egis Group** | Stage - Coût du cycle de vie des systèmes de transport - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168240929) |
-| **Egis Group** | Stage Ingénieur Qualité Nucléaire · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167846719) |
-| **Egis Group** | Stage Bac+5 - Etudes Amont en transports et mobilité - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167616979) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 15   ·   [Next](france-2.md)

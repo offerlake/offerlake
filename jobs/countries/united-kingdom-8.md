@@ -1,11 +1,20 @@
 # United Kingdom
 
-807 listings   ·   Updated 30 December 2026
+816 listings   ·   Updated 31 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-7.md)   ·   8 / 9   ·   [Next](united-kingdom-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-7.md)   ·   8 / 10   ·   [Next](united-kingdom-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **targetjobs UK** | Undergraduate - Data &amp; AI Governance · Entry level | Bracknell, England, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497763877) |
+| **Johnson &amp; Johnson Innovative Medicine** | Summer Intern - AI/ML · Internship | Maidenhead, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498517796) |
+| **Entrust** | Applied Science Intern - London, UK · Internship | London, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498567318) |
+| **Immunocore** | Year in industry placement \| Bioinformatics, CMC (Analytical Development) · Internship | Oxford, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497529022) |
+| **Gravitas Recruitment Group (Global) Ltd** | Junior Software Engineer · Entry level | England Metropolitan Area, Kingston Upon Hull, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496104967) |
+| **Free-Work UK** | Junior Software Developer with C# C++ Java or Delphi · Entry level | London, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498509782) |
+| **Women in Tech** | Technical Graduate - Geospatial Software Engineer - Bristol - 2027 · Entry level | Bristol, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497558679) |
+| **targetjobs UK** | Graduate Software Engineering Programme 2027 · Entry level | Brighton, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498890964) |
+| **Boeing** | Simulation Software Engineer (Entry level) · Entry level | Crawley, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497706972) |
 | **SoCode Recruitment** | Graduate AI Research Engineer · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497512478) |
 | **Candour** | Junior Software Engineer · Entry level | Bradford, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498549123) |
 | **Hawksworth** | Engineer (Snr Associate level) - .NET, C#, Azure, AI - London (Hybrid) - £50k - £62k + Bonus + 21% pension + package · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497521981) |
@@ -87,14 +96,5 @@
 | **Planet Pharma** | Statistical Programming Intern (Master’s) based in Uxbridge · Internship | Uxbridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494880982) |
 | **UK National Audit Office** | Data Science Internship · Internship | Newcastle Upon Tyne, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494565404) |
 | **Compare the Market** | Software Engineering Graduate · Entry level | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496756864) |
-| **Compare the Market** | Software Engineering Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496768565) |
-| **Radius** | Graduate C# Developer · Entry level | Crewe, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496758965) |
-| **Client Server** | Graduate Software Engineer · Entry level | Cambridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496745899) |
-| **Explore Group** | Junior Full Stack Engineer · Entry level | London Area, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494570541) |
-| **Pareto** | Graduate Software Developer · Entry level | Redhill, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496295398) |
-| **Women in Tech** | Graduate Software Engineer · Entry level | Cambridge, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497048214) |
-| **TPP** | Graduate AI and Machine Learning Software Engineer · Entry level | Horsforth, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496616622) |
-| **Acturis Limited** | Graduate Integration Developer, Birmingham · Entry level | Birmingham, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494822679) |
-| **RaptorTech Recruitment** | Junior PHP Developer · Entry level | Ipswich, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496599765) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-7.md)   ·   8 / 9   ·   [Next](united-kingdom-9.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-kingdom-7.md)   ·   8 / 10   ·   [Next](united-kingdom-9.md)

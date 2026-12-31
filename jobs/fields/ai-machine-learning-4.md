@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-3.md)   ·   4 / 15   ·   [Next](ai-machine-learning-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Equancy \| Groupe EDG** | Stage AI Engineer – IA générative &amp; agentique – Paris – 1 500 €/mois \| 6 mois · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503501738) |
 | **Thales** | STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480975582) |
 | **Dassault Systèmes** | STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464301072) |
 | **NAVAL GROUP** | STAGE - Développeur/développeuse outillage IA (H/F) · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503114464) |
@@ -95,6 +96,5 @@
 | **MBDA** | Stage Traitement d'Images : Détection et Reconnaissance d'objets par IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472018830) |
 | **Dassault Systèmes** | STAGE – Ingénieur IA – Génération Agentique Multimodale (F/H) · Internship | Paris, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488464405) |
 | **MANITOU Group** | Stagiaire Perception 3D par IA Multimodale pour Engins Off-Road · Internship | Ancenis, Pays De La Loire, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504582469) |
-| **Thales** | STAGE - Ingénieur IA / Validation logicielle - F/H · Internship | Toulouse, Occitanie, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488402947) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-3.md)   ·   4 / 15   ·   [Next](ai-machine-learning-5.md)

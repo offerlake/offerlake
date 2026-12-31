@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Belimo** | Internship - AI Agentic Engineering (100%) · Internship | Hinwil, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502185180) |
 | **Climeworks** | Intern in Data and AI Products (80-100%) · Internship | Zurich, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503216850) |
 | **Apple** | Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding · PFE | Zurich, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502322603) |
 | **Belimo** | Internship - Data Protection and AI Regulatory Readiness (100%) · Internship | Hinwil, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502174584) |
@@ -95,6 +96,5 @@
 | **Temasek** | Associate (12 months contract), Organisation &amp; People (AI &amp; Data Analytics) · Entry level | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419696734) |
 | **Malaysian Life Reinsurance Group Berhad** | Internship at ML Re \| 2027 Intakes · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501428065) |
 | **Reply** | Graduate AI &amp; Software Engineer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501163358) |
-| **WSP in the UK &amp; Ireland** | Junior AI Engineer · Entry level | London, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503085135) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 15   ·   [Next](ai-machine-learning-8.md)

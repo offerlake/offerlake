@@ -1,11 +1,13 @@
 # Data Engineering
 
-226 listings   ·   Updated 30 December 2026
+228 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-engineering-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **GIOS Technology** | Junior Snowflake Data Engineer · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498128585) |
+| **Soeur** | Data Engineer Junior (H/F) - CDI · Entry level | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495711425) |
 | **Deutsche Glasfaser Unternehmensgruppe** | (Junior) Data &amp; Analytics Engineer (w/m/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497115908) |
 | **Rewire** | Junior Data Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498118612) |
 | **SAP** | Data Engineering Associate · Entry level | Dublin, County Dublin, Ireland | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495742459) |

@@ -1,11 +1,19 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-11.md)   ·   12 / 26   ·   [Next](europe-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SAP** | Associate Business Process Consultant - Analytics &amp; Insight · Entry level | Rome, Latium, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496108009) |
+| **Optiver** | Software Engineer Internship (2027 Start) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452261514) |
+| **Thales** | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer · Internship | Hengelo, Overijssel, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628351) |
+| **Mobility Care Group BV** | Junior AI Engineer · Entry level | Oosterhout, North Brabant, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505203427) |
+| **Metyis** | Data Science Associate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462927153) |
+| **Kraft Heinz** | Data Analyst Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489022477) |
+| **bol** | Stage AI-innovatie &amp; creatieve technologie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482066185) |
+| **LANXESS** | Stage HSE &amp; AI Data Automation (MBO-4 of HBO-5) · Internship | Botlek, South Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480786650) |
 | **Autodesk** | Intern, Software Engineer · Internship | Dublin, County Dublin, Ireland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497313672) |
 | **Monolithic Power Systems** | Software Engineer Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482150344) |
 | **Fever** | Graduate Software Engineer · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455267769) |
@@ -88,13 +96,5 @@
 | **Accenture Poland** | Rust Developer Internship Program (She/He/They) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503861530) |
 | **GlobalLogic** | Junior C++ Engineer IRC308400 · Entry level | Cracow, Małopolskie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488382694) |
 | **AkzoNobel** | Junior Reports Developer · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504925108) |
-| **Accenture Poland** | Cloud Operations &amp; Database Administration Intern (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503854925) |
-| **Airbus Helicopters** | Site Reliability Intern · Internship | Gdańsk, Pomorskie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487446635) |
-| **Adentis Portugal** | Junior .NET Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504973921) |
-| **Adentis Portugal** | Junior Java Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504991207) |
-| **KWAN** | Junior Software Engineer · Entry level | Porto, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503815766) |
-| **AdvanceWorks** | Junior Data Engineer · Entry level | Porto, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505969483) |
-| **AdvanceCare** | Junior Data Scientist · Entry level | Lisbon, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505973228) |
-| **Banco CTT** | Junior Cybersecurity Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506169450) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-11.md)   ·   12 / 26   ·   [Next](europe-13.md)

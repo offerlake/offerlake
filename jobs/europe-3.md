@@ -1,11 +1,20 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-2.md)   ·   3 / 26   ·   [Next](europe-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **PwC España** | ASS \| Prácticas o Recién graduados Auditoría Financiera PwC Andorra · Internship | Greater Madrid Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480065718) |
+| **Zurich Insurance** | Group Functions - Intern Auditor · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481377000) |
+| **Deloitte** | Glow Up \| Prácticas Auditoría Valladolid Febrero 2027 · Internship | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495710215) |
+| **Remote and Talent** | Consultor de innovación junior · Entry level | Greater Barcelona Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506815626) |
+| **KPMG España** | Junior Tax Consultant - IVA / Tributación Indirecta BCN · Entry level | L'Hospitalet De Llobregat, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495716288) |
+| **Atradius** | Analista de Riesgos Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495732672) |
+| **ELMUNDODELBECARIO** | Prácticas de legal y Relaciones Laborales · Internship | Terrassa, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504777959) |
+| **KPMG España** | Prácticas Graduate Program Abogados Legal Mercantil Palma - Septiembre 2027 · Internship | Palma, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488532893) |
+| **Soluciona Mi Deuda** | Prácticas Jurídicas – Departamento Concursal · Internship | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490356695) |
 | **AXA** | Legal Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464356538) |
 | **KPMG España** | Graduate Program Abogados - Prácticas Tax CTS - Septiembre 2027 Las Palmas · Internship | Las Palmas De Gran Canaria, Canary Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504788962) |
 | **Sysmex España** | Public Tenders and Legal &amp; Compliance trainee · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506399831) |
@@ -87,14 +96,5 @@
 | **PwC Portugal** | Junior Fund Administration Accountant · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4299151907) |
 | **PwC Portugal** | Public Policy Analyst (Junior) - January 2027 · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489964599) |
 | **Inetum** | Junior SAP FI Consultant · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463347496) |
-| **Inetum** | Junior SAP HCM Consultant (German-Speaking) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469740291) |
-| **BNP Paribas** | Cash Management Client Support Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506852700) |
-| **BNP Paribas CIB** | Cash Management Client Support Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506884005) |
-| **Inetum** | Junior Banking Operations (Porto) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444425576) |
-| **Global Citizen Solutions** | Junior Lawyer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506669216) |
-| **Energetix SGPS** | Advogado(a) Júnior · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506810922) |
-| **MultiMind Bemanning AB** | Junior rekryteringskonsult till MultiMind Bemanning · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696156) |
-| **Kurppa Hosk** | Internship Spring 2027, Brand Design, Stockholm · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490746904) |
-| **PostNord** | Junior ESG controller at PostNord, Stockholm · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214628) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-2.md)   ·   3 / 26   ·   [Next](europe-4.md)

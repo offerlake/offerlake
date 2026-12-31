@@ -1,11 +1,31 @@
 # Other locations
 
-127 listings   ·   Updated 30 December 2026
+145 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](global.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Canonical** | Graduate HR Generalist - APAC · Entry level | Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5253092) |
+| **Canonical** | Graduate Partner Marketing Manager · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/4981249) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6464146) |
+| **Canonical** | Graduate Sales Development Representative · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5915299) |
+| **Canonical** | Graduate Sales Development Representative - Canada (Remote) · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7981854) |
+| **Canonical** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/8456286) |
+| **Canonical** | Junior Ads Specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6642933) |
+| **Canonical** | Junior Campaign Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6492597) |
+| **Canonical** | Junior Linux Kernel Engineer - Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5370815) |
+| **Canonical** | Junior Product Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6980706) |
+| **Canonical** | Junior Project Manager · Entry level | Home Based - Americas; Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5861481) |
+| **Canonical** | Junior Ubuntu Software Engineer · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6707669) |
+| **Canonical** | Software Engineer - Python - Cloud - graduate level · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/3257589) |
+| **Canonical** | Ubuntu Sales Engineer (Entry-Level) · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5643282) |
+| **Epic Games** | Machine Learning Intern · Internship | BLANK,BLANK,Multiple Locations | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) |
+| **Rubrik Job Board** | Product Management Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
+| **Rubrik Job Board** | Product Management Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
+| **Rubrik Job Board** | Software Engineer (CPD) - Winter Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) |
+| **SGS** | Pasante de certificaciones · Internship | Guayaquil, Guayas, Ecuador | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167238697) |
+| **Zeta** | Intern - People Partner · Internship | Bangalore - DD | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
 | **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
@@ -23,8 +43,6 @@
 | **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) · Internship | Remote - US: All locations | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
 | **Flexport** | Area Manager - New Grad · Entry level | Phillipsburg Warehouse | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8070269) |
 | **Lucid Motors** | Jr. Repair Technician · Entry level | King Abdullah Economic City, 02 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299689007?gh_jid=5299689007) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin automobile · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
 | **Rocket Lab Corporation** | Composite Apprentice · Apprenticeship | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7900063003) |
 | **Rocket Lab Corporation** | Junior Development Engineer - Neutron · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7994943003) |
 | **Rocket Lab Corporation** | Junior Manufacturing Engineer · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8032172003) |

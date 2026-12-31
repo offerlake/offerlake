@@ -1,11 +1,13 @@
 # Switzerland
 
-224 listings   ·   Updated 30 December 2026
+226 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](switzerland-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Axpo Group** | Praktikum Data Analytics für Power Systems (w/m/d) · Internship | Baden, Aargau, Switzerland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499012123) |
+| **Cartier** | Int. Client Analytics Intern · Internship | Meyrin, Geneva, Switzerland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498697023) |
 | **HUG - Hopitaux Universitaires de Genève** | Stage Data Analyst – Migration de tableaux de bord vers Qlik Sense - 100% · Internship | Geneva, Geneva, Switzerland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499852688) |
 | **Abraxas Informatik AG** | Praktikum im Bereich KI für Erstellung von KI-Lerninhalten und Projektarbeit 80–100 %, 6 Monate befristet · Internship | Zürich-Flughafen, Zurich, Switzerland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500011396) |
 | **MEDIASOFT Group** | Stage – Développement d’applications avec l’intelligence artificielle (VibeCode) · Internship | Eysins, Vaud, Switzerland | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499274354) |

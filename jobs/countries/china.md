@@ -1,6 +1,6 @@
 # China
 
-11 listings   ·   Updated 30 December 2026
+10 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
@@ -15,7 +15,6 @@
 | **Bosch Group** | JMP-Trainee of Motor and Electronic Control (PT) · Entry level | Hangzhou, , China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079149) |
 | **Bosch Group** | Junior Business digital Specialist\_ME · Entry level | Suzhou, Jiangsu, China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168868559) |
 | **Flexport** | Data Analyst I · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8433187) |
-| **Flexport** | Software Engineer Ⅰ · Entry level | Shenzhen, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/7978696) |
 | **Google** | Account Strategist, Scaled Team, Google Customer Solutions (English, Chinese) · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/75758916645855942-account-strategist-scaled-team-google-customer-solutions-english-chinese) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1

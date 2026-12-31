@@ -1,11 +1,20 @@
 # United Kingdom
 
-807 listings   ·   Updated 30 December 2026
+816 listings   ·   Updated 31 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk.md)   ·   2 / 9   ·   [Next](uk-3.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk.md)   ·   2 / 10   ·   [Next](uk-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Canonical** | Graduate Sales Development Representative (UK) · Entry level | Office Based - London, UK | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7661586) |
+| **Epic Games** | Machine Learning Intern · Internship | London,England,United Kingdom | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004) |
+| **HelloFresh** | Junior Maintenance Engineer · Entry level | Derby, England, United Kingdom | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8146919?gh_jid=8146919) |
+| **Rubrik Job Board** | Sales Engineering Intern (London), Summer 2027 · Internship | London, England, UK | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223) |
+| **Samsara** | Software Engineering Internship - London · Internship | London - UK2 | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
+| **ASOS** | Junior Ai Stylist (6 month FTC) · Entry level | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ASOS/744000163435548) |
+| **LawAdvisor Ventures Ltd.** | Associate Product Manager \| London · Entry level | London, England, United Kingdom | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/lawadvisor-ventures-ltd/associate-product-manager-london-158741) |
+| **Databricks** | Software Engineering Intern (2027 Start) - London · Internship | London, United Kingdom | 2026-12-27 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) |
+| **Cantor Fitzgerald** | BGC &amp; Cantor 2027 UK Technology Summer Internship Programme - Development · Internship | London, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489800393) |
 | **CoStar** | AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482730011) |
 | **targetjobs UK** | Network Security Intern Placement · Internship | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296862) |
 | **targetjobs UK** | Technical Graduate - Technology Engineer - Software, Cloud &amp; Infrastructure 2027 · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505506531) |
@@ -87,14 +96,5 @@
 | **Microsoft** | Applied Scientist Intern - Multi-Person Tracking · Internship | Cambridge, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505421338) |
 | **Keen AI** | Graduate Software Engineer · Entry level | Birmingham, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505907841) |
 | **GRAYCE** | Graduate Software Engineer - Bridgend · Entry level | Ceredigion, Wales, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505923839) |
-| **Frontier Economics** | Junior Applied AI Engineer · Entry level | London Area, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504672253) |
-| **Reply** | Graduate Technology Consultant (Power Platform &amp; AI) · Entry level | Manchester Area, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503591526) |
-| **Ededge Groups** | Data Analyst Intern · Internship | United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504664333) |
-| **targetjobs UK** | Graduate Data Engineer · Entry level | London Area, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504637370) |
-| **Link Financial Group** | Junior Data Engineer · Entry level | Cardiff, Wales, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504461549) |
-| **Crewlia** | Junior Machine Learning Engineer (Remote) · Entry level | United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505904810) |
-| **National Grid** | Cyber Security Summer Internship, Warwick · Internship | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487159373) |
-| **WorkNest Secure** | Junior Offensive Security Consultant · Entry level | Leeds, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504466790) |
-| **Reversec** | Associate Scheme - Security Consultant - Manchester · Entry level | Manchester, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504609538) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk.md)   ·   2 / 9   ·   [Next](uk-3.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk.md)   ·   2 / 10   ·   [Next](uk-3.md)

@@ -1,11 +1,16 @@
 # Germany
 
-1,126 listings   ·   Updated 30 December 2026
+1,131 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-5.md)   ·   6 / 13   ·   [Next](germany-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Lionflence** | Junior Artist Manager / Influencer Manager (m/w/d) · Entry level | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-167270) |
+| **docunest GmbH** | Werkstudent:in Marketing &amp; Content (m/w/d) · Working student | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559) |
+| **Fix Solutions GmbH (BidFix)** | Founders Associate Growth Marketing, Praktikum (m/w/d) · Internship | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092) |
+| **BMW Group** | Praktikant Webentwicklung und Business Intelligence (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488527896) |
+| **mbi** | Praktikum / Abschlussarbeit Softwareentwicklung (m/w/d) · PFE | Wetzlar, Hesse, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296259) |
 | **Avelios Medical** | Intern Machine Learning (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444527141) |
 | **BASF** | Praktikum Automatisierungs- und Informationstechnik (m/w/d) · Internship | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473129794) |
 | **Endress+Hauser Group** | Schülerpraktikum als Fachinformatiker für Anwendungsentwicklung (w/m/d) · Internship | Maulburg, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369442229) |
@@ -91,10 +96,5 @@
 | **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487841532) |
 | **BCG Platinion** | AI Associate (all genders) - BCG Platinion · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435555464) |
 | **Devoteam** | (Junior) Software Developer – Compilerbau &amp; TTCN-3 (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488367305) |
-| **Allianz Technology** | Intern in IT Compliance, Privacy &amp; AI (m/f/d) · Internship | Unterföhring, Bavaria, Germany | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506101054) |
-| **John Deere** | Praktikum im AI Software Engineering (m/w/d) · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488396622) |
-| **Schwarz Corporate Solutions** | Praktikant Engineering - Agentic AI &amp; Robotics (m/w/d) · Internship | Heilbronn, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414315) |
-| **Reply** | Junior Software Developer – Java, Cloud &amp; Enterprise Solutions (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503199730) |
-| **Eurofins** | Junior Software Developer (with German and English) · Entry level | Dresden, SN, Germany | 2026-12-23 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168744309) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-5.md)   ·   6 / 13   ·   [Next](germany-7.md)

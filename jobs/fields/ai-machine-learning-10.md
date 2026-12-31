@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **IMESH** | AI Engineering Intern (Stipend Based) · Internship | Bhubaneswar, Odisha, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499127027) |
 | **Acadia** | Product Engineer Intern (Full-stack)Applied ML Intern: Model Evaluation and Fine-tuning · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501514917) |
 | **Maxgen technologies Pvt. Ltd.** | Generative AI Internship in Rajkot, Ahmedabad · Internship | Rajkot, Gujarat, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501064732) |
 | **Micron Technology** | Intern - NAND Product Engineering - Probe AI/ML · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500139669) |
@@ -95,6 +96,5 @@
 | **ByteDance** | Enterprise Services AI Agent Engineer - Project Intern (CIS) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500037549) |
 | **Maxgen technologies Pvt. Ltd.** | ML/AI Internship in Ahmedabad, Rajkot · Internship | Rajkot, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500089570) |
 | **Onified.ai** | AI/ML Intern · Internship | Gurugram, Haryana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499302992) |
-| **Rconsoft Solution** | Gen AI Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497967519) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-9.md)   ·   10 / 15   ·   [Next](ai-machine-learning-11.md)

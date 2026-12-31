@@ -1,11 +1,26 @@
 # United States
 
-560 listings   ·   Updated 30 December 2026
+574 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-4.md)   ·   5 / 7   ·   [Next](united-states-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
+| **Palantir** | Software Engineer, Internship - Query Engines · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
+| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
+| **Palantir** | Software Engineer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) |
+| **Palantir** | Software Engineer, New Grad · Entry level | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d) |
+| **Palantir** | Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
+| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) |
 | **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
 | **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) |
 | **Palantir** | Year at Palantir - Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) |
@@ -81,20 +96,5 @@
 | **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
 | **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
 | **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
-| **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
-| **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
-| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
-| **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
-| **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| **Lucid Motors** | Intern, ADAS Product Benchmarking &amp; Analytics, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
-| **Lucid Motors** | Intern, ADAS Systems, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
-| **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
-| **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
-| **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
-| **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
-| **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
-| **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
-| **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](united-states-4.md)   ·   5 / 7   ·   [Next](united-states-6.md)

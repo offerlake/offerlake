@@ -1,11 +1,21 @@
 # Software Engineering
 
-1,858 listings   ·   Updated 30 December 2026
+1,868 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-9.md)   ·   10 / 21   ·   [Next](software-engineering-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Marvell Technology** | Software Engineer Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469320478) |
+| **Microsoft** | Software Engineering INTERN · Internship | Barcelona, Catalonia, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503714592) |
+| **Akamai Technologies** | Intern - Software Engineering Operations · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503730318) |
+| **Comobi** | Junior Research Software Developer · Entry level | Ghent, Flemish Region, Belgium | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503754720) |
+| **Accenture Poland** | Java Developer Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502462204) |
+| **Accenture Poland** | iOS Developer Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502444976) |
+| **Sportradar** | Junior Java Software Engineer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503977602) |
+| **Mootiva** | Junior Java Developer · Entry level | Lisbon, Lisbon, Portugal | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502028259) |
+| **Rumos** | Junior Pentaho Data Integration Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502516171) |
+| **Incluso** | Junior System Developer · Entry level | Lund, Skåne County, Sweden | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503941730) |
 | **Incluso** | Junior System Developer · Entry level | Malmo, Skåne County, Sweden | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503940912) |
 | **Esprimo S.r.l.** | Junior Java/Angular Developer · Entry level | Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502521199) |
 | **Cubbit** | Junior Frontend Developer · Entry level | Bari, Apulia, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502916591) |
@@ -86,15 +96,5 @@
 | **Eternal Robotics** | Software Engineer-I · Entry level | Delhi, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501660257) |
 | **Grue &amp; Bleen Technologies Private Limited** | Full Stack Developer Intern Role Bangur · Internship | Greater Kolkata Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501694062) |
 | **Grue &amp; Bleen Technologies Private Limited** | Junior Full Stack Developer Intern · Internship | Greater Kolkata Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501680542) |
-| **College KakshA** | MERN Stack Developer Intern · Internship | India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502319750) |
-| **VKai Impact Foundation** | Backend Developer Intern · Internship | India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502372429) |
-| **Motional** | Software Engineering Internship, Remote Vehicle Assistance (RVA) · Internship | Singapore, Central, Singapore | 2026-12-17 | [Employer ↗](https://motional.com/open-positions?gh_jid=8236919003) |
-| **The Lo &amp; Behold Group** | Associate Software Engineer \| Foundational · Entry level | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501647405) |
-| **Woven by Toyota** | Software Engineer, Applied Robot Learning (Internship) · Internship | Tokyo, Japan | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501654020) |
-| **Setel** | Internship - Software Engineering \[RID-00730\] · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503479558) |
-| **Eurofins** | Internship - IT (Software) · Internship | Bukit Mertajam, Penang, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503467970) |
-| **Motorola Solutions** | Software Test Engineer (Fresh Graduate) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479269957) |
-| **DV Trading LLC** | Quantitative Developer (Graduate) · Entry level | Hong Kong, Hong Kong | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503459043) |
-| **Databricks** | Software Engineer - New Grad (2027 Start) - London · Entry level | London, United Kingdom | 2026-12-16 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-9.md)   ·   10 / 21   ·   [Next](software-engineering-11.md)

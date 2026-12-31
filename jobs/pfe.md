@@ -1,11 +1,17 @@
 # PFE & thesis internships
 
-253 listings   ·   Updated 30 December 2026
+257 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](pfe-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Btechnologie** | Offre de stage PFE – Data Engineer / Product Owner (F/H) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507093214) |
+| **Expleo Group** | PFE Projet 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497457057) |
+| **Replica 3D Fabrication** | Stage PFE · PFE | Mahdia, Tunisia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505365826) |
+| **GENIEGOOD** | Stagiaire PFE Marketing (H/F) · PFE | Temara, Rabat-Salé-Kénitra, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507391839) |
+| **Trendies** | Digital Marketing &amp; Growth Intern (PFE) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505701645) |
+| **Expleo Group** | PFE IBU 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496813354) |
 | **Snellman** | Thesis Trainee till Public M&amp;A · PFE | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506805021) |
 | **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
 | **Ecole Hassania des Travaux Publics (EHTP), Site Officiel** | Stagiaire Projet De Fin D’Études En Mathématiques Appliquées Et Calcul Scientifique · PFE | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507317294) |
@@ -79,8 +85,6 @@
 | **Devoteam** | Stage de fin d’études – Consultant.e Hyperautomation / RPA Engineer · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167636979) |
 | **Devoteam** | Consultant en Transformation Digitale - Stage de fin d’études (H/F) · PFE | Levallois-Perret, Île-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165085519) |
 | **KOSTAL Group** | Abschlussarbeit mit vorgeschaltetem Praktikum im Bereich "Entwicklung smarter Konzepte für Montage- und Prüfanlagen" · PFE | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167102599) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin automobile · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles · PFE | Toulouse, 31 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
 | **Medius** | PFE 2027 – RD-08 Single-Use and Single-Merchant Expense Cards · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8833389-pfe-2027-rd-08-single-use-and-single-merchant-expense-cards) |
 | **Medius** | PFE 2027 – IT-05 Modernizing Power BI Reporting with Microsoft Fabric Apps · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8743939-pfe-2027-it-05-modernizing-power-bi-reporting-with-microsoft-fabric-apps) |
 | **ATTIJARI BANK** | Campagne de recrutement des stagiaires PFE · PFE | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250498/campagne-de-recrutement-des-stagiaires-pfe) |
@@ -92,9 +96,5 @@
 | **TRUMPF** | Abschlussarbeit oder Praktikum in der SW-Vorentwicklung zum Aufbau eines AI-Agenten Benchmark zur Evaluation der Leistungsfähigkeit (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473982774) |
 | **Arm** | 2027 Master Thesis Projects in ML Hardware Verification Lund · PFE | Lund, Skåne County, Sweden | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481677607) |
 | **Ateme** | Stage de fin d'études - Ingénieur(e) Logiciel Python/Go · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491016312) |
-| **SQLI** | Développeur Java GMAO - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157075399) |
-| **SQLI** | Ingénieur DevOps - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157072975) |
-| **Astek** | Stage - Stage de fin d’études / Ingénieur Innovation Cybersécurité &amp; Cryptographie Avancée - Rennes, France (H/F) · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462233622) |
-| **TRUMPF** | Praktikum oder Abschlussarbeit Softwareentwicklung (SS27) · PFE | Neukirch, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473978934) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](pfe-2.md)

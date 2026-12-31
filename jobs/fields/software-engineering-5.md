@@ -1,11 +1,21 @@
 # Software Engineering
 
-1,858 listings   ·   Updated 30 December 2026
+1,868 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-4.md)   ·   5 / 21   ·   [Next](software-engineering-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **STMicroelectronics France** | STAGE - Developpement Outil Logiciel - F/H · Internship | Crolles, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498157592) |
+| **Thales** | STAGE - Gestion de la performance fournisseurs, Risques et Développement durable F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481566678) |
+| **Stellantis** | Stage : Développement d'un outil de génération automatique d'IHM · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470882891) |
+| **STMicroelectronics France** | STAGE - Développement d'observateurs de fautes pour microcontrolleur HW/SW - F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497653378) |
+| **TRUMPF** | Praktikum oder Abschlussarbeit Softwareentwicklung (SS27) · PFE | Neukirch, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473978934) |
+| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack Mietwagen International · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498511666) |
+| **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451689654) |
+| **Good in Cart** | Junior Web Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505299022) |
+| **ifm** | Praktikant, Bachelorand oder Masterand in der technischen Entwicklung (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4355003081) |
+| **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - Produktentwicklung Befestigungstechnik (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479395072) |
 | **Ryanair - Europe's Favourite Airline** | IT Labs Graduate Programme 2027 · Graduate program | Swords, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470091525) |
 | **Deloitte** | 2027 Enabling Areas Summer Internship Programme - ROI · Internship | Dublin, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498216753) |
 | **Winthrop Technologies** | Winthrop Technologies: Engineering Internship Programme 2027 · Internship | Dublin, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455653156) |
@@ -86,15 +96,5 @@
 | **JPMorganChase** | Quantitative Trading &amp; Research - Quantitative Developer - Associate · Entry level | Hong Kong | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465066650) |
 | **Stripe** | Software Engineer, Intern · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505986993) |
 | **theInterna** | English Speaking Full-Stack Software Engineering Intern (TypeScript) · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503822052) |
-| **Civil Service World** | Student Placement - Junior Software Developer · Internship | Plymouth, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503877234) |
-| **Sophos** | Graduate Software Developer - IT Services · Entry level | United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504687670) |
-| **GRAYCE** | Graduate Software Engineer · Entry level | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506151743) |
-| **GRAYCE** | Graduate Software Engineer · Entry level | Basildon, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506152775) |
-| **develop** | Junior Software Engineer · Entry level | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504201820) |
-| **targetjobs UK** | Graduate Software and Platforms Engineer · Entry level | Teddington, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504953572) |
-| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) · Entry level | United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504964844) |
-| **targetjobs UK** | Graduate Software Engineer · Entry level | Maidenhead, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504957556) |
-| **Akeneo** | Associate Software Engineer (CEQ) · Entry level | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504989535) |
-| **targetjobs UK** | Graduate - Software Engineering · Entry level | Gatwick, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504946851) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-4.md)   ·   5 / 21   ·   [Next](software-engineering-6.md)

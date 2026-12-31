@@ -1,11 +1,16 @@
 # Germany
 
-1,126 listings   ·   Updated 30 December 2026
+1,131 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-3.md)   ·   4 / 13   ·   [Next](germany-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Aurich, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176109) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Leer, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165172302) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Sylt, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165173159) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Flensburg, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165079714) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Minden, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076296) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kaiserslautern, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076720) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Wilhelmshaven, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037067) |
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Mainz, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037169) |
@@ -91,10 +96,5 @@
 | **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Ludwigshafen (18 Std) · Working student | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168713509) |
 | **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – München · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167879839) |
 | **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Alzenau · Internship | Alzenau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874240) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Ludwigshafen am Rhein · Internship | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167873074) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-3.md)   ·   4 / 13   ·   [Next](germany-5.md)

@@ -1,11 +1,14 @@
 # India
 
-986 listings   ·   Updated 30 December 2026
+989 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-5.md)   ·   6 / 11   ·   [Next](india-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Maxgen technologies Pvt. Ltd.** | JAVA DVELOPER INTERNSHIP IN PUNE · Internship | Dhule, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501892696) |
+| **Maxgen technologies Pvt. Ltd.** | JAVA DVELOPER INTERNSHIP IN PUNE · Internship | Pune Division, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502103122) |
+| **LeMiCi IQ** | Mobile Frontend Developer Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501171844) |
 | **Goldman Sachs** | The Core Engineering - Associate-Software Engineering · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502117690) |
 | **WEX** | Software Development Engineer 1-2 · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486857356) |
 | **Wonder Worth Solutions** | L1 – Junior Software Developer · Entry level | Vellore, Tamil Nadu, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502662777) |
@@ -93,8 +96,5 @@
 | **LaZie Tech Private Limited** | Full Stack Developer Intern · Internship | Sardulgarh, Punjab, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500141439) |
 | **V Cube Marketing** | Software Engineer Intern · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500130554) |
 | **TalentRabbit** | Associate Software Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499157356) |
-| **Uplers** | Junior Java Backend Software Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501347601) |
-| **Lights Out** | Junior Software Development Engineer (SDE) · Entry level | Gurugram, Haryana, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500128547) |
-| **Nordson Corporation** | Software Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500103061) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-5.md)   ·   6 / 11   ·   [Next](india-7.md)

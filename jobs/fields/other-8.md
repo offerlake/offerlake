@@ -1,11 +1,43 @@
 # Other
 
-941 listings   ·   Updated 30 December 2026
+972 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-7.md)   ·   8 / 11   ·   [Next](other-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
+| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
+| **Duolingo** | Technical Animator, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) |
+| **Lyft** | Content Design Intern (Summer 2027) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
+| **Stripe** | Operations Associate, New Grad (Mexico) · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7544547) |
+| **Stripe** | Tech Operations Associate, New Grad (Mexico) · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7718947) |
+| **Tamara** | Tamara Internship Program · Internship | Riyadh Saudi Arabia, Dubai United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/4996993101) |
+| **AccorHotel** | Apprentice (m/f/d) from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169139062) |
+| **AccorHotel** | Estagiário administrativo · Internship | Guarulhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169112179) |
+| **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Créatif · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095949) |
+| **AccorHotel** | Apprentice I - Culinary Unrestricted (Full-time) · Apprenticeship | Victoria, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169047199) |
+| **AccorHotel** | Junior Florist · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168897889) |
+| **AccorHotel** | ALTERNANCE - Commis de cuisine · Apprenticeship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168721289) |
+| **Bosch Group** | Workshop Intern (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169079849) |
+| **Bosch Group** | Junior Business digital Specialist\_ME · Entry level | Suzhou, Jiangsu, China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168868559) |
+| **Bosch Group** | \[SO\] Internship\_Translation-Requirement Management Support (Japanese + English required) · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168857529) |
+| **Bosch Group** | 【VM/BDO-JP】Internship at the Business Digital Office, Vehicle Motion · Internship | Yokohama, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168854089) |
+| **Bosch Group** | \[Internship\] Digital Engagement &amp; Operations Assistant Intern · Internship | Thành phố Hồ Chí Minh, , Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168853259) |
+| **Bosch Group** | Masterarbeit Gießereitechnik - Untersuchung &amp; Optimierung der Gussoberflächenqualität · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168714929) |
+| **Bosch Group** | Praktikum im Projekt- &amp; Prozessmanagement bei Bosch eBike Systems · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168699209) |
+| **Bosch Group** | Płatny Staż w dziale Service Desk (f/m) · Internship | Łódź, województwo łódzkie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
+| **Bosch Group** | Praktikum - Datenerfassung · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |
+| **Bosch Group** | 【GS/PUI-JP】Internship at the GS PUI JP · Internship | Yokohama-shi, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168680679) |
+| **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
+| **Bosch Group** | Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551214) |
+| **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
+| **Bosch Group** | Praktikum im Bereich Halbleitertechnologie - Reinraum &amp; Prozessanalytik · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541949) |
+| **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541289) |
+| **Bosch Group** | Administrative Assistant Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) |
+| **Bosch Group** | Werkstudent Projektabwicklung (w/m/div.) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168482075) |
+| **Bosch Group** | Masterarbeit Integrierte Multiskalen-Simulation des Einflusses von Prozessparametern auf die Mikrostruktur von Einsatzstählen · PFE | Renningen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168463969) |
+| **Bosch Group** | Praktikum im Bereich Prozess Integration / Technologie · Internship | Dresden, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168293749) |
 | **Bosch Group** | Werkstudent Business Unit Controlling (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268419) |
 | **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
 | **Bosch Group** | Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- &amp; Lenksysteme Vehicle Motion (w/m/div) · Working student | Abstatt, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226829) |
@@ -64,37 +96,5 @@
 | **SpaceX** | New Graduate Engineer, Propulsion (Raptor) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) |
 | **SpaceX** | New Graduate Engineer, Propulsion (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002) |
 | **SpaceX** | New Graduate Engineer, Starship Components · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002) |
-| **SpaceX** | Propulsion Engineer, Stage Systems (Starship) · Internship | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8901004002?gh_jid=8901004002) |
-| **SpaceX** | Spring 2027 Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002) |
-| **SpaceX** | Spring 2027 Graduate Engineer Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002) |
-| **SpaceX** | Spring 2027 Silicon Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) |
-| **SpaceX** | Summer 2027 Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002) |
-| **SpaceX** | Summer 2027 Graduate Engineer Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002) |
-| **SpaceX** | Summer 2027 Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) |
-| **SpaceX** | Summer 2027 Silicon Engineering Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) |
-| **SumUp** | Junior Credit Management Analyst w/ German · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8899634002?gh_jid=8899634002) |
-| **SumUp** | SumUp Next - Estágio em FP&amp;A · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8907468002?gh_jid=8907468002) |
-| **SumUp** | SumUp Next - Estágio em Operações · Internship | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8969828002?gh_jid=8969828002) |
-| **SumUp** | SumUp Next - FP&amp;A Intern · Internship | Santiago, Chile | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8931718002?gh_jid=8931718002) |
-| **ALTEN** | Ingénieur méthodes produit (H/F) · Internship | Étrelles, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168481310) |
-| **ALTEN** | Junior Inbetriebnahmeingenieur IQ (all gender) · Entry level | Berlin, BE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168478375) |
-| **ALTEN** | Junior Gas Turbine Performance Engineer · Entry level | Derby, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168472341) |
-| **CERN** | Junior Materials Engineer (HSE-OHS-2026-261-GRAE) · Entry level | Geneva, GENEVA, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000162291952) |
-| **CERN** | Short Term Internship 2027 - Administration · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159634601) |
-| **CERN** | Short Term Internship 2027 - Health, Safety, Environment &amp; Sustainability · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159633159) |
-| **CERN** | Short Term Internship 2027 - Experimental Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159619519) |
-| **CERN** | Short Term Internship 2027 - Applied Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159422712) |
-| **CERN** | Early Career Professionals - Technical Field – Spontaneous Applications · Entry level | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000139041215) |
-| **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
-| **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
-| **Delivery Hero** | Q-Commerce Intern · Internship | Bishkek, , Kyrgyzstan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499248) |
-| **Delivery Hero** | Intern, Paid Social &amp; Paid Search · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168167322) |
-| **Delivery Hero** | Junior Occupational Health and Safety · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451674) |
-| **Delivery Hero** | Junior PRL · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
-| **Delivery Hero** | Intern, Operations Excellence · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380409) |
-| **Delivery Hero** | Intern, Account Management · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116899) |
-| **Delivery Hero** | Intern, FBS (O2C Processes) · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165901939) |
-| **Delivery Hero** | Intern, People Partner · Internship | Bangsar South, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165689344) |
-| **Delivery Hero** | Intern, Workplace · Internship | Phnom Penh, Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164291270) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-7.md)   ·   8 / 11   ·   [Next](other-9.md)

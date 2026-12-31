@@ -1,11 +1,18 @@
 # Marketing
 
-140 listings   ·   Updated 30 December 2026
+147 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](marketing.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
+| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
+| **Bosch Group** | Power Tools Marketing Smart Start · Internship | İstanbul, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168694379) |
+| **Bosch Group** | Werkstudent im Bereich Marketing und Kommunikation (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684739) |
+| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
+| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
+| **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
 | **SQLI** | Stagiaire marketing B2B, support aux activités commerciales · Internship | Rabat, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000168729519) |
 | **BlaBlaCar** | Paid Acquisition Intern (Western Europe) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9) |
 | **BlaBlaCar** | Stagiaire Communication &amp; Marketing (6 mois) - Paris, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/517fe4e3-2611-4fed-933c-ef0455b46aad) |

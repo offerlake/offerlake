@@ -1,11 +1,16 @@
 # Germany
 
-1,126 listings   ·   Updated 30 December 2026
+1,131 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 13   ·   [Next](germany-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Gusti Leder GmbH** | Werkstudent (m/w/d) - Human Resources · Working student | Rostock, Mecklenburg-Vorpommern, Deutschland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876) |
+| **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
+| **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
+| **Dryft** | Founders Associate Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807) |
+| **Dryft** | Talent &amp; Growth Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875) |
 | **Bosch Group** | Praktikum in der Logistikplanung · Internship | Ludwigsburg, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169393519) |
 | **Bosch Group** | Masterarbeit Smart Temperature Estimation in High Performance Brake Systems · PFE | Abstatt, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169371249) |
 | **WerraEnergie GmbH** | Werkstudent (m/w/d) · Working student | Bad Salzungen, Thüringen, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-bad-salzungen-363971) |
@@ -91,10 +96,5 @@
 | **Wemolo** | Intern Marketing (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495797564) |
 | **Uplane** | AI Marketing Strategist Intern - Berlin (German Speaking) · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505837099) |
 | **mika AI** | (Junior-) Sales Development Representative (all genders) Outbound &amp; Messen, B2B SaaS für KMU · Entry level | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504734766) |
-| **Digital Solution Lab** | Field Sales &amp; Business Development Intern (Pflichtpraktikum) · Internship | Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505060744) |
-| **Zurich Insurance** | Praktikum (m/w/d) im Vertrieb · Internship | Lommatzsch, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465129055) |
-| **The Social Hub (B Corp™)** | Summer Sales Intern · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223940) |
-| **Adobe** | 2027 Intern - Business Development Representative (Adobe Sales Academy) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497555215) |
-| **BidFix** | Founders Associate Sales, Praktikum (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795129) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 13   ·   [Next](germany-2.md)

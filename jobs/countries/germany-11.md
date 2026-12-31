@@ -1,11 +1,16 @@
 # Germany
 
-1,126 listings   ·   Updated 30 December 2026
+1,131 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-10.md)   ·   11 / 13   ·   [Next](germany-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch** | Praktikum Controlling mit Fokus auf Digitalisierung, Price Management &amp; KI · Internship | Karlsruhe, Baden-Württemberg, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499028278) |
+| **Bosch** | Praktikum in der Entwicklung - Aufbau einer Wirkungsgraddatenbank · Internship | Horb Am Neckar, Baden-Württemberg, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499377972) |
+| **Amazon** | Data Engineer I, EU AMXL BIT · Entry level | Munich, Bavaria, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500045248) |
+| **BLACKFIELD AI** | Junior AI Strategy Consultant (m/w/d) · Entry level | Bremen, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500267281) |
+| **Nereus Partners** | Associate Transformation &amp; AI Asset Management (m/w/d) · Entry level | Berlin, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500034584) |
 | **KOSTAL Group** | Masterarbeit im Bereich DevOps / Toolentwicklung · PFE | Dortmund, North Rhine-Westphalia, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500260587) |
 | **BearingPoint** | (Junior) Consultant SAP ABAP Cloud &amp; Clean Core (m/w/d) · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497952914) |
 | **Amazon** | Security &amp; Loss Prevention Intern · Internship | Achim, Lower Saxony, Germany | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495548166) |
@@ -91,10 +96,5 @@
 | **Wavestone** | (Associate) Consultant SAP Security (all genders) · Entry level | Greater Munich Metropolitan Area, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495487531) |
 | **Taktile** | Software Engineer Internship for HPI Students · Internship | Berlin, Berlin, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497680933) |
 | **Taktile** | Software Engineer Intern · Internship | Berlin, Berlin, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497698027) |
-| **Uniserv \| Customer Data Experts** | Praktikant (Praxissemester) im Software Development (m/w/d) - Team Data &amp; Cloud Services · Internship | Pforzheim, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495197718) |
-| **BMW Group** | Intern Integration of AI Agents in Vehicle Systems (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495414292) |
-| **AUDI AG** | Praktikum – E/E-Entwicklung und Softwareintegration in Testfahrzeugen (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495195959) |
-| **Mannheimer Versicherung** | (Junior) Softwareentwickler (m/w/d) Java · Entry level | Mannheim, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496955408) |
-| **Thread &amp; Logic** | Junior ERP Developer · Entry level | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496928570) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](germany-10.md)   ·   11 / 13   ·   [Next](germany-12.md)

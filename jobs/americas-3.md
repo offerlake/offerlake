@@ -1,11 +1,30 @@
 # Americas
 
-684 listings   ·   Updated 30 December 2026
+702 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-2.md)   ·   3 / 8   ·   [Next](americas-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Stripe** | Software Engineer, Intern (Summer) · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130805) |
+| **Stripe** | Software Engineer, Intern (Summer) · Internship | San Francisco, Seattle, New York City | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8128745) |
+| **Stripe** | Software Engineer, New Grad · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8157838) |
+| **Stripe** | Software Engineer, New Grad · Entry level | San Francisco, Seattle, New York | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8128744) |
+| **Stripe** | Tech Operations Associate, New Grad (Mexico) · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7718947) |
+| **1X** | Fiber Scientist — Polymer Synthesis &amp; Spinning · PFE | San Carlos, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/1x/ec6e8b51-e47d-4995-88a4-9204ca3717c5) |
+| **AccorHotel** | Estagiário administrativo · Internship | Guarulhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169112179) |
+| **AccorHotel** | Apprentice I - Culinary Unrestricted (Full-time) · Apprenticeship | Victoria, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169047199) |
+| **Bosch Group** | MID-LEVEL – SAP BI / BO SUPPORT ANALYST - 36492 · Internship | Campinas, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169116100) |
+| **Bosch Group** | ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881) · Internship | Campina Grande do Sul, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) |
+| **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
+| **Bosch Group** | IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) · Internship | San Francisco, Heredia, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589749) |
+| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| **Bosch Group** | AI/ML: Foundation Models - Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
+| **Bosch Group** | Process Engineer I · Entry level | Lincolnshire, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268623) |
+| **Intuitive** | Reinforcement Learning Engineer Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
+| **Intuitive** | Computer Vision Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
+| **Intuitive** | Brand and Content Strategy Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168325879) |
+| **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
 | **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167741019) |
 | **Intuitive** | Manufacturing Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
 | **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
@@ -77,24 +96,5 @@
 | **SpaceX** | Apprentice Weld Support Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8922265002?gh_jid=8922265002) |
 | **SpaceX** | Entry-Level Production Technician, PCBA · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002) |
 | **SpaceX** | Jr. Sous Chef · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8875741002?gh_jid=8875741002) |
-| **SpaceX** | Jr. Sous Chef - Temporary (Bastrop) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
-| **SpaceX** | Jr. Sous Chef - Temporary (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994505002?gh_jid=8994505002) |
-| **SpaceX** | Jr. Sous Chef - Temporary (Starbase) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994503002?gh_jid=8994503002) |
-| **SpaceX** | Machining Technician (Starlink) - Entry Level · Entry level | Woodinville, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002) |
-| **SpaceX** | NDE Inspector Trainee (Starship) - Temporary · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731136002?gh_jid=8731136002) |
-| **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) |
-| **SpaceX** | New Graduate Engineer, Chemical &amp; Materials - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) |
-| **SpaceX** | New Graduate Engineer, Civil/Structural (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731991002?gh_jid=8731991002) |
-| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002) |
-| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) |
-| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) |
-| **SpaceX** | New Graduate Engineer, GNC- '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
-| **SpaceX** | New Graduate Engineer, Infrastructure · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) |
-| **SpaceX** | New Graduate Engineer, Launch &amp; Test (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002) |
-| **SpaceX** | New Graduate Engineer, Manufacturing (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002) |
-| **SpaceX** | New Graduate Engineer, Manufacturing (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-2.md)   ·   3 / 8   ·   [Next](americas-4.md)

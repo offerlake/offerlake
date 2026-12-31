@@ -1,11 +1,15 @@
 # DevOps, Cloud & Networks
 
-517 listings   ·   Updated 30 December 2026
+521 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **College KakshA** | Cloud Computing Intern – Cloud Deployment &amp; Infrastructure Solutions · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505293300) |
+| **ByteDance** | Site Reliability Engineer System Graduate (System Service Global (Infrastructure Engineering)) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474563019) |
+| **ByteDance** | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474544792) |
+| **A\*STAR - Agency for Science, Technology and Research** | Associate, Network Administration and Compliance · Entry level | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472704507) |
 | **SLB** | Cloud Software Engineer Intern (12 months) · Internship | Abingdon-On-Thames, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504224466) |
 | **targetjobs UK** | BGC &amp; Cantor 2027 UK Technology Summer Internship Programme - Infrastructure · Internship | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505241010) |
 | **Goldman Sachs** | Foundation Engineering - SRE Platforms - Site Reliability Engineer – Associate - London · Entry level | London, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471346413) |
@@ -92,9 +96,5 @@
 | **OneUp Networks** | Internship - Desktop &amp; Cloud Support - Remote - North America · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503189098) |
 | **DBS Bank** | Associate, Site Reliability Engineer (Platform Support), SRE and Governance, Group Technology · Entry level | Singapore, Singapore | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505141789) |
 | **PERSOL APAC** | Interns, Digital Trust, Trustworthy Network, Trustworthy AI (AIGC and AI-Agent) · Internship | Singapore, Singapore | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504427498) |
-| **RHB Banking Group** | Junior Cloud Platform Engineer · Entry level | Selangor, Malaysia | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505132589) |
-| **Bybit** | Infrastructure Operations Intern · Internship | Hong Kong, Hong Kong | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504438189) |
-| **Infosys** | Associate Consultant - Generic Cloud Engineer - AWS - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502848002) |
-| **Arcadis** | Graduate Network Modeller · Entry level | London, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488214208) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)

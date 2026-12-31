@@ -1,11 +1,31 @@
 # Unspecified
 
-127 listings   ·   Updated 30 December 2026
+145 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](unspecified-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Nuro** | 2027 Summer Intern, Embedded Software Engineer · Internship | Mountain View, California (HQ) | 2026-12-31 | [Employer ↗](https://nuro.ai/careersitem?gh_jid=8470421) |
+| **Teampicnic** | (Junior) Talent Acquisition Specialist (m/w/d) · Entry level | Hamburg, Hamburg | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-hamburg-hamburg-453029) |
+| **bekumoo** | Junior Consultant &amp; Trainer After Sales Autohaus (m/w/d) · Entry level | Ibbenbüren | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bekumoo/junior-consultant-trainer-after-sales-autohaus-ibbenburen-107982) |
+| **Flip GmbH** | Praktikum Strategy und M&amp;A (m/w/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128) |
+| **Flip GmbH** | Internship Strategy M&amp;A (m/f/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347) |
+| **Karl Lagerfeld** | Stage de Vente - GL Carré Sénart · Internship | Carré Sénart, Lieusaint, Île-de-France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-gl-carre-senart-carre-senart-lieusaint-ile-de-france-402741) |
+| **Karl Lagerfeld** | Stage de Vente - Avignon Galeries Lafayette · Internship | Avignon, Provence-Alpes-Côte d'Azur | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-avignon-galeries-lafayette-avignon-provence-alpes-cote-dazur-228076) |
+| **JACQUEMUS** | STAGE - ASSISTANT(E) VIP (H/F) - JANVIER 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-vip-h-f-janvier-2027-paris-hq-ile-de-france-315683) |
+| **JACQUEMUS** | Stage - Assistant(E) Coordination Studio (H/F) - Janvier 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-coordination-studio-h-f-janvier-2027-paris-hq-ile-de-france-287286) |
+| **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
+| **The Trainee Company** | Junior Data Engineer · Entry level | Drachten, Friesland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131) |
+| **The Trainee Company** | Junior Solution Architect · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-solution-architect-assen-331243) |
+| **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
+| **The Trainee Company** | Stage Recruitment (vanaf september 2026) · Internship | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/stage-recruitment-vanaf-september-2026-bunnik-353835) |
+| **The Trainee Company** | Junior System Engineer · Entry level | Werken op afstand | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996) |
+| **The Trainee Company** | Junior Beheerder DevOps · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846) |
+| **The Trainee Company** | Junior Platform Engineer · Entry level | Den Haag, Zuid-Holland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689) |
+| **The Trainee Company** | Junior Specialist Informatiebeveiliging · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-specialist-informatiebeveiliging-assen-288350) |
+| **Fiducial** | Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration &amp; Field Testing) · Internship | Delft | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303) |
+| **Quantware** | Junior Quantum Design Engineer · Entry level | Delft | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/quantware/junior-quantum-design-engineer-delft-101588) |
 | **AbbVie** | Scientist I (Temporary Position) · Entry level | Barceloneta, Barceloneta, Puerto Rico | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017653856) |
 | **AccorHotel** | Culinary Apprentice · Apprenticeship | Southampton, , Bermuda | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169399259) |
 | **SGS** | TÉCNICO JUNIOR DE CAMPO (ANAVANLAB - QUITO) · Entry level | CUMBAYA, Pichincha, Ecuador | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169409879) |
@@ -76,25 +96,5 @@
 | **Canonical** | Entry-level communications specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5152303) |
 | **Canonical** | Graduate Customer Success Manager · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6103331) |
 | **Canonical** | Graduate HR Generalist - Americas · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7048263) |
-| **Canonical** | Graduate HR Generalist - APAC · Entry level | Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5253092) |
-| **Canonical** | Graduate Partner Marketing Manager · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/4981249) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6464146) |
-| **Canonical** | Graduate Sales Development Representative · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5915299) |
-| **Canonical** | Graduate Sales Development Representative - Canada (Remote) · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7981854) |
-| **Canonical** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/8456286) |
-| **Canonical** | Junior Ads Specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6642933) |
-| **Canonical** | Junior Campaign Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6492597) |
-| **Canonical** | Junior Linux Kernel Engineer - Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5370815) |
-| **Canonical** | Junior Product Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6980706) |
-| **Canonical** | Junior Project Manager · Entry level | Home Based - Americas; Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5861481) |
-| **Canonical** | Junior Ubuntu Software Engineer · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6707669) |
-| **Canonical** | Software Engineer - Python - Cloud - graduate level · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/3257589) |
-| **Canonical** | Ubuntu Sales Engineer (Entry-Level) · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5643282) |
-| **Epic Games** | Machine Learning Intern · Internship | BLANK,BLANK,Multiple Locations | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) |
-| **Rubrik Job Board** | Product Management Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
-| **Rubrik Job Board** | Product Management Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
-| **Rubrik Job Board** | Software Engineer (CPD) - Winter Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) |
-| **SGS** | Pasante de certificaciones · Internship | Guayaquil, Guayas, Ecuador | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167238697) |
-| **Zeta** | Intern - People Partner · Internship | Bangalore - DD | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](unspecified-2.md)

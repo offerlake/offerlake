@@ -1,11 +1,20 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-6.md)   ·   7 / 26   ·   [Next](europe-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SEGULA Technologies** | Diseñador/a Junior Catia V5 · Entry level | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472153881) |
+| **WSP in Canada** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Valladolid, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862708) |
+| **WSP in Canada** | Consultor/a Junior de Diseño Geométrico de Infraestructuras Lineales · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862707) |
+| **Blent** | Marketing &amp; Growth Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507031124) |
+| **Opella** | Marketing Intern Iberia · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498522135) |
+| **ARKANA - La empresa de las Apps** | Prácticas en MUAK (Publicidad) · Internship | Region Of León, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506806969) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 PRODUCT MARKETING INTERN. #Discover I 2026-2027 · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488904445) |
+| **Fencia** | Becario de marketing · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015919) |
+| **Enhol Group** | TRAINEE GESTOR/A DE CONTENIDOS DIGITALES · Entry level | Tudela, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505040413) |
 | **The British College of Gavà** | Social Media Internship · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429797040) |
 | **JDE Peet's** | Trade Marketing Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495794551) |
 | **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505846553) |
@@ -87,14 +96,5 @@
 | **Safilo** | Stage - Licensed Brand Management · Internship | Padua, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498252665) |
 | **Neulabs** | Amazon specialist (stage) · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498850740) |
 | **Campari Group** | Consumer Events Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018189) |
-| **Nestlé** | Stage Trade Marketing - Category Purina · Internship | Assago, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506675120) |
-| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505842726) |
-| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505853370) |
-| **Cargill** | Junior Dairy Management Consultant - Lombardia Nord/Ovest · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463477216) |
-| **MetodoHR** | Account Manager Junior · Entry level | Varese, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504671756) |
-| **Vitamina C - PR &amp; Communication** | Dutch-Speaking PR Intern \| Outdoor Sports · Internship | Turin, Piedmont, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506608789) |
-| **Comecer** | Junior Graphic &amp; Multimedia Specialist - Stage · Internship | Castel Bolognese, Emilia-Romagna, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593522) |
-| **STIGA** | Content Writer Intern · Internship | Castelfranco Veneto, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495183868) |
-| **Italiacamp** | Communities Intern · Internship | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504732810) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-6.md)   ·   7 / 26   ·   [Next](europe-8.md)

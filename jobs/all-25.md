@@ -1,100 +1,100 @@
 # All opportunities
 
-8,720 listings   ·   Updated 30 December 2026
+8,823 listings   ·   Updated 31 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-24.md)   ·   25 / 97   ·   [Next](all-26.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-24.md)   ·   25 / 99   ·   [Next](all-26.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Match Group** | Social Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) |
-| **Match Group** | Social Media Marketing Intern - EMEA · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a) |
-| **Match Group** | Technical Program Management Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) |
-| **Match Group** | User Experience Research Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) |
-| **Pennylane** | Junior SDR – Sales Development Representative (m/w/d) – SME / KMU \| Berlin (Hybrid) · Entry level | Berlin Office | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/pennylane/765a07bb-4df4-4025-9250-f4246c62b5b3) |
-| **Pennylane** | Junior Sales Manager (m/w/d) – 100 % Inbound, SaaS \| Berlin (Hybrid) · Entry level | Berlin Office | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/pennylane/a1502a37-ef9c-4ca0-98ed-1468e52effd0) |
-| **2K** | Junior Game Capture Artist · Entry level | Los Angeles, California, United States; Novato, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/2k/jobs/8225674003) |
-| **Airtable** | Junior Sales and Account Manager · Entry level | Austin, TX | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/airtable/jobs/8970447002) |
-| **AppLovin** | Creator Operations Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
-| **AppLovin** | Platform Partnerships Intern · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006) |
-| **Coinbase** | Accounting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
-| **Coinbase** | Forward Deployed Engineer Intern (HR Technology) · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
-| **Coinbase** | Internal Audit Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
-| **Coinbase** | Machine Learning Engineer Intern · Internship | Hybrid - San Francisco, CA | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
-| **Coinbase** | Payment Risk Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
-| **Coinbase** | Policy Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
-| **Coinbase** | Security Engineer Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
-| **Coinbase** | Strategic Sourcing Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
-| **Coinbase** | Tax Information Reporting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
-| **Databricks** | Data Science Intern (2027 Start) · Internship | Mountain View, California; San Francisco, California | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
-| **Databricks** | Product Design Intern (2027 Start) · Internship | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) |
-| **Databricks** | Product Design New Grad (2027 Start) · Entry level | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002) |
-| **Databricks** | Product Management Intern (2027) - Amsterdam · Internship | Amsterdam, Netherlands | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) |
-| **Databricks** | Product Management Intern (2027) - Belgrade · Internship | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
-| **Databricks** | Product Management Intern (2027) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) |
-| **Databricks** | Product Manager, New Grad (2027) - Amsterdam · Entry level | Amsterdam, Netherlands | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002) |
-| **Databricks** | Product Manager, New Grad (2027) - Belgrade · Entry level | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002) |
-| **Databricks** | Product Manager, New Grad (2027) - Berlin · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002) |
-| **Databricks** | Software Engineering Intern (2027) · Internship | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
-| **Databricks** | Software Engineering Intern (2027 Start) - Aarhus · Internship | Aarhus, Denmark | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002) |
-| **Databricks** | Software Engineering Intern (2027 Start) - Belgrade · Internship | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) |
-| **Databricks** | Software Engineer - New Grad (2027 Start) - Aarhus · Entry level | Aarhus, Denmark | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002) |
-| **Deliveroo** | Graduate Product Designer 2027 (London) · Entry level | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8331619) |
-| **Deliveroo** | Local Marketing Intern · Internship | Brussels, Belgium | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8236293) |
-| **Deliveroo** | Software Engineering Summer Internship 2027 (London) · Internship | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) |
-| **GitLab** | Junior Talent Operations Specialist · Entry level | Remote, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gitlab/jobs/8950794002) |
-| **Mirakl** | ​​Privacy Legal Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/mirakl/jobs/5490504004) |
-| **MongoDB** | 2027 - Finance Intern, San Francisco · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462946) |
-| **MongoDB** | 2027 - Legal Intern, Dublin · Internship | Dublin | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8313416) |
-| **MongoDB** | 2027 - Sales Intern, Toronto · Internship | Toronto | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446170) |
-| **MongoDB** | 2027 - Sales Intern, US · Internship | Austin; New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446166) |
-| **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin · Internship | Dublin | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8267099) |
-| **MongoDB** | 2027 - Tax Intern, New York City · Internship | New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462947) |
-| **Qualtrics** | Software Engineer I - OXM · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://www.qualtrics.com/careers/us/en/job/8264793?gh_jid=8264793) |
-| **Robinhood** | Associate Product Manager · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) |
-| **Robinhood** | Capital Markets Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
-| **Robinhood** | Corporate and Commercial Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
-| **Robinhood** | Corporate Finance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) |
-| **Robinhood** | Corporate Systems Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
-| **Robinhood** | Corporate Treasury Operations Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
-| **Robinhood** | Crypto Compliance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
-| **Robinhood** | Crypto Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) |
-| **Robinhood** | Crypto Partnership Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) |
-| **Robinhood** | Enterprise Risk Management Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
-| **Robinhood** | Enterprise Security Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
-| **Robinhood** | External Affairs Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) |
-| **Robinhood** | Finance and Strategy Intern (Summer 2027) · Internship | Menlo Park, CA; New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
-| **Robinhood** | Financial Analyst Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
-| **Robinhood** | Financial Reporting Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) |
-| **Robinhood** | Government Affairs Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
-| **Robinhood** | Internal Audit Intern (Summer 2027) · Internship | Chicago, IL; Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
-| **Robinhood** | Internal Communications Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
-| **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
-| **Robinhood** | Investor Relations Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
-| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
-| **Robinhood** | Product Design Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
-| **Robinhood** | Product Regulatory and Privacy Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
-| **Robinhood** | Security Risk Management Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
-| **Robinhood** | Software Engineering Intern, iOS (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
-| **SpaceX** | Apprentice Controls Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8676188002?gh_jid=8676188002) |
-| **SpaceX** | Apprentice Fabrication Technician - 2nd Shift · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8685947002?gh_jid=8685947002) |
-| **SpaceX** | Apprentice Weld Support Technician · Apprenticeship | McGregor, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8922265002?gh_jid=8922265002) |
-| **SpaceX** | Entry-Level Production Technician, PCBA · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8657538002?gh_jid=8657538002) |
-| **SpaceX** | Jr. Sous Chef · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8875741002?gh_jid=8875741002) |
-| **SpaceX** | Jr. Sous Chef - Temporary (Bastrop) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
-| **SpaceX** | Jr. Sous Chef - Temporary (Cape Canaveral) · Entry level | Cape Canaveral, FL | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994505002?gh_jid=8994505002) |
-| **SpaceX** | Jr. Sous Chef - Temporary (Starbase) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8994503002?gh_jid=8994503002) |
-| **SpaceX** | Machining Technician (Starlink) - Entry Level · Entry level | Woodinville, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8700616002?gh_jid=8700616002) |
-| **SpaceX** | NDE Inspector Trainee (Starship) - Temporary · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731136002?gh_jid=8731136002) |
-| **SpaceX** | New Graduate Engineer, Aerospace Software (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) |
-| **SpaceX** | New Graduate Engineer, Chemical &amp; Materials - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) |
-| **SpaceX** | New Graduate Engineer, Civil/Structural (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8731991002?gh_jid=8731991002) |
-| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002) |
-| **SpaceX** | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) · Entry level | Bastrop, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) |
-| **SpaceX** | New Graduate Engineer, Electrical - Satellites (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starfall) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
-| **SpaceX** | New Graduate Engineer, Electrical (Starship) · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8729124002?gh_jid=8729124002) |
-| **SpaceX** | New Graduate Engineer, GNC- '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
-| **SpaceX** | New Graduate Engineer, Infrastructure · Entry level | Starbase, TX | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) |
+| **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Chandigarh, CH, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165945660) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Ahmedabad, GJ, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165724739) |
+| **Intuitive** | Field Service Engineer 1 · Entry level | Kolkata, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165684569) |
+| **Intuitive** | Junior Import-Export Coordinator · Entry level | Parvomay, BULGARIA, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165256112) |
+| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
+| **Intuitive** | Product Management MBA Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
+| **Intuitive** | Learning Experience Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000162406479) |
+| **Intuitive** | Clinical Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000161532709) |
+| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
+| **MAZARS** | Collaborateur Comptable Junior - Rennes - Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193239) |
+| **MAZARS** | Collaborateur Comptable Junior - Rennes - 2026 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193139) |
+| **MAZARS** | Alternance - Collaborateur Expertise Comptable - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193029) |
+| **MAZARS** | Auditeur Financier Junior Gestion d'Actifs financiers et immobiliers - Rennes - Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168192949) |
+| **MAZARS** | Alternant Auditeur Financier Gestion d'Actifs financiers et immobiliers - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168189919) |
+| **MAZARS** | Alternant Auditeur Financier - Rennes- Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168188710) |
+| **MAZARS** | Auditeur Financier Junior - Rennes- Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168187592) |
+| **MAZARS** | Actuaire Junior - 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167841949) |
+| **MAZARS** | Collaborateur Comptable Junior - Nantes- 2026 H/F · Entry level | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649449) |
+| **MAZARS** | Alternant Auditeur Financier - Nantes - Septembre 2027 H/F · Internship | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167649249) |
+| **MAZARS** | Auditeur Financier Junior - Nantes - Septembre 2027 H/F · Entry level | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167648779) |
+| **MAZARS** | Alternant Auditeur Financier - Vannes - Septembre 2027 H/F · Internship | Vannes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167645358) |
+| **MAZARS** | Auditeur Financier Junior - Vannes - Septembre 2027 H/F · Entry level | Vannes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167641334) |
+| **MAZARS** | Auditeur Financier Junior - Rouen - Septembre 2027 H/F · Entry level | Rouen, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167634350) |
+| **MAZARS** | Stagiaire de fin d'étude Consultant(e) Transformation de la Fonction Finance - Paris - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166982940) |
+| **MAZARS** | Alternant- Auditeur Financier- Annecy- Septembre 2027 - H/F · Apprenticeship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166954800) |
+| **MAZARS** | Stage de Fin d'Etudes - Auditeur financier - Grenoble - Janvier 2028 - H/F · PFE | Seyssinet-Pariset, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166952094) |
+| **MAZARS** | Stage de Fin d'Etudes - Auditeur financier -Annecy / Chambéry - Janvier 2028 - H/F · PFE | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166944774) |
+| **MAZARS** | Auditeur financier junior- Lyon - Septembre/décembre 2027 - H/F · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166913109) |
+| **MAZARS** | Collaborateur comptable junior SEM - Reims - 2026 (H/F) · Entry level | Bezannes, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166887460) |
+| **MAZARS** | Stage de fin d'études - Auditeur financier - Lyon - Janvier 2028 - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166687084) |
+| **MAZARS** | Analyste Junior - Forward Deployed Software Engineer -2027 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166506090) |
+| **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
+| **MAZARS** | Auditeur financier - Stage de fin d'études -Strasbourg - Janvier 2028 H/F · PFE | Strasbourg, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165763125) |
+| **MAZARS** | Collaborateur(trice) Expertise Comptable Junior 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165536089) |
+| **MAZARS** | Apprenti Collaborateur Expertise Comptable 2027 (H/F) · Apprenticeship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165535949) |
+| **MAZARS** | Stagiaire en Evaluation Immobilière - Janvier 2027 H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165535829) |
+| **MAZARS** | Alternant Auditeur Financier - Rouen - Septembre 2027 H/F · Internship | Rouen, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164996664) |
+| **MAZARS** | Alternance Expertise Comptable - Le Havre - Septembre 2027 H/F · Internship | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164998534) |
+| **MAZARS** | Alternant Auditeur Financier - Le Havre - Septembre 2027 H/F · Internship | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165000689) |
+| **MAZARS** | Auditeur Financier Junior - Le Havre - Septembre 2027 H/F · Entry level | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000165000199) |
+| **MAZARS** | Stage de fin d'études Auditeur Financier non sectorisé – Profil Ingénieur (H/F) – Casablanca – Janvier 2027 · PFE | Casablanca, CASABLANCA, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164281979) |
+| **MAZARS** | Stagiaire de fin d'études Auditeur financier Assurance - Paris - à partir de janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164055267) |
+| **MAZARS** | Gestionnaire de paie junior SEM - Reims - Décembre 2026 - CDD (H/F) · Entry level | Bezannes, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164032071) |
+| **MAZARS** | AMOA SIRH Junior 2026-27 - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000163707778) |
+| **MAZARS** | Collaborateur Comptable Junior - Le Havre - 2026 H/F · Entry level | Le Havre, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000162737409) |
+| **MAZARS** | Consultant Junior Tech Risk &amp; IT M&amp;A – Tech4Value (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000161333079) |
+| **MAZARS** | Consultant Junior Cybersécurité - 2026 - Paris - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159433489) |
+| **MAZARS** | Stagiaire de fin d’études Tech Risk &amp; IT M&amp;A – Tech4Value 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159427189) |
+| **MAZARS** | Stagiaire - Expertise comptable – Lille – Janvier 2028 H/F · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159144465) |
+| **MAZARS** | Junior Expertise Comptable - Lille – Sept / Nov 2027 - H/F · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159144599) |
+| **MAZARS** | Alternance - Expertise comptable – Lille – Septembre 2027 H/F · Apprenticeship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159141809) |
+| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159140299) |
+| **MAZARS** | Alternant Auditeur Financier - Lille - Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159132125) |
+| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Janvier 2028 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159129578) |
+| **MAZARS** | Auditeur Financier Junior - Lille - Septembre 2027 (H/F) · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159124677) |
+| **MAZARS** | Stage de fin d’études ou césure (6 mois) – Analyste Corporate Finance M&amp;A - début 2027 - H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158515130) |
+| **MAZARS** | Forvis Mazars Avocats - Stage de fin d'études - Mobilité internationale et fiscalité individuelle– Début 2027 - Lyon - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158493129) |
+| **MAZARS** | Stage de fin d'études Auditeur Financier non sectorisé (H/F) - Casablanca - Janvier 2027 · PFE | Casablanca, CASABLANCA, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000157168769) |
+| **MAZARS** | Collaborateur Comptable - Junior - H/F - Bordeaux · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156830919) |
+| **MAZARS** | Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156346029) |
+| **MAZARS** | Stage de fin d'études - Audit SI - Forvis Mazars Collaborative Team Maroc Casablanca - Janvier 2027 H/F · PFE | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156270410) |
+| **MAZARS** | Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155802437) |
+| **MAZARS** | Stage Expertise Comptable - Caen - Janvier/février 2027 H/F · Internship | Bretteville-sur-Odon, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155426929) |
+| **MAZARS** | Stage final élève/avocat - Droit Fiscal - 26/27 - F/H · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000153786144) |
+| **MAZARS** | Stagiaire de fin d'études Ingénieur Analyste Financier Transaction Services -2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000152221119) |
+| **MAZARS** | Auditeur Financier Junior - septembre 2026 - Lons-le-Saunier · Entry level | Lons-le-Saunier, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000151650719) |
+| **MAZARS** | Stagiaire de Césure en Audit Financier - 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000149897450) |
+| **MAZARS** | Auditeur financier Junior - Le Puy en Velay - Disponibilité immédiate - H/F · Entry level | Le Puy-en-Velay, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000148252132) |
+| **MAZARS** | Stagiaire chargé de projets RSE – Septembre 2026 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000147468599) |
+| **MAZARS** | Stage de Fin d'Etudes Auditeur Financier Junior - Non Sectorisé - Janvier 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000140647449) |
+| **MAZARS** | Stage de fin d'études - Audit SI - Nantes - Janvier 2027 H/F · PFE | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000132820099) |
+| **MAZARS** | Alternant(e) DCG / DSCG Agricole - Champagnole - Maîche - Pontarlier - Vesoul 2026 H/F · Apprenticeship | Champagnole, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000124372880) |
+| **MAZARS** | Auditeur Financier Junior (H/F) – Octobre 2026 · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000122016563) |
+| **MAZARS** | Stagiaire Auditeur financier Ingénieur - Paris - Mars/Avril 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000121192887) |
+| **MAZARS** | Auditeur SI Junior - Forvis Mazars Collaborative Team Casablanca - Septembre 2026 H/F · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000119101577) |
+| **MAZARS** | Consultant Comptable Junior - Paris -2026 H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000106060307) |
+| **MAZARS** | Junior Expertise Comptable - Lille – Sept / Nov 2026 - H/F · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000094658014) |
+| **OECD** | Internship Programme · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000159414159) |
+| **OECD** | Le Programme de stages · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000101643868) |
+| **SQLI** | Stagiaire marketing B2B, support aux activités commerciales · Internship | Rabat, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000168729519) |
+| **SQLI** | Développeur Full-Stack Java / Angular - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166015831) |
+| **SQLI** | Stage de pré-embauche – Développeur Fullstack Java/Angular F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000164575119) |
+| **SQLI** | Stage International finance business partner &amp; performance manager (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000159894813) |
+| **SQLI** | Stage - Talent Acquisition Specialist / sourcer (H/F) · Internship | Lausanne, VD, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158450010) |
+| **SQLI** | Stage Communication &amp; change project manager · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158101539) |
+| **Thales** | THALES DEFENCE TALENT PROGRAMME 2019/20 · Internship | Leganés, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690614888) |
+| **Thales** | THALES RAILWAY TALENT PROGRAMME 2019/20 · Internship | Madrid, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690613683) |
+| **Alan** | Insurance Graduate Program · Graduate program | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/207a6ec4-1831-44a3-af4e-4ec42e7b7528) |
+| **Alan** | CEO Founder Associate - Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/9c4eb7ab-2297-4981-ac31-ef57a349f9c9) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-24.md)   ·   25 / 97   ·   [Next](all-26.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-24.md)   ·   25 / 99   ·   [Next](all-26.md)

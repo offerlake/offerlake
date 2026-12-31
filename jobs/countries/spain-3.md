@@ -1,6 +1,6 @@
 # Spain
 
-306 listings   ·   Updated 30 December 2026
+306 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](spain-2.md)   ·   3 / 4   ·   [Next](spain-4.md)
 

@@ -1,11 +1,68 @@
 # Internship
 
-5,007 listings   ·   Updated 30 December 2026
+5,059 listings   ·   Updated 31 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-5.md)   ·   6 / 56   ·   [Next](internship-7.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-5.md)   ·   6 / 57   ·   [Next](internship-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TotalEnergies** | Energy Data Portfolio Intern · Internship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482859396) |
+| **Parfums Christian Dior** | Business Analyst Intern - January 2027 · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490378698) |
+| **Levi Strauss &amp; Co.** | Omnichannel Women's Merchandising Intern · Internship | Ixelles, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497310528) |
+| **JDE Peet's** | Stage/Internship Brand Portfolio Manager · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479496954) |
+| **GSK** | Internship : Vaccines Distribution Planning, Belgium – 2027 · Internship | Wavre, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488942879) |
+| **Endress+Hauser Group** | Internship Controlling · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4428829826) |
+| **Rexel Belgium** | Stage - Ingénieur(e) en automatisation des données et IA · Internship | Tournai, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809237) |
+| **Vlerick Business School** | Research internship: consumer marketing, retail &amp; branding (unpaid) · Internship | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378005137) |
+| **Barco** | Thesis student - Data Optimalisatie · PFE | Kortrijk, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418265070) |
+| **Euroclear** | Internship in Credit Risk Modelling · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497307854) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489577557) |
+| **Bosch Home Comfort Portugal** | Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div) · Internship | Aveiro, Aveiro, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506820802) |
+| **FedEx Europe** | Intern - Planning &amp; Engineering · Internship | Leça Do Bailio, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506847426) |
+| **SKF Group** | Master Thesis Student · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496124517) |
+| **SSC Space** | Master thesis: Noise monitoring from rocket engine testing · PFE | Kiruna, Norrbotten County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481353715) |
+| **SSC Space** | Master thesis: Measuring and monitoring emissions from rocket engine testing · PFE | Kiruna, Norrbotten County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481667058) |
+| **Svea Solar** | Praktik - Social media &amp; community · Internship | Bromma, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506646340) |
+| **Arm** | GPU Hardware Intern · Internship | Lund, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489026535) |
+| **Micron Technology** | Intern EDG - Robotics UM exploration · Internship | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489003082) |
+| **Eight Sleep** | New Grad - Engineering (internship) · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262907) |
+| **Campari Group** | Global Data Governance &amp; Data Quality Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507016240) |
+| **The Magnum Ice Cream Company** | HR Digital &amp; Analytics Intern · Internship | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496105556) |
+| **SentinelFlow** | Marketing Intern · Internship | Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804197) |
+| **JTI** | SALES ANALYST INTERN · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497507558) |
+| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593732) |
+| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505803483) |
+| **SEGULA Technologies** | Campagne PFE 2026-2027 · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485636052) |
+| **Glovo** | Catalog Operations Intern Q-Commerce · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472143840) |
+| **IBM** | AI Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034839) |
+| **AtlaCyber** | Stagiaire · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506868004) |
+| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455453875) |
+| **ByteDance** | Solution Architect Intern (BytePlus) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474559221) |
+| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
+| **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
+| **GE Vernova** | Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515023) |
+| **Applied Materials South East Asia** | College Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374905) |
+| **Lam Research** | Engineering Intern 1 · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576492) |
+| **Micron Technology** | Intern - RDA (Real-Time Defect Analysis) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463291845) |
+| **Brevan Howard** | 2027 Summer Internship Program – Trading, Singapore · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465641253) |
+| **Micron Technology** | Intern - Product Development Engineer · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457924312) |
+| **Deutsche Bank** | Technology intern - YTP · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472184137) |
+| **Singtel** | Forward Deployed Engineer Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482090511) |
+| **IBM** | \[AI Foundation\]Research Student Intern · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463944949) |
+| **Marvell Technology** | Intern, Application Engineer · Internship | Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478994930) |
+| **AI Rudder** | Product Delivery - Intern(A147582) · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025036) |
+| **HABIB Group** | Internship Program · Internship | Ampang, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795054) |
+| **Applied Materials South East Asia** | College Intern · Internship | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374898) |
+| **Emerson** | 2027 R&amp;D Engineering Internship · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474583830) |
+| **AIA Digital+** | Intern, Process Transformation · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505857229) |
+| **Omterra** | Digital Engineering Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505559193) |
+| **STADA Group** | Pharmazeut im Praktikum - Qualitätskontrolle (w/m/d) · Internship | Bad Vilbel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464215604) |
+| **STADA Group** | Pharmazeut im Praktikum - Analytical Science &amp; Technology (w/m/d) · Internship | Bad Vilbel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464232530) |
+| **Vetter Pharma** | Praktikum Qualitätskontrolle mit Schwerpunkt Digitale Transformation (m/w/d) · Internship | Ravensburg, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463898327) |
+| **Beiersdorf** | Pharmazeut im Praktikum Quality Management Health Care (w/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496105284) |
+| **Merck Healthcare** | Pharmazie‑Praktikum (gem. §4 Apotheken‑Approbationsverordnung) - Pflichtpraktikum (6 Monate) (m/w/d) · Internship | Darmstadt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419488150) |
+| **Daiichi Sankyo Europe GmbH** | Pharmazie-Praktikum im Bereich Pharma Packaging · Internship | Pfaffenhofen An Der Ilm, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4409364827) |
+| **Medipolis** | PhiP, Pharmazeut:in im Praktikum Jena (m/w/d) · Internship | Jena, Thuringia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048113) |
 | **Alfen** | Service Improvement Intern – Energy Storage Systems (ESS) · Internship | Almere, Flevoland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482127780) |
 | **Thales** | Internship/graduation assignment - VSM Portal · Internship | Hengelo, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482721498) |
 | **targetjobs UK** | Talent Pool for Campus Internship 2027 – Manufacturing &amp; Engineering · Internship | Terneuzen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505512230) |
@@ -39,62 +96,5 @@
 | **Aptiv** | Engineering Intern - Product Engineering · Internship | Cracow Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499284457) |
 | **Airbus Helicopters** | Stress Engineer Intern (f/m) · Internship | Łódź, Łódzkie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489310644) |
 | **Aptiv** | Engineering Intern · Internship | Cracow Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499248142) |
-| **Lute** | Hardware Maintenance Intern · Internship | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086322) |
-| **Westinghouse Electric Company** | GNFE Poland Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498498570) |
-| **Air Liquide** | Estágio em Engenharia – Gestão de Ativos e Normas (F/M) · Internship | Arruda Dos Vinhos, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456309359) |
-| **Universia Portugal** | Facilities Engineering &amp; Workplace Intern \| Brisa · Internship | São Domingos De Rana, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504477945) |
-| **The Manitowoc Company** | Intern - Safety, Energy, Envirement · Internship | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482141745) |
-| **astara** | Estágio Logística De Frotas Automóveis · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506651258) |
-| **Norsk Hydro** | Master Thesis at Hydro R&amp;D · PFE | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826719) |
-| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
-| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
-| **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
-| **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
-| **SEGULA Technologies** | Stagiaire Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467277120) |
-| **SEGULA Technologies** | Pilote Fonction Élémentaire (PFE) – Pédalier et Frein de Parc · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502636941) |
-| **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
-| **SEGULA Technologies** | Stage technique pré-embauche · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455296877) |
-| **SEGULA Technologies** | Stage PFE – Technicien en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425394) |
-| **Auto1Group** | Talent Acquisition Internship (m/w/d) · Internship | HQ Berlin - Bergmannstr 214\|Bergmannstr | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/auto1group/talent-acquisition-internship-hq-berlin-bergmannstr-214bergmannstr-302610) |
-| **IndieKidz GmbH** | Unpaid Internship- AI-Stable diffusion &amp; Generative AI Image generation · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649) |
-| **Atrya** | Internship – Founders' Associate (m/f/d) · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-310821) |
-| **Navys** | Legal Intern · Internship | London | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/navys/legal-intern-london-13967) |
-| **Navys** | Sales and Marketing Intern · Internship | London | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/navys/sales-and-marketing-intern-london-364754) |
-| **Groupe Fondasol** | Stage PFE Ingénieur Géotechnique F/H · PFE | Avignon, Provence-Alpes-Côte d'Azur, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/stage-pfe-ingenieur-geotechnique-f-h-avignon-163044) |
-| **HEMERIA** | Stage : Développement IPs de décodage IRIG (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-ips-de-decodage-irig-f-h-16000-angouleme-342511) |
-| **HEMERIA** | Stage: DevOps et processus CI/CD (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-devops-et-processus-ci-cd-f-h-16000-angouleme-259164) |
-| **Isembard** | Stagiaire ingénieur(e) production · Internship | Wissous | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/isembard/stagiaire-ingenieure-production-wissous-284569) |
-| **95percent B.V.** | Stage E-commerce \| Content Marketing · Internship | Deventer | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/95percent-bv/stage-e-commerce-content-marketing-deventer-402766) |
-| **L'Oréal** | PRAKTIKUM (M/W/D) Digital Marketing - Start ab Februar/März/April für 6 Monate · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463514774) |
-| **VEYNOU** | Praktikum Marketing (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506678432) |
-| **Kempinski Hotels** | Trainee Marketing im Rahmen eines Pflichtpraktikums (w/m/d) (internship) ab März 2027 · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505848673) |
-| **Allianz Versicherungs AG** | Praktikant im Marketing - Kampagnen &amp; Social Media für Junge Familien (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052191) |
-| **Mars** | Praktikum im Bereich Marketing für die Marke BE-KIND DACH · Internship | Unterhaching, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489747836) |
-| **YKONE** | PraktikantIn Influencer Marketing (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061162) |
-| **Wemolo** | Intern Marketing (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495797564) |
-| **Uplane** | AI Marketing Strategist Intern - Berlin (German Speaking) · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505837099) |
-| **Digital Solution Lab** | Field Sales &amp; Business Development Intern (Pflichtpraktikum) · Internship | Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505060744) |
-| **Zurich Insurance** | Praktikum (m/w/d) im Vertrieb · Internship | Lommatzsch, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465129055) |
-| **The Social Hub (B Corp™)** | Summer Sales Intern · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223940) |
-| **Adobe** | 2027 Intern - Business Development Representative (Adobe Sales Academy) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497555215) |
-| **BidFix** | Founders Associate Sales, Praktikum (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795129) |
-| **FINN** | Internship - B2B Sales (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4204769449) |
-| **Daimler Buses Solutions GmbH** | Praktikant / Werkstudent (m/w/d) Vertrieb – Ladeinfrastruktur für Busdepots – Mannheim · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504793817) |
-| **TRUMPF** | Praktikum Vertrieb Services &amp; Software (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474175986) |
-| **Snowflake** | SDR Intern - Munich · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438802015) |
-| **bunch** | Customer Success Internship (f/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826279) |
-| **MeisterPfad** | GTM - Founder's Associate Intern, Vertical AI Startup · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296326) |
-| **Mammotion Tech** | After-Sales Operations Intern · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505550554) |
-| **TRUMPF** | Praktikum Business Development Technical Sales und Global Key Account Management (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473980884) |
-| **WMF** | Praktikant (m/w/d) E-Commerce / Key Account Management · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490353981) |
-| **TRUMPF** | Praktikum Global Customer Center (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473986417) |
-| **A. Lange &amp; Söhne** | Praktikant / Werksstudent im Bereich Business Operations &amp; Customer Care (m/w/d) · Internship | Glashütte, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489556852) |
-| **Implify** | Praktikum im Start-up Operations Management · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504249930) |
-| **Daimler Buses Solutions GmbH** | Praktikant (m/w/d) Public Charging und Operations – Fokus Business, Strategie und Projekte - hybrid · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504791894) |
-| **FGS Global** | Praktikant (m/w/d) strategische Unternehmenskommunikation (Fokus Krisenkommunikation) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499819992) |
-| **FGS Global** | Praktikant (all genders) Kommunikationsberatung, Campaigning · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497516897) |
-| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473997432) |
-| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473988845) |
-| **M+C Saatchi Group** | PraktikantIn im PR-Bereich (m/w/d) - BERLIN · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490712215) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-5.md)   ·   6 / 56   ·   [Next](internship-7.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-5.md)   ·   6 / 57   ·   [Next](internship-7.md)

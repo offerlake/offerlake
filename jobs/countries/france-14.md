@@ -1,11 +1,20 @@
 # France
 
-1,315 listings   ·   Updated 30 December 2026
+1,324 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-13.md)   ·   14 / 15   ·   [Next](france-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Worldline** | Stage - Ingénieur étude et développement (F/H) · Internship | Seclin, Hauts-De-France, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496722909) |
+| **Sopra Steria** | Stage - Développeur(se) Front-end React.js - Cybersécurité - Toulouse · Internship | Colomiers, Occitanie, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494110581) |
+| **Worldline** | Stage - Full Stack Developer (F/H) · Internship | Blois, Centre-Val De Loire, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496732360) |
+| **Agence du numérique en santé** | Stagiaire Développement logiciel &amp; Kubernetes H/F · Internship | Greater Paris Metropolitan Region, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494881092) |
+| **Sanofi** | stage 6 mois développement logiciel · Internship | Montpellier, Occitanie, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496736139) |
+| **Valeo** | Stage Ingénieur Développement Logiciel IA – Sim-to-Real &amp; Innovation ADAS (F/H) · Internship | Créteil, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497048032) |
+| **Magellan** | Stage - Développeur fullstack (EUDI Wallet) h/f · Internship | Seclin, Hauts-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496763365) |
+| **AXA en France** | Stagiaire - Data Scientist - Méthodes de détection des biais et du drift en modélisation du risque F/H · Internship | Suresnes, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494802178) |
+| **AXA en France** | Stagiaire - Data Scientist - Modélisation du risque et analyse de la position concurrentielle F/H · Internship | Suresnes, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494587774) |
 | **TotalEnergies** | STAGE - Data Scientist–Pricing des carburants en stations-service H/F · Internship | Nanterre, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497030084) |
 | **Safran.AI (ex Preligens)** | Stage - Deep Learning Scientist (H/F) · Internship | Rennes, Brittany, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497038917) |
 | **Air Liquide Healthcare** | STAGE- GenAI/AgenticAI Analyst/Scientist (H/F) · Internship | Bagneux, Île-De-France, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496780327) |
@@ -87,14 +96,5 @@
 | **SCINTIL Photonics** | STAGE - Ingénieur développement logiciel - Test automatisation et instrumentation · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495837390) |
 | **Skello** | Junior FullStack Developer · Entry level | Paris, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485223292) |
 | **Thales** | STAGE - Ingénieur Développement Backend et Calcul Distribué en GPU - F/H · Internship | Brest, Brittany, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488425058) |
-| **Atos** | Stage - Ingénieur Logiciel - Simulation de Populations Orbitales F/H · Internship | Toulouse, Occitanie, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477384469) |
-| **Stellantis** | Stage : Développement d'un EMC Digital Twin basé sur l'IA pour la prédiction des risque CEM véhicule · Internship | Poissy, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494203792) |
-| **EDF** | stage :Prévision de l'état des réacteurs nucléaires : développement de modèles statistiques hybrides F/H · Internship | Chatou, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496015341) |
-| **Thales** | STAGE – Ingénieur Power BI &amp; cartographie des projets – F/H · Internship | Gennevilliers, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488406724) |
-| **CACEIS** | Stage - Data Management &amp; IA appliquée aux référentiels de fonds H/F · Internship | Montrouge, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486242080) |
-| **GRDF** | Stagiaire Chargé d'études Stratégiques, DATA et Intelligence Artificielle · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495845634) |
-| **Deezer** | Research internship - AI music detection · Internship | Paris, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495344361) |
-| **Thales** | STAGE - Ingénieur en Intelligence Artificielle — F/ H · Internship | Toulouse, Occitanie, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488421135) |
-| **CEA** | Stage - Machine learning pour le diagnostic des défauts non francs dans les câbles-Saclay-H/F · Internship | Saclay, Île-De-France, France | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479368853) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-13.md)   ·   14 / 15   ·   [Next](france-15.md)

@@ -1,11 +1,19 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-23.md)   ·   24 / 26   ·   [Next](europe-25.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Ge-n.nl \| Graduate engineer - network** | Junior software engineer - machinebouw · Entry level | Tilburg, North Brabant, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497668941) |
+| **KLM Royal Dutch Airlines** | Meewerkstage Junior Machine Learning Engineer / Data Scientist · Entry level | Amstelveen, North Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497251607) |
+| **ErasmusTalent** | Commercial Analytics Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497629500) |
+| **Jobster** | Data Engineer - Energiesector - Intern - Leaseauto - Jobbird.com · Internship | Zeist, Utrecht, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496939909) |
+| **VDL ETG Technology &amp; Development B.V.** | Internship Mechatronics: AI-Reinforced System Design · Internship | Eindhoven, North Brabant, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497696577) |
+| **KLM Royal Dutch Airlines** | Stage Financiële Rapportages - Power BI &amp; DevOps · Internship | Amstelveen, North Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497251566) |
+| **MediaMarkt Benelux** | Internship Cyber Security · Internship | Rotterdam, South Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495411551) |
+| **Arista Networks** | Software Engineer Graduate 2026/2027 · Entry level | Dublin, County Dublin, Ireland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496932672) |
 | **Collins Aerospace** | Software Engineer I · Entry level | Cork, County Cork, Ireland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497801243) |
 | **LGT Capital Partners** | Graduate Programme - Private Market Operations · Graduate program | Dublin, County Dublin, Ireland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497845764) |
 | **Electronic Arts (EA)** | Software Engineer Intern - Automation · Internship | Madrid, Community Of Madrid, Spain | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497630337) |
@@ -88,13 +96,5 @@
 | **Digitec Galaxus AG** | (Junior) Software Engineer - Logistik (w/m/d) · Entry level | Zurich, Zurich, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494849788) |
 | **ABB** | Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) · Internship | Baden, Aargau, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496212923) |
 | **Swiss International Air Lines** | Data Analyst Intern at Operations Performance Management &amp; Development (limited 6-8 months, 80-100%, all genders) · Internship | Kloten, Zurich, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494862170) |
-| **Propulse Lab** | Stage de pré-embauche - AI &amp; Automation Builder · Internship | Lausanne, Vaud, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494827626) |
-| **Rocken®** | Junior Network &amp; Infrastructure Engineer (m/w/d) · Entry level | Kloten, Zurich, Switzerland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496201825) |
-| **Merlin Innovation** | AI Engineer Intern · Internship | Brussels Metropolitan Area, Belgium | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496535027) |
-| **Accenture Poland** | Software Engineer (C++) Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496208325) |
-| **Siemens EDA (Siemens Digital Industries Software)** | AI Quality Assurance Intern · Internship | Katowice, Śląskie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495995732) |
-| **Accenture Poland** | BI Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496634677) |
-| **Schaeffler** | Power BI Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496764698) |
-| **Netcompany** | Junior Java Developer (f/m) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494871474) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-23.md)   ·   24 / 26   ·   [Next](europe-25.md)

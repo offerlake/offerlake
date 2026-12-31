@@ -1,11 +1,21 @@
 # Software Engineering
 
-1,858 listings   ·   Updated 30 December 2026
+1,868 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-13.md)   ·   14 / 21   ·   [Next](software-engineering-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **BMW Group** | Praktikant Digitalisierung und Prozessautomatisierung in der Fahrzeugentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499144549) |
+| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501325042) |
+| **Julius Baer** | Intern – DCFO P&amp;BS 100% - \[Fixed-Term Contract of 5-6 months / Julius Baer’s Intern Programme\] (f/m/d) · Internship | Zurich, Zurich, Switzerland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474144854) |
+| **TRACTEBEL** | Internship Software Tools Development · Internship | Jette, Brussels Region, Belgium | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501517282) |
+| **TRACTEBEL** | Internship Software Tools Development · Internship | Brussels, Brussels Region, Belgium | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501518314) |
+| **Nokia** | Software Development Trainee · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170675) |
+| **NN** | Junior API Analyst Developer · Entry level | Brussels Region, Belgium | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170569) |
+| **InsERT** | Junior Java Developer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501342131) |
+| **Mercedes-Benz.io** | Backend Engineer Internship (f/m/x) · Internship | Lisboa, Lisbon, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189248) |
+| **Global Partner HR Solutions** | Junior Full Stack Engineer (m/f) · Entry level | Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501327765) |
 | **Dellent** | Junior Angular Frontend Developer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499770218) |
 | **Nordea** | Junior Software Engineer - Cockpit · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501324887) |
 | **Ericsson** | Junior Developer - Packet Core · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189075) |
@@ -86,15 +96,5 @@
 | **Sanlam** | Graduate Software Engineer: JG9 · Entry level | Bellville, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499730360) |
 | **HENSOLDT South Africa** | Junior Software Engineer · Entry level | Pretoria, Gauteng, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500816740) |
 | **Pedros Group** | Junior Full-Stack Software Engineer · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500473763) |
-| **SAP Fioneer** | Graduate ABAP Developer South Africa (f/d/m) · Entry level | Cape Town, Western Cape, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499659543) |
-| **Pernod Ricard** | Graduate Internship Programme · Internship | City Of Johannesburg, Gauteng, South Africa | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498391878) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Frontend Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499711208) |
-| **Britam** | Backend Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500696465) |
-| **Britam** | Frontend Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500689926) |
-| **QonvergentX Digital** | Java Developer Internship · Internship | Ahmedabad, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498369460) |
-| **Pallav Technologies** | Java Backend Engineer Intern · Internship | Gurugram, Haryana, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499690080) |
-| **Neo Tech AI** | Full Stack Engineer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500648887) |
-| **ThinkNovaa** | Full Stack Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498707224) |
-| **SPARK+ Academia** | Backend Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499683955) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-13.md)   ·   14 / 21   ·   [Next](software-engineering-15.md)

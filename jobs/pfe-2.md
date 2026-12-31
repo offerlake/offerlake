@@ -1,11 +1,15 @@
 # PFE & thesis internships
 
-253 listings   ·   Updated 30 December 2026
+257 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](pfe.md)   ·   2 / 3   ·   [Next](pfe-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SQLI** | Développeur Java GMAO - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157075399) |
+| **SQLI** | Ingénieur DevOps - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157072975) |
+| **Astek** | Stage - Stage de fin d’études / Ingénieur Innovation Cybersécurité &amp; Cryptographie Avancée - Rennes, France (H/F) · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462233622) |
+| **TRUMPF** | Praktikum oder Abschlussarbeit Softwareentwicklung (SS27) · PFE | Neukirch, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473978934) |
 | **TRUMPF** | Praktikum oder Abschlussarbeit KI &amp; Datenfusion in der Laserapplikationsentwicklung (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473971975) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Secteur Public - Theodo GovTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506318948) |
 | **Wavestone** | Cloud : Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté ? (Stage de fin d'études) · PFE | Paris, Île-De-France, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504222159) |
@@ -92,9 +96,5 @@
 | **Volkswagen Algérie** | Internship/Master's Thesis Generative AI for Autonomous Driving (f/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500809413) |
 | **Volkswagen Group** | Praktikum / Abschlussarbeit (Master) Generative KI für autonomes Fahren (w/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499648440) |
 | **Volkswagen Group** | Internship/Master's Thesis Generative AI for Autonomous Driving (f/m/d) · PFE | Wolfsburg, Lower Saxony, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499644540) |
-| **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung · PFE | Dortmund, NRW, Germany | 2026-12-10 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
-| **NXP Semiconductors** | Internship/Thesis – Signal Processing and AI for autonomous driving · PFE | Eindhoven, North Brabant, Netherlands | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491185352) |
-| **Banque Centrale Populaire - BCP** | STAGE PFE - Développement d'outils et automatisation (H/F) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500678641) |
-| **CA Immobilier** | Stage de fin d'études - Analyste Cybersécurité / SSI H/F · PFE | Montrouge, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499033141) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](pfe.md)   ·   2 / 3   ·   [Next](pfe-3.md)

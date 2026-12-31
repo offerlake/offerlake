@@ -1,11 +1,20 @@
 # France
 
-1,315 listings   ·   Updated 30 December 2026
+1,324 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-10.md)   ·   11 / 15   ·   [Next](france-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Renault Group** | CS27 - Stage - BAC+5 - DATA ENGINEERING (H/F) · Internship | Guyancourt, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500186128) |
+| **Framatome** | Stage - Ingénieur Développement informatique et gestion des données F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500137539) |
+| **Atos** | Stage - Ingénieur DATA / IA / AZURE F/H · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499185042) |
+| **Devoteam** | Stage - Ingénieur(e) R&amp;D Intelligence Artificielle (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-11 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000169104629) |
+| **Deloitte** | Consultant Junior AMOA Transformation &amp; Technologie IA/Data F/H · Entry level | Nantes, Pays De La Loire, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500131496) |
+| **Renault Group** | CS27 - Stage - BAC+5 - INGÉNIEUR IA GÉNÉRATIVE POUR LA VALIDATION DES SYSTÈMES ADAS (H/F) · Internship | Guyancourt, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500186124) |
+| **Atos** | Stage - Intégrateur DevOps F/H · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499175477) |
+| **Dassault Systèmes** | STAGE – Ingénieur Qualité Logicielle, Automatisation &amp; IA Agentique (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492245125) |
+| **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501347113) |
 | **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Brest · Internship | Guipavas, Brittany, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501333712) |
 | **CGI** | Stage : Ingénieur(e) IA Agentique secteur énergie F/H · Internship | Paris, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501379854) |
 | **Alstom** | Internship 6 Months - Product Cybersecurity - Cyber Attack Chain (F/M) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499130818) |
@@ -87,14 +96,5 @@
 | **TotalEnergies** | Développeur Front-End &amp; QA Débutant - H/F · Entry level | Palaiseau, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499411095) |
 | **Dedalus** | Stage Ingénieur.e Logiciel · Internship | Artigues-Près-Bordeaux, Nouvelle-Aquitaine, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498602565) |
 | **Groupe SII** | Stage - Développeur Full Stack C# / Angular IA (H/F) · Internship | Strasbourg, Grand Est, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499882824) |
-| **SQLI** | Développeur Mobile - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-08 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166017189) |
-| **OLVEA** | Stagiaire Intelligence Artificielle Appliquée (H/F) · Internship | Fécamp, Normandy, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499415026) |
-| **AXA en France** | Actuaire/Développeur python (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497445152) |
-| **Impactiva** | Data Analyste / Data Analyst - stage (F-H-X) · Internship | Saint-Marcel, Bourgogne-Franche-Comté, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498613950) |
-| **TotalEnergies** | STAGE - Business Data Analyst - Mobilité Electrique - H/F · Internship | Nanterre, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499405053) |
-| **Aéroport Toulouse-Blagnac** | Stage - Business intelligence - Données décisionnelles (F/H) · Internship | Blagnac, Occitanie, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497452887) |
-| **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498698892) |
-| **Schneider Electric** | Stage - Business Data Analyst Intern – Corporate Strategy - H/F · Internship | Rueil-Malmaison, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498690243) |
-| **TotalEnergies** | Assistance analyse dépenses et gestion de l'information débutant H/F · Entry level | La Défense, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499406343) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-10.md)   ·   11 / 15   ·   [Next](france-12.md)

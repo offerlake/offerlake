@@ -1,11 +1,68 @@
 # Internship
 
-5,007 listings   ·   Updated 30 December 2026
+5,059 listings   ·   Updated 31 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-9.md)   ·   10 / 56   ·   [Next](internship-11.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-9.md)   ·   10 / 57   ·   [Next](internship-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **VTAG Software** | Software Development Internship · Internship | Krishna, Andhra Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743942) |
+| **NXUS** | Full Stack Developer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504724979) |
+| **Bildx AI** | Full-Stack AI Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506655273) |
+| **Kovaan** | Software Engineering Intern (AI &amp; Full-Stack) – Remote · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753445) |
+| **Brick &amp; Bolt** | Intern - Full stack Development · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580553) |
+| **Merit &amp; Match** | Python Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504794330) |
+| **Brazen Group** | Software Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505006323) |
+| **Dexterz Technology** | Frontend Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583425) |
+| **Sandal Tree soft** | Internship for Non IT Students in a Software Startup ( Pune Based Candidates ) · Internship | Haveli, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719256) |
+| **MacroEdtech™** | Agentic AI Research &amp; Development Intern · Internship | Pune District, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504759226) |
+| **Fully Promoted India** | Artificial Intelligence (AI) Intern · Internship | Greater Chennai Area, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552310) |
+| **Alphafoundry LLP** | Quantitative Developer Intern · Internship | Faridabad, Haryana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505544546) |
+| **Forman Technology** | AI Engineer Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505560763) |
+| **SunsysTechsol Pvt. Ltd.** | DevOps Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505009584) |
+| **Quantiphi** | Intern - Cybersecurity · Internship | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505004732) |
+| **Baker Tilly US** | Baker Tilly One - IT SOC - Intern · Internship | Bengaluru East, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504760286) |
+| **Baker Tilly US** | Baker Tilly One - IT SOC - Intern · Internship | Gurugram, Haryana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504764208) |
+| **ByteDance** | Software Engineer Intern (Data Management Suite, Traffic Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474565036) |
+| **PhillipCapital** | Intern, Software Development · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504789353) |
+| **MediaTek** | \[2027\] Streamlit QA Platform Engineering Intern (Python, DRC, Dashboards) · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456237479) |
+| **MediaTek** | \[2027 Internship\] CPV AI Integration Engineer Intern · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456248281) |
+| **Patsnap** | life science data analytics intern · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505564845) |
+| **YouTrip** | Data Analytics Intern · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499229866) |
+| **Mapletree** | Intern, Information Systems &amp; Technology (Jan to Jun 2027) · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478460649) |
+| **ByteDance** | Security Software Engineer Intern (Security Assurance) - 2027 Start · Internship | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475049711) |
+| **Marina Bay Sands** | Intern, Security Planning · Internship | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4145050569) |
+| **Woven by Toyota** | ML Engineer, Offboard ML Behavior (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504752492) |
+| **Woven by Toyota** | Robotics Operations Engineer, Robot PF Software (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504742959) |
+| **Woven by Toyota** | Data Engineer, Data and Model Enablement (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504744963) |
+| **Woven by Toyota** | Research Scientist, Foundation Model, Vision AI (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504749672) |
+| **NETS** | Software Developer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505545233) |
+| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Intern, Information Management · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666842) |
+| **UOB** | UOB Smart Bankers Internship Programme 2027 · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325874776) |
+| **NETS** | Software Tester Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554026) |
+| **Hewlett Packard Enterprise** | Data Analytics Intern (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506693889) |
+| **VisionGroup** | Business Analyst Intern (AI Chatbot &amp; Callbot) · Internship | Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505561567) |
+| **AbbVie** | Stagiaire Ingénieur Méthodes Maintenance – Fiabilité &amp; Performance Industrielle (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017628559) |
+| **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) |
+| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
+| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
+| **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
+| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
+| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515126) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
+| **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
+| **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
+| **Believe** | Assistant.e marketing label - Stage · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
+| **Believe** | Digital Marketing Intern · Internship | Bangkok, , Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
+| **Continental** | Estágio em Vendas · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
+| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
+| **Continental** | Intern de Automatización - Ingeniería de Procesos en Extrusión - Recetas (estudiante activo) · Internship | San Luis Potosí, S.L.P., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168574089) |
+| **Continental** | HR Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168557553) |
+| **Continental** | Trade Marketing Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168523218) |
+| **Continental** | Praktikum - HR Ausbildung, Recruiting &amp; Personalentwicklung - REF98048S · Internship | Korbach, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637023) |
+| **Continental** | Pflichtpraktikum - Global Travel Management (Projektmanagement, Business Administration, Assistenz) - REF100923K · Internship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167602664) |
 | **Continental** | Rechtsreferendar - Datenschutzrecht (m/w/d) - REF101483A · Internship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167430939) |
 | **Continental** | Mandatory Internship – People and Culture Development / Learning Team - REF101402T · Internship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167394105) |
 | **Continental** | Estágio em Engenharia - Equipamento Original Truck Tires · Internship | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166445359) |
@@ -39,62 +96,5 @@
 | **Egis Group** | Stage 3A - Ingénieur Projet - Suivi Contractuel - Transport H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000169083061) |
 | **Egis Group** | Stage BAC+5 - Chargé de mission Qualité Environnementale du Bâtiment - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470952) |
 | **Egis Group** | Stagiaire - Contrôleur Interne Junior H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470412) |
-| **Egis Group** | Stage BAC+5 - Ingénieur Suivi de Travaux - H/F · Internship | Sainte-Marie, \[no name\], Reunion | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168471670) |
-| **Egis Group** | Stage BAC+3 - Maitrise d'œuvre travaux - Infrastructures et Aménagements Urbains - H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168469780) |
-| **Egis Group** | Stage BAC+5 - Infrastructures et Aménagement Urbain, Technique et écoconception – H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470099) |
-| **Egis Group** | Stagiaire en Fiscalité · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168268524) |
-| **Egis Group** | Stage - Coût du cycle de vie des systèmes de transport - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168240929) |
-| **Egis Group** | Stage Ingénieur Qualité Nucléaire · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167846719) |
-| **Egis Group** | Stage Bac+5 - Etudes Amont en transports et mobilité - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167616979) |
-| **Egis Group** | Stage Biodiversité Faune - Sol · Internship | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167108642) |
-| **Egis Group** | Stage - Ingénieur d'étude maîtrise d’œuvre hydraulique urbaine - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167105759) |
-| **Egis Group** | Stagiaire PFE Etudes et travaux fluviaux - spécialité ingénierie des digues fluviales H/F · PFE | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167001704) |
-| **Egis Group** | Stage Bac+5 - Maîtrise d'Œuvre d'Exécution - H/F · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166622079) |
-| **Egis Group** | Intern, Construction Inspector · Internship | Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166459679) |
-| **Egis Group** | Stage Bac+5 - Ingénieur études de mobilités - H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165782939) |
-| **Egis Group** | Stage Bac+4/Bac+5 - Ingénieur OPC - H/F · Internship | Orly, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165781719) |
-| **Egis Group** | Stage BAC+5 - Etudes fonctionnelles et exploitation des transports - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165746899) |
-| **Egis Group** | Stage Analyste Compensation &amp; Benefits F/H · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165727190) |
-| **Egis Group** | Junior Intern Architect or Designer · Internship | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165060127) |
-| **Egis Group** | Stage Bac+5 - Assistant Chef de Projet - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165034930) |
-| **Egis Group** | Stage - Chargé de projets Innovation H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164581369) |
-| **Egis Group** | Intern, Transportation · Internship | Indianapolis, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164561510) |
-| **Egis Group** | Alternant - Ingénieur d’Études Traitement des Eaux H/F · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164556209) |
-| **Egis Group** | Internship / AI &amp; Automation Engineer – Innovation F/M · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
-| **Egis Group** | Stage BAC+5 - Ingénieur Géotechnique – Terrassement d’infrastructure linéaire ferroviaire H/F · Internship | Seyssins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164259599) |
-| **Egis Group** | Mechanical Engineer Intern - Saudi National · Internship | Riyadh, Riyadh Province, Saudi Arabia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164237249) |
-| **Grab** | Intern \[GIP\] - Marketing Execution and Partnership · Internship | Pekanbaru, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169078709) |
-| **Grab** | Intern, Talent Acquisition · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168705989) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168675879) |
-| **Grab** | Intern \[GIP\] - Software Engineer, Android · Internship | Jakarta, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291669) |
-| **Grab** | Intern \[GIP\] - Marketing (Batam) · Internship | Batam, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291109) |
-| **Grab** | Intern \[GIP\]- Marketing &amp; Partnership Execution (Manado) · Internship | Manado, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168290879) |
-| **Grab** | Intern \[GIP\] - Marketing &amp; Partnership Execution (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168137832) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774779) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774104) |
-| **Grab** | Intern, People Experience · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000164490899) |
-| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
-| **Grab** | Intern, Product Support · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000161037244) |
-| **Grab** | Intern, Commercial Enablement, Sales Enablement · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000149795174) |
-| **Lesaffre** | Stage - Scientist · Internship | Desio, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168886199) |
-| **Lesaffre** | Data Assessment &amp; Governance Internship in Product Compliance Department (6 months starting from February / March 2027) - M/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168244515) |
-| **Lesaffre** | STAGE MARKETING DE 3 à 6 MOIS - MAISONS-ALFORT · Internship | Maisons-Alfort, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168201359) |
-| **Lesaffre** | Stage R&amp;D (3 mois à partir de février 2026) – H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167728779) |
-| **Lesaffre** | Stage : Assistant Qualité (H/F) - 4 à 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167273175) |
-| **Lesaffre** | Automated Benchmarking of a DIA Proteomics Pipeline \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000166439159) |
-| **Lesaffre** | STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165772899) |
-| **Lesaffre** | Chargé(e) de missions RH Talent Management – stage 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164749469) |
-| **Lesaffre** | Stage R&amp;D - Développement de méthodes de caractérisation de probiotiques (6 mois à partir de février / mars 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164253709) |
-| **Lesaffre** | BOOST Internship Program (Ceyhan) · Internship | Ceyhan, Adana, Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000163973819) |
-| **Lesaffre** | INSTRUCTIONAL DESIGN INTERNSHIP (M/F) 6 months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161523689) |
-| **Lesaffre** | CRM &amp; Lesaffre &amp; Me Internship (6 months) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161515768) |
-| **Lesaffre** | Stage Qualification composé agro-alimentaire (6 mois) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000160257549) |
-| **Lesaffre** | Stage Recherche en biologie cellulaire (6 mois à partir de janvier 2027) - H/F · Internship | Seysses, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000159692176) |
-| **Lesaffre** | Stage Ingénieur – Sécurité industrielle, consignation &amp; performance maintenance – F/H · Internship | Loches, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000158748689) |
-| **Lesaffre** | Genome-Scale Metabolic Modelling of Industrial Microbes \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000157867139) |
-| **Lesaffre** | Stage - Chargé(e) de Mission Marketing (H/F) · Internship | Beaucouzé, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154418500) |
-| **Lesaffre** | Internship - Strategy and M&amp;A Analyst (6 months starting January 2027) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154051230) |
-| **Lesaffre** | STAGE ASSISTANT CHEF DE PRODUITS/MARQUES (H/F) - 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000153797629) |
-| **Lesaffre** | Stagiaire R&amp;D - Caractérisation fonctionnelle de parois et extraits de levures - 6 mois (H/F) · Internship | Marquette-lez-Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000152858282) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-9.md)   ·   10 / 56   ·   [Next](internship-11.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-9.md)   ·   10 / 57   ·   [Next](internship-11.md)

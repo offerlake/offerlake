@@ -1,11 +1,22 @@
 # Software Engineering
 
-1,858 listings   ·   Updated 30 December 2026
+1,868 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-3.md)   ·   4 / 21   ·   [Next](software-engineering-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **KOSTAL Group** | Werkstudent Vorentwicklung Recherche Komfortelektronik (m/w/d/kA) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000115433597) |
+| **KOSTAL Group** | Werkstudent (m/w/d/kA) - Weiterentwicklung im Umfeld CATIA für die Produktentwicklung · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000104880203) |
+| **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 · Internship | Moscavide, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
+| **SGS** | IT Intern - IT Helpdesk · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167598929) |
+| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
+| **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
+| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
+| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
+| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 | **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
 | **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
 | **Axon** | Full Stack Software Engineer I, Marketplace · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
@@ -18,7 +29,6 @@
 | **Cloudflare** | Software Engineer Intern (2027) · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
 | **Cloudflare** | Software Engineer Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
 | **Cloudflare** | Software Engineer Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
-| **Flexport** | Software Engineer Ⅰ · Entry level | Shenzhen, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/7978696) |
 | **Lucid Motors** | Intern, Infotainment Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
 | **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
 | **Lucid Motors** | Intern, IT Help Desk Level 3, Summer 2027 · Internship | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
@@ -86,15 +96,5 @@
 | **Thales** | STAGE – Développement Logiciel et Simulation - F/H · Internship | Cergy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482429932) |
 | **Ateme** | Stage de fin d'études - Ingénieur(e) Logiciel Python/Go · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491016312) |
 | **SQLI** | Développeur Java GMAO - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157075399) |
-| **STMicroelectronics France** | STAGE - Developpement Outil Logiciel - F/H · Internship | Crolles, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498157592) |
-| **Thales** | STAGE - Gestion de la performance fournisseurs, Risques et Développement durable F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481566678) |
-| **Stellantis** | Stage : Développement d'un outil de génération automatique d'IHM · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470882891) |
-| **STMicroelectronics France** | STAGE - Développement d'observateurs de fautes pour microcontrolleur HW/SW - F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497653378) |
-| **TRUMPF** | Praktikum oder Abschlussarbeit Softwareentwicklung (SS27) · PFE | Neukirch, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473978934) |
-| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack Mietwagen International · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498511666) |
-| **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451689654) |
-| **Good in Cart** | Junior Web Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505299022) |
-| **ifm** | Praktikant, Bachelorand oder Masterand in der technischen Entwicklung (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4355003081) |
-| **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - Produktentwicklung Befestigungstechnik (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479395072) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](software-engineering-3.md)   ·   4 / 21   ·   [Next](software-engineering-5.md)

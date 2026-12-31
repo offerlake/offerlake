@@ -1,11 +1,14 @@
 # India
 
-986 listings   ·   Updated 30 December 2026
+989 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india.md)   ·   2 / 11   ·   [Next](india-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **GEO Vibe** | Intern - AI Python React · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506610974) |
+| **College KakshA** | Frontend Developer Intern \| HTML \| CSS \| JavaScript \| React.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513567) |
+| **CittaAI** | Junior AI Developer - Computer Vision and Web · Entry level | Hyderabad, Telangana, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504295966) |
 | **RecruitBots AI** | Associate AI Engineer · Entry level | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518221) |
 | **Accenture in India** | Web Developer New Associate · Entry level | Mumbai Metropolitan Region, India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490048323) |
 | **College KakshA** | Data Science Intern \| Python \| Machine Learning \| Data Analytics · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505506959) |
@@ -93,8 +96,5 @@
 | **NexonaTech Solutions** | Full Stack Development Internship · Internship | Greater Aurangabad Area, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503897912) |
 | **College KakshA** | Cyber Security Intern – Network Security &amp; Ethical Hacking · Internship | India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504972888) |
 | **Mitigata™ - Full-Stack Cyber Resilience** | IT Security Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504966604) |
-| **Vector Robotics** | Robotics Software Engineering Internship · Internship | Pune Division, Maharashtra, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504469507) |
-| **ASPIRE10X** | Web Application Developer-Biological Sciences-Winter Intern · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503599934) |
-| **Zapuza** | Python Developer Internship (Non Paid) · Internship | India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503513113) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india.md)   ·   2 / 11   ·   [Next](india-3.md)

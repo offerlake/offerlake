@@ -1,11 +1,20 @@
 # France
 
-1,315 listings   ·   Updated 30 December 2026
+1,324 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-5.md)   ·   6 / 15   ·   [Next](france-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NAVAL GROUP** | STAGE - Développeur/développeuse agents IA - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494832889) |
+| **OET** | Assistant Ingénieur - Automatisation des tests et IA - Stage - H/F · Internship | Canton Of Betton, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506165014) |
+| **Extia** | Ingénieur DevOps junior H/F · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4391391160) |
+| **Avanade** | Stagiaire Développeur ERP Microsoft Dynamics 365 F&amp;O · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489947524) |
+| **Ateme** | Stage de fin d'études - Ingénieur(e) FullStack (Go/K8s/VueJS) · PFE | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487857478) |
+| **Thales** | STAGE - développement pentest pour systèmes embarqués (H/F) · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481748861) |
+| **STMicroelectronics France** | STAGE - Développement d'algorithmes prédictifs pour TPMs F/H · Internship | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505994349) |
+| **VINCI Energies** | Stage ingénieur(e) en informatique F/H · Internship | Nanterre, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505432026) |
+| **Equancy \| Groupe EDG** | Stage Développeur Full Stack – IA Générative (React / Python) – Paris/IDF – 1 500 € \| M2 - 6 mois · Internship | Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505445844) |
 | **Thales** | STAGE – Ingénieur logiciel QEMU – H/F · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481557943) |
 | **Niji** | Stage - Développeur Node.JS IA - F/H · Internship | Nantes, Pays De La Loire, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503558002) |
 | **Extia** | Développeur Java Junior (H/F) · Entry level | Metz, Grand Est, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4039342661) |
@@ -87,14 +96,5 @@
 | **Worldline** | Stagiaire - Modélisation et Monitoring de l'impact du Cloud (F/H) · Internship | Seclin, Hauts-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489102961) |
 | **Theodo** | AI Engineer - Stage de fin d'études Paris - Theodo Data &amp; AI · PFE | Greater Paris Metropolitan Region, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492917451) |
 | **Servier France** | Stage AI Engineer (H/ F) · Internship | Suresnes, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505176714) |
-| **MBDA** | Stage Traitement d'Images : Optimisation de base de données pour la Détection d'objets par IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472023421) |
-| **Galadrim** | AI Engineer - Stage de fin d'études · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504096030) |
-| **Axionable** | Junior Consultant.e Stratégie et Gouvernance IA (F/H) · Entry level | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504833076) |
-| **Alsinova** | Stage - En binôme - Innovation et déploiement de solutions IA en CRO - Paris, France (H/F) · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503116075) |
-| **STMicroelectronics France** | STAGE - Ingénieur software &amp; Inteligence articielle F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505188709) |
-| **Talan** | Stagiaire AI Engineer – LLM et systèmes intelligents · Internship | Paris, IDF, France | 2026-12-22 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000168267349) |
-| **ALTEN** | Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP · Internship | Sèvres, IDF, France | 2026-12-22 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168478253) |
-| **Magellan** | Stage - DevOps / Ingénierie Systèmes : automatisation, monitoring et IA (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505162837) |
-| **Outsight** | Platform Engineering Intern · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505117567) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-5.md)   ·   6 / 15   ·   [Next](france-7.md)

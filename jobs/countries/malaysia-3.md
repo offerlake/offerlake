@@ -1,11 +1,18 @@
 # Malaysia
 
-222 listings   ·   Updated 30 December 2026
+229 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](malaysia-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ZA Nusantara** | Information Technology Intern · Internship | Kuantan, Pahang, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500671334) |
+| **Monitor ERP Asia** | Information Technology Intern · Internship | Tanjung Tokong, Penang, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501323690) |
+| **IDEMIA Public Security** | Software Development Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500254939) |
+| **Motorola Solutions** | Software Engineer Intern · Internship | Taman Pulau Pinang, Penang, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484404744) |
+| **Seagate Technology** | GFIT Intern, AI Software Development · Internship | Taman Bayan Baru, Penang, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496421728) |
+| **foodpanda** | Intern, QC Analytics · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498376116) |
+| **iMotorbike** | AI Automation Intern · Internship | Shah Alam, Selangor, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498723005) |
 | **Nokia** | Technical Support &amp; Tools Engineering Intern (Fixed Networks) · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498714721) |
 | **Prudential BSN Takaful Berhad** | PBTB \| Intern IT Security · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498703909) |
 | **Dumo Innovations** | Software Developer Intern · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499358400) |

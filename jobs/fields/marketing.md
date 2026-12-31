@@ -1,11 +1,18 @@
 # Marketing
 
-140 listings   ·   Updated 30 December 2026
+147 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](marketing-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
+| **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
+| **Pigment** | Business Development/Sales &amp; Growth Marketing North America (6-month Internship) · Internship | Paris | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/pigment/business-development-sales-growth-marketing-north-america-6-month-internship-paris-453373) |
+| **Creative Clicks B.V.** | Performance Marketing &amp; AI Automation Intern · Internship | Amsterdam, Noord-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003) |
+| **GENIEGOOD** | Stagiaire PFE Marketing (H/F) · PFE | Temara, Rabat-Salé-Kénitra, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507391839) |
+| **Trendies** | Digital Marketing &amp; Growth Intern (PFE) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505701645) |
+| **Fresha** | Junior Sales Specialist - Account Growth Morocco (Casablanca) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499462694) |
 | **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
 | **PATO Pickleball** | Werkstudent:in (m/w/d) Content Creation &amp; Marketing · Working student | Munich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/pato-pickleball/werkstudentin-content-creation-marketing-munich-208841) |
 | **Deutsche Extrakt Kaffee GmbH** | Werkstudent (m/w/d) Business Development Management/Marketing · Working student | Hamburg, Hamburg, Deutschland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/deutsche-extrakt-kaffee-gmbh/werkstudent-business-development-management-marketing-hamburg-372757) |
@@ -89,12 +96,5 @@
 | **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
 | **Notion** | Software Engineer, Growth (Early Career) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
 | **Airbnb** | Brand Marketing Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
-| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
-| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
-| **Bosch Group** | Power Tools Marketing Smart Start · Internship | İstanbul, , Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168694379) |
-| **Bosch Group** | Werkstudent im Bereich Marketing und Kommunikation (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684739) |
-| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
-| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
-| **MAZARS** | Chargé de Marketing - CDD 6 mois - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000166271159) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](marketing-2.md)

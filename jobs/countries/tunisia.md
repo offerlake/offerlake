@@ -1,11 +1,13 @@
 # Tunisia
 
-68 listings   ·   Updated 30 December 2026
+70 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **A&amp;K Conseil et Ingénierie** | Stage Développement Commercial en Ingénierie—Business Developer · Internship | Tunis, Tunisia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507359827) |
+| **Replica 3D Fabrication** | Stage PFE · PFE | Mahdia, Tunisia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505365826) |
 | **ODDO BHF** | Stagiaire RH · Internship | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506225292) |
 | **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
 | **Scatec ASA** | Junior Legal Counsel · Entry level | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880480) |

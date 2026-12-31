@@ -1,11 +1,15 @@
 # Mechanical & Electrical
 
-247 listings   ·   Updated 30 December 2026
+251 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](mechanical-electrical-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Worldline** | Stage - Développement d'applications de paiement inter-bancaires et de signature électronique (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502744046) |
+| **Synopsys Inc** | Agentic AI for Model-Based Embedded Software Engineering Internship · Internship | Biot, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502639824) |
+| **KNDS France** | STAGE - Développement d'outils de tests embarqués F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500729966) |
+| **moverloop** | Praktikum Product &amp; Software – Energiemanagement für Batteriespeicher (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502643009) |
 | **STIHL** | Praktikum Embedded Software &amp; Machine Learning · Internship | Waiblingen, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502763263) |
 | **Huawei** | Fresh Graduate Program – Hardware Optimization for AI Accelerators · Graduate program | Zurich, Zurich, Switzerland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501845244) |
 | **Rockwell Automation** | AI &amp; Embedded Engineering Intern · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502654530) |

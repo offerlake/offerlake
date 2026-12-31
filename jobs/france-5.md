@@ -1,11 +1,20 @@
 # France
 
-1,315 listings   ·   Updated 30 December 2026
+1,324 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-4.md)   ·   5 / 15   ·   [Next](france-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Ateme** | Stage de fin d'études - Ingénieur(e) Logiciel Python/Go · PFE | Rennes, Brittany, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491016312) |
+| **Dassault Systèmes** | STAGE – Ingénieur Développement IA – Agent IA 3DVIA (F/H) · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482138321) |
+| **SQLI** | Développeur Java GMAO - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-26 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000157075399) |
+| **STMicroelectronics France** | STAGE - Developpement Outil Logiciel - F/H · Internship | Crolles, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498157592) |
+| **Artefact** | Data Scientist Intern - Paris · Internship | Paris, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464611900) |
+| **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Speech-to-speech en temps réel H/F · Internship | Montrouge, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474182414) |
+| **Crédit Agricole** | Stage - Data Scientist H/F · Internship | Montrouge, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482467713) |
+| **Danone** | INTERNSHIP - Quality &amp; Food Safety Data Analytics &amp; Digitalization - February 2027 - (W/M) · Internship | Gif-Sur-Yvette, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490158818) |
+| **Pfeiffer Vacuum+Fab Solutions** | Stage Ingénieur IA / Data Science (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482479955) |
 | **Thales** | STAGE - Ingénieur mathématiques appliquées : analyse topologique des données TDA pour la quantification de réseaux de neurones - F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482104177) |
 | **Stellantis** | Stage : Data Analytics &amp; Reporting · Internship | Poissy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472917415) |
 | **Mobilize Financial Services** | Data Analyst - Bac+5- Stage (H/F) · Internship | Fontenay-Sous-Bois, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497511720) |
@@ -87,14 +96,5 @@
 | **Thales** | STAGE - Ingénieur DevOps - Conteneurisation, automatisation des tests Docker et CI-CD - F/H · Internship | Cholet, Pays De La Loire, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481573380) |
 | **Siemens** | Stage - Ingénieur DevOps / CI-CD (F/H) · Internship | Châtillon, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487935492) |
 | **TRANSATEL (an NTT company)** | Stage - DevOps Assistant H/F · Internship | Courbevoie, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503852046) |
-| **NAVAL GROUP** | STAGE - Développeur/développeuse agents IA - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494832889) |
-| **OET** | Assistant Ingénieur - Automatisation des tests et IA - Stage - H/F · Internship | Canton Of Betton, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506165014) |
-| **Extia** | Ingénieur DevOps junior H/F · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4391391160) |
-| **Avanade** | Stagiaire Développeur ERP Microsoft Dynamics 365 F&amp;O · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489947524) |
-| **Ateme** | Stage de fin d'études - Ingénieur(e) FullStack (Go/K8s/VueJS) · PFE | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487857478) |
-| **Thales** | STAGE - développement pentest pour systèmes embarqués (H/F) · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481748861) |
-| **STMicroelectronics France** | STAGE - Développement d'algorithmes prédictifs pour TPMs F/H · Internship | Rennes, Brittany, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505994349) |
-| **VINCI Energies** | Stage ingénieur(e) en informatique F/H · Internship | Nanterre, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505432026) |
-| **Equancy \| Groupe EDG** | Stage Développeur Full Stack – IA Générative (React / Python) – Paris/IDF – 1 500 € \| M2 - 6 mois · Internship | Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505445844) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-4.md)   ·   5 / 15   ·   [Next](france-6.md)

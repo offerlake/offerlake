@@ -1,11 +1,43 @@
 # Other
 
-941 listings   ·   Updated 30 December 2026
+972 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-5.md)   ·   6 / 11   ·   [Next](other-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Louwman Group** | Stagiair Grafisch vormgeving en visuele content · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500597199) |
+| **Wehkamp Retail Group** | Stagiair Circular Design · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488914464) |
+| **Candriam** | Client Relationship Support Intern F/M · Internship | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482134484) |
+| **Coty** | E-commerce intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489269457) |
+| **Bartimeus** | Stage Accessibility (Expertise en Adviesbureau) · Internship | Zeist, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426417080) |
+| **TUI** | Stage Reisbureau - Regio 7 Utrecht · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378844499) |
+| **TUI** | Stage Reisbureau - Regio 1 Groningen · Internship | Groningen, Groningen, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466482662) |
+| **Nestlé** | Stagiair(e) Consumer Services · Internship | Amstelveen, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506660737) |
+| **Etos** | Stage Customer Product Innovation · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4377872838) |
+| **Arup** | Graduate Structural Engineer · Entry level | Limerick, County Limerick, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489747609) |
+| **Arcadis** | Graduate Structural Engineer APM · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469326048) |
+| **Green Flamingo Social** | Junior Videographer / Editor · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505078254) |
+| **Enterprise** | Summer Management Placement / Internship – Dublin · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481791328) |
+| **SEGULA Technologies** | Project Manager Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483588526) |
+| **SEGULA Technologies** | Ingeniero/a Junior de Diseño NX · Entry level | Aranjuez, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470908444) |
+| **SEGULA Technologies** | Diseñador/a Junior Catia V5 · Entry level | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472153881) |
+| **ARKANA - La empresa de las Apps** | Prácticas en MUAK (Publicidad) · Internship | Region Of León, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506806969) |
+| **Enhol Group** | TRAINEE GESTOR/A DE CONTENIDOS DIGITALES · Entry level | Tudela, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505040413) |
+| **dentsu** | Programa de prácticas - Boost Camp Dentsu Media · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489019636) |
+| **Axpo Group** | Digital transformation PMO Intern(f/m/d) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465036006) |
+| **Nestlé** | Coffee Machine Innovation Intern · Internship | Vevey, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506664626) |
+| **ATP architects engineers** | Praktikant:in (m/w/d) im Bereich Architektur mit Schwerpunkt Entwurf · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506841375) |
+| **Vacheron Constantin** | Store Design &amp; Visual Merchandising Intern · Internship | Plan-Les-Ouates, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488692463) |
+| **Axpo Group** | Intern E-Learning &amp; Medienproduktion (w/m/d) · Internship | Baden, Aargau, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498532147) |
+| **Baudirektion Kanton Zürich** | Praktikant/-in Architektur/Städtebau · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498428473) |
+| **Marvell Technology** | Silicon Photonics Test &amp; Characterisation Intern · Internship | Adliswil, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489303034) |
+| **Mediaschneider AG** | Junior Digital Operations Specialist (80-100%) · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504588339) |
+| **Audemars Piguet** | Apprentissage – Médiamaticien (CFC) · Apprenticeship | Le Brassus, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481371215) |
+| **Interdiscount** | Praktikum Digitale Services · Internship | Basel, Basel, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505859975) |
+| **SpeakersMate** | Junior Founder's Associate Internship (20%-30%) · Internship | St Gallen, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506658391) |
+| **Keen** | Praktikum Front Office (m/w) · Internship | Adelboden, Berne, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816051) |
+| **Voltiris** | Internship: Business Dev. Intern - DACH · Internship | Epalinges, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505597611) |
 | **Fairmont Hotels &amp; Resorts** | Stagiaire Réceptionniste (F/H/X) – Printemps 2027 · Internship | Montreux, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474784442) |
 | **Visana Versicherungen** | Stagiaire MPC 3+1 Agence de Lausanne · Internship | Lausanne, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487901816) |
 | **JACOPS NV** | JUNIOR STUDIE-INGENIEUR / ONTWERPLEIDER · Entry level | Deerlijk, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489746957) |
@@ -64,37 +96,5 @@
 | **Sectra** | Sectra Trainee Program 2027 - Brains, drive and heart? · Entry level | Linköping, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498171823) |
 | **TIM** | Stage Technology · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463247725) |
 | **PwC Italy** | Business &amp; Technology Intern \| Milano \[ADV\] · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482137665) |
-| **KPMG Italy** | KPMG Open Platform - Private Sector Hub Analyst Internship \| Napoli · Internship | Naples, Campania, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497540434) |
-| **Johnson Controls** | Intern · Internship | Pune/Pimpri-Chinchwad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034851) |
-| **Rakuten Viki** | Intern, Apps · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466306468) |
-| **Standard Chartered Singapore** | 027 GBS Technology Graduate Singapore · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696243) |
-| **DXC Technology** | ITO Intern - 2027 Intake · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497514495) |
-| **JD.COM** | JDY Program - Process Optimization Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580516) |
-| **Skyhigh Security** | Undergraduate Intern - Technical · Internship | Aylesbury, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505043324) |
-| **Thales** | Stage : Automatisation de l'installation des outils d'ingéniérie F/H · Internship | La Ciotat, Provence-Alpes-Côte D'Azur, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482870467) |
-| **CHANEL** | Stage – Ingénieur DevSecops / Monitoring - Corporate - Janvier 2027 - H/F/X · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454747690) |
-| **NAVAL GROUP** | STAGE – Ingénieur DevSecOps pour les systèmes de navigation - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479424700) |
-| **CARIAD** | Internship - App Store &amp; Companion App Development (m/f/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488510437) |
-| **Emerson** | Internship: High-Performance Data Movement for 6G Wireless Systems · Internship | Dresden, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498527888) |
-| **TRUMPF** | Praktikum Implementierung von SW-Serienstand-Tests für Werkzeugmaschinen (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473994073) |
-| **The Trainee Company** | Junior GIS/GEO Ontwikkelaar · Entry level | Assen, Drenthe, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506829018) |
-| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
-| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
-| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
-| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515126) |
-| **Continental** | Estágio em Vendas · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
-| **Continental** | Intern de Automatización - Ingeniería de Procesos en Extrusión - Recetas (estudiante activo) · Internship | San Luis Potosí, S.L.P., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168574089) |
-| **Continental** | Berufsausbildung Elektroniker für Betriebstechnik (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469769) |
-| **Continental** | Berufsausbildung – Kunststoff- und Kautschuktechnologe (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469679) |
-| **Continental** | PROGRAMA TRAINEE DE MANUFATURA 2027 · Entry level | Camaçari, BA, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167868234) |
-| **Continental** | Pflichtpraktikum - Global Travel Management (Projektmanagement, Business Administration, Assistenz) - REF100923K · Internship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167602664) |
-| **Continental** | Berufsausbildung Kunststoff- und Kautschuktechnologe ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166942149) |
-| **Continental** | Berufsausbildung Patentanwaltsfachangestellten (m/w/d) ab 01.09.2027 - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166942139) |
-| **Continental** | Berufsausbildung Elektroniker für Automatisierungstechnik ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166941050) |
-| **Continental** | Estágio em Engenharia - Equipamento Original Truck Tires · Internship | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166445359) |
-| **Continental** | Estágio em Compras · Internship | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166237447) |
-| **Continental** | eXplore Tires Engineering Trainee · Entry level | Hefei, , China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000165930019) |
-| **Continental** | APAC CKU Team &amp; Project Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000163146521) |
-| **Continental** | Product Certification Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000159775599) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-5.md)   ·   6 / 11   ·   [Next](other-7.md)

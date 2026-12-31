@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-12.md)   ·   13 / 15   ·   [Next](ai-machine-learning-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Haskoning** | Stage: Praktische toepassing van AI in hydrologisch en hydraulisch modelleren · Internship | Nijmegen, Gelderland, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495721022) |
 | **Haskoning** | Stage: Praktische toepassing van AI in hydrologisch en hydraulisch modelleren · Internship | Zwolle, Overijssel, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495706481) |
 | **Pretrain** | Junior AI Engineer · Entry level | Utrecht, Netherlands | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498123715) |
 | **The Adecco Group** | IA Engineer Junior · Entry level | Greater Bilbao Metropolitan Area, Spain | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497184896) |
@@ -95,6 +96,5 @@
 | **RATPgroup** | Stage fin d'études IA Engineer F/H (DSI/FAB) · PFE | Greater Paris Metropolitan Region, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494839523) |
 | **Air Liquide** | Stage - Déploiement IA et migration informatique H/F · Internship | Échirolles, Auvergne-Rhône-Alpes, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496783591) |
 | **Airbus Protect** | Stage 2027 - LLMs for Vulnerability Management (All Gender) · Internship | Greater Toulouse Metropolitan Area, France | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496713447) |
-| **Munich Re** | AI Engineer Intern (Full Stack Developer) (m/f/d)\* · Internship | Munich, Bavaria, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496767487) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-12.md)   ·   13 / 15   ·   [Next](ai-machine-learning-14.md)

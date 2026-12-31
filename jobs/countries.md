@@ -7,35 +7,35 @@
 - [Australia](countries/australia.md) · 2
 - [Austria](countries/austria.md) · 25
 - [Belgium](countries/belgium.md) · 152
-- [Brazil](countries/brazil.md) · 60
+- [Brazil](countries/brazil.md) · 61
 - [Bulgaria](countries/bulgaria.md) · 3
-- [Canada](countries/canada.md) · 33
+- [Canada](countries/canada.md) · 36
 - [Chile](countries/chile.md) · 1
-- [China](countries/china.md) · 11
+- [China](countries/china.md) · 10
 - [Colombia](countries/colombia.md) · 3
 - [Costa Rica](countries/costa-rica.md) · 3
 - [Czechia](countries/czechia.md) · 1
 - [Denmark](countries/denmark.md) · 2
-- [Egypt](countries/egypt.md) · 60
-- [France](countries/france.md) · 1,315
-- [Germany](countries/germany.md) · 1,126
-- [Hong Kong](countries/hong-kong.md) · 75
+- [Egypt](countries/egypt.md) · 62
+- [France](countries/france.md) · 1,324
+- [Germany](countries/germany.md) · 1,131
+- [Hong Kong](countries/hong-kong.md) · 76
 - [Hungary](countries/hungary.md) · 5
 - [Iceland](countries/iceland.md) · 1
-- [India](countries/india.md) · 986
-- [Indonesia](countries/indonesia.md) · 7
+- [India](countries/india.md) · 989
+- [Indonesia](countries/indonesia.md) · 8
 - [Ireland](countries/ireland.md) · 127
 - [Israel](countries/israel.md) · 1
 - [Italy](countries/italy.md) · 399
 - [Japan](countries/japan.md) · 76
-- [Kenya](countries/kenya.md) · 22
+- [Kenya](countries/kenya.md) · 23
 - [Latvia](countries/latvia.md) · 1
 - [Luxembourg](countries/luxembourg.md) · 2
-- [Malaysia](countries/malaysia.md) · 222
+- [Malaysia](countries/malaysia.md) · 229
 - [Mexico](countries/mexico.md) · 17
-- [Morocco](countries/morocco.md) · 122
-- [Netherlands](countries/netherlands.md) · 422
-- [Nigeria](countries/nigeria.md) · 11
+- [Morocco](countries/morocco.md) · 131
+- [Netherlands](countries/netherlands.md) · 428
+- [Nigeria](countries/nigeria.md) · 12
 - [Pakistan](countries/pakistan.md) · 1
 - [Peru](countries/peru.md) · 3
 - [Philippines](countries/philippines.md) · 5
@@ -43,21 +43,21 @@
 - [Portugal](countries/portugal.md) · 215
 - [Qatar](countries/qatar.md) · 2
 - [Romania](countries/romania.md) · 10
-- [Saudi Arabia](countries/saudi-arabia.md) · 55
+- [Saudi Arabia](countries/saudi-arabia.md) · 56
 - [Serbia](countries/serbia.md) · 8
-- [Singapore](countries/singapore.md) · 400
-- [South Africa](countries/south-africa.md) · 70
+- [Singapore](countries/singapore.md) · 404
+- [South Africa](countries/south-africa.md) · 73
 - [South Korea](countries/south-korea.md) · 3
 - [Spain](countries/spain.md) · 306
 - [Sweden](countries/sweden.md) · 133
-- [Switzerland](countries/switzerland.md) · 224
+- [Switzerland](countries/switzerland.md) · 226
 - [Taiwan](countries/taiwan.md) · 3
 - [Thailand](countries/thailand.md) · 7
-- [Tunisia](countries/tunisia.md) · 68
+- [Tunisia](countries/tunisia.md) · 70
 - [Turkey](countries/turkey.md) · 8
 - [Ukraine](countries/ukraine.md) · 2
-- [United Arab Emirates](countries/united-arab-emirates.md) · 127
-- [United Kingdom](countries/united-kingdom.md) · 807
-- [United States](countries/united-states.md) · 560
-- [Unspecified](countries/unspecified.md) · 127
-- [Vietnam](countries/vietnam.md) · 25
+- [United Arab Emirates](countries/united-arab-emirates.md) · 128
+- [United Kingdom](countries/united-kingdom.md) · 816
+- [United States](countries/united-states.md) · 574
+- [Unspecified](countries/unspecified.md) · 145
+- [Vietnam](countries/vietnam.md) · 26

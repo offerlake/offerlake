@@ -1,11 +1,43 @@
 # Other
 
-941 listings   ·   Updated 30 December 2026
+972 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-3.md)   ·   4 / 11   ·   [Next](other-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Junior Controller Internship · Internship | Milano, Lombardia, Italy | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206559) |
+| **JYSK** | Store Manager Trainee · Entry level | Kuurne, Vlaanderen, Belgium | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169220299) |
+| **JYSK** | Store Manager Trainee · Entry level | Leuven, Vlaanderen, Belgium | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169205179) |
+| **Red Bull** | Red Bull Student Marketeer – ABC Paulista (Todas as Universidades) · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173254) |
+| **Red Bull** | Red Bull Student Marketeer - USCS · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173019) |
+| **Red Bull** | Red Bull Student Marketeer - Universidade Metodista · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169172769) |
+| **Lucid Motors** | Jr. Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-29 | [Employer ↗](https://lucidmotors.com/careers/search/5300338007?gh_jid=5300338007) |
+| **Metso** | Internship - Implementation of Digital Solutions in process industry (m/w/d) · Internship | Oberursel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501583) |
+| **ErasmusTalent** | Junior Data Analist · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697615) |
+| **Albert Heijn** | Stage Data Analist Sourcing Intelligence · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474751771) |
+| **Lely** | Graduation Internship: Automated Feeding in Dairy Cattle · Internship | Maassluis, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498165731) |
+| **Arcadis** | Stage - Digitale transformatie van infra kostendata · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478995515) |
+| **Damen** | (Graduation) Internship Digital Ship Structural Hull Monitoring · Internship | Vlissingen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472152996) |
+| **Tower Research Capital** | Intern · Internship | Bandon, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464355666) |
+| **Valeo** | R&amp;D System Test - Student Placement · Internship | Tuam, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498210971) |
+| **Arcadis** | Summer Intern - Instrumentation Engineer APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462210534) |
+| **Mitsui Chemicals Group** | Internship Analyst Automated Driving (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478470094) |
+| **Mitsui Chemicals Group** | Internship Data Tooling Engineer (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478448949) |
+| **Ericsson** | Change Maker Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408688187) |
+| **Zelestra** | M&amp;A Intern · Internship | Bilbao, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506353373) |
+| **hiberus** | Ingeniero o ingeniera de Ciberseguridad Junior · Entry level | Greater Madrid Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691402) |
+| **Johnson &amp; Johnson Innovative Medicine** | Epidemiology Trainee · Entry level | Allschwil, Basel-Country, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490595944) |
+| **JTI** | IWS TRAINEE · Entry level | Dagmersellen, Lucerne, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462961228) |
+| **Merck Healthcare** | Internship - ADC modeling (m/f/d) · Internship | Corsier, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473516520) |
+| **Nestlé** | Spatial Intelligence Intern · Internship | Orbe, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506665578) |
+| **Levi Strauss &amp; Co.** | Omnichannel Women's Merchandising Intern · Internship | Ixelles, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497310528) |
+| **JDE Peet's** | Stage/Internship Brand Portfolio Manager · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479496954) |
+| **GSK** | Internship : Vaccines Distribution Planning, Belgium – 2027 · Internship | Wavre, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488942879) |
+| **Endress+Hauser Group** | Internship Controlling · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4428829826) |
+| **Barco** | Thesis student - Data Optimalisatie · PFE | Kortrijk, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418265070) |
+| **Orise** | (Junior) Engineer (m/f/d) · Entry level | Leuven, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481950571) |
+| **NielsenIQ** | Junior Research Analyst · Entry level | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505557639) |
 | **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489577557) |
 | **BNP Paribas CIB** | Risk Quantitative Analyst Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473907472) |
 | **FedEx Europe** | Intern - Planning &amp; Engineering · Internship | Leça Do Bailio, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506847426) |
@@ -64,37 +96,5 @@
 | **Arcadis** | Junior Rail Engineer · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486219775) |
 | **Arcadis** | Junior Engineer Ondergrondse Infra Rail · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492311186) |
 | **Sweco** | (Junior) constructeur kunstwerken · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498418427) |
-| **Arup** | Junior Bridge Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489743622) |
-| **De Zorggroep** | Stage bij De Zorggroep · Internship | Venlo, Limburg, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445486505) |
-| **Alrijne Zorggroep** | Stage aanvragen · Internship | Leiderdorp, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296241) |
-| **Kraft Heinz** | Global nutrition intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489257973) |
-| **Elanco** | Discovery Research - Intern · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505082468) |
-| **Analog Devices** | FY27 Intern Opportunities · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461858246) |
-| **Arup** | Graduate Bridge &amp; Civil Structures · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489760112) |
-| **Arup** | Graduate Roads and Streets Engineer · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489742782) |
-| **Stantec** | Graduate Environmental Engineer - 2027 · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457415599) |
-| **SLR Consulting** | Graduate Hydrologist · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497563856) |
-| **Arcadis** | Graduate Civil &amp; Structural Rail Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502506511) |
-| **SKLUM** | Planificador/a de aprovisionamiento junior · Entry level | Gandía, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505868802) |
-| **Ecolab** | Supply Planning Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490366835) |
-| **Empowering Knowledge Automotive S.L.U** | Ingeniero/a Junior - Automoción · Entry level | Martorell, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009841) |
-| **Mondelēz International** | Taste The Future Engineering &amp; Operations Leadership Graduate Program – Viana, Spain – September 2026 · Graduate program | Viana, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420289610) |
-| **Iddtek - Talento al Servicio de la Industria** | Ingeniero/a de Mantenimiento Junior · Entry level | Barakaldo, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502023052) |
-| **Serveo** | Ingeniera/o de Mantenimiento Junior - Madrid · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505881126) |
-| **Amazon** | Graduate Engineering Manager · Entry level | Figueres, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506835876) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 INTERNSHIP PROJECTS ASSEMBY LINE A400M RETRO · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488902495) |
-| **Valeo** | Prácticas Ingeniero/a de Métodos · Internship | Zaragoza, Aragon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4179101139) |
-| **CONSTRUCCIONES HISPANO GERMANAS SA** | Ingeniero/a o Arquitecto/a Junior – Obra Residencial · Entry level | Oliva, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505181540) |
-| **Grupo Lantania** | TÉCNICO OFERTAS JUNIOR OBRA CIVIL DG ENERGÍA · Entry level | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505073817) |
-| **AniCura** | Veterinario/a Junior - AniCura Alhaurín (Málaga) · Entry level | Alhaurín El Grande, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478987692) |
-| **La Prairie Switzerland** | Intern - Packaging Development · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498825917) |
-| **Swissgrid AG** | Praktikant/in System Operations Engineer - Leitstelle Aarau (80-100%) · Internship | Aarau, Aargau, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498941959) |
-| **Onyx Circle** | Junior Projektmanager Hochbau 80-100% (m/w/d) · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482460574) |
-| **Merchery** | Operations Intern · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4441436423) |
-| **CHANEL** | Internship – Boutique Stock – Brussels – March 2027 – M/F/D · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481604342) |
-| **ExxonMobil** | Graduate Engineer Belgium · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473922255) |
-| **Joris Ide** | Junior Technical Support Engineer · Entry level | Zwevezele, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4371299197) |
-| **Antwerp Maritime Academy** | Junior Project ingenieur · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505285792) |
-| **MindGap** | Junior Project Analyst · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696159) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](other-3.md)   ·   4 / 11   ·   [Next](other-5.md)

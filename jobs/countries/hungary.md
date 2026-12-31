@@ -1,6 +1,6 @@
 # Hungary
 
-5 listings   ·   Updated 30 December 2026
+5 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 

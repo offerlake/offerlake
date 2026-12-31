@@ -1,11 +1,30 @@
 # Americas
 
-684 listings   ·   Updated 30 December 2026
+702 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas.md)   ·   2 / 8   ·   [Next](americas-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Management Trainee (Salt Lake City Airport) · Graduate program | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162167249) |
+| **SIXT** | Management Trainee (Lihue International Airport) · Graduate program | Lihue, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161991869) |
+| **SIXT** | Management Trainee (Kahului International Airport) · Graduate program | Kahului, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161644459) |
+| **SIXT** | Management Trainee ( Chicago O'Hare International Airport ) · Graduate program | Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161573059) |
+| **SIXT** | Management Trainee (Denver Int Airport) · Graduate program | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161537081) |
+| **SIXT** | Management Trainee (DC Union Station) · Graduate program | Washington, DC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161524753) |
+| **Western Digital** | Summer 2027 Internship - Information Technology · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000168625309) |
+| **Western Digital** | Summer 2027 Intern - Signal Processing Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
+| **Western Digital** | Summer 2027 Intern - Global Supply Chain &amp; Procurement · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165141479) |
+| **Western Digital** | Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR) · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
+| **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer · Internship | Fremont, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
+| **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
+| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
+| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
+| **Western Digital** | Summer/Fall 2027 Co-Op: Channel Integration · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
+| **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
+| **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate &amp; MBA · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148348049) |
+| **Crusoe** | Legal Intern · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6) |
+| **Crusoe** | Procurement / Strategic Sourcing Intern, Summer 2027 · Internship | Denver, CO - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
 | **Crusoe** | FP&amp;A Intern, Summer 2027 · Internship | San Francisco, CA - US | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) |
 | **Glide** | Full Stack Engineer - Early Career · Entry level | New York City | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/glide/5ece3064-6884-43c2-923c-066d6187b25d) |
 | **LangChain** | Deployed Engineer (Early Career- SF) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) |
@@ -77,24 +96,5 @@
 | **Stripe** | Product Design Intern · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8332683) |
 | **Stripe** | Product Manager: New Grad Accelerator · Entry level | San Francisco, New York City, Seattle | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7737124) |
 | **Stripe** | Software Engineer, Early Career — Immediate Start · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8212517) |
-| **Stripe** | Software Engineer, Intern (Summer) · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130805) |
-| **Stripe** | Software Engineer, Intern (Summer) · Internship | San Francisco, Seattle, New York City | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8128745) |
-| **Stripe** | Software Engineer, New Grad · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8157838) |
-| **Stripe** | Software Engineer, New Grad · Entry level | San Francisco, Seattle, New York | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8128744) |
-| **Stripe** | Tech Operations Associate, New Grad (Mexico) · Entry level | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=7718947) |
-| **1X** | Fiber Scientist — Polymer Synthesis &amp; Spinning · PFE | San Carlos, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/1x/ec6e8b51-e47d-4995-88a4-9204ca3717c5) |
-| **AccorHotel** | Estagiário administrativo · Internship | Guarulhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169112179) |
-| **AccorHotel** | Apprentice I - Culinary Unrestricted (Full-time) · Apprenticeship | Victoria, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169047199) |
-| **Bosch Group** | MID-LEVEL – SAP BI / BO SUPPORT ANALYST - 36492 · Internship | Campinas, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169116100) |
-| **Bosch Group** | ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881) · Internship | Campina Grande do Sul, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) |
-| **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
-| **Bosch Group** | IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) · Internship | San Francisco, Heredia, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589749) |
-| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| **Bosch Group** | AI/ML: Foundation Models - Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| **Bosch Group** | Process Engineer I · Entry level | Lincolnshire, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268623) |
-| **Intuitive** | Reinforcement Learning Engineer Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
-| **Intuitive** | Computer Vision Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
-| **Intuitive** | Brand and Content Strategy Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168325879) |
-| **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas.md)   ·   2 / 8   ·   [Next](americas-3.md)

@@ -1,11 +1,19 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-10.md)   ·   11 / 26   ·   [Next](europe-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259) |
+| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699077) |
+| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699129) |
+| **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699079) |
+| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159154169) |
+| **SGS** | Trainee Lading Inspecteur · Entry level | Spijkenisse, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168196775) |
+| **SGS** | Junior Analist Microbiologie · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167379931) |
+| **Syngenta Group** | Apprentissage de Technologue en production chimique et pharmaceutique CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166585159) |
 | **Syngenta Group** | Employer Brand Campaigns &amp; Paid Media Intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166446879) |
 | **Syngenta Group** | PIBS - Bachelorstudium in Biotechnologie an der ZHAW mit integrierten Praktika bei der Syngenta · Internship | Stein, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000161505242) |
 | **Syngenta Group** | Apprentissage d’Employé-e de commerce CFC · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146912039) |
@@ -88,13 +96,5 @@
 | **TXT Quence** | Junior Software Engineer (Internship) · Internship | Cologno Monzese, Lombardy, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489200854) |
 | **Avanade** | Front-end Developer Intern – Sitecore &amp; AI Academy · Internship | Milan, Lombardy, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490500551) |
 | **NTT DATA Europe &amp; Latam** | Junior IT Consultant/Developer - categorie protette L. 68/99 · Entry level | Bologna, Emilia-Romagna, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495758261) |
-| **SAP** | Associate Business Process Consultant - Analytics &amp; Insight · Entry level | Rome, Latium, Italy | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496108009) |
-| **Optiver** | Software Engineer Internship (2027 Start) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452261514) |
-| **Thales** | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer · Internship | Hengelo, Overijssel, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628351) |
-| **Mobility Care Group BV** | Junior AI Engineer · Entry level | Oosterhout, North Brabant, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505203427) |
-| **Metyis** | Data Science Associate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462927153) |
-| **Kraft Heinz** | Data Analyst Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489022477) |
-| **bol** | Stage AI-innovatie &amp; creatieve technologie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482066185) |
-| **LANXESS** | Stage HSE &amp; AI Data Automation (MBO-4 of HBO-5) · Internship | Botlek, South Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480786650) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe-10.md)   ·   11 / 26   ·   [Next](europe-12.md)

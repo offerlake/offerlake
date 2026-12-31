@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-8.md)   ·   9 / 15   ·   [Next](ai-machine-learning-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Moonshot Play** | AI Product Development Intern (Mini Apps) · Internship | Singapore | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500969470) |
 | **Kuok Group Singapore** | Intern, AI &amp; PowerApps (6 Months) · Internship | Singapore, Singapore | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501934089) |
 | **MoneySmart Group** | AI Builder Intern · Internship | Singapore, Singapore | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500970089) |
 | **Worldline** | AI Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501970095) |
@@ -95,6 +96,5 @@
 | **Lashvae AI** | AI Engineer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499187195) |
 | **Maxgen technologies Pvt. Ltd.** | Generative AI Internship in Rajkot, Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501084263) |
 | **PRONATIVE AI** | Agentic AI Engineer - Intern · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499138864) |
-| **IMESH** | AI Engineering Intern (Stipend Based) · Internship | Bhubaneswar, Odisha, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499127027) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-8.md)   ·   9 / 15   ·   [Next](ai-machine-learning-10.md)

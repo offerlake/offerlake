@@ -1,11 +1,16 @@
 # Finance & Accounting
 
-267 listings   ·   Updated 30 December 2026
+272 listings   ·   Updated 31 December 2026
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](finance-accounting-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](finance-accounting-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NGBS** | Stagiaire Assistant Administratif et Financier (H/F) · Internship | Fez, Fès-Meknès, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507386906) |
+| **MAZARS** | Auditeur Financier Junior - Nice - Sept 2027 H/F · Entry level | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000169528819) |
+| **SGS** | Finance Intern – Tax · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169505263) |
+| **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
+| **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
 | **ABB** | Financial Planning &amp; Analysis Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500474597) |
 | **UBS** | Internship in Group Finance · Internship | Cracow, Małopolskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505867899) |
 | **ABB** | Financial Planning &amp; Analysis Intern · Internship | Cracow Metropolitan Area, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500417555) |
@@ -91,10 +96,5 @@
 | **BDO South Africa** | 2029 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840904411) |
 | **Authority for Info-communications Technology Industry of Brunei Darussalam (AITI)** | Apprentice, Internal Audit Unit (1 Post) · Apprenticeship | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686276) |
 | **TMF Group** | Junior Fund Accountant · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498710331) |
-| **TMF Group** | Junior Accounting Officer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691340) |
-| **Choice Talents LTD** | Graduate Accounting Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005937) |
-| **Kavak.com** | Business Intern – Marketing &amp; Finance · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504262491) |
-| **TotalEnergies** | Internship - Internal Control &amp; Finance Audits · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483107569) |
-| **Hilton** | Finance Intern / Trainee · Internship | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506358122) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](finance-accounting-2.md)
+[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](finance-accounting-2.md)

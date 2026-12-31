@@ -1,11 +1,13 @@
 # Product Management
 
-50 listings   ·   Updated 30 December 2026
+52 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Btechnologie** | Offre de stage PFE – Data Engineer / Product Owner (F/H) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507093214) |
+| **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
 | **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418823867) |
 | **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418835524) |
 | **LYKO** | Junior Product Manager (1-year temporary position) · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507027089) |

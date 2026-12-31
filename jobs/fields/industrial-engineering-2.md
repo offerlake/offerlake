@@ -1,11 +1,14 @@
 # Industrial Engineering
 
-312 listings   ·   Updated 30 December 2026
+314 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering.md)   ·   2 / 4   ·   [Next](industrial-engineering-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
 | **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
 | **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
 | **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
@@ -49,7 +52,6 @@
 | **Rocket Lab Corporation** | Junior Manufacturing Engineer · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8032172003) |
 | **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
 | **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
@@ -94,7 +96,5 @@
 | **Liebherr Aerospace and Transportation** | Praktikum im Bereich Data Analytics für Predictive Maintenance · Internship | Lindenberg Im Allgäu, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479144472) |
 | **TecTake GmbH** | Junior Specialist Automation &amp; AI (m/w/d) · Entry level | Höchberg, Bavaria, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502822509) |
 | **YUXUS** | AI &amp; Automation Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504583224) |
-| **Enpal** | Automation &amp; Software Developer Intern (f/m/x) · Internship | Milan, Lombardy, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420403636) |
-| **Caterpillar Inc.** | Controls &amp; Software Systems Engineering - 12 Month Industrial Placement Scheme · Internship | Peterborough, England, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504396347) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering.md)   ·   2 / 4   ·   [Next](industrial-engineering-3.md)

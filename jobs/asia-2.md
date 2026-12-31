@@ -1,11 +1,30 @@
 # Asia
 
-1,821 listings   ·   Updated 30 December 2026
+1,837 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia.md)   ·   2 / 21   ·   [Next](asia-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Masterfirm** | Accounting Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505548470) |
+| **AIA Shared Services** | Internship - Accounting or Finance · Internship | Putrajaya, Putrajaya Federal Territory, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482727031) |
+| **Danone** | Intern, R2R-FC · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482426780) |
+| **Hewlett Packard Enterprise** | Finance Internship - Controllership (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506800407) |
+| **ACCA Careers** | Internship for Audit &amp; Account (JB / Penang / KL / Setia Alam) · Internship | Ulu Tiram, Johore, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386767) |
+| **Toll Group** | Finance Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493416016) |
+| **LUXASIA** | Internship Finance · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325491700) |
+| **The HEINEKEN Company** | Intern - Accounts Payable · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497387619) |
+| **CMA CGM** | Finance Intern - Expression of Interest · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507006009) |
+| **Global Amity Sdn Bhd** | Internship For Finance · Internship | Nilai, Negri Sembilan, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505595983) |
+| **KPMG Malaysia** | KPMG In Malaysia - Tax - Graduate · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505835621) |
+| **Zuellig Pharma** | Compliance Analyst (Internship - 6 months) · Internship | Shah Alam, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498414740) |
+| **KPMG Malaysia** | KPMG In Malaysia - Tax - Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505831518) |
+| **Roche** | Travel &amp; Expense Compliance Intern (Mandarin Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4289794672) |
+| **Roche** | Travel &amp; Expense Compliance Intern (Korea Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473738932) |
+| **Deloitte** | T&amp;L: Intern, Business Tax · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435652294) |
+| **Astro** | Astro Family Internship Programme 2027 – Corporate Functions · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472630997) |
+| **Douglas Loh &amp; Associates** | Tax Intern · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505541487) |
+| **KPMG Malaysia** | KPMG In Malaysia - Advisory - Risk Consulting - Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504940995) |
 | **Recruit Express Hong Kong** | HR Recruitment Consultant (Intern/ Graduate) · Internship | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495144764) |
 | **Hong Kong Center for Construction Robotics** | HR Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498425397) |
 | **AIA Hong Kong** | Product Pricing, Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4249138954) |
@@ -77,24 +96,5 @@
 | **Seatrium** | Engineer, Engineering Digital Solutions (Management Trainee) · Graduate program | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498295818) |
 | **MediaTek** | \[2027 Internship\] Full Stack Software Engineer Intern · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456229641) |
 | **Rakuten Viki** | Intern, Apps · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466306468) |
-| **Standard Chartered Singapore** | 027 GBS Technology Graduate Singapore · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696243) |
-| **Alibaba Cloud** | Data Center Infrastructure Operations Engineer (Graduate Program)-Tokyo, Japan · Graduate program | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505043825) |
-| **DXC Technology** | ITO Intern - 2027 Intake · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497514495) |
-| **Tencent** | Tencent Cloud - Edge Platform Product Solutions Architecture Intern -Malaysia · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695263) |
-| **Dell Technologies** | Manufacturing IT Engineer Intern · Internship | Bukit Mertajam, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251083) |
-| **Tencent** | Tencent Cloud- Edge Platform Product Solutions Architecture Intern (3 months) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505285862) |
-| **ASTRI - Hong Kong Applied Science and Technology Research Institute** | ASTRI Summer Internship Programme 2027 · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504964062) |
-| **JD.COM** | JDY Program - Process Optimization Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580516) |
-| **VTAG Software** | Software Development Internship · Internship | Krishna, Andhra Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743942) |
-| **NXUS** | Full Stack Developer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504724979) |
-| **Bildx AI** | Full-Stack AI Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506655273) |
-| **Kovaan** | Software Engineering Intern (AI &amp; Full-Stack) – Remote · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753445) |
-| **Brick &amp; Bolt** | Intern - Full stack Development · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580553) |
-| **Merit &amp; Match** | Python Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504794330) |
-| **Brazen Group** | Software Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505006323) |
-| **Dexterz Technology** | Frontend Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583425) |
-| **Peacock Wholesale io** | Junior Software Engineer · Entry level | Akola, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504769947) |
-| **BEMI PRIME** | Junior Backend Engineer · Entry level | Delhi, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505570059) |
-| **EXL** | Associate - Business Analyst-Application Development-Backend Development · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446744290) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia.md)   ·   2 / 21   ·   [Next](asia-3.md)

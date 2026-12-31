@@ -1,11 +1,16 @@
 # Germany
 
-1,126 listings   ·   Updated 30 December 2026
+1,131 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-11.md)   ·   12 / 13   ·   [Next](germany-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Uniserv \| Customer Data Experts** | Praktikant (Praxissemester) im Software Development (m/w/d) - Team Data &amp; Cloud Services · Internship | Pforzheim, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495197718) |
+| **BMW Group** | Intern Integration of AI Agents in Vehicle Systems (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495414292) |
+| **AUDI AG** | Praktikum – E/E-Entwicklung und Softwareintegration in Testfahrzeugen (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495195959) |
+| **Mannheimer Versicherung** | (Junior) Softwareentwickler (m/w/d) Java · Entry level | Mannheim, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496955408) |
+| **Thread &amp; Logic** | Junior ERP Developer · Entry level | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496928570) |
 | **BlueBerk GmbH** | Junior AI Software Developer &amp; Mendix Consultant (w/m/d) · Entry level | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495163678) |
 | **Lidl International** | Praktikum Data Science &amp; AI · Internship | Neckarsulm, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495441410) |
 | **Lidl International** | Praktikum Data Analytics &amp; Digitalisierung · Internship | Neckarsulm, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495444259) |
@@ -91,10 +96,5 @@
 | **Busch Vacuum Solutions** | Schülerpraktikum Fachinformatiker für Systemintegration (m/w/d) · Internship | Maulburg, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496297350) |
 | **ep group** | (Junior) Cyber Security Engineer (m/w/d) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496552814) |
 | **Helaba Invest Kapitalanlagegesellschaft mbH** | (Junior) Spezialist (m/w/d) Informationssicherheit und IT-Risiken · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494575955) |
-| **Analog Devices** | RF &amp; Embedded Software Intern · Internship | Greater Munich Metropolitan Area, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494541106) |
-| **Porsche AG** | Praktikum im Bereich Virtuelle Produktentwicklung – Digitaler Prototyp · Internship | Weissach, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494555419) |
-| **Diehl Metall** | Pflichtpraktikant (m/w/d) der Fachrichtung Wirtschaftsinformatik / Informatik für das Configuration-Management · Internship | Ulm, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494523732) |
-| **Finanztip** | Junior Fullstack Developer – React Native &amp; AI (all genders) · Entry level | Munich, Bavaria, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496351086) |
-| **Thread &amp; Logic** | Junior ERP Developer · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495970660) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-11.md)   ·   12 / 13   ·   [Next](germany-13.md)

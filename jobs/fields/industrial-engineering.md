@@ -1,11 +1,14 @@
 # Industrial Engineering
 
-312 listings   ·   Updated 30 December 2026
+314 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](industrial-engineering-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Eurofins** | Stage - Chef de projets Qualité (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169496909) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - HIP Platform Operations Optimization &amp; Automation · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483384589) |
+| **Infineon Technologies** | Industrial Trainee - Digital Transformation · Entry level | Kulim, Kedah, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507032312) |
 | **AccorHotel** | Job étudiant - Maintenance · Internship | Brussels, Brussels, Belgium | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169375450) |
 | **SGS** | Technicien CND PT et ou RT junior Aero - Déplacement France entière - session février 2027 H/F · Entry level | Les Sorinières, Pays de la Loire, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169364480) |
 | **Veolia** | Entry Level Wastewater Technician · Entry level | Madison, SD, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169283579) |
@@ -93,8 +96,5 @@
 | **Red Bull** | Working Student Manufacturing · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167707859) |
 | **Red Bull** | Internship Manufacturing · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165742979) |
 | **Red Bull** | Internship Automation Solutions · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164796879) |
-| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
-| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
-| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](industrial-engineering-2.md)

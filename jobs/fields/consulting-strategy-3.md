@@ -1,11 +1,16 @@
 # Consulting & Strategy
 
-441 listings   ·   Updated 30 December 2026
+446 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-2.md)   ·   3 / 5   ·   [Next](consulting-strategy-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Devoteam** | Becari@ Atlassian Consultant · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000159421154) |
+| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000156280695) |
+| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150700010) |
+| **Devoteam** | Stage – Consultant technique ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150424089) |
+| **Devoteam** | Stage – ingénieur conseil en processus H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150337609) |
 | **KOSTAL Group** | Werkstudent in Bereich Corporate Strategy &amp; Transformation (m/w/d/kA) · Working student | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000140889899) |
 | **Lucid Motors** | Business Analyst Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) |
 | **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
@@ -91,10 +96,5 @@
 | **QinetiQ** | Graduate Cyber Security Consultant · Entry level | Great Malvern, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502485599) |
 | **targetjobs UK** | Security Cleared Government &amp; Public Sector (GPS) - Technology Strategy &amp; Transformation - Full Time Graduate - Manchester · Entry level | Manchester, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502314531) |
 | **BearingPoint** | (Junior) Consultant Microsoft \| Modern Work &amp; Cloud (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4450747640) |
-| **KPMG Deutschland** | (Junior) Consultant IT Governance, Cyber Security &amp; Resilience (w/m/d) · Entry level | Berlin, Berlin, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502459358) |
-| **KPMG Deutschland** | (Junior) Consultant IT Governance, Cyber Security &amp; Resilience (w/m/d) · Entry level | Hamburg, Hamburg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502461261) |
-| **MHP – A Porsche Company** | Junior Consultant im Bereich Information Security (all genders) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503760445) |
-| **Accenture the Netherlands** | Junior Consultant AI Strategy – Industry &amp; Enterprise · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502491461) |
-| **NTT DATA, Inc.** | Consultor/a Junior Banca JAVA/Python · Entry level | Alicante, Valencian Community, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502461615) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-2.md)   ·   3 / 5   ·   [Next](consulting-strategy-4.md)

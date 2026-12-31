@@ -1,11 +1,14 @@
 # India
 
-986 listings   ·   Updated 30 December 2026
+989 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-4.md)   ·   5 / 11   ·   [Next](india-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NextWave Consulting** | Junior AI Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502434671) |
+| **Kaleris** | CloudOps Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468144555) |
+| **FIS** | Analyst I, Production Support - Windows, Cloud(Azure/AWS)- 24/7 - Rotational shift · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740826) |
 | **VE3** | Cyber Security Testing Intern · Internship | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503960779) |
 | **Descrptive®** | Junior Cyber Security Analyst · Entry level | Delhi, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502339766) |
 | **Kernel Foundation - Master Linux Kernel &amp; LDD** | Embedded Software Engineer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502409423) |
@@ -93,8 +96,5 @@
 | **Abhi Loans** | Software Engineering Intern · Internship | Delhi, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502140001) |
 | **Online Promotion House** | Mern full stack developer intern · Internship | Noida, Uttar Pradesh, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501164766) |
 | **Tecnod8.AI** | 2026/27 B.Tech Graduates: Delhi/ NCR: Intern Full Stack (Agentic AI Applications) Development · Internship | Greater Delhi Area, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502156261) |
-| **Maxgen technologies Pvt. Ltd.** | JAVA DVELOPER INTERNSHIP IN PUNE · Internship | Dhule, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501892696) |
-| **Maxgen technologies Pvt. Ltd.** | JAVA DVELOPER INTERNSHIP IN PUNE · Internship | Pune Division, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502103122) |
-| **LeMiCi IQ** | Mobile Frontend Developer Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501171844) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](india-4.md)   ·   5 / 11   ·   [Next](india-6.md)

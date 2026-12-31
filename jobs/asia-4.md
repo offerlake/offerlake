@@ -1,11 +1,28 @@
 # Asia
 
-1,821 listings   ·   Updated 30 December 2026
+1,837 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-3.md)   ·   4 / 21   ·   [Next](asia-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | \[Internship\] - SAP Programmer · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000113397097) |
+| **Continental** | Production Internship - Sequencing Department · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000103820035) |
+| **Egis Group** | Junior ATM Analyst · Entry level | Pasig, NCR, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) |
+| **Grab** | Intern \[GIP\] - Marketing Execution and Partnership · Internship | Pekanbaru, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169078709) |
+| **Grab** | Intern \[GIP\] - Software Engineer, Android · Internship | Jakarta, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291669) |
+| **Grab** | Intern \[GIP\] - Marketing (Batam) · Internship | Batam, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291109) |
+| **Grab** | Intern \[GIP\]- Marketing &amp; Partnership Execution (Manado) · Internship | Manado, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168290879) |
+| **Grab** | Intern \[GIP\] - Marketing &amp; Partnership Execution (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168137832) |
+| **Grab** | Intern, People Experience · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000164490899) |
+| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
+| **Lesaffre** | Junior Accountant · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165931654) |
+| **Western Digital** | Intern, Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167364669) |
+| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813459) |
+| **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813359) |
+| **Western Digital** | Research Intern, Hardware Development Engineering (Studying Master's Degree) · Internship | Phra Nakhon Si Ayutthaya,, BangPa-in, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166809988) |
+| **Western Digital** | Internship - Test Equipment Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000164960570) |
+| **Western Digital** | Intern - Manufacturing Engineer · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) |
 | **Western Digital** | Intern - Data Analytics · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) |
 | **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
 | **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
@@ -79,22 +96,5 @@
 | **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107309) |
 | **Experian** | Software Engineer I (Contract) · Entry level | Cyberjaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000168167249) |
 | **Experian** | Software Engineering Intern · Internship | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161988609) |
-| **Experian** | Junior Buyer, Procurement · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155980229) |
-| **Experian** | Software Engineer I - (12 months contract) · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000141870709) |
-| **SGS** | IT Intern - IT Helpdesk · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167598929) |
-| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
-| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
-| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
-| **Careem** | Software Engineer I - Backend \| NextGen Engineering · Entry level | Karachi, Pakistan; Lahore, Pakistan | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002) |
-| **Flexport** | Data Analyst I · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8433187) |
-| **Flexport** | Software Engineer Ⅰ · Entry level | Shenzhen, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/7978696) |
-| **Taboola** | Junior Sales Manager · Entry level | Mumbai, India | 2026-12-28 | [Employer ↗](https://www.taboola.com/careers/job/8032366?gh_jid=8032366) |
-| **Google** | Account Strategist, Scaled Team, Google Customer Solutions (English, Chinese) · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/75758916645855942-account-strategist-scaled-team-google-customer-solutions-english-chinese) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/95064932080329414-account-strategist-midmarket-sales-google-customer-solutions-english-japanese) |
-| **Google** | Administrative Business Partner Support Assistant, gReach Program (Japanese, English) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88877500188238534-administrative-business-partner-support-assistant-greach-program-japanese-english) |
-| **Google** | Search and PMAX Specialist, LCS India · Entry level | Gurugram, Haryana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/80720527290704582-search-and-pmax-specialist-lcs-india) |
-| **Google** | Data and AI Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) |
-| **Google** | Accelerated Growth Consultant, Google Customer Solutions (English, Chinese) · Entry level | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/120655791412650694-accelerated-growth-consultant-google-customer-solutions-english-chinese) |
-| **Google** | Silicon Manufacturing Intern, 2027 · Internship | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/102906012280726214-silicon-manufacturing-intern-2027) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](asia-3.md)   ·   4 / 21   ·   [Next](asia-5.md)

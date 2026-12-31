@@ -1,100 +1,100 @@
 # All opportunities
 
-8,720 listings   ·   Updated 30 December 2026
+8,823 listings   ·   Updated 31 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-8.md)   ·   9 / 97   ·   [Next](all-10.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-8.md)   ·   9 / 99   ·   [Next](all-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Levi Strauss &amp; Co.** | Omnichannel Women's Merchandising Intern · Internship | Ixelles, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497310528) |
-| **JDE Peet's** | Stage/Internship Brand Portfolio Manager · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479496954) |
-| **GSK** | Internship : Vaccines Distribution Planning, Belgium – 2027 · Internship | Wavre, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488942879) |
-| **Endress+Hauser Group** | Internship Controlling · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4428829826) |
-| **Rexel Belgium** | Stage - Ingénieur(e) en automatisation des données et IA · Internship | Tournai, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809237) |
-| **Vlerick Business School** | Research internship: consumer marketing, retail &amp; branding (unpaid) · Internship | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378005137) |
-| **Barco** | Thesis student - Data Optimalisatie · PFE | Kortrijk, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418265070) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498219967) |
-| **Orise** | (Junior) Engineer (m/f/d) · Entry level | Leuven, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481950571) |
-| **Perrigo Company plc** | Junior Sales Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495709283) |
-| **Nestlé** | Junior Supply Chain Modelling Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506661679) |
-| **NielsenIQ** | Junior Research Analyst · Entry level | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505557639) |
-| **Euroclear** | Internship in Credit Risk Modelling · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497307854) |
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489577557) |
-| **Marsh** | Junior Investments Performance Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490770047) |
-| **BNP Paribas CIB** | Risk Quantitative Analyst Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473907472) |
-| **PrimeIT** | Junior Business Analyst · Entry level | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007999) |
-| **JTA: The Data Scientists** | Junior Analytics Engineer · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586892) |
-| **Bosch Home Comfort Portugal** | Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div) · Internship | Aveiro, Aveiro, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506820802) |
-| **FedEx Europe** | Intern - Planning &amp; Engineering · Internship | Leça Do Bailio, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506847426) |
-| **InnoWave** | Junior SOC Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505827134) |
-| **act digital** | Junior Data Loss Prevention Analyst · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816102) |
-| **SKF Group** | Master Thesis Student · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496124517) |
-| **SSC Space** | Master thesis: Noise monitoring from rocket engine testing · PFE | Kiruna, Norrbotten County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481353715) |
-| **SSC Space** | Master thesis: Measuring and monitoring emissions from rocket engine testing · PFE | Kiruna, Norrbotten County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481667058) |
-| **Väderstad AB** | Väderstad Junior Engineering Team · Entry level | Väderstad, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486062713) |
-| **Svea Solar** | Praktik - Social media &amp; community · Internship | Bromma, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506646340) |
-| **Uppsala universitet (Uppsala University)** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566393) |
-| **Uppsala University** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506692409) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498576846) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: AI Engineer with passion of AIOps \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491290920) |
-| **Arm** | GPU Hardware Intern · Internship | Lund, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489026535) |
-| **SEB** | SEB Tech Trainee Programme Data Engineer with GCP developer skills 2027-28: \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491503277) |
-| **Openjobmetis SpA** | Junior HR Data Analyst &amp; Reward Specialist · Entry level | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497328010) |
-| **Deloitte** | Categorie Protette - Junior Fondi Strutturali Pubblica Amministrazione - Nexthub Palermo · Entry level | Palermo, Sicily, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469577915) |
-| **Micron Technology** | Intern EDG - Robotics UM exploration · Internship | Vimercate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489003082) |
-| **Eight Sleep** | New Grad - Engineering (internship) · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262907) |
-| **Campari Group** | Global Data Governance &amp; Data Quality Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507016240) |
-| **The Magnum Ice Cream Company** | HR Digital &amp; Analytics Intern · Internship | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496105556) |
-| **Var Group** | Incident Responder Entry Level · Entry level | Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499579320) |
-| **SentinelFlow** | Marketing Intern · Internship | Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804197) |
-| **JTI** | SALES ANALYST INTERN · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497507558) |
-| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593732) |
-| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505803483) |
-| **SEGULA Technologies** | Campagne PFE 2026-2027 · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485636052) |
-| **Glovo** | Catalog Operations Intern Q-Commerce · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472143840) |
-| **IBM** | AI Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034839) |
-| **AtlaCyber** | Stagiaire · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506868004) |
-| **Alexandria Business Association- SME Project)** | Junior Red Team &amp; Penetration Testing Engineer · Entry level | Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803441) |
-| **Alexandria Business Association- SME Project)** | Junior Oracle Database Administrator · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803510) |
-| **Gaming Laboratories International, LLC** | Math Analyst I - South Africa · Entry level | Midrand, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308804) |
-| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
-| **BETSoftware** | Junior Product Specialist · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495785796) |
-| **Diageo** | STEM Apprentice · Apprenticeship | Ruaraka, Nairobi County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220883) |
-| **Diageo** | STEM Apprentice · Apprenticeship | Kisumu, Kisumu County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498218861) |
-| **Amana Healthcare** | Junior Financial Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504798608) |
-| **Parsons Corporation** | Junior AI Specialist (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845183) |
-| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455453875) |
-| **ByteDance** | Solution Architect Intern (BytePlus) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474559221) |
-| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
-| **Honeywell Technologies** | Cyber Security Architect/Engineer I - UAE National Only · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490305782) |
-| **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4370329661) |
-| **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
-| **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
-| **iDWTeam** | JUNIOR AI ENGINEERS · Entry level | Thiruvananthapuram, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018260) |
-| **GE Vernova** | Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515023) |
-| **Infosys** | EDA Data Replication Platform (Junior Level) · Entry level | Hyderabad, Telangana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505814550) |
-| **KPMG Singapore** | Tax - Tax Reimagined \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456370077) |
-| **Applied Materials South East Asia** | College Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374905) |
-| **Lam Research** | Engineering Intern 1 · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576492) |
-| **Micron Technology** | Intern - RDA (Real-Time Defect Analysis) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463291845) |
-| **Brevan Howard** | 2027 Summer Internship Program – Trading, Singapore · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465641253) |
-| **Micron Technology** | Intern - Product Development Engineer · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457924312) |
-| **Deutsche Bank** | Technology intern - YTP · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472184137) |
-| **Singtel** | Forward Deployed Engineer Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482090511) |
-| **ByteDance** | Solutions Architect Graduate (BytePlus, Japan) - 2027 Start · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435849659) |
-| **IBM** | \[AI Foundation\]Research Student Intern · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463944949) |
-| **Marvell Technology** | Intern, Application Engineer · Internship | Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478994930) |
-| **GAIDOOR RECRUIT** | Data Architect (Junior / Mid-Level) \| Fintech SQL &amp; Data Management \| Tokyo Hybrid · Entry level | Greater Tokyo Area, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500099715) |
-| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480755500) |
-| **Vertiv** | Graduate Sales Pricing Analytics Analyst (Bid Management Track) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498520542) |
-| **Motorola Solutions** | Junior Chemical Data Analyst · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498289169) |
-| **AI Rudder** | Product Delivery - Intern(A147582) · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025036) |
-| **HABIB Group** | Internship Program · Internship | Ampang, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795054) |
-| **Applied Materials South East Asia** | College Intern · Internship | Taman Pulau Pinang, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374898) |
-| **Emerson** | 2027 R&amp;D Engineering Internship · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474583830) |
-| **AIA Digital+** | Intern, Process Transformation · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505857229) |
-| **Omterra** | Digital Engineering Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505559193) |
-| **AZURIT HANSA Gruppe** | Pflegehilfskraft mit einjähriger Ausbildung (m/w/d) · Apprenticeship | Leipzig, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024017) |
-| **AZURIT HANSA Gruppe** | Pflegehilfskraft mit einjähriger Ausbildung (m/w/d) · Apprenticeship | Gotha, Thuringia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015495) |
+| **BetterPaymentNetwork** | Client Onboarding Intern - (KYB / KYC / Operations) · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505324) |
+| **Societe Generale** | TRAINEE: COO Team Assistant - Risk Management · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474348160) |
+| **Natixis Corporate &amp; Investment Banking** | Trainee, Global Markets Credit Risk Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500967206) |
+| **CHANG &amp; CO.** | Legal Executive / Paralegal / Trainee Solicitor / Assistant Solicitor · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818663) |
+| **Abound** | Graduate Talent Acquisition Partner – Business &amp; Operations · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498851680) |
+| **targetjobs UK** | London Investment Banking Summer Analyst, Fund Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245666) |
+| **targetjobs UK** | 2027 Graham Capital Summer Internship · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505263846) |
+| **Wall Street Oasis** | Equity Research Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504702611) |
+| **Caprae Capital Partners** | Buyside Analyst Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586512) |
+| **Cummins Europe** | Placement Student- Finance, Costing and Inventory · Internship | Daventry, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497588297) |
+| **Brevan Howard** | 2027 Summer Internship Program – Trading, London · Internship | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465633350) |
+| **Wealthmax Financial Advisers Limited** | Internship –(Client Advisory)- Financial Services · Internship | Brentford, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666312) |
+| **CooperVision** | Finance Rotational Placement (12 Month FTC) · Internship | Fareham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490764545) |
+| **CooperVision** | Finance Placement CSI (12 Month FTC) · Internship | Fareham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490764372) |
+| **Secret Escapes** | Junior Group Accountant · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505001792) |
+| **Levy** | Junior Location Accountant- NEC · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506394208) |
+| **Roxwell Talent** | Junior Accounts Assistant · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499712308) |
+| **PKF Littlejohn** | Audit Associate – Graduate – September 2027 – CCM - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480050407) |
+| **Secret Escapes** | Junior Group Accountant- Finalist · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505020009) |
+| **Menzies LLP** | Graduate Programme 2027 - ACA Audit &amp; Assurance · Graduate program | Crawley, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465619957) |
+| **PKF Littlejohn** | Audit Associate - Graduate – September 2027– FS - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480061092) |
+| **Roxwell Talent** | Junior Finance Assistant (Legal) · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499713422) |
+| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498156004) |
+| **GHD** | Graduate Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473362002) |
+| **Assystem** | Graduate Commercial Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497194463) |
+| **targetjobs UK** | Graduate Consultant · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260922) |
+| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498145464) |
+| **GHD** | Graduate Electrical Consultant · Entry level | Tyne And Wear, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490948536) |
+| **Arcadis** | Junior Hydrogeology Consultant · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495469767) |
+| **Arcadis** | Junior Hydrogeology Consultant · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495467784) |
+| **targetjobs UK** | MBO Assistant - Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505577981) |
+| **Citi** | Technology - Application Development, Placement Analyst, Belfast 2027 · Internship | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486921409) |
+| **Susquehanna International Group** | Quantitative Strategy Developer Internship: Summer 2027 (London) · Internship | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454661117) |
+| **UBS** | 2027 Apprenticeship - Global Markets - London · Apprenticeship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483520537) |
+| **Schroders** | Internship: People &amp; Culture - 6 months (January - June 2027) · Internship | Paris, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464615282) |
+| **LIMAGRAIN** | Stage Assistant(e) Ressources Humaines Opérations (H/F) · Internship | Portes-Lès-Valence, Auvergne-Rhône-Alpes, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506808167) |
+| **SAUR** | Human Resources Intern · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497432965) |
+| **MSA NORD-PAS DE CALAIS** | Stage Assistant développement RH (F/H) · Internship | Capinghem, Hauts-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506690866) |
+| **Colombus Consulting** | Chargé.e RH Généraliste – Stage · Internship | Paris, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497514581) |
+| **Socomec Group** | Stage chargé de missions RH Industrie F/H/X · Internship | Benfeld, Grand Est, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481385014) |
+| **Crédit Agricole des Côtes d'Armor** | Stage au sein du Service des Ressources Humaines H/F · Internship | Ploufragan, Brittany, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490383930) |
+| **DODIN CAMPENON BERNARD** | Stagiaire RH F/H · Internship | Toulouse, Occitanie, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504332856) |
+| **Crédit Agricole d'Aquitaine** | Stage Master Assistant Ressources Humaines H/F · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586501) |
+| **Cofidis Group** | Stage Chargé/chargée de recrutement F/H · Internship | Villeneuve-D’Ascq, Hauts-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497527053) |
+| **Stellantis** | Stage : Chargé de mission RH – Recrutement Emploi Jeunes et déploiement d'une enquête interne · Internship | Poissy, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472921269) |
+| **Thales** | STAGE - Chargé de projets RH -F/H · Internship | Toulouse, Occitanie, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498591469) |
+| **DELABIE** | Contrôleur de Gestion Financier Junior H/F · Entry level | Canton Of Friville-Escarbotin, Hauts-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490365349) |
+| **Deloitte** | Consultant junior dans les métiers de la Trésorerie F/H · Entry level | La Défense, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4075827735) |
+| **EY-Parthenon** | Consultant(e) Débutant(e) en Transaction Services - Lille - Septembre 2027 - F/H · Entry level | Lille, Hauts-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505864547) |
+| **KPMG France** | Auditeur Financier Junior (F/H) · Entry level | Courbevoie, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506872300) |
+| **AccorHotel** | Stagiaire Achats H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229484) |
+| **AccorHotel** | Stagiaire RSE H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229632) |
+| **AccorHotel** | Apprentice (m/f/d) Hotel Management from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169215139) |
+| **AccorHotel** | Events, Marketing &amp; Sales Stagiair · Internship | Amsterdam, NH, Netherlands | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169211199) |
+| **Bosch Group** | Support &amp; Sales Operations Internship · Internship | Beograd, , Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169228759) |
+| **Bosch Group** | Intern for Direct Delivery Transport · Internship | Beograd, , Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206670) |
+| **Bosch Group** | Junior Controller Internship · Internship | Milano, Lombardia, Italy | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206559) |
+| **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
+| **Bosch Group** | \[QMM\] Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) |
+| **Bosch Group** | 设备维护工程师（电气/自动化方向）/Junior Maintenance Engineer\_PT · Entry level | Hangzhou, Zhejiang, China | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169183594) |
+| **SpaceX** | Entry Level Laser Production Technician · Entry level | Redmond, WA | 2026-12-29 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8997827002?gh_jid=8997827002) |
+| **ALTEN** | Stagiaire UAT - Recette · Internship | Fes, Fez-Meknès, Morocco | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000169252489) |
+| **JYSK** | Store Manager Trainee · Entry level | Kuurne, Vlaanderen, Belgium | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169220299) |
+| **JYSK** | Store Manager Trainee · Entry level | Leuven, Vlaanderen, Belgium | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169205179) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169248663) |
+| **Red Bull** | Sales Trainee · Entry level | Kalamazoo, MI, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169238865) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169233479) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169179590) |
+| **Red Bull** | Red Bull Student Marketeer – ABC Paulista (Todas as Universidades) · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173254) |
+| **Red Bull** | Red Bull Student Marketeer - USCS · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173019) |
+| **Red Bull** | Red Bull Student Marketeer - Universidade Metodista · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169172769) |
+| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169184939) |
+| **Lucid Motors** | Jr. Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-29 | [Employer ↗](https://lucidmotors.com/careers/search/5300338007?gh_jid=5300338007) |
+| **Rocket Lab Corporation** | Electrical Engineer I · Entry level | Tempe, AZ | 2026-12-29 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) |
+| **Google** | Account Strategist, Engage, Google Customer Solutions (Vietnamese) · Entry level | Ho Chi Minh City, Ho Chi Minh, Vietnam | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/86474516451992262-account-strategist-engage-google-customer-solutions-vietnamese) |
+| **Google** | Data Engineer, Users and Products Engineering · Entry level | Boulder, CO, USA | 2026-12-29 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering) |
+| **Grainset Data** | Junior Data Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862477) |
+| **Grainset Data** | Junior Data Platform Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505865389) |
+| **Brenntag** | Trainee AI in Finance (m/w/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499242324) |
+| **Metso** | Internship - Implementation of Digital Solutions in process industry (m/w/d) · Internship | Oberursel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501583) |
+| **BMW Group** | Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496118925) |
+| **ErasmusTalent** | Junior Data Analist · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697615) |
+| **ErasmusTalent** | Junior Data Consultant · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506811018) |
+| **Albert Heijn** | Stage Data Analist Sourcing Intelligence · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474751771) |
+| **Lely** | Graduation Internship: Automated Feeding in Dairy Cattle · Internship | Maassluis, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498165731) |
+| **Future Impact** | Junior Machine Learning Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507003726) |
+| **Northwave Cyber Security** | Jr/Medior Information Security Officer · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505808213) |
+| **Flynth** | Junior manager cyber advisory · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4376964934) |
+| **Arcadis** | Stage - Digitale transformatie van infra kostendata · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478995515) |
+| **Damen** | (Graduation) Internship Digital Ship Structural Hull Monitoring · Internship | Vlissingen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472152996) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-8.md)   ·   9 / 97   ·   [Next](all-10.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-8.md)   ·   9 / 99   ·   [Next](all-10.md)

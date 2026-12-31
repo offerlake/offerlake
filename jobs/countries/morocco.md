@@ -1,11 +1,20 @@
 # Morocco
 
-122 listings   ·   Updated 30 December 2026
+131 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](morocco-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NGBS** | Stagiaire Assistant Administratif et Financier (H/F) · Internship | Fez, Fès-Meknès, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507386906) |
+| **Btechnologie** | Offre de stage PFE – Data Engineer / Product Owner (F/H) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507093214) |
+| **Expleo Group** | PFE Projet 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497457057) |
+| **Culture Moto** | Stage content creator · Internship | Marrakesh-Safi, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503492856) |
+| **GENIEGOOD** | Stagiaire PFE Marketing (H/F) · PFE | Temara, Rabat-Salé-Kénitra, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507391839) |
+| **Trendies** | Digital Marketing &amp; Growth Intern (PFE) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505701645) |
+| **Fresha** | Junior Sales Specialist - Account Growth Morocco (Casablanca) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499462694) |
+| **geteam** | Stage projet fin d'étude Sales B2B · Internship | Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507389302) |
+| **Expleo Group** | PFE IBU 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496813354) |
 | **KPMG au Maroc** | Consultant Junior – People Strategy &amp; Transformation F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495277441) |
 | **KADIRI MEDIA FLOW** | Stage pré-embauche rémunéré – Vidéaste (H/F) · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507044259) |
 | **Forvis Mazars Group** | Junior ERP Support Specialist (NetSuite ERP) · Entry level | Casablanca Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505092600) |
@@ -87,14 +96,5 @@
 | **CASHPLUS** | Stagiaires PFE – Software Engineer · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504404714) |
 | **STMicroelectronics** | Stagiaire PFE / Eleve ING. computer science, data science, information systems ( ref 16155 ) · PFE | Bouskoura, Casablanca-Settat, Morocco | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505188708) |
 | **Phi Partners** | Quantitative Developer (Graduates &amp; Early Career Professionals) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4395435532) |
-| **IBM** | Data Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502879394) |
-| **Stellantis** | AD Reprocessing DevOps Engineer – Junior H/F · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4328851017) |
-| **Boston Consulting Group (BCG)** | Delivery AI Science Intern · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4434128763) |
-| **Stellantis** | AD Software Engineer - Junior H/F · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4328711060) |
-| **Stellantis Middle East &amp; Africa** | IT Data &amp; AI Intern - PFE · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502542754) |
-| **Sofrecom Maroc** | Développeur junior en data visualisation (F/H) CDD · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733448) |
-| **McKinsey &amp; Company** | Associate - Tech &amp; AI · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479889899) |
-| **EndeavourOn** | Provenfluence Campaign Operations &amp; Analytics Associate (Agadir) · Entry level | Agadir, Souss-Massa, Morocco | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503424439) |
-| **Epitome Advisory** | Stage PFE – Développeur Full Stack React / Spring Boot · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501445949) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](morocco-2.md)

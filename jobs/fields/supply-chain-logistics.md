@@ -1,11 +1,13 @@
 # Supply Chain & Logistics
 
-93 listings   ·   Updated 30 December 2026
+95 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](supply-chain-logistics-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | \[CTG\] Logistics Intern · Internship | Ho Chi Minh, , Vietnam | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169494829) |
+| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, , India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
 | **CYBERTEC** | Junior Supply Chain Application Consultant · Entry level | Trieste, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506509288) |
 | **Bosch Group** | Praktikum in der Logistikplanung · Internship | Ludwigsburg, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169393519) |
 | **Joinrs** | Junior Supply Chain (Logistics, Procurement, Operations) - Da €28k a €80k · Entry level | Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507364023) |
@@ -94,7 +96,5 @@
 | **Sopra Steria** | Stage - Développeur(se) JAVA - Transport - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501985852) |
 | **Takeda** | End-to-End Logistics Network Business Analyst Internship (80%-100%) · Internship | Zurich, Zurich, Switzerland | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499526829) |
 | **Bergman Clinics Germany** | Praktikum Business Intelligence / Data Warehouse (m/w/d) – Power-BI-Migration · Internship | Hamburg, Hamburg, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499123937) |
-| **BSH Home Appliances Group** | Intern AI Cost Modeling Purchasing Electronics (m/f/d) · Internship | Regensburg, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499654391) |
-| **Joinrs** | Junior Engineering (Logistica, AI, Data, Production, Quality) - Da €29,8k a €85k · Entry level | Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500665923) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](supply-chain-logistics-2.md)

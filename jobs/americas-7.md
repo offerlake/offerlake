@@ -1,11 +1,30 @@
 # Americas
 
-684 listings   ·   Updated 30 December 2026
+702 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-6.md)   ·   7 / 8   ·   [Next](americas-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Paulínia · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164359286) |
+| **Syngenta Group** | Estágio Técnico \| Química/Embalagem (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000154748869) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | New Orleans, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132459) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | Baton Rouge, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132268) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | LaPlace, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169131299) |
+| **Veolia** | Estágio em Laboratório · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168793507) |
+| **Veolia** | Manufacturing Software Engineer Intern · Internship | Boulder, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| **Veolia** | Water Quality Intern · Internship | West Nyack, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167963420) |
+| **Veolia** | Process Innovation Co-op · Internship | Oakville, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167957834) |
+| **Veolia** | Project Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167901359) |
+| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167722867) |
+| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584969) |
+| **Veolia** | Field Engineering Intern · Internship | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584120) |
+| **Veolia** | Field Engineering Intern · Internship | Commerce City, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167583904) |
+| **Veolia** | Field Engineering Intern · Internship | Warren, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584470) |
+| **Veolia** | Field Service Representative -Apprentice/Intern · Internship | Philadelphia, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167514709) |
+| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167491584) |
+| **Veolia** | Estágio em FP&amp;A · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167426179) |
+| **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
 | **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
 | **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
 | **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
@@ -77,24 +96,5 @@
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
 | **Rocket Lab Corporation** | Export Compliance Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
 | **Rocket Lab Corporation** | Flight Software Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
-| **Rocket Lab Corporation** | Flight Software Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
-| **Rocket Lab Corporation** | Fluid Component Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) |
-| **Rocket Lab Corporation** | Government Operations Intern Summer 2027 · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Stennis Space Center, MS | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
-| **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
-| **Rocket Lab Corporation** | Harness Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) |
-| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
-| **Rocket Lab Corporation** | Indirect Procurement Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) |
-| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8198332003) |
-| **Rocket Lab Corporation** | Mechanical Engineering Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989904003) |
-| **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-6.md)   ·   7 / 8   ·   [Next](americas-8.md)

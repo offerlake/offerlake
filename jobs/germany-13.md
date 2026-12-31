@@ -1,11 +1,16 @@
 # Germany
 
-1,126 listings   ·   Updated 30 December 2026
+1,131 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](germany-12.md)   ·   13 / 13
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Analog Devices** | RF &amp; Embedded Software Intern · Internship | Greater Munich Metropolitan Area, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494541106) |
+| **Porsche AG** | Praktikum im Bereich Virtuelle Produktentwicklung – Digitaler Prototyp · Internship | Weissach, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494555419) |
+| **Diehl Metall** | Pflichtpraktikant (m/w/d) der Fachrichtung Wirtschaftsinformatik / Informatik für das Configuration-Management · Internship | Ulm, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494523732) |
+| **Finanztip** | Junior Fullstack Developer – React Native &amp; AI (all genders) · Entry level | Munich, Bavaria, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496351086) |
+| **Thread &amp; Logic** | Junior ERP Developer · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495970660) |
 | **Porsche AG** | Praktikum Produktions-IT Cloud-Engineering · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494539993) |
 | **Porsche AG** | Praktikum Data Science · Internship | Weissach, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494554459) |
 | **Porsche AG** | Praktikum KI &amp; Data Analytics · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494561168) |

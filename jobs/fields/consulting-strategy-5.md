@@ -1,11 +1,16 @@
 # Consulting & Strategy
 
-441 listings   ·   Updated 30 December 2026
+446 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy-4.md)   ·   5 / 5
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **PwC** | Consulting - Cyber Consulting Off Cycle Internship (July to December 2027) · Internship | Singapore, Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498341894) |
+| **PwC Singapore** | Consulting - Cyber Consulting Mid Year Internship (May to July 2027) · Internship | Singapore | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500637912) |
+| **Sparta Global** | Graduate &amp; Career Changer Java Development Consultant · Entry level | Telford, England, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497948427) |
+| **Aiimi** | Consultant - Graduate Data Scientist · Entry level | Milton Keynes, England, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500447142) |
+| **Equal Teaching** | Graduate AI Consultant · Entry level | Swansea, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500295148) |
 | **Equal Teaching** | Graduate AI Consultant · Entry level | Wrexham, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500284615) |
 | **Equal Teaching** | Graduate AI Consultant · Entry level | Cardiff, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500276936) |
 | **Equal Teaching** | Graduate Cyber Security Consultant · Entry level | Cardiff, Wales, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500280032) |

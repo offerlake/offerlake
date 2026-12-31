@@ -1,11 +1,20 @@
 # France
 
-1,315 listings   ·   Updated 30 December 2026
+1,324 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-11.md)   ·   12 / 15   ·   [Next](france-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SQLI** | Développeur Mobile - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-08 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166017189) |
+| **OLVEA** | Stagiaire Intelligence Artificielle Appliquée (H/F) · Internship | Fécamp, Normandy, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499415026) |
+| **AXA en France** | Actuaire/Développeur python (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497445152) |
+| **Impactiva** | Data Analyste / Data Analyst - stage (F-H-X) · Internship | Saint-Marcel, Bourgogne-Franche-Comté, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498613950) |
+| **TotalEnergies** | STAGE - Business Data Analyst - Mobilité Electrique - H/F · Internship | Nanterre, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499405053) |
+| **Aéroport Toulouse-Blagnac** | Stage - Business intelligence - Données décisionnelles (F/H) · Internship | Blagnac, Occitanie, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497452887) |
+| **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498698892) |
+| **Schneider Electric** | Stage - Business Data Analyst Intern – Corporate Strategy - H/F · Internship | Rueil-Malmaison, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498690243) |
+| **TotalEnergies** | Assistance analyse dépenses et gestion de l'information débutant H/F · Entry level | La Défense, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499406343) |
 | **Sopra Steria** | Stage - Data Engineer - Services Publics - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500023034) |
 | **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Ingénierie des Données - Conversion de Messages et Ontologies F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498694570) |
 | **DEEP** | Stage de fin d’études – IA appliquée à l’observabilité et à la performance des bases de données F/H · PFE | Levallois-Perret, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497403435) |
@@ -87,14 +96,5 @@
 | **Stellantis** | Stage : Data Analyst · Internship | Poissy, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496111099) |
 | **Alice &amp; Bob** | C&amp;B Data Analyst Intern F/M · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498521073) |
 | **U IRIS devient U TECH** | Stage - MLOps (f/h) · Internship | Carquefou, Pays De La Loire, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495777867) |
-| **SYSTRA** | STAGE – Développement d’un outil numérique de pilotage environnemental en phase d’exécution de projets (H/F) · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498895408) |
-| **Thales** | STAGE - Data/IA appliquée au PLM F/H · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482866626) |
-| **Harmattan AI** | Machine Learning Engineer Intern - Radar Processing · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498510955) |
-| **HORIBA ABX SAS** | Stage d'Ingénieur - IA pour l’holographie (H/F) · Internship | Grabels, Occitanie, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498862533) |
-| **Entrust** | Applied Science Intern - Paris, France · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498566437) |
-| **NAVER LABS Europe** | Junior Research Scientist - Embodied Reasoning F/M · Entry level | Meylan, Auvergne-Rhône-Alpes, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431693850) |
-| **Trickstr** | Stage – Ingénieur(e) IA appliquée / LLM (6 mois) · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497519511) |
-| **OntraaK** | STAGE - Ingénieur IA système agentique · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498549670) |
-| **Wiremind** | Gen AI Engineer (H/F) - Stage - Paris · Internship | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497539720) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](france-11.md)   ·   12 / 15   ·   [Next](france-13.md)

@@ -1,11 +1,17 @@
 # Singapore
 
-400 listings   ·   Updated 30 December 2026
+404 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 5   ·   [Next](singapore-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ByteDance** | Cloud Site Relibility Engineer Intern (DCS), 2027 Start · Internship | Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475524317) |
+| **Scoot** | Intern, IT (Cloud &amp; Platform) · Internship | East Region, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4371838029) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - HIP Platform Operations Optimization &amp; Automation · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483384589) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Enterprise Applications Operations Intern · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483373913) |
+| **Sea** | System Automation &amp; Assurance Internship (6 months) · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506149269) |
+| **爱奇艺** | Full Stack Developer Intern · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506285431) |
 | **National University Health System** | Management Trainee, NUHS Group Human Resource · Graduate program | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499260264) |
 | **JTC Corporation** | Human Resource Trainee, HR Analytics \[GRIT@Gov\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505560808) |
 | **WhiteCoat Global** | Finance Intern · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686645) |
@@ -63,9 +69,7 @@
 | **KPMG Singapore** | Consulting, Cyber Operational Technology \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456355965) |
 | **ByteDance** | Security Engineer (Infrastructure Security SDLC) Graduate (Security BP) - 2027 Start · Entry level | Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475049699) |
 | **Continental** | Supply Chain Management Intern · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000141423849) |
-| **Grab** | Intern, Talent Acquisition · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168705989) |
 | **Grab** | Intern, People Experience · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000164490899) |
-| **Grab** | Intern, Commercial Enablement, Sales Enablement · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000149795174) |
 | **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
 | **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
 | **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) · Internship | Singapore, Central, Singapore | 2026-12-28 | [Employer ↗](https://motional.com/open-positions?gh_jid=8223062003) |
@@ -92,9 +96,5 @@
 | **ByteDance** | Data AI Engineer Intern (Global Payment) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475053591) |
 | **ByteDance** | Backend Inference Framework Engineer Graduate (AML Inference) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475045948) |
 | **ByteDance** | Machine Learning Backend Engineer Graduate (AML MLdev) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545738) |
-| **ByteDance** | Backend Software Engineer (SRE) Intern (Technical Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064145) |
-| **ByteDance** | Site Reliability Engineer Intern (Video and Edge, CDN Platform) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475050672) |
-| **ByteDance** | Site Reliability Engineer Graduate (Video and Edge, CDN Platform) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475058378) |
-| **ByteDance** | Site Reliability Engineer Intern, System - System Service Global (Infrastructure Engineering), 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545815) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 5   ·   [Next](singapore-2.md)

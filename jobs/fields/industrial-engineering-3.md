@@ -1,11 +1,13 @@
 # Industrial Engineering
 
-312 listings   ·   Updated 30 December 2026
+314 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 4   ·   [Next](industrial-engineering-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Enpal** | Automation &amp; Software Developer Intern (f/m/x) · Internship | Milan, Lombardy, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420403636) |
+| **Caterpillar Inc.** | Controls &amp; Software Systems Engineering - 12 Month Industrial Placement Scheme · Internship | Peterborough, England, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504396347) |
 | **Mayoly** | Offre de stage Automatisation &amp; Data Science au service de la performance industrielle - H/F · Internship | Dreux, Centre-Val De Loire, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502566076) |
 | **College KakshA** | Prompt Engineering Intern – AI Tools &amp; Workflow Automation · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503607281) |
 | **Technik Spirits MedTech Pvt. Ltd.** | AI and Process Automation Intern · Internship | Gandhinagar, Gujarat, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502948519) |
@@ -94,7 +96,5 @@
 | **Crisil Integral IQ** | Junior AI Automation Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500002753) |
 | **Disaster Care Capital** | Junior AI &amp; Automation Specialist · Entry level | Egypt | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499856457) |
 | **Disaster Care Capital** | Junior AI &amp; Automation Specialist · Entry level | India | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499848783) |
-| **Thales** | STAGE – Intelligence artificielle &amp; processus industriels - F/H · Internship | Élancourt, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481568566) |
-| **Bouygues Telecom** | Stage Data analyst - pilotage, process &amp; contrôle qualité des partenaires F/H · Internship | Meudon, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499262680) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](industrial-engineering-2.md)   ·   3 / 4   ·   [Next](industrial-engineering-4.md)

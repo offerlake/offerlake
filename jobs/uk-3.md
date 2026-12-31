@@ -1,11 +1,20 @@
 # United Kingdom
 
-807 listings   ·   Updated 30 December 2026
+816 listings   ·   Updated 31 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk-2.md)   ·   3 / 9   ·   [Next](uk-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk-2.md)   ·   3 / 10   ·   [Next](uk-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Frontier Economics** | Junior Applied AI Engineer · Entry level | London Area, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504672253) |
+| **Reply** | Graduate Technology Consultant (Power Platform &amp; AI) · Entry level | Manchester Area, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503591526) |
+| **Ededge Groups** | Data Analyst Intern · Internship | United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504664333) |
+| **targetjobs UK** | Graduate Data Engineer · Entry level | London Area, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504637370) |
+| **Link Financial Group** | Junior Data Engineer · Entry level | Cardiff, Wales, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504461549) |
+| **Crewlia** | Junior Machine Learning Engineer (Remote) · Entry level | United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505904810) |
+| **National Grid** | Cyber Security Summer Internship, Warwick · Internship | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487159373) |
+| **WorkNest Secure** | Junior Offensive Security Consultant · Entry level | Leeds, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504466790) |
+| **Reversec** | Associate Scheme - Security Consultant - Manchester · Entry level | Manchester, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504609538) |
 | **Reversec** | Associate Scheme - Security Consultant - London · Entry level | London, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504606617) |
 | **National Grid** | Graduate Cyber Security Operational Technology, Network Operations &amp; Intelligence, Warwick · Entry level | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487158407) |
 | **Games Workshop** | Junior Information Security Analyst · Entry level | Nottingham, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505478402) |
@@ -87,14 +96,5 @@
 | **targetjobs UK** | Product Cyber Security - Undergraduate Placement 2027 · Internship | Bristol, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503334288) |
 | **Marsh** | Marsh Risk Consulting Academy 1 Year Placement Programme 2027 · Internship | London, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504132704) |
 | **Dragos, Inc.** | Associate OT Security Analyst (UK) · Entry level | United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502998537) |
-| **Palantir Technologies** | Software Engineer, Internship · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447127329) |
-| **DV Trading LLC** | Software Engineer Intern - Summer 2027 (DV Commodities) · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451612522) |
-| **hackajob** | Industrial Placement Software Engineer · Internship | Basildon, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503772312) |
-| **Microsoft** | Research Intern - AI Agents, LLM Efficiency &amp; GPU Optimization · Internship | Cambridge, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503700979) |
-| **Oxford Nanopore Technologies** | Machine Learning Research Intern (3-months) · Internship | Oxford, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502453197) |
-| **Microsoft** | Applied Scientist Intern - AI Agent Safety · Internship | Cambridge, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503717586) |
-| **gther** | Graduate Full Stack Software Engineer · Entry level | Maidenhead, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503793059) |
-| **targetjobs UK** | Graduate Software Engineer · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502925150) |
-| **Ciena** | Software Engineer - New Grad (UK) · Entry level | Greater Edinburgh Area, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502495390) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk-2.md)   ·   3 / 9   ·   [Next](uk-4.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](uk-2.md)   ·   3 / 10   ·   [Next](uk-4.md)

@@ -1,11 +1,30 @@
 # Asia
 
-1,821 listings   ·   Updated 30 December 2026
+1,837 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 21   ·   [Next](asia-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Grab** | Intern \[GIP\] - Sulawesi Commercial Support · Internship | Makassar, South Sulawesi, Indonesia | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169490269) |
+| **Bosch Group** | \[CTG\] Logistics Intern · Internship | Ho Chi Minh, , Vietnam | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169494829) |
+| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, , India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
+| **Plum** | SDE Intern – Backend &amp; AI Engineering · Internship | Bengaluru, Karnataka, India | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505385304) |
+| **Quick Alert Ai** | Full Stack Development Internship in Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507544303) |
+| **ByteDance** | Cloud Site Relibility Engineer Intern (DCS), 2027 Start · Internship | Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475524317) |
+| **Scoot** | Intern, IT (Cloud &amp; Platform) · Internship | East Region, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4371838029) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - HIP Platform Operations Optimization &amp; Automation · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483384589) |
+| **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Enterprise Applications Operations Intern · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483373913) |
+| **Sea** | System Automation &amp; Assurance Internship (6 months) · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506149269) |
+| **爱奇艺** | Full Stack Developer Intern · Internship | Singapore, Singapore | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506285431) |
+| **Experian Asia Pacific** | Software Engineering Intern · Internship | Cyberjaya, Selangor, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490180733) |
+| **WD** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490401282) |
+| **AIA Digital+** | Intern, Process Transformation (.net developer) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506276901) |
+| **The HEINEKEN Company** | Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490452068) |
+| **NXP Semiconductors** | 2026 Intern - Automotive NPI Test Engineering (R&amp;D) · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491170752) |
+| **Infineon Technologies** | Industrial Trainee - Digital Transformation · Entry level | Kulim, Kedah, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507032312) |
+| **Intel** | ICE Graduate Talent · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4386817954) |
+| **ByteDance** | Solution Architect Graduate (BytePlus) - 2027 Start · Entry level | Hong Kong, Hong Kong | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499256383) |
 | **Bosch Group** | Sales Admin Intern · Internship | South Jakarta, DKI Jakarta, Indonesia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169362975) |
 | **Bosch Group** | \[SX/EIT-MM\] Data &amp; AI / AI Agent Engineer Intern · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169357939) |
 | **Bosch Group** | Internship in International Mobility - Digitalization &amp; Analytics · Internship | Bayan Lepas, Pulau Pinang, Malaysia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169352509) |
@@ -77,24 +96,5 @@
 | **Beyondsoft** | Junior Recruitment Executive · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507007789) |
 | **ASSA ABLOY Group** | Finance Management Trainee, GCSEA · Graduate program | Subang Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504249972) |
 | **Shangri-La Group** | Junior Account Receivable · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486856513) |
-| **Masterfirm** | Accounting Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505548470) |
-| **AIA Shared Services** | Internship - Accounting or Finance · Internship | Putrajaya, Putrajaya Federal Territory, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482727031) |
-| **Danone** | Intern, R2R-FC · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482426780) |
-| **Hewlett Packard Enterprise** | Finance Internship - Controllership (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506800407) |
-| **ACCA Careers** | Internship for Audit &amp; Account (JB / Penang / KL / Setia Alam) · Internship | Ulu Tiram, Johore, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386767) |
-| **Toll Group** | Finance Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493416016) |
-| **LUXASIA** | Internship Finance · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325491700) |
-| **The HEINEKEN Company** | Intern - Accounts Payable · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497387619) |
-| **CMA CGM** | Finance Intern - Expression of Interest · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507006009) |
-| **Global Amity Sdn Bhd** | Internship For Finance · Internship | Nilai, Negri Sembilan, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505595983) |
-| **KPMG Malaysia** | KPMG In Malaysia - Tax - Graduate · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505835621) |
-| **Zuellig Pharma** | Compliance Analyst (Internship - 6 months) · Internship | Shah Alam, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498414740) |
-| **KPMG Malaysia** | KPMG In Malaysia - Tax - Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505831518) |
-| **Roche** | Travel &amp; Expense Compliance Intern (Mandarin Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4289794672) |
-| **Roche** | Travel &amp; Expense Compliance Intern (Korea Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473738932) |
-| **Deloitte** | T&amp;L: Intern, Business Tax · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435652294) |
-| **Astro** | Astro Family Internship Programme 2027 – Corporate Functions · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472630997) |
-| **Douglas Loh &amp; Associates** | Tax Intern · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505541487) |
-| **KPMG Malaysia** | KPMG In Malaysia - Advisory - Risk Consulting - Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504940995) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 21   ·   [Next](asia-2.md)

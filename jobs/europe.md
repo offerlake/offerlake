@@ -1,11 +1,20 @@
 # Rest of Europe
 
-2,299 listings   ·   Updated 30 December 2026
+2,307 listings   ·   Updated 31 December 2026
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 26   ·   [Next](europe-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Prácticas Departamento Flota - Car Control (m/f/d) · Internship | Palma, IB, Spain | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000160221959) |
+| **JYSK** | Store Manager Trainee · Entry level | Roermond, LI, Netherlands | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169517309) |
+| **JYSK** | Store Manager Trainee (a) 100% für die Region Aargau · Entry level | Zofingen, AG, Switzerland | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169507979) |
+| **JYSK** | Store Manager Trainee · Entry level | Amsterdam, NH, Netherlands | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169502575) |
+| **JYSK** | Store Manager Trainee (a) 80-100% für die Filiale Herisau · Entry level | Herisau, AR, Switzerland | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169439127) |
+| **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
+| **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
+| **Creative Clicks B.V.** | Performance Marketing &amp; AI Automation Intern · Internship | Amsterdam, Noord-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003) |
+| **LessonUp** | Werkstudent Office &amp; Event Management (8-12 uur pw) · Working student | Den Haag, Zuid-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/lessonup/werkstudent-office-event-management-8-12-uur-pw-den-haag-384700) |
 | **ABB** | Financial Planning &amp; Analysis Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500474597) |
 | **UBS** | Internship in Group Finance · Internship | Cracow, Małopolskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505867899) |
 | **ABB** | Financial Planning &amp; Analysis Intern · Internship | Cracow Metropolitan Area, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500417555) |
@@ -87,14 +96,5 @@
 | **Revolut** | Internship Programme 2027: Product Designer · Internship | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418827651) |
 | **Signify** | Europe Marketing Communications internship · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024866) |
 | **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825672) |
-| **WhitePress®** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048799) |
-| **WhitePress® Deutschland** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505307561) |
-| **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506268879) |
-| **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506277662) |
-| **Philips** | Services Intern with German (all genders) · Internship | Łódź, Łódzkie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461679690) |
-| **Hikvision Poland** | Sales Support Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505351879) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior ServiceNow Consultant · Internship | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498636068) |
-| **Flora Food Group** | Customer Service Trainee (f/m/d) · Entry level | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507086654) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior SAP Consultant · Internship | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498614872) |
 
 [← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 26   ·   [Next](europe-2.md)

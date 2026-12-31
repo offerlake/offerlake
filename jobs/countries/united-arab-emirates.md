@@ -1,11 +1,12 @@
 # United Arab Emirates
 
-127 listings   ·   Updated 30 December 2026
+128 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SGS** | Finance Intern – Tax · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169505263) |
 | **Revolut** | Internship Programme 2027: Software Engineer (iOS) · Internship | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419092695) |
 | **Parsons Corporation** | Data Science Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507070740) |
 | **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419304313) |
@@ -95,6 +96,5 @@
 | **MedTourEasy Singapore** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499551523) |
 | **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500159553) |
 | **Crewlia** | Software Engineer, New Grad (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501314496) |
-| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501303108) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)

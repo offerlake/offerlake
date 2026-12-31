@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,337 listings   ·   Updated 30 December 2026
+1,338 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-2.md)   ·   3 / 15   ·   [Next](ai-machine-learning-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | STAGE - Ingénieur Développement logiciel &amp; IA - Conception d'une plateforme de gestion des exigences aéronautiques - F/H · Internship | Toulouse, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481560905) |
 | **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Machine learning (F/H) · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464094112) |
 | **VINCI Energies** | Stage IA F/H F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505960940) |
 | **Caisse d'Epargne Languedoc-Roussillon** | Assistant chef de projets DATA/IA (H/F) - Stage · Internship | Montpellier, Occitanie, France | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495426293) |
@@ -95,6 +96,5 @@
 | **EDF** | Stage - IA et optimisation du supportage des tuyauteries nucléaires par machine learning et calcul F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505629138) |
 | **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Deep learning et 3D (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464096105) |
 | **Framatome** | Stage - IA et optimisation du supportage des tuyauteries nucléaires par machine learning et calcul F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504486596) |
-| **Equancy \| Groupe EDG** | Stage AI Engineer – IA générative &amp; agentique – Paris – 1 500 €/mois \| 6 mois · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503501738) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](ai-machine-learning-2.md)   ·   3 / 15   ·   [Next](ai-machine-learning-4.md)

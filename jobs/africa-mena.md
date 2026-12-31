@@ -1,11 +1,31 @@
 # Africa & Middle East
 
-539 listings   ·   Updated 30 December 2026
+559 listings   ·   Updated 31 December 2026
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 6   ·   [Next](africa-mena-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 7   ·   [Next](africa-mena-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NGBS** | Stagiaire Assistant Administratif et Financier (H/F) · Internship | Fez, Fès-Meknès, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507386906) |
+| **SGS** | Finance Intern – Tax · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169505263) |
+| **Btechnologie** | Offre de stage PFE – Data Engineer / Product Owner (F/H) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507093214) |
+| **Expleo Group** | PFE Projet 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497457057) |
+| **Stochastic** | Junior Quantitative Python Engineer · Entry level | Cairo, Egypt | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507507018) |
+| **Tana** | Junior Software Developer – Tana Talent Pool · Entry level | Kenya | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507365437) |
+| **Future Pipe Industries** | Field Services Engineer I · Entry level | 6Th Of October, Cairo, Egypt | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506587427) |
+| **Amazon** | 2027 Area Manager Intern, Amazon Operations · Internship | Cape Town, Western Cape, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455909810) |
+| **Amazon** | 2027 Retail Vendor Manager Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482749080) |
+| **Zutari** | Junior Mechanical Engineer \| Bulk Water Conveyance &amp; Distribution · Entry level | Pretoria, Gauteng, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484011564) |
+| **SafiCare Integrated Solutions** | Administrative and HR Interns · Internship | Uyo, Akwa Ibom State, Nigeria | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507545706) |
+| **A&amp;K Conseil et Ingénierie** | Stage Développement Commercial en Ingénierie—Business Developer · Internship | Tunis, Tunisia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507359827) |
+| **Replica 3D Fabrication** | Stage PFE · PFE | Mahdia, Tunisia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505365826) |
+| **Culture Moto** | Stage content creator · Internship | Marrakesh-Safi, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503492856) |
+| **GENIEGOOD** | Stagiaire PFE Marketing (H/F) · PFE | Temara, Rabat-Salé-Kénitra, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507391839) |
+| **Trendies** | Digital Marketing &amp; Growth Intern (PFE) · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505701645) |
+| **Fresha** | Junior Sales Specialist - Account Growth Morocco (Casablanca) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499462694) |
+| **geteam** | Stage projet fin d'étude Sales B2B · Internship | Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507389302) |
+| **Expleo Group** | PFE IBU 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496813354) |
+| **Motorola Solutions** | Managed Services Engineering Intern · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483543397) |
 | **ODDO BHF** | Stagiaire RH · Internship | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506225292) |
 | **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
 | **Scatec ASA** | Junior Legal Counsel · Entry level | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880480) |
@@ -76,25 +96,5 @@
 | **VISEO** | Stage PFE Rémunéré \| Consultant(e) Support Technico-Fonctionnel Cegid Retail Y2 / Cegid Orli · PFE | Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238991) |
 | **HESTIM** | Offre de Stage PFE – Génie Civil- · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386588) |
 | **Scalian** | PFE Internship - Quality Management · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506349894) |
-| **Deloitte** | Billing Junior Analyst F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489509066) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498590424) |
-| **dubizzle Egypt** | Junior Talent Acquisition Specialist · Entry level | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473799103) |
-| **eyouth** | Junior Treasury Specialist · Entry level | El Maadi El Gadida, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507010865) |
-| **Guardian Industries** | GIU Semester Internship 2027 · Internship | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505800115) |
-| **Mercedes-Benz Egypt** | Trainer Intern (1 Year) · Internship | 6Th Of October, Al Jizah, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504729728) |
-| **IBM** | Package Consultant-SAP HANA SCM SD Internship · Internship | Giza, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504731563) |
-| **Raya Holding for Financial Investments** | HR Graduate Intern · Internship | Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015241) |
-| **ReWorks Solutions** | Junior Recruiter · Entry level | South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504987352) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498578693) |
-| **Smollan** | HR Graduate - 2027 · Entry level | Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350730) |
-| **Network International** | Delivery and Portfolio Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697545) |
-| **BDO South Africa** | 2027 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840748408) |
-| **BDO South Africa** | 2029 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840904411) |
-| **Authority for Info-communications Technology Industry of Brunei Darussalam (AITI)** | Apprentice, Internal Audit Unit (1 Post) · Apprenticeship | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686276) |
-| **TMF Group** | Junior Fund Accountant · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498710331) |
-| **TMF Group** | Junior Accounting Officer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691340) |
-| **Genesys** | (Junior) Solution Consultant · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563699) |
-| **Network International** | Application Support Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506621026) |
-| **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 6   ·   [Next](africa-mena-2.md)
+[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 7   ·   [Next](africa-mena-2.md)

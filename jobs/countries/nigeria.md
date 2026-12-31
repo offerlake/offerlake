@@ -1,11 +1,12 @@
 # Nigeria
 
-11 listings   ·   Updated 30 December 2026
+12 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SafiCare Integrated Solutions** | Administrative and HR Interns · Internship | Uyo, Akwa Ibom State, Nigeria | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507545706) |
 | **Driven and Directed Limited** | Operations Intern · Internship | Osun State, Nigeria | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507351331) |
 | **Career Doctor** | Junior Architect · Entry level | Federal Capital Territory, Nigeria | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505351956) |
 | **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |

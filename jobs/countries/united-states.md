@@ -1,11 +1,26 @@
 # United States
 
-560 listings   ·   Updated 30 December 2026
+574 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 7   ·   [Next](united-states-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027) · Entry level | New York City, New York; San Francisco, California | 2026-12-31 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
+| **Eurofins** | Analytical Chemist, Entry Level · Entry level | Easton, MD, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169481759) |
+| **Red Bull** | Sales Trainee · Entry level | Bolingbrook, IL, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169534309) |
+| **Red Bull** | Sales Trainee · Entry level | Bolingbrook, IL, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169534119) |
+| **Red Bull** | Sales Trainee · Entry level | Bolingbrook, IL, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169533164) |
+| **Red Bull** | Sales Trainee · Entry level | Cocoa Beach, FL, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169531404) |
+| **Red Bull** | Sales Trainee · Entry level | Killington, VT, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169525819) |
+| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169522749) |
+| **Red Bull** | Sales Trainee · Entry level | Fort Worth, TX, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169453299) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169445469) |
+| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169436719) |
+| **Veolia** | Communications Intern · Internship | Cary, NC, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169432019) |
+| **Rocket Lab Corporation** | Information Systems Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
+| **Rocket Lab Corporation** | Spacecraft Operations Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
+| **Rocket Lab Corporation** | Spacecraft Operations Intern Summer 2027 · Internship | Littleton, CO | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) |
 | **Eurofins** | Entry Level Associate Scientist: Biochemistry · Entry level | Lancaster, PA, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169415915) |
 | **Red Bull** | On-Premise Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169278898) |
 | **Red Bull** | Sales Trainee · Entry level | Evansville, IN, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169266404) |
@@ -81,20 +96,5 @@
 | **Notion** | Product Design Intern (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) |
 | **Replit** | Support Engineer I (FC, Weekend Shift) · Entry level | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4) |
 | **Replit** | Cohort 0 · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c) |
-| **Zoox** | AI Engineering Intern, Operational Safety \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
-| **Zoox** | Data Science Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
-| **Zoox** | Data Scientist Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
-| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
-| **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
-| **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
-| **Zoox** | Process Improvement - Customer Support \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
-| **Zoox** | Process Improvement Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
-| **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
-| **Zoox** | Service Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
-| **Zoox** | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
-| **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
-| **Zoox** | Supply Chain AI Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 7   ·   [Next](united-states-2.md)

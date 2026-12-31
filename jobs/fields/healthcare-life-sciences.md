@@ -1,11 +1,12 @@
 # Healthcare & Life Sciences
 
-80 listings   ·   Updated 30 December 2026
+81 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Eurofins** | Analytical Chemist, Entry Level · Entry level | Easton, MD, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169481759) |
 | **Eurofins** | Entry Level Associate Scientist: Biochemistry · Entry level | Lancaster, PA, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169415915) |
 | **KOSTAL Group** | Estagiário de Validação - Laboratório de Qualidade · Internship | Cravinhos, SP, Brazil | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000169274019) |
 | **SGS** | Laboratory Technician, Jr · Entry level | Fruitland, NM, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169415199) |

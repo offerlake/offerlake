@@ -1,11 +1,15 @@
 # DevOps, Cloud & Networks
 
-517 listings   ·   Updated 30 December 2026
+521 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | STAGE - Ingénieur DevOps &amp; IA Générative - Automatisation tests logiciel - F/H · Internship | Gennevilliers, Île-De-France, France | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481566691) |
+| **Uniserv \| Customer Data Experts** | Praktikant (Praxissemester) im Software Development (m/w/d) - Team Data &amp; Cloud Services · Internship | Pforzheim, Baden-Württemberg, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495197718) |
+| **Lufthansa** | Praktikum im Bereich Network Management Praktikumsstart: März 2027, Dauer: 6 Monate · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494856492) |
+| **Lufthansa** | Internship Network Management Internship start: March 2027; duration: 6 months · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494847726) |
 | **The Ninth Seat** | Associate DevOps Engineer · Entry level | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496942827) |
 | **NTT DATA, Inc.** | IT-Techniker / Junior Network Engineer - Staging (m/w/d) · Entry level | Bad Homburg, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496936168) |
 | **The Ninth Seat** | Junior Network Engineer · Entry level | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496952421) |

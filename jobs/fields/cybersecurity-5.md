@@ -1,6 +1,6 @@
 # Cybersecurity
 
-553 listings   ·   Updated 30 December 2026
+553 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)
 

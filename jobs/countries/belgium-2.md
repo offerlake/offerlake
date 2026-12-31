@@ -1,6 +1,6 @@
 # Belgium
 
-152 listings   ·   Updated 30 December 2026
+152 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](belgium.md)   ·   2 / 2
 

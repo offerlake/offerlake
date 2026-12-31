@@ -1,6 +1,6 @@
 # Portugal
 
-215 listings   ·   Updated 30 December 2026
+215 listings   ·   Updated 31 December 2026
 
 [← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal.md)   ·   2 / 3   ·   [Next](portugal-3.md)
 
