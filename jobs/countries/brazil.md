@@ -1,19 +1,20 @@
 # Brazil
 
-61 listings   ·   Updated 31 December 2026
+61 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Brazil)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Binance** | Events &amp; Community Intern(Brazil) · Internship | Brazil | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172674-events-community-intern-brazil) |
 | **AccorHotel** | Garçom/nete (Madrugada - 12x36) \| ibis Styles Barra Funda · Internship | São Paulo, SP, Brazil | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169425169) |
 | **KOSTAL Group** | Estagiário de Validação - Laboratório de Qualidade · Internship | Cravinhos, SP, Brazil | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000169274019) |
 | **Red Bull** | Red Bull Student Marketeer – ABC Paulista (Todas as Universidades) · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173254) |
 | **Red Bull** | Red Bull Student Marketeer - USCS · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173019) |
 | **Red Bull** | Red Bull Student Marketeer - Universidade Metodista · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169172769) |
-| **Continental** | Estágio em Vendas · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
+| **Continental** | Estágio em Vendas · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
 | **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
-| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
+| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
 | **Continental** | PROGRAMA TRAINEE DE MANUFATURA 2027 · Entry level | Camaçari, BA, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167868234) |
 | **Continental** | Estágio em Engenharia - Equipamento Original Truck Tires · Internship | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166445359) |
 | **Continental** | Estágio em Compras · Internship | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166237447) |
@@ -25,7 +26,6 @@
 | **NielsenIQ** | Aprendiz · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161082329) |
 | **NielsenIQ** | Estágio em Processos Comerciais · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161077260) |
 | **AccorHotel** | Estagiário administrativo · Internship | Guarulhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169112179) |
-| **Bosch Group** | MID-LEVEL – SAP BI / BO SUPPORT ANALYST - 36492 · Internship | Campinas, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169116100) |
 | **Bosch Group** | ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881) · Internship | Campina Grande do Sul, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) |
 | **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
 | **SumUp** | Junior Business Analyst, Payments Processing (Acquiring) · Entry level | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8978427002?gh_jid=8978427002) |
@@ -37,16 +37,16 @@
 | **Red Bull** | Estágio em Vendas (Key Account) · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298999) |
 | **Red Bull** | Red Bull Student Marketeer - Católica Joinville · Internship | Joinville, SC, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167998789) |
 | **Red Bull** | Estagiário de Recursos Humanos (Bragança Paulista/SP) · Internship | Bragança Paulista, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167023629) |
-| **Experian** | Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167945629) |
-| **Experian** | Analista de Atendimento Jr - São Carlos/SP (Exclusiva para pessoas com Deficiencia) · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167941491) |
-| **Experian** | Assistente de Recursos Humanos Júnior - Vaga Exclusiva para Pessoa com Deficiência · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166735792) |
-| **Experian** | Analista de Infraestrutura Júnior · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166698428) |
-| **Experian** | Analista de Experiencia do Cliente Júnior - B2B \| São Carlos · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166503429) |
-| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
-| **Experian** | Analista de Desenvolvimento de Negócios Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000162390570) |
-| **Experian** | Analista de Projetos em Dados Jr (Exclusiva para Pessoas com Deficiência) - São Carlos · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161093295) |
-| **Experian** | PV \| Executivo(a) de Vendas Externas Júnior - Goiânia/GO · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155526042) |
-| **Experian** | Agente Backoffice Jr.- Vaga Exclusiva para Pessoas Com Deficiência (PcD) · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000142670920) |
+| **Experian** | Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167945629) |
+| **Experian** | Analista de Atendimento Jr - São Carlos/SP (Exclusiva para pessoas com Deficiencia) · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167941491) |
+| **Experian** | Assistente de Recursos Humanos Júnior - Vaga Exclusiva para Pessoa com Deficiência · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166735792) |
+| **Experian** | Analista de Infraestrutura Júnior · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166698428) |
+| **Experian** | Analista de Experiencia do Cliente Júnior - B2B \| São Carlos · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166503429) |
+| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
+| **Experian** | Analista de Desenvolvimento de Negócios Júnior · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000162390570) |
+| **Experian** | Analista de Projetos em Dados Jr (Exclusiva para Pessoas com Deficiência) - São Carlos · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161093295) |
+| **Experian** | PV \| Executivo(a) de Vendas Externas Júnior - Goiânia/GO · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155526042) |
+| **Experian** | Agente Backoffice Jr.- Vaga Exclusiva para Pessoas Com Deficiência (PcD) · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000142670920) |
 | **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168804152) |
 | **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168805240) |
 | **KOSTAL Group** | Estagiário em Qualidade de Fornecedores · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165243564) |
@@ -68,4 +68,4 @@
 | **Brex** | Software Engineer, Internship - 2027 · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | **Google** | Associate Account Strategist, SBS Scaled · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/110099499459715782-associate-account-strategist-sbs-scaled) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Brazil)   ·   1 / 1

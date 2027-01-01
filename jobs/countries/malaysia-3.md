@@ -1,11 +1,43 @@
 # Malaysia
 
-229 listings   ·   Updated 31 December 2026
+221 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](malaysia-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Malaysia)   ·   [Previous](malaysia-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NXP Semiconductors** | Entry Level Business Intelligence Engineer (AI-Enabled) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502341745) |
+| **Maxis** | AI &amp; Data Analytics Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502320777) |
+| **U Mobile** | Internship - Data &amp; Product Analytics · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448526036) |
+| **Maxis** | Data Engineering (Reporting) Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502324617) |
+| **Virtuos Kuala Lumpur** | Internship - Game Programming · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473120566) |
+| **Ant International** | SRE Engineer Intern (Fund Risk) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480401833) |
+| **Shiji Group** | Junior Cloud Infrastructure Engineer · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501461134) |
+| **Tap Growth ai** | Junior Core Services Developer · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501432791) |
+| **SPX Express** | Data Analytics Intern - SPX Express · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4376441396) |
+| **Malaysian Life Reinsurance Group Berhad** | Internship at ML Re \| 2027 Intakes · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501428065) |
+| **Ensign InfoSecurity** | Junior Security Engineer (IAM) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501411432) |
+| **Maxis** | BE Developer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502122188) |
+| **Maxis** | FE Developer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502110651) |
+| **Roche** | Gen AI &amp; Knowledge Systems Intern (Lab Digitalization) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503076552) |
+| **Rapsys Tech Solutions** | Junior Core Services Developer · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502148152) |
+| **Maybank** | Finastra SDK Developer I Technology Business - Global Banking, Group Technology &amp; Digital · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503055149) |
+| **Maxis** | AI Engineer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501880264) |
+| **Smilepayz** | Junior Java Backend Engineer · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502109095) |
+| **Bank Negara Malaysia** | Associate Risk Analyst/Risk Analyst, Tech. Risk Specialist Unit \| Technology &amp; Cyber Supervision Department (TCS) · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501867435) |
+| **Infineon Technologies** | Internship - Software / System Development · Internship | Melaka, Malacca, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501941836) |
+| **Tin City Impact** | Intern Student \~ Web development · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500957824) |
+| **BASSnet** | Computer Science/Business Information Systems Intern · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499923813) |
+| **Tencent Games** | Cloud Engineer Intern (Kuala Lumpur) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500979226) |
+| **Worldline** | AI Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501970095) |
+| **HCLTech** | Junior SAP ABAP Developer · Entry level | Greater Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501234328) |
+| **Xingyun Group** | AI Engineer (2026 Graduates) - Kuala Lumpur · Entry level | Greater Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501905586) |
+| **Omterra** | Business Intelligence Developer Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500991123) |
+| **Malaysia Debt Ventures Berhad** | Intern, Information Systems · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500947288) |
+| **Siemens** | Business development (AI) Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500178557) |
+| **Materialise** | Software Test Engineer (Internship) · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500682934) |
+| **Jabil** | Software Engineer I · Entry level | Simpang Ampat, Penang, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500132404) |
+| **Astro** | AI Creative Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491395866) |
 | **ZA Nusantara** | Information Technology Intern · Internship | Kuantan, Pahang, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500671334) |
 | **Monitor ERP Asia** | Information Technology Intern · Internship | Tanjung Tokong, Penang, Malaysia | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501323690) |
 | **IDEMIA Public Security** | Software Development Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500254939) |
@@ -42,18 +74,8 @@
 | **EY** | Junior RPA Developer (fresh graduates are encouraged to apply) · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495128276) |
 | **Shanghai StarFive Semiconductor Co., Ltd.** | Junior Embedded Software Engineer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497637201) |
 | **Parexel** | Clinical Data Analyst Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496949331) |
-| **Kimberly-Clark** | Master Data Analyst I · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495451583) |
+| **Kimberly-Clark** | Master Data Analyst I (12 months contract) (Global Business Services) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495451583) |
 | **Amazon Web Services (AWS)** | Data Center Engineering Operations Intern, AWS Infrastructure Operations · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497813364) |
 | **Prudential Services Asia** | L2 Cyber Security Analyst-1 · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495122752) |
-| **Sandisk** | Internship Intake July 2027 - Data Science Engineering · Internship | Simpang Ampat, Penang, Malaysia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496589252) |
-| **WISE AI** | Junior iOS SDK Developer · Entry level | Subang Jaya, Selangor, Malaysia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492298456) |
-| **Teleport** | Intern, Commercial Data Analyst · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496589873) |
-| **Clone &amp; Freemen** | Security Defense Analyst (Intern) · Internship | Kelang, Selangor, Malaysia | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496623193) |
-| **Sendri Ai** | AI &amp; Software Engineering Research Interns · Internship | Petaling Jaya, Selangor, Malaysia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495924579) |
-| **Hong Leong Bank Berhad** | Management Associate - HLB NextGen Programme 2027 · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496315039) |
-| **Commerz Global Service Solutions** | Junior Exadata Infrastructure Administrator (Oracle Linux Experience Required) · Entry level | Penang, Malaysia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4303949068) |
-| **Universal Robina Corporation** | Information Technology Intern · Internship | Klang, Selangor, Malaysia | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495679075) |
-| **Randstad Malaysia** | Mid-Junior Full Stack Software Engineer (Node.js/React.js) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496059592) |
-| **Intel** | Graduate Talent (Software Enabling Engineer) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495026700) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](malaysia-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Malaysia)   ·   [Previous](malaysia-2.md)   ·   3 / 3

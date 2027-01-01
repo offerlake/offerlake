@@ -1,100 +1,85 @@
 # Americas
 
-702 listings   ·   Updated 31 December 2026
+715 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-6.md)   ·   7 / 8   ·   [Next](americas-8.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](americas-6.md)   ·   7 / 10   ·   [Next](americas-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Paulínia · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164359286) |
-| **Syngenta Group** | Estágio Técnico \| Química/Embalagem (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000154748869) |
-| **Veolia** | Field Service Intern-Water Technologies · Internship | New Orleans, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132459) |
-| **Veolia** | Field Service Intern-Water Technologies · Internship | Baton Rouge, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132268) |
-| **Veolia** | Field Service Intern-Water Technologies · Internship | LaPlace, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169131299) |
-| **Veolia** | Estágio em Laboratório · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168793507) |
-| **Veolia** | Manufacturing Software Engineer Intern · Internship | Boulder, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
-| **Veolia** | Water Quality Intern · Internship | West Nyack, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167963420) |
-| **Veolia** | Process Innovation Co-op · Internship | Oakville, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167957834) |
-| **Veolia** | Project Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167901359) |
-| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167722867) |
-| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584969) |
-| **Veolia** | Field Engineering Intern · Internship | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584120) |
-| **Veolia** | Field Engineering Intern · Internship | Commerce City, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167583904) |
-| **Veolia** | Field Engineering Intern · Internship | Warren, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584470) |
-| **Veolia** | Field Service Representative -Apprentice/Intern · Internship | Philadelphia, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167514709) |
-| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167491584) |
-| **Veolia** | Estágio em FP&amp;A · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167426179) |
-| **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
-| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
-| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
-| **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
-| **Affirm** | Internal Auditor I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8206173003) |
-| **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
-| **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
-| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
-| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
-| **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
-| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
-| **Axon** | Mechanical Design Engineer I (Hybrid) · Entry level | Sterling, Virginia, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8196965003) |
-| **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
-| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
-| **Brex** | Operations Intern · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
-| **Brex** | Software Engineer, Internship - 2027 · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
-| **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
-| **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
-| **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
-| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
-| **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
-| **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| **Lucid Motors** | Intern, ADAS Product Benchmarking &amp; Analytics, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
-| **Lucid Motors** | Intern, ADAS Systems, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
-| **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
-| **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
-| **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
-| **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
-| **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
-| **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
-| **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
-| **Lucid Motors** | Intern, Infotainment Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| **Lucid Motors** | Intern, Infotainment SW Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007) |
-| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
-| **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
-| **Lucid Motors** | Intern, IT Help Desk Level 3, Summer 2027 · Internship | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
-| **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
-| **Lucid Motors** | Intern, IT Salesforce Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007) |
-| **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) |
-| **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) |
-| **Lucid Motors** | Intern, OTA Test and Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) |
-| **Lucid Motors** | Intern, Simulation &amp; Virtualization Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) |
-| **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
-| **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
-| **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
-| **Lucid Motors** | Intern, Vehicle Motion Controls Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5261793007?gh_jid=5261793007) |
-| **Lucid Motors** | Power Electronics Control Engineer Intern, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) |
-| **Riot Games** | Animation Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) |
-| **Riot Games** | Community Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416) |
-| **Riot Games** | Concept Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866) |
-| **Riot Games** | Data Engineering Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
-| **Riot Games** | Illustration Art Intern, Teamfight Tactics - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) |
-| **Riot Games** | Insights Analyst Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) |
-| **Riot Games** | Motion Graphics Art Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815) |
-| **Riot Games** | Rendering Technical Art Intern, League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) |
-| **Riot Games** | Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807) |
-| **Riot Games** | Social Media Manager Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358) |
-| **Riot Games** | Technical Game Design Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) |
-| **Rocket Lab Corporation** | Additive Manufacturing Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) |
-| **Rocket Lab Corporation** | Avionics Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003) |
-| **Rocket Lab Corporation** | Business Development Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8196889003) |
-| **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
-| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
-| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
-| **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
-| **Rocket Lab Corporation** | Export Compliance Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
-| **Rocket Lab Corporation** | Flight Software Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
+| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
+| **Palantir** | Software Engineer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) |
+| **Palantir** | Software Engineer, New Grad · Entry level | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d) |
+| **Palantir** | Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
+| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019) |
+| **Palantir** | Year at Palantir - Forward Deployed Software Engineer, Internship - USG · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) |
+| **Palantir** | Year at Palantir - Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) |
+| **Ramp** | Customer Experience Associate \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) |
+| **Ramp** | Sales Development Representative \| New Grad · Entry level | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) |
+| **Ramp** | Applied Scientist Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) |
+| **Ramp** | Software Engineering Intern, Frontend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) |
+| **Ramp** | Software Engineering Intern, Backend · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) |
+| **Ramp** | Software Engineering Intern, Android · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) |
+| **Ramp** | Risk Strategy Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) |
+| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00) |
+| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
+| **Sierra** | APX (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) |
+| **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
+| **Sierra** | Strategist, Agent Development (MBA Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/6c3fa1ef-5eea-4afc-967e-2d3bb920ad96) |
+| **Epic Games** | AI Programmer Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) |
+| **Epic Games** | Level Design Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) |
+| **Epic Games** | Machine Learning Intern · Internship | Montreal,Quebec,Canada | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
+| **Epic Games** | Player Marketing Intern (MBA) · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004) |
+| **Roblox** | \[2027\] Analytics Data Product Intern · Internship | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
+| **Roblox** | \[2027\] Engine Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
+| **Roblox** | \[2027\] Frontend Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| **Roblox** | \[2027\] Machine Learning Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
+| **Roblox** | \[2027\] Security Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
+| **Roblox** | \[2027\] Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) |
+| **Roblox** | \[2027\] Software Engineer, Rendering - Early Career · Entry level | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
+| **Roblox** | \[Summer 2027 Canada\] Software Engineer Intern, Engine · Internship | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
+| **Rubrik Job Board** | Product Growth Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
+| **Rubrik Job Board** | Product Management Intern (Identity Resilience), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
+| **Rubrik Job Board** | Product Management Operations Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) |
+| **Rubrik Job Board** | Product Management Strategy Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
+| **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 · Internship | Austin, TX | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
+| **Rubrik Job Board** | Software Engineering Intern, Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
+| **Waymo** | 2027 Summer Intern, MBA, Operations Planning · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8165014) |
+| **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner · Internship | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8198582) |
+| **Waymo** | 2027 Summer Intern, MBA, Strategic Finance · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8197014) |
+| **Samsara** | Collections Analyst I · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610) |
+| **Avery Dennison** | Associate Product Manager, Media Solutions · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168625859) |
+| **Avery Dennison** | Test Engineer I · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168306736) |
+| **Avery Dennison** | Aprendiz de Soporte Técnico · Internship | Medellín, Antioquia, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167943049) |
+| **Avery Dennison** | Sales Early Career Program (ECP) Associate · Entry level | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000164387649) |
+| **Avery Dennison** | Procurement Early Career Program (ECP) Associate · Entry level | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000157865740) |
+| **Avery Dennison** | Sales Excellence Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000156046639) |
+| **Avery Dennison** | Sales Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000150153603) |
+| **Avery Dennison** | RFID New Product Development Engineering Intern Summer 2027 · Internship | Fletcher, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000149895029) |
+| **Avery Dennison** | Procurement Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000148867065) |
+| **Avery Dennison** | Operations Early Career Program (OECP) Associate · Entry level | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000147600549) |
+| **Avery Dennison** | Environmental Health &amp; Safety Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000146051469) |
+| **Avery Dennison** | Environmental Health &amp; Safety Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000143915149) |
+| **Avery Dennison** | Finance Analyst Jr · Entry level | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/743999878030532) |
+| **CapTech Consulting** | Consulting Internship: UX/Product Design (Summer 2027) · Internship | Richmond, VA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656) |
+| **Experian** | Junior Buyer · Entry level | Bogotá, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000168751039) |
+| **Experian** | Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167945629) |
+| **Experian** | Analista de Atendimento Jr - São Carlos/SP (Exclusiva para pessoas com Deficiencia) · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167941491) |
+| **Experian** | Assistente de Recursos Humanos Júnior - Vaga Exclusiva para Pessoa com Deficiência · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166735792) |
+| **Experian** | Analista de Infraestrutura Júnior · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166698428) |
+| **Experian** | Analista de Experiencia do Cliente Júnior - B2B \| São Carlos · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166503429) |
+| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
+| **Experian** | Analista de Desenvolvimento de Negócios Júnior · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000162390570) |
+| **Experian** | Analista de Projetos em Dados Jr (Exclusiva para Pessoas com Deficiência) - São Carlos · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161093295) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](americas-6.md)   ·   7 / 8   ·   [Next](americas-8.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](americas-6.md)   ·   7 / 10   ·   [Next](americas-8.md)

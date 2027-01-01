@@ -1,11 +1,13 @@
 # Malaysia
 
-229 listings   ·   Updated 31 December 2026
+221 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](malaysia-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Malaysia)   ·   1 / 3   ·   [Next](malaysia-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Hong Leong Bank Berhad** | Graduate Trainee, Voice of Customer · Graduate program | Federal Territory Of Kuala Lumpur, Malaysia | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500258302) |
+| **NXP Semiconductors** | Entry-Level Data Scientist – Semiconductor Engineering &amp; Automation · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491174884) |
 | **Experian Asia Pacific** | Software Engineering Intern · Internship | Cyberjaya, Selangor, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490180733) |
 | **WD** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490401282) |
 | **AIA Digital+** | Intern, Process Transformation (.net developer) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506276901) |
@@ -75,26 +77,9 @@
 | **Continental** | Intern - IT · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000135412149) |
 | **Continental** | \[Internship\] - SAP Programmer · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000113397097) |
 | **Continental** | Production Internship - Sequencing Department · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000103820035) |
-| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
+| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
 | **Lesaffre** | Junior Accountant · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165931654) |
 | **Western Digital** | Intern, Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167364669) |
 | **Western Digital** | Internship - Test Equipment Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000164960570) |
-| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
-| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
-| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
-| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
-| **Endava** | Endava Internship Opportunities · Internship | Kuala Lumpur, Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165217469) |
-| **Delivery Hero** | Intern, Talent Acquisition · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000167353299) |
-| **Delivery Hero** | Intern, People Experience · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166892867) |
-| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
-| **Delivery Hero** | Intern, APAC Payroll · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166379783) |
-| **Delivery Hero** | Intern, Operations Excellence · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380409) |
-| **Delivery Hero** | Intern, QC Analytics · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166373469) |
-| **Delivery Hero** | Intern, IT Service Delivery · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166369723) |
-| **Delivery Hero** | Intern, Logistics Real Time Operations · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166119879) |
-| **Delivery Hero** | Intern, FBS (O2C Processes) · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165901939) |
-| **Delivery Hero** | Intern, People Partner · Internship | Bangsar South, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165689344) |
-| **Avery Dennison** | Operations Apprentice · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000144234730) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](malaysia-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Malaysia)   ·   1 / 3   ·   [Next](malaysia-2.md)

@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-37.md)   ·   38 / 99   ·   [Next](all-39.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-37.md)   ·   38 / 109   ·   [Next](all-39.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **targetjobs UK** | Summer 2027 Internship Programme - Customer Processing · Internship | Hatfield, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513236) |
-| **EY** | Technology Consulting Graduate Programme - Northern Ireland - September 2027 intake · Graduate program | Londonderry, Northern Ireland, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474322096) |
-| **Arcadis** | Graduate Network Modeller · Entry level | Warrington, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488201805) |
-| **Immunocore** | Year in industry placement \| Programme &amp; Portfolio Management · Internship | Oxford, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497553281) |
-| **targetjobs UK** | Project Associate (Displacement Tracking Matrix (DTM) - Analytics Knowledge and Output (AKO)) (P) - Call for Applications · Internship | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505295892) |
-| **targetjobs UK** | Quantitative Developer, Graduate · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505508414) |
-| **MBDA** | Stage Logiciel : Développement logiciel d'un simulateur réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473785961) |
-| **MBDA** | Stage Logiciel : Développement et amélioration des outils d'ingénierie réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474528177) |
-| **Thales** | STAGE - Ingénieur développement logiciel Java / Java Swing - F/H · Internship | Massy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473770210) |
-| **Thales** | STAGE - Développement Logiciel et IHM pour Simulateurs de vol F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482747315) |
-| **NAVAL GROUP** | STAGE - Developpeur Logiciel - DIGITAL ACADEMIE - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488933386) |
-| **NAVAL GROUP** | STAGE - Concepteur développeur Logiciel Système d'information H/F · Internship | Cherbourg, Normandy, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072002) |
-| **CEA** | Stage Bac+5 – Développement d'une application de gestion des données scientifiques H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489276091) |
-| **OPmobility** | INTERNSHIP - Validation Engineer: Artificial Intelligence (M/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472603185) |
-| **Esker** | Stagiaire 6 mois F/H – IA agentique et réduction de la dette technique C++ · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497532920) |
-| **Thales** | STAGE – Développement Logiciel pour Simulateur Avionique - F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482148355) |
-| **Betclic Group** | Stage - Data Scientist F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482847707) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474181472) |
-| **GE HealthCare** | Stage - Ingénieur(e) Techniques Avancées en Deep Learning / IA en Imagerie 3D · Internship | Buc, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490741387) |
-| **Astek** | Stage - Stage Fin d’études / Ingénieur innovation en informatique, sciences des données - Paris, France (H/F) · PFE | Paris, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462228742) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche en Bio-informatique et Modélisation (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464482711) |
-| **Artefact** | Intern Data Analyst - Paris · Internship | Paris, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465867466) |
-| **Thales** | STAGE - Développement d'un modèle de coût et d'indicateurs de performances pour le pilotage de projets - F/H · Internship | Moirans, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490714544) |
-| **Stellantis** | Stage : Développement d'un tableau de bord sur la base de powerBI · Internship | Poissy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471746885) |
-| **Vallourec** | Data Analyst - Stage H/F · Internship | Meudon, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483120256) |
-| **Thales** | STAGE - Développement d'outil de capitalisation données drones - F/H · Internship | Élancourt, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490397537) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Agents pour le développement ML H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474192090) |
-| **Thales** | STAGE – Ingénieur en détection d’attaques adverses en temps réel : scores de confiance en Machine Learning (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490765601) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474197000) |
-| **Thales** | STAGE - Développement d’une chaîne d’IA de transformation de vidéos en connaissances pour un système RAG multimodal basé sur des LLM - F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490399660) |
-| **Stellantis** | Stage : Creative AI &amp; Generative Design · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472922244) |
-| **Thales** | STAGE – Ingénieur DevOps F/H · Internship | Brest, Brittany, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482751036) |
-| **Wavestone** | Stage de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux &amp; Workplace - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485004330) |
-| **MBDA** | Stage Logiciel : Détection d'emprunte OS moderne en mode boîte noire via le réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474765635) |
-| **VINCI Construction** | STAGE PREVENTION SECURITE - DIAGWAY F/H · Internship | Montigny-Le-Bretonneux, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492441014) |
-| **KNDS France** | lngénieur Gouvernance Cybersécurité de Systèmes Embarqués Junior F/H · Entry level | Versailles, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488941716) |
-| **BMW Group** | Praktikant Webentwicklung und Business Intelligence (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488527896) |
-| **mbi** | Praktikum / Abschlussarbeit Softwareentwicklung (m/w/d) · PFE | Wetzlar, Hesse, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296259) |
-| **Avelios Medical** | Intern Machine Learning (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444527141) |
-| **BASF** | Praktikum Automatisierungs- und Informationstechnik (m/w/d) · Internship | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473129794) |
-| **Endress+Hauser Group** | Schülerpraktikum als Fachinformatiker für Anwendungsentwicklung (w/m/d) · Internship | Maulburg, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369442229) |
-| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack · Entry level | Hamburg, Hamburg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490540089) |
-| **Comarch** | Junior Systementwickler (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408103085) |
-| **Good in Cart** | Junior Full-stack Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505295596) |
-| **Good in Cart** | Junior E-commerce Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501838) |
-| **TRUMPF** | Praktikum Data driven Machine Diagnosis in Python (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473985455) |
-| **McKinsey &amp; Company** | Praktikum als Fellow Intern - Tech &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475002098) |
-| **McKinsey &amp; Company** | Junior Fellow - Tech &amp; AI (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474792518) |
-| **Grainset Data** | Junior BI Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505522305) |
-| **TRUMPF** | Praktikum im Bereich Data Engineering für eine Maschinendiagnoseplattform (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473995053) |
-| **Grainset Data** | Junior Data Engineer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505509862) |
-| **Grainset Data** | Associate Data Engineer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515543) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Düsseldorf · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490531349) |
-| **TRUMPF** | Abschlussarbeit oder Praktikum in der SW-Vorentwicklung zum Aufbau eines AI-Agenten Benchmark zur Evaluation der Leistungsfähigkeit (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473982774) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490532345) |
-| **Rowtide SQL** | Junior DevOps Engineer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505514613) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Hamburg · Entry level | Hamburg, Hamburg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490535196) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in München · Entry level | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490517912) |
-| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Hannover · Entry level | Hannover, Lower Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490524591) |
-| **Materna** | Junior Technical Security Consultant (m/w/d) · Entry level | Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465690414) |
-| **Itility** | Junior Agentic AI Engineer · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472213766) |
-| **Jobster** | Junior Software Engineer / PLC Programmeur - jouwtechniekbaan.nl · Entry level | Maasdijk, South Holland, Netherlands | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505299476) |
-| **Axians NL** | Trainee BI Consultant · Entry level | Groningen, Groningen, Netherlands | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335382806) |
-| **Pinterest** | Software Engineering Intern 2027 (Dublin) · Internship | Dublin, IE | 2026-12-27 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138034) |
-| **Anduril Industries** | 2027 Early Career Software Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482774485) |
-| **Data Science Jobs UK** | Junior Data Scientist · Entry level | Arm, County Roscommon, Ireland | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505298643) |
-| **Monolithic Power Systems** | Software Engineer - New Grad · Entry level | Barcelona, Catalonia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464477941) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Health Management and Predictive Analytics Engineer Internship · Internship | Getafe, Community Of Madrid, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488590967) |
-| **CAF (Construcciones y Auxiliar de Ferrocarriles)** | Prácticas Ingeniería \| IA · Internship | San Sebastián, Basque Country, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481393010) |
-| **Devoteam** | Data &amp; BI Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481685449) |
-| **Lutech** | Junior Cloud &amp; Software Operations Analyst · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497538765) |
-| **Crisalix** | Ai Automation &amp; Prototyping Intern ( Location: -Barcelona-Spain/ Dubai-Uae /Lausanne- Switzerland) · Internship | Málaga, Andalusia, Spain | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501371) |
-| **Pinterest** | Software Engineering Intern 2027 (Zurich) · Internship | Zurich, CH | 2026-12-27 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214745) |
-| **Inetum** | Telecommunications &amp; Cybersecurity Operations \| Internship Program · Internship | Açores, Aveiro, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485388914) |
-| **iCapital** | UiPath - RPA Developer (Python) - Associate · Entry level | Lisbon, Lisbon, Portugal | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472177008) |
-| **Diskuto** | AI Engineering Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504711344) |
-| **Arm** | 2027 Master Thesis Projects in ML Hardware Verification Lund · PFE | Lund, Skåne County, Sweden | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481677607) |
-| **Caleffi SpA** | Junior software engineer · Entry level | Viadana, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506643432) |
-| **TeamSystem** | Junior Full-stack Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478874313) |
-| **Saipem** | HSE Digital &amp; AI STAGE - FANO · Internship | Fano, Marche, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474777483) |
-| **Neulabs** | Business analyst - Strategy, Analytics &amp; Growth (stage) · Internship | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498873111) |
-| **NTT DATA Europe &amp; Latam** | New Graduate - Network Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443277475) |
-| **Digi-Tell-Co** | Data analyst Intern · Internship | Egypt | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719997) |
-| **Flashing Lites Studios** | AI Creative Intern — FLAI Campus, Dreamers 1 · Internship | Johannesburg Metropolitan Area, South Africa | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504737188) |
-| **Lesaka Technologies Inc.** | Junior Data Engineer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438872943) |
-| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455467747) |
-| **India's Future Investors - Money Entertainment Reality Show** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297240) |
-| **AI Startup Impact** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505504642) |
-| **College KakshA** | MERN Stack Developer Intern \| MongoDB \| Express.js \| React.js \| Node.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518359) |
-| **Deckoviz Space Labs** | React Native Mobile Developer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504707126) |
+| **Kpler** | Product Analyst Intern – Price &amp; Transaction · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661) |
+| **Lemlist** | BDR intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06) |
+| **Palantir** | Deployment Strategist, Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) |
+| **Palantir** | Deployment Strategist, Internship - US Government · Internship | Honolulu, HI | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) |
+| **Palantir** | Deployment Strategist, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8) |
+| **Palantir** | Deployment Strategist, New Grad - Intel, US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5d8286d6-992a-404b-94af-99c173d40299) |
+| **Palantir** | Finance Operator Intern · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) |
+| **Palantir** | Forward Deployed Infrastructure Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) |
+| **Palantir** | Forward Deployed Software Engineer, Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - Commercial · Internship | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - France · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - UK Government · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - US Government · Internship | Honolulu, HI | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - US Government · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - US Government · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2) |
+| **Palantir** | Forward Deployed Software Engineer, Internship - Warp Speed · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Poland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) |
+| **Palantir** | Information Security Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
+| **Palantir** | Meritocracy Fellowship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3) |
+| **Palantir** | Product Designer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) |
+| **Palantir** | Product Designer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) |
+| **Palantir** | Product Designer, Internship - US Government · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) |
+| **Palantir** | Product Designer, Internship - US Government · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) |
+| **Palantir** | Product Designer, Internship - US Government · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) |
+| **Palantir** | Product Designer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e) |
+| **Palantir** | Product Designer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76161763-bafa-4ebb-a2ce-2a25e315b7d7) |
+| **Palantir** | Product Designer, New Grad - US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65) |
+| **Palantir** | Product Designer, New Grad - US Government · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) |
+| **Palantir** | Product Designer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) |
+| **Palantir** | Software Engineer, Internship · Internship | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) |
+| **Palantir** | Software Engineer, Internship · Internship | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) |
+| **Palantir** | Software Engineer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) |
+| **Palantir** | Software Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) |
+| **Palantir** | Software Engineer, Internship · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) |
+| **Palantir** | Software Engineer, Internship · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) |
+| **Palantir** | Software Engineer, Internship - Connectivity Platform and Product · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
+| **Palantir** | Software Engineer, Internship - Connectivity Platform and Product · Internship | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) |
+| **Palantir** | Software Engineer, Internship - Data Connectors · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) |
+| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) |
+| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) |
+| **Palantir** | Software Engineer, Internship - Defense Tech · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) |
+| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) |
+| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) |
+| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) |
+| **Palantir** | Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) |
+| **Palantir** | Software Engineer, Internship - Production Infrastructure · Internship | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
+| **Palantir** | Software Engineer, Internship - Query Engines · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) |
+| **Palantir** | Software Engineer, Internship - Query Engines · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
+| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) |
+| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
+| **Palantir** | Software Engineer, New Grad · Entry level | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e) |
+| **Palantir** | Software Engineer, New Grad · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) |
+| **Palantir** | Software Engineer, New Grad · Entry level | Denver, CO | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29) |
+| **Palantir** | Software Engineer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79) |
+| **Palantir** | Software Engineer, New Grad - Defense · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d) |
+| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) |
+| **Palantir** | Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
+| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-37.md)   ·   38 / 99   ·   [Next](all-39.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-37.md)   ·   38 / 109   ·   [Next](all-39.md)

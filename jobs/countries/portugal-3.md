@@ -1,11 +1,41 @@
 # Portugal
 
-215 listings   ·   Updated 31 December 2026
+203 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Portugal)   ·   [Previous](portugal-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433212980) |
+| **Nimber** | Junior Network &amp; Phyton Developer · Entry level | Lisbon, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500723407) |
+| **Grupo Rumos** | Junior Java Backend · Entry level | Lisbon, Lisbon, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501843455) |
+| **Aubay Portugal** | Junior Cloud Developer · Entry level | Porto, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502680362) |
+| **Findmore Consulting, S.A.** | Junior Data Platform Engineer · Entry level | Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501476486) |
+| **JTA: The Data Scientists** | Junior Data Engineer · Entry level | Porto, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502626753) |
+| **GRiT Solutions** | Junior ETL Developer - Pentaho Data Integration · Entry level | Lisbon, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501462851) |
+| **Aubay Portugal** | Cloud Academy - IT Graduates &amp; Junior Professionals · Entry level | Porto Metropolitan Area, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502686007) |
+| **Revolut** | Graduate Programme 2027: Information Security Engineer (Appsec) · Graduate program | Porto, Porto, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433231287) |
+| **GRiT Solutions** | Junior Cybersecurity Consultant - GRC · Entry level | Oeiras, Lisbon, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501468801) |
+| **GRiT Solutions** | Junior Cybersecurity Consultant · Entry level | Lisbon, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501803187) |
+| **VikingCloud** | Associate Qualified Security Assessor · Entry level | Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501482963) |
+| **Claranet Portugal** | Process Excellence &amp; AI Automation Trainee (Porto / Lisbon) · Entry level | Porto, Porto, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502151162) |
+| **Decskill** | Junior Data Analyst · Entry level | Lisbon, Portugal | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501192204) |
+| **Nimber** | Junior Network &amp; Python Developer · Entry level | Lisbon, Lisbon, Portugal | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501294232) |
+| **Euronext** | Business Intelligence /Data Analytics Engineer Trainee (IEFP) · Entry level | Porto, Porto, Portugal | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4439339106) |
+| **Natixis in Portugal** | Junior Developer (French speaker) \| BPCE-SI · Entry level | Lisboa, Lisbon, Portugal | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500305873) |
+| **Natixis in Portugal** | Junior Developer (French speaker) \| BPCE-SI · Entry level | Porto, Porto, Portugal | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500325173) |
+| **Match Profiler** | Junior Pentaho Data Integration Developer · Entry level | Lisbon, Portugal | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501989102) |
+| **PwC Portugal** | Junior Data Science &amp; AI Consultant · Entry level | Matosinhos, Porto, Portugal | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501985606) |
+| **Dellent** | Junior Frontend Developer (AI) · Entry level | Aveiro, Aveiro, Portugal | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500524265) |
+| **Dellent** | Junior Java Developer (AI) · Entry level | Aveiro, Aveiro, Portugal | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500521255) |
+| **Infineon Technologies** | Website Operations and Analytics Management Trainee (f/m/div) · Graduate program | Maia, Porto, Portugal | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501719106) |
+| **Clínica Médis** | Junior DevOps Engineer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501595646) |
+| **Mercedes-Benz.io** | Backend Engineer Internship (f/m/x) · Internship | Lisboa, Lisbon, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189248) |
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500157671) |
+| **Global Partner HR Solutions** | Junior Full Stack Engineer (m/f) · Entry level | Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501327765) |
+| **Dellent** | Junior Angular Frontend Developer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499770218) |
+| **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | Porto, Porto, Portugal | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500165198) |
+| **Crossjoin Solutions** | Junior DevOps Engineer · Entry level | Almada, Setúbal, Portugal | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499709326) |
 | **Claranet Portugal** | Junior Security Engineer Analyst (24x7) · Entry level | Porto, Porto, Portugal | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499692704) |
 | **Affinity** | Junior Java Developer · Entry level | Lisbon, Portugal | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246700) |
 | **Intermedia Intelligent Communications** | DevOps Engineer 1 (Infrastructure &amp; Deployment) · Entry level | Coimbra, Coimbra, Portugal | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497489232) |
@@ -29,17 +59,5 @@
 | **Samlino Group** | AI Value Creation Associate - Samlino Group · Entry level | Lisboa, Lisbon, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497688454) |
 | **OLX** | Junior Site Reliability Engineer · Entry level | Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497621868) |
 | **Hexa Consulting** | SOC Analyst \| Junior · Entry level | Porto, Portugal | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497620674) |
-| **Celfocus** | Application Security \| Curricular Internship · Internship | Lisbon, Lisbon, Portugal | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496296549) |
-| **Fikto** | Junior AI-First Full-Stack Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496327735) |
-| **Olisipo** | Junior Java Developer · Entry level | Aveiro, Portugal | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496354781) |
-| **Grupo Interpass** | Data Management &amp; Analytics Intern - €350 Por Mês - Tempo Parcial - Sem Experiência · Internship | Lisbon, Lisbon, Portugal | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496356192) |
-| **Siemens** | Think Tank and Business Excellence / AI Change Management Trainee (m/f/d) · Graduate program | Aveiro, Aveiro, Portugal | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461604041) |
-| **Revolut** | Internship Programme 2027: Technology Services Specialist (IT Systems Engineer) · Internship | Portugal | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461927669) |
-| **Adentis Portugal** | Junior ServiceNow Developer · Entry level | Lisbon, Portugal | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495602586) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495336339) |
-| **Revolut** | Internship Programme 2027: Technology Services Specialist (IT Systems Engineer) · Internship | Porto, Porto, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461929706) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Lisboa, Lisbon, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495325681) |
-| **Voodoo** | Product Data Analyst - Midcore &amp; Puzzle Games - Internship · Internship | Lisbon, Lisbon, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495833406) |
-| **TensorOps** | Junior Data Scientist · Entry level | Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495831575) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](portugal-2.md)   ·   3 / 3
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Portugal)   ·   [Previous](portugal-2.md)   ·   3 / 3

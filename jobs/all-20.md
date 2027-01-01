@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-19.md)   ·   20 / 99   ·   [Next](all-21.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-19.md)   ·   20 / 109   ·   [Next](all-21.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Egis Group** | Junior Project Controller · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168735999) |
-| **Egis Group** | Stage BAC+5 - Chargé de mission Qualité Environnementale du Bâtiment - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470952) |
-| **Egis Group** | Stagiaire - Contrôleur Interne Junior H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470412) |
-| **Egis Group** | Stage BAC+5 - Ingénieur Suivi de Travaux - H/F · Internship | Sainte-Marie, \[no name\], Reunion | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168471670) |
-| **Egis Group** | Stage BAC+3 - Maitrise d'œuvre travaux - Infrastructures et Aménagements Urbains - H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168469780) |
-| **Egis Group** | Stage BAC+5 - Infrastructures et Aménagement Urbain, Technique et écoconception – H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470099) |
-| **Egis Group** | Stagiaire en Fiscalité · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168268524) |
-| **Egis Group** | Stage - Coût du cycle de vie des systèmes de transport - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168240929) |
-| **Egis Group** | Técnico(a) de Obras Júnior · Entry level | Anápolis, GO, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167882839) |
-| **Egis Group** | Stage Ingénieur Qualité Nucléaire · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167846719) |
-| **Egis Group** | Stage Bac+5 - Etudes Amont en transports et mobilité - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167616979) |
-| **Egis Group** | Stage Biodiversité Faune - Sol · Internship | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167108642) |
-| **Egis Group** | Stage - Ingénieur d'étude maîtrise d’œuvre hydraulique urbaine - Lyon · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167105759) |
-| **Egis Group** | Stagiaire PFE Etudes et travaux fluviaux - spécialité ingénierie des digues fluviales H/F · PFE | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167001704) |
-| **Egis Group** | Stage Bac+5 - Maîtrise d'Œuvre d'Exécution - H/F · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166622079) |
-| **Egis Group** | Register Your Interest - Egis Graduate Programme 2027 · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166466159) |
-| **Egis Group** | Intern, Construction Inspector · Internship | Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166459679) |
-| **Egis Group** | Pre Graduate - Project Management / Emirati · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166123569) |
-| **Egis Group** | Stage Bac+5 - Ingénieur études de mobilités - H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165782939) |
-| **Egis Group** | Stage Bac+4/Bac+5 - Ingénieur OPC - H/F · Internship | Orly, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165781719) |
-| **Egis Group** | Stage BAC+5 - Etudes fonctionnelles et exploitation des transports - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165746899) |
-| **Egis Group** | Stage Analyste Compensation &amp; Benefits F/H · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165727190) |
-| **Egis Group** | Junior Intern Architect or Designer · Internship | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165060127) |
-| **Egis Group** | Stage Bac+5 - Assistant Chef de Projet - H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000165034930) |
-| **Egis Group** | Junior ATM Analyst · Entry level | Pasig, NCR, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164670589) |
-| **Egis Group** | Stage - Chargé de projets Innovation H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164581369) |
-| **Egis Group** | Intern, Transportation · Internship | Indianapolis, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164561510) |
-| **Egis Group** | Alternance - Ingénieur.e Maîtrise d'œuvre en hydraulique urbaine · Apprenticeship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164557080) |
-| **Egis Group** | Alternant - Ingénieur d’Études Traitement des Eaux H/F · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164556209) |
-| **Egis Group** | Internship / AI &amp; Automation Engineer – Innovation F/M · Internship | Guyancourt, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
-| **Egis Group** | Projetista Júnior - Engenharia civil \| Projetos Geotecnicos Infraestrutura viária (Curitiba-PR) · Entry level | Curitiba, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164370729) |
-| **Egis Group** | Engenheiro Civil Junior - Projetos de Geotecnia - Infraestrutura Viária (Curitiba-PR) · Entry level | Curitiba, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164370050) |
-| **Egis Group** | Contador Junior-Tesorería · Entry level | Mexico City, CDMX, Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164323949) |
-| **Egis Group** | Stage BAC+5 - Ingénieur Géotechnique – Terrassement d’infrastructure linéaire ferroviaire H/F · Internship | Seyssins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164259599) |
-| **Egis Group** | Mechanical Engineer Intern - Saudi National · Internship | Riyadh, Riyadh Province, Saudi Arabia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164237249) |
-| **Grab** | Intern \[GIP\] - Marketing Execution and Partnership · Internship | Pekanbaru, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169078709) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168675879) |
-| **Grab** | Intern \[GIP\] - Software Engineer, Android · Internship | Jakarta, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291669) |
-| **Grab** | Intern \[GIP\] - Marketing (Batam) · Internship | Batam, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291109) |
-| **Grab** | Intern \[GIP\]- Marketing &amp; Partnership Execution (Manado) · Internship | Manado, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168290879) |
-| **Grab** | Intern \[GIP\] - Marketing &amp; Partnership Execution (Balikpapan) · Internship | Balikpapan, , Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168137832) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774779) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774104) |
-| **Grab** | Intern, People Experience · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000164490899) |
-| **Grab** | Intern, Product Marketing (Dine Out) · Internship | Petaling Jaya, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000162465019) |
-| **Grab** | Intern, Product Support · Internship | Phnom Penh, , Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000161037244) |
-| **Lesaffre** | Stage - Scientist · Internship | Desio, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168886199) |
-| **Lesaffre** | Data Assessment &amp; Governance Internship in Product Compliance Department (6 months starting from February / March 2027) - M/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168244515) |
-| **Lesaffre** | STAGE MARKETING DE 3 à 6 MOIS - MAISONS-ALFORT · Internship | Maisons-Alfort, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000168201359) |
-| **Lesaffre** | Stage R&amp;D (3 mois à partir de février 2026) – H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167728779) |
-| **Lesaffre** | Stage : Assistant Qualité (H/F) - 4 à 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000167273175) |
-| **Lesaffre** | Automated Benchmarking of a DIA Proteomics Pipeline \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000166439159) |
-| **Lesaffre** | Junior Accountant · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165931654) |
-| **Lesaffre** | STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000165772899) |
-| **Lesaffre** | Chargé(e) de missions RH Talent Management – stage 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164749469) |
-| **Lesaffre** | Stage R&amp;D - Développement de méthodes de caractérisation de probiotiques (6 mois à partir de février / mars 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000164253709) |
-| **Lesaffre** | BOOST Internship Program (Ceyhan) · Internship | Ceyhan, Adana, Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000163973819) |
-| **Lesaffre** | Junior Network Engineer (M/W) (V.I.E Contract) · Entry level | Headland, AL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000163237050) |
-| **Lesaffre** | INSTRUCTIONAL DESIGN INTERNSHIP (M/F) 6 months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161523689) |
-| **Lesaffre** | CRM &amp; Lesaffre &amp; Me Internship (6 months) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000161515768) |
-| **Lesaffre** | Stage Qualification composé agro-alimentaire (6 mois) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000160257549) |
-| **Lesaffre** | Stage Recherche en biologie cellulaire (6 mois à partir de janvier 2027) - H/F · Internship | Seysses, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000159692176) |
-| **Lesaffre** | Stage Ingénieur – Sécurité industrielle, consignation &amp; performance maintenance – F/H · Internship | Loches, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000158748689) |
-| **Lesaffre** | Genome-Scale Metabolic Modelling of Industrial Microbes \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000157867139) |
-| **Lesaffre** | Stage - Chargé(e) de Mission Marketing (H/F) · Internship | Beaucouzé, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154418500) |
-| **Lesaffre** | Internship - Strategy and M&amp;A Analyst (6 months starting January 2027) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154051230) |
-| **Lesaffre** | STAGE ASSISTANT CHEF DE PRODUITS/MARQUES (H/F) - 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000153797629) |
-| **Lesaffre** | Stagiaire R&amp;D - Caractérisation fonctionnelle de parois et extraits de levures - 6 mois (H/F) · Internship | Marquette-lez-Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000152858282) |
-| **Lesaffre** | Stage Recherche en Immunologie du porc (6 mois à partir de janvier/février 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000151910000) |
-| **Lesaffre** | Alternance Chargé(e) de Produit Marketing – Santé Globale (F/H) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000149061799) |
-| **Lesaffre** | Data Analyst Internship (M/F) - 6 Months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
-| **Lesaffre** | Stagiaire en Marketing · Internship | Khemis El-Khechna, Boumerdès Province, Algeria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133323939) |
-| **Lesaffre** | Health &amp; Safety Digitalization Intern – NextGen Talent Internship Program 2026 · Internship | El Sheikh Zayed City, Giza Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133220428) |
-| **Lesaffre** | Electromechanical Engineering Intern - Equipment Data Management · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133184393) |
-| **Lesaffre** | Lean Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031778) |
-| **Lesaffre** | Human Resources Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031678) |
-| **Lesaffre** | BOOST 2.0 for Baking Center · Internship | Istanbul, İstanbul, Turkey | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000121220387) |
-| **Lesaffre** | BOOST Internship Program (Amasya) · Internship | Amasya, Amasya, Turkey | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000037604026) |
-| **NielsenIQ** | Estagiário de Employee Experience · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168768079) |
-| **NielsenIQ** | Junior, CS Insights Analytics · Entry level | Lisbon, 11, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168315099) |
-| **NielsenIQ** | Junior Customer Success Consultant (with Dutch Language) · Entry level | AMSTELVEEN, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168258982) |
-| **NielsenIQ** | Junior Market Data Operations Analyst · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168232197) |
-| **NielsenIQ** | NIQ Early Career Program: Internship - Retail Vertical Analytic Consultant (6 to 12 months) · Internship | Lisbon, Avenida Fontes Pereira de Melo 32, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167823399) |
-| **NielsenIQ** | Estágio em Inteligência de Mercado · Internship | Rio de Janeiro, RJ, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167760751) |
-| **NielsenIQ** | Junior Customer Service Associate, Data Analysis · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000166219559) |
-| **NielsenIQ** | Intern - Operations · Internship | Mexico City, CDMX, Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000163928175) |
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161496269) |
-| **NielsenIQ** | Aprendiz · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161082329) |
-| **NielsenIQ** | Estágio em Processos Comerciais · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161077260) |
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (French and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096295) |
+| **ASTRI - Hong Kong Applied Science and Technology Research Institute** | ASTRI Summer Internship Programme 2027 · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504964062) |
+| **JD.COM** | JD Young Process Optimization Internship · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580516) |
+| **targetjobs UK** | First Derivative Graduate Programme · Graduate program | Newry, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505248523) |
+| **Skyhigh Security** | Undergraduate Intern - Technical · Internship | Aylesbury, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505043324) |
+| **Microsoft** | Research Internship - Robotics and Control · Internship | Cambridge, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506362212) |
+| **iPartner Consulting** | Entry Level AWS / Azure Cloud Engineer · Entry level | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505817095) |
+| **Teads** | Join our Software Engineer Intern &amp; Assistant Network · Internship | Montpellier, Occitanie, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015882) |
+| **Thales** | STAGE – Ingénieur DevOps - Architecture microservice pour l’observabilité F/H · Internship | Brest, Brittany, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482748284) |
+| **Thales** | Stage : Automatisation de l'installation des outils d'ingéniérie F/H · Internship | La Ciotat, Provence-Alpes-Côte D'Azur, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482870467) |
+| **CHANEL** | Stage – Ingénieur DevSecops / Monitoring - Corporate - Janvier 2027 - H/F/X · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454747690) |
+| **NAVAL GROUP** | STAGE – Ingénieur DevSecOps pour les systèmes de navigation - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479424700) |
+| **Almond** | Stage - Ingénieur Réseaux &amp; Systèmes H/F · Internship | Sèvres, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505005963) |
+| **FERCHAU** | (Junior) Softwareentwickler C# / .Net (m/w/d) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438581367) |
+| **ResolveOps** | Junior Software Developer, Integrations · Entry level | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505839722) |
+| **CARIAD** | Internship - App Store &amp; Companion App Development (m/f/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488510437) |
+| **Emerson** | Internship: High-Performance Data Movement for 6G Wireless Systems · Internship | Dresden, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498527888) |
+| **MB Energy** | Working Student (m/w/d) Data Engineering &amp; DevOps · Working student | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506821754) |
+| **CHAPTERS Group AG** | AI Platform Working Student (German speaking) · Working student | Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504713056) |
+| **revel8** | Working Student Software Engineering (all genders) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453073916) |
+| **TRUMPF** | Praktikum Implementierung von SW-Serienstand-Tests für Werkzeugmaschinen (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473994073) |
+| **adesso SE** | Werkstudent/-in Microsoft Cloud - Azure &amp; Office 365 (all genders) · Working student | Essen, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472561819) |
+| **The Trainee Company** | Junior GIS/GEO Ontwikkelaar · Entry level | Assen, Drenthe, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506829018) |
+| **SOQUIBAT** | Chargé(e) RH Junior · Entry level | Tunisia | 2026-12-29 | [Keejob ↗](https://www.keejob.com/offres-emploi/250466/charg%C3%A9e-rh-junior) |
+| **Analog Devices** | Software Tools Engineering Intern · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478911340) |
+| **GE Vernova** | Software Engineering Intern · Internship | Cambridge, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489806261) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418822848) |
+| **Intuit** | Graduate Software Engineer 1 · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489351332) |
+| **targetjobs UK** | Graduate Applied AI Engineer · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505532780) |
+| **Akeneo** | Associate Software Engineer (CEQ) · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803053) |
+| **targetjobs UK** | Summer Internship Programme (Actuarial) · Internship | Worcestershire, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554069) |
+| **Why Hiring** | Junior Data Scientist · Entry level | United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504783290) |
+| **IMC Trading** | Graduate Deep Learning Researcher - London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4436237642) |
+| **THE·TEAM** | Junior Data Analyst · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506676605) |
+| **hyperexponential** | People Operations Associate (AI and Automation) · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473806220) |
+| **Infosys** | Associate Consultant - Azure Cloud Network Services - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504792789) |
+| **targetjobs UK** | Graduate - Cyber Security · Entry level | Gatwick, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554057) |
+| **Betclic Group** | Stage - Software Engineer Flutter F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482846765) |
+| **Thales** | STAGE - Ingénieur développement logiciel Java / Java Swing - F/H · Internship | Massy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474358857) |
+| **Groupe BPCE** | Stage - 6 mois - Développeur web (Front et Back) F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504797734) |
+| **Criteo** | Software Engineer Intern - Front-End or Fullstack · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4390813722) |
+| **Dassault Systèmes** | STAGE - Ingénieur.e C++ - Développement d'Assistants IA (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465843275) |
+| **Dassault Systèmes** | STAGE – Développeur Full Stack – Refonte d’une plateforme de services clients (F/H) · Internship | Plouzané, Brittany, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465872923) |
+| **SAP** | Stage: Ingénieur Logiciel Cloud / Agentic AI F/H · Internship | Mougins, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473344907) |
+| **Atos** | Développeur PHP full stack - Stage - F/H · Internship | Metz, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473141707) |
+| **ArianeGroup** | STAGE- Ingénieure / Ingénieur Développement d’un Support Package pour la programmation d'un calculateur embarqué · Internship | Les Mureaux, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482933022) |
+| **Siemens Digital Industries Software** | Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481382311) |
+| **Stellantis** | Stage : Programmeur des gammes de téléchargement, télécodage et test des futurs véhicules en projet · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472615577) |
+| **Stellantis** | STAGE : Purchasing Data Scientist – AI · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472941662) |
+| **La Banque Postale** | Stage - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484450129) |
+| **Euro Information Developpements / EID** | Stagiaire école (F/H) - Machine Learning et détection de la fraude à la carte bancaire · Internship | Nantes, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473348744) |
+| **Betclic Group** | Stage - Data Analytics F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482761697) |
+| **InterDigital, Inc.** | Intern, Deep Learning for Perceptual and Color-Aware Energy-Efficient Images · Internship | Greater Rennes Metropolitan Area, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482763192) |
+| **OPmobility** | STAGE - Ingénieur Validation : Intelligence Artificielle (H/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472199342) |
+| **La Banque Postale** | Stage - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484988466) |
+| **CEA** | Stage BAC+5 Matériaux et traitement du signal/ IA H/F · Internship | Saclay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489579640) |
+| **BPCE Solutions informatiques** | STAGE - Développeur BI F/H - NANTES · Internship | Saint-Herblain, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481062094) |
+| **Dassault Systèmes** | STAGE - Ingénieur IA – Reconnaissance 3D par similitude de graphes (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466348182) |
+| **Thales** | STAGE – Ingénieur en développement et démonstration d’une IA de confiance pour drones (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490775362) |
+| **Siemens Digital Industries Software** | Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481376618) |
+| **Stellantis** | Stage : Intelligence artificielle, automatisation et développement de "use cases" · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472948450) |
+| **Thales** | STAGE SEPTEMBRE 2027 - Ingénieur - Développement d’une IA de détection de défauts par analyse Rayons X - F/H · Internship | Valence, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483119896) |
+| **MBDA** | Stage Ingénierie Système : Développement de solutions IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474773305) |
+| **GE HealthCare** | Stage: Conception et déploiement d’un assistant IA d’ingénierie · Internship | Buc, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491260837) |
+| **Atos** | Ingénieur IA &amp; DevSecOps - Stage - F/H · Internship | Strasbourg, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473148473) |
+| **BNP Paribas Real Estate** | Stagiaire en cybersécurité (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000221) |
+| **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
+| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461575934) |
+| **Thales** | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474726926) |
+| **Wavestone** | Stage de fin d'études - Consultant·e Cybersécurité - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4413152121) |
+| **Christian Dior Couture** | Stage – Assistant Chef de projet Cybersécurité, Gouvernance &amp; Intelligence Artificielle Europe H/F · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506689033) |
+| **Thales** | STAGE - Développement d'outils de pentest F/H · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482872224) |
+| **ZEITGEIST LABS** | Full-Stack Software Engineer (Intern) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743469) |
+| **Databricks** | Software Engineering Intern (2027 Start) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
+| **Materion Corporation** | Softwareentwicklung - Studentische Hilfskraft/ Praktikant/ Abschlussarbeit · PFE | Jena, Thuringia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499243502) |
+| **Enpal** | Intern – Automation, AI &amp; Data Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816078) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-19.md)   ·   20 / 99   ·   [Next](all-21.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-19.md)   ·   20 / 109   ·   [Next](all-21.md)

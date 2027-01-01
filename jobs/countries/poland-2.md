@@ -1,11 +1,26 @@
 # Poland
 
-253 listings   ·   Updated 31 December 2026
+225 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Poland)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Italian and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096729) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159095560) |
+| **Bosch Group** | Płatny Staż w dziale Service Desk (f/m) · Internship | Łódź, województwo łódzkie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
+| **Bosch Group** | Płatny staż w dziale IT - Wsparcie w obszarze CAX/PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168594549) |
+| **Bosch Group** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
+| **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
+| **Bosch Group** | Paid Internship in AI Application Team (f/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
+| **JYSK** | Junior Accounting Controller · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168714599) |
+| **JYSK** | Junior Accountant – Goods Settlements (AP) · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168219969) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Poland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) |
+| **DXC Technology** | Junior Java Developer with German · Entry level | Wroclaw Metropolitan Area, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463517659) |
+| **Tieto** | Junior Software Engineer, C- Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482436767) |
+| **Visa** | Consulting &amp; Analytics Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490399161) |
+| **LSEG** | Associate Data Scientist · Entry level | Gdynia, Pomorskie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472546518) |
+| **IBM** | Associate Security Specialist - Infrastructure Security · Entry level | Wroclaw Metropolitan Area, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443282934) |
 | **Hitachi Energy** | Junior Office Infrastructure Support and Access Control Specialist · Entry level | Cracow Metropolitan Area, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498221493) |
 | **EngRadar** | Software Engineer Intern - Warsaw Security · Internship | Warsaw, Mazowieckie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506185795) |
 | **Snowflake** | Software Engineering Intern – Data Ingestion &amp; Platform Infrastructure (Warsaw, Summer 2027) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489978909) |
@@ -66,35 +81,5 @@
 | **Intel** | System Software Engineering Intern · Internship | Gdańsk, Pomorskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494024008) |
 | **QIAGEN** | (Associate) Specialist, Data Analyst &amp; Analytics Engineering · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454305026) |
 | **Phoenix Contact** | Internship C# Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494700011) |
-| **Phoenix Contact** | Internship AI Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494384692) |
-| **Motorola Solutions** | Intern Frontend Developer · Internship | Cracow, Małopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503068469) |
-| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433220754) |
-| **Software Mind** | Junior Fullstack Engineer (Java and React) · Entry level | Cracow, Małopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501181812) |
-| **Phoenix Contact** | Internship BI Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502126003) |
-| **Phoenix Contact** | Internship SQL Datawarehouse Developer (f/m) · Internship | Wielkopolskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494390575) |
-| **Brilliance.com** | AI Solutions Associate · Entry level | Gdynia, Pomorskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501170495) |
-| **Revolut** | Graduate Programme 2027: Information Security Engineer (Appsec) · Graduate program | Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433218761) |
-| **Motorola Solutions** | Intern Software Developer (React/JS) · Internship | Cracow, Małopolskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501976990) |
-| **Snowflake** | Applied AI Intern - Warsaw 2027 · Internship | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502219170) |
-| **Accenture Poland** | AI/MLOps Internship Program (She/He/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500961150) |
-| **Tieto** | Junior Software Engineer, C- Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431700911) |
-| **Phoenix Contact** | Junior Software Engineer (f/m) · Entry level | Wielkopolskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500986088) |
-| **Nord Security** | Data Scientist \| Junior-Mid\| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502250651) |
-| **Saily** | Data Scientist \| Junior-Mid \| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502246684) |
-| **British Council** | Associate Data Engineer · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499989735) |
-| **Hitachi Energy** | Internship - Office Infrastructure Support · Internship | Cracow Metropolitan Area, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501964040) |
-| **Jacobs** | Junior Security Operations Center Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501999755) |
-| **Tieto** | Junior Software Engineer - C, Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438470864) |
-| **Accuris** | Associate 5, Software Development · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4421137719) |
-| **Asana** | Software Engineer Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499519005) |
-| **Allegro** | Software Engineer 1 (Java/Kotlin) - Allegro Ads (maternity cover) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501315940) |
-| **Tieto** | Junior/Regular Software Engineer, Troubleshooter 5G - Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484493371) |
-| **NVIDIA** | Deep Learning Algorithm Engineering Intern - 2027 · Internship | Warsaw, Mazowieckie, Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499795958) |
-| **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500154739) |
-| **InsERT** | Junior Java Developer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501342131) |
-| **NVIDIA** | Deep Learning Algorithm Engineering Intern - 2027 · Internship | Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500106666) |
-| **ADAPTOVATE** | Associate Consultant – AI &amp; Transformation \| Warsaw · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498703940) |
-| **EY** | Junior Cloud Engineer/DevOps · Entry level | Katowice, Śląskie, Poland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500507193) |
-| **Amazon** | 2027 Software Dev Engineer Intern - Poland · Internship | Gdansk Metropolitan Area, Poland | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470484559) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Poland)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)

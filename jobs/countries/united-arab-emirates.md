@@ -1,8 +1,8 @@
 # United Arab Emirates
 
-128 listings   ·   Updated 31 December 2026
+120 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+Arab+Emirates)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -81,20 +81,5 @@
 | **Brevan Howard** | 2027 Summer Internship Program - AI &amp; Quantitative Analyst, Abu Dhabi · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469922500) |
 | **CFTE - Centre for Finance, Technology and Entrepreneurship** | Artificial Intelligence Intern · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501148232) |
 | **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433233279) |
-| **Mdtresy Medical Travel Pvt Ltd** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502123812) |
-| **MedTourEasy Jaipur** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502115183) |
-| **MedTourEasy Ghaziabad** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501119404) |
-| **New York University Abu Dhabi** | Junior Research Scientist in the Center for Interdisciplinary Data Science and Artificial Intelligence (CIDSAI) - Dr. Pierre Youssef · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442079356) |
-| **MedTourEasy Abu Dhabi** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497939633) |
-| **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501278280) |
-| **DP World** | Business Analytics &amp; PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953622) |
-| **MedTourEasy Dwarka** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499961387) |
-| **MedTourEasy Punjab** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499957053) |
-| **MedTourEasy Singapore** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500300294) |
-| **MedTourEasy AP** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501237411) |
-| **MedTourEasy Navi Mumbai** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499554695) |
-| **MedTourEasy Singapore** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499551523) |
-| **Revolut** | Internship Programme 2027: Information Security Engineer (Operations) · Internship | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500159553) |
-| **Crewlia** | Software Engineer, New Grad (Remote) · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501314496) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+Arab+Emirates)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)

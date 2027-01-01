@@ -1,100 +1,85 @@
 # Internship
 
-5,059 listings   ·   Updated 31 December 2026
+4,651 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-17.md)   ·   18 / 57   ·   [Next](internship-19.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 63   ·   [Next](internship-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
-| **Sierra** | Software Engineer Intern, Agent (London 2027) · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
-| **Vanta** | Account Executive, Early Stage - DACH · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2) |
-| **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
-| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
-| **Wayve** | Intern, FORGE · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) |
-| **Wayve** | Intern, Spatial AI · Internship | Office - Sunnyvale USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) |
-| **Asana** | Software Engineer Intern · Internship | Vancouver, BC | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| **Asana** | Software Engineer Intern · Internship | Reykjavík | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |
-| **Asana** | Software Engineer Intern · Internship | Warsaw | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
-| **DataCamp** | Social Media Growth Intern (Part-time) · Internship | Leuven, Belgium | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/datacamp/jobs/8462566) |
-| **Epic Games** | AI Programmer Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) |
-| **Epic Games** | Level Design Intern · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6148799004?gh_jid=6148799004) |
-| **Epic Games** | Machine Learning Intern · Internship | BLANK,BLANK,Multiple Locations | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) |
-| **Epic Games** | Machine Learning Intern · Internship | Montreal,Quebec,Canada | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
-| **Epic Games** | Machine Learning Intern · Internship | London,England,United Kingdom | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004) |
-| **Epic Games** | Player Marketing Intern (MBA) · Internship | Cary,North Carolina,United States | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004) |
-| **HelloFresh** | Delivery Operations Business Analyst Intern France et Benelux(M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/7741137?gh_jid=7741137) |
-| **HelloFresh** | Legal &amp; Compliance Intern (f/m/x) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8230615?gh_jid=8230615) |
-| **HelloFresh** | Marketing Internships (f/m/x) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8331372?gh_jid=8331372) |
-| **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
-| **Roblox** | \[2027\] Analytics Data Product Intern · Internship | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
-| **Roblox** | \[Summer 2027 Canada\] Software Engineer Intern, Engine · Internship | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
-| **Rubrik Job Board** | Product Growth Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
-| **Rubrik Job Board** | Product Management Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
-| **Rubrik Job Board** | Product Management Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
-| **Rubrik Job Board** | Product Management Intern (Identity Resilience), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
-| **Rubrik Job Board** | Product Management Operations Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) |
-| **Rubrik Job Board** | Product Management Strategy Intern (MBA), Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
-| **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 · Internship | Austin, TX | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
-| **Rubrik Job Board** | Sales Engineering Intern (London), Summer 2027 · Internship | London, England, UK | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223) |
-| **Rubrik Job Board** | Software Engineer (CPD) - Winter Intern · Internship | Bangalore | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) |
-| **Rubrik Job Board** | Software Engineering Intern, Summer 2027 · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
-| **Waymo** | 2027 Summer Intern, MBA, Operations Planning · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8165014) |
-| **Waymo** | 2027 Summer Intern, MBA, Salesforce Product Owner · Internship | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8198582) |
-| **Waymo** | 2027 Summer Intern, MBA, Strategic Finance · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8197014) |
-| **Samsara** | Software Engineering Internship - London · Internship | London - UK2 | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
-| **Avery Dennison** | Stage Qualité - Champ-sur-Drac - 3 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168757285) |
-| **Avery Dennison** | Aprendiz de Soporte Técnico · Internship | Medellín, Antioquia, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167943049) |
-| **Avery Dennison** | Internship: Financial Controlling · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167822689) |
-| **Avery Dennison** | Internship: Product Stewardship/Compliance · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167217289) |
-| **Avery Dennison** | Stage Qualité - 1 à 3 mois (H/F) · Internship | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167098459) |
-| **Avery Dennison** | Stage EHS - 4 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000162112719) |
-| **Avery Dennison** | Stage Amélioration Continue - 6 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000161739750) |
-| **Avery Dennison** | Sales Excellence Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000156046639) |
-| **Avery Dennison** | Stage Ingénieur.e Innovation EHS – Cartographie Dynamique &amp; Micro-Learning · Internship | Rodange, , Luxembourg | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000155175209) |
-| **Avery Dennison** | Sales Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000150153603) |
-| **Avery Dennison** | RFID New Product Development Engineering Intern Summer 2027 · Internship | Fletcher, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000149895029) |
-| **Avery Dennison** | Stage - Ingénieur Amélioration Continue (H/F) · Internship | Rodange, , Luxembourg | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000149860125) |
-| **Avery Dennison** | Procurement Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000148867065) |
-| **Avery Dennison** | Environmental Health &amp; Safety Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000146051469) |
-| **Avery Dennison** | Operations Apprentice · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000144234730) |
-| **Avery Dennison** | Environmental Health &amp; Safety Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000143915149) |
-| **CapTech Consulting** | Consulting Internship: UX/Product Design (Summer 2027) · Internship | Richmond, VA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656) |
-| **Devoteam** | Stage de fin d’études – Consultant.e Hyperautomation / RPA Engineer · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167636979) |
-| **Devoteam** | Becario Managed Services · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167621759) |
-| **Devoteam** | Alternance — Ingénieur Delivery / Avant-Vente Agentic Workplace Transformation (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000166467219) |
-| **Devoteam** | Business Development Intern · Internship | Stockholm, Stockholms län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000166235449) |
-| **Devoteam** | Consultant en Transformation Digitale - Stage de fin d’études (H/F) · PFE | Levallois-Perret, Île-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165085519) |
-| **Devoteam** | Stage – Consultant ServiceNow H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165008369) |
-| **Devoteam** | Stage - Consultant ServiceNow &amp; Agents IA H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000164787289) |
-| **Devoteam** | Creative Marketing Intern · Internship | Stockholm, Stockholms län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000161741902) |
-| **Devoteam** | Human Resources Trainee · Internship | Lisboa, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000161121719) |
-| **Devoteam** | Becari@ Atlassian Consultant · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000159421154) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000156280695) |
-| **Devoteam** | Stage – Développeur Web (ServiceNow) F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000154641809) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150700010) |
-| **Devoteam** | Stage – Consultant technique ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150424089) |
-| **Devoteam** | Stage – ingénieur conseil en processus H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150337609) |
-| **Experian** | Software Engineering Intern · Internship | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161988609) |
-| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168804152) |
-| **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168805240) |
-| **KOSTAL Group** | Practicante de Ingenieria Industrial - Area de Compras · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167711319) |
-| **KOSTAL Group** | Abschlussarbeit mit vorgeschaltetem Praktikum im Bereich "Entwicklung smarter Konzepte für Montage- und Prüfanlagen" · PFE | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167102599) |
-| **KOSTAL Group** | Practicante de Nuevos Proyectos Logisticos · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167033199) |
-| **KOSTAL Group** | Estagiário em Qualidade de Fornecedores · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165243564) |
-| **KOSTAL Group** | Estagiário de Logística · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165116259) |
-| **KOSTAL Group** | Finance Trainee (Accounts Receivable) · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000164772155) |
-| **KOSTAL Group** | Practicante de Seguridad e Higiene · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163920600) |
-| **KOSTAL Group** | Student Program Departamento Compras (all genders) · Internship | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163656119) |
-| **KOSTAL Group** | Estagiário de Controladoria · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139779) |
-| **KOSTAL Group** | Estagiário de Manufatura · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139679) |
-| **KOSTAL Group** | Estagiário de Qualidade - SGQ (Sistema de Gestão da Qualidade) · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139509) |
-| **KOSTAL Group** | Estagiário de Qualidade - AQA (Advanced Quality Assurance) · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000161139419) |
-| **KOSTAL Group** | PRACTICANTE LEAN MANUFACTURING - TPM (Mantenimiento Productivo Total) · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000156047599) |
-| **KOSTAL Group** | Schülerpraktikant (m/w/d/kA) · Internship | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000044641706) |
-| **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 · Internship | Moscavide, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
-| **Natixis in Portugal** | Support Functions Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259) |
+| **SQLI** | Stage de pré-embauche – Développeur Fullstack Java/Angular F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000164575119) |
+| **SQLI** | Stage International finance business partner &amp; performance manager (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000159894813) |
+| **SQLI** | Stage - Talent Acquisition Specialist / sourcer (H/F) · Internship | Lausanne, VD, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158450010) |
+| **SQLI** | Stage Communication &amp; change project manager · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158101539) |
+| **Thales** | THALES DEFENCE TALENT PROGRAMME 2019/20 · Internship | Leganés, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690614888) |
+| **Thales** | THALES RAILWAY TALENT PROGRAMME 2019/20 · Internship | Madrid, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690613683) |
+| **Alan** | CEO Founder Associate - Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/9c4eb7ab-2297-4981-ac31-ef57a349f9c9) |
+| **Alan** | General Secretary Associate intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/142ad7db-6962-43d9-90f7-b69f0b66261f) |
+| **Alan** | CTO Founder Associate - internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16) |
+| **Alan** | Security Associate - Internship · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/a725479a-de87-45d9-afe6-e3273dc6d704) |
+| **BlaBlaCar** | Paid Acquisition Intern (Western Europe) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9) |
+| **BlaBlaCar** | Stagiaire Communication &amp; Marketing (6 mois) - Paris, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/517fe4e3-2611-4fed-933c-ef0455b46aad) |
+| **Match Group** | Android Engineer Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d) |
+| **Match Group** | Backend Engineer Intern · Internship | Palo Alto, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3) |
+| **Match Group** | Data Science Internship · Internship | Ghent, Belgium | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/72a9642b-a289-4c49-bc9b-53880c1dc870) |
+| **Match Group** | Data Scientist Intern · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) |
+| **Match Group** | iOS Engineer Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef) |
+| **Match Group** | Machine Learning Engineer Intern · Internship | Palo Alto, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) |
+| **Match Group** | Product Design Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/dff2b57b-17a7-4ac7-b193-1ca6f143cfc2) |
+| **Match Group** | Product Design Internship · Internship | Ghent, Belgium | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/de73e4f5-36d3-4b32-9474-e063aa5f585d) |
+| **Match Group** | Product Internship · Internship | Ghent, Belgium | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1) |
+| **Match Group** | Product Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) |
+| **Match Group** | Social Marketing Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) |
+| **Match Group** | Social Media Marketing Intern - EMEA · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a) |
+| **Match Group** | Technical Program Management Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) |
+| **Match Group** | User Experience Research Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) |
+| **AppLovin** | Creator Operations Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
+| **AppLovin** | Platform Partnerships Intern · Internship | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006) |
+| **Coinbase** | Accounting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
+| **Coinbase** | Forward Deployed Engineer Intern (HR Technology) · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
+| **Coinbase** | Internal Audit Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
+| **Coinbase** | Machine Learning Engineer Intern · Internship | Hybrid - San Francisco, CA | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
+| **Coinbase** | Payment Risk Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
+| **Coinbase** | Policy Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
+| **Coinbase** | Security Engineer Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
+| **Coinbase** | Strategic Sourcing Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
+| **Coinbase** | Tax Information Reporting Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
+| **Databricks** | Data Science Intern (2027 Start) · Internship | Mountain View, California; San Francisco, California | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
+| **Databricks** | Product Design Intern (2027 Start) · Internship | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) |
+| **Databricks** | Product Management Intern (2027) - Amsterdam · Internship | Amsterdam, Netherlands | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) |
+| **Databricks** | Product Management Intern (2027) - Belgrade · Internship | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
+| **Databricks** | Product Management Intern (2027) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) |
+| **Databricks** | Software Engineering Intern (2027) · Internship | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
+| **Databricks** | Software Engineering Intern (2027 Start) - Aarhus · Internship | Aarhus, Denmark | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002) |
+| **Databricks** | Software Engineering Intern (2027 Start) - Belgrade · Internship | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) |
+| **Deliveroo** | Local Marketing Intern · Internship | Brussels, Belgium | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8236293) |
+| **Deliveroo** | Software Engineering Summer Internship 2027 (London) · Internship | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) |
+| **Mirakl** | ​​Privacy Legal Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/mirakl/jobs/5490504004) |
+| **MongoDB** | 2027 - Finance Intern, San Francisco · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462946) |
+| **MongoDB** | 2027 - Legal Intern, Dublin · Internship | Dublin | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8313416) |
+| **MongoDB** | 2027 - Sales Intern, Toronto · Internship | Toronto | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446170) |
+| **MongoDB** | 2027 - Sales Intern, US · Internship | Austin; New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446166) |
+| **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin · Internship | Dublin | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8267099) |
+| **MongoDB** | 2027 - Tax Intern, New York City · Internship | New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462947) |
+| **Robinhood** | Capital Markets Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
+| **Robinhood** | Corporate and Commercial Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
+| **Robinhood** | Corporate Finance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) |
+| **Robinhood** | Corporate Systems Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
+| **Robinhood** | Corporate Treasury Operations Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
+| **Robinhood** | Crypto Compliance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
+| **Robinhood** | Crypto Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) |
+| **Robinhood** | Crypto Partnership Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) |
+| **Robinhood** | Enterprise Risk Management Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
+| **Robinhood** | Enterprise Security Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
+| **Robinhood** | External Affairs Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) |
+| **Robinhood** | Finance and Strategy Intern (Summer 2027) · Internship | Menlo Park, CA; New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
+| **Robinhood** | Financial Analyst Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
+| **Robinhood** | Financial Reporting Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) |
+| **Robinhood** | Government Affairs Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
+| **Robinhood** | Internal Audit Intern (Summer 2027) · Internship | Chicago, IL; Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
+| **Robinhood** | Internal Communications Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
+| **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
+| **Robinhood** | Investor Relations Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
+| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
+| **Robinhood** | Product Design Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-17.md)   ·   18 / 57   ·   [Next](internship-19.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 63   ·   [Next](internship-19.md)

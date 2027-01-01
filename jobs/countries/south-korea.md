@@ -1,8 +1,8 @@
 # South Korea
 
-3 listings   ·   Updated 31 December 2026
+3 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=South+Korea)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -10,4 +10,4 @@
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial · Internship | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Seoul, South Korea | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=South+Korea)   ·   1 / 1

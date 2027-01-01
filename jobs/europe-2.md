@@ -1,11 +1,41 @@
 # Rest of Europe
 
-2,307 listings   ·   Updated 31 December 2026
+2,153 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe.md)   ·   2 / 26   ·   [Next](europe-3.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](europe.md)   ·   2 / 29   ·   [Next](europe-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Hippocrates Holding S.p.A. \| B Corp** | Junior Medical Retail Operations Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086765) |
+| **Intesa Sanpaolo** | Junior Machine Learning · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505098325) |
+| **Intesa Sanpaolo** | Junior AI &amp; Automation Engineer · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505088762) |
+| **LKAB** | Thesis work - Investigation of degradation in refractory materials in LKAB rotary kilns · PFE | Luleå, Norrbotten County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489725973) |
+| **Above** | Industrial Design Internship · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4348941512) |
+| **ASSA ABLOY Group** | Intern Mobility Engineer · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491148944) |
+| **WSP i Sverige** | Junior VVS-konstruktör · Entry level | Dalarna County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474288287) |
+| **Joinrs** | Junior Supply Chain (Logistics, Procurement, Operations) - Da €28k a €80k · Entry level | Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507364023) |
+| **STEF** | GIOVANI NEOLAUREATI/E AD ALTO POTENZIALE (GRADUATE PROGRAM) Fidenza · Graduate program | Fidenza, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601710) |
+| **Rhenus Logistics** | Jr. Supplier Compliance Control Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506512522) |
+| **Röchling Automotive** | Junior Equipment Engineer · Entry level | Laives, Trentino-Alto Adige, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505021198) |
+| **Agenzia regionale per il lavoro Sardegna** | Junior Project Engineer · Entry level | Carbonia, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507353710) |
+| **Archimede - Agenzia per il lavoro -filiale di Udine** | INGEGNERE CIVILE JUNIOR – settore commercio · Entry level | Boara Pisani, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507308127) |
+| **DRD Recruiting** | INGEGNERE EDILE JUNIOR - SETTORE SICUREZZA CANTIERI-30980.09.MT · Entry level | Rimini, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507379033) |
+| **AniCura Italia** | Internship Rotazionale (BO) · Internship | Sasso Marconi, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444584647) |
+| **AniCura Italia** | Internship Specialistico - Neurologia (MS) · Internship | Carrara, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437584474) |
+| **AniCura** | Internship Specialistico - Cardiologia (VA) · Internship | Samarate, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488975833) |
+| **AniCura** | Internship Rotazionale (UD) · Internship | Visco, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488978730) |
+| **Simon-Kucher** | Intern/Associate Consultant (m/f/d) Healthcare &amp; Life Sciences · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481043657) |
+| **BIANALISI SPA** | Stage Front Office Specialist · Internship | Pietrasanta, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505592510) |
+| **Medi-Market Italia** | Stage Addetto/a alle vendite -Monza · Internship | Monza, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506519336) |
+| **Eurofins BioPharma Product Testing Italy** | Stage Analista Chimico - Biologics · Internship | Vimodrone, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795118) |
+| **Swiss Startup Association** | Marketing Intern (80-100%) · Internship | Zürich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.ch/jobs/companies/swiss-startup-association/marketing-intern-80-100-zurich-308729) |
+| **Northwave Cyber Security** | Werkstudent Junior Financieel Controller · Working student | Utrecht, Utrecht, Netherlands | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/werkstudent-junior-financieel-controller-utrecht-269285) |
+| **Heras B.V.** | Meewerk Stage Marketing &amp; Communicatie · Internship | Oirschot, Noord-Brabant, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-249085) |
+| **wppmedia** | Stagiair Social project management StudioM · Internship | Amsterdam | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/wppmedia/stagiair-social-project-management-studiom-amsterdam-425176) |
+| **Athora Netherlands** | Werkstudent Pricing &amp; Data Analytics · Working student | Amsterdam, Noord-Holland, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598) |
+| **Revolut** | Internship Programme 2027: Product Designer · Internship | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418827651) |
+| **Signify** | Europe Marketing Communications internship · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024866) |
+| **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825672) |
 | **WhitePress®** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048799) |
 | **WhitePress® Deutschland** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505307561) |
 | **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506268879) |
@@ -51,50 +81,5 @@
 | **Stichting De Tussenvoorziening** | Stagiair hbo meewerkstage Financiële en Salarisadministratie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498592332) |
 | **HoSt Group** | Internships Finance · Internship | Hengelo, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496103240) |
 | **My Jewellery** | Junior Financial Accountant · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504669978) |
-| **Account Adviesgroep** | Junior Assistent Accountant · Entry level | Budel, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506814702) |
-| **FITZ** | Junior controller · Entry level | Heerenveen, Friesland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505968052) |
-| **Deloitte** | Junior Consultant Business of Technology Strategy · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505056469) |
-| **IG&amp;H** | Junior Consultant Retail &amp; Products · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214879) |
-| **Deloitte** | Junior Strategy Consultant at Customer Strategy (Monitor Deloitte) · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068000) |
-| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505242595) |
-| **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Breda, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505255088) |
-| **BDO Nederland** | Junior Consultant Transformatie · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015858) |
-| **Inpact** | Junior Business &amp; IT Consultant · Entry level | Veenendaal, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506690565) |
-| **Sweco** | Junior adviseur stedelijk water en klimaatadaptatie · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497353385) |
-| **Sweco** | Junior adviseur stedelijk water en klimaatadaptatie · Entry level | Arnhem, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497353384) |
-| **De Nederlandsche Bank (DNB)** | Internship European Technological Supervision 1 · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505240577) |
-| **ASML** | Law \| Finance internship: Treasury and Compliance · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506851216) |
-| **Van Lanschot Kempen** | Intern Reporting Business Analyst · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695724) |
-| **Van Lanschot Kempen** | Intern Reporting Business Analyst(EN) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506689999) |
-| **Greenberg Traurig, LLP** | Junior kandidaat-notaris Real Estate · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474339618) |
-| **DLA Piper** | Junior Assistant IP&amp;T · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465328015) |
-| **Ascension Executive Recruitment** | HR &amp; Talent Acquisition Graduate · Entry level | Waterford Metropolitan Area, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496913380) |
-| **Johnson Controls** | Silent Aire Internship · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496852658) |
-| **Enterprise** | One Year Management Placement / Internship – Limerick · Internship | Limerick, County Limerick, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474538102) |
-| **Enterprise** | One Year Management Placement / Internship – Waterford · Internship | Waterford, County Waterford, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474521886) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498247054) |
-| **ServiceNow** | Intern - FP&amp;A Associate · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505426055) |
-| **Enterprise** | One Year Management Placement / Internship – Shannon · Internship | Shannon, County Clare, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474536172) |
-| **Enterprise** | One Year Management Placement / Internship – Cork · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474530363) |
-| **Enterprise** | One Year Management Placement / Internship – Galway · Internship | Galway, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474521885) |
-| **Vialto** | Global Mobility Tax Associate (Graduate) · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490511238) |
-| **Arcadis** | Summer Intern - Structural Engineer APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469328043) |
-| **Arcadis** | Summer Intern – Project Management APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486635534) |
-| **Jacobs** | Highways &amp; Civils Engineering Intern (Cork) · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489984667) |
-| **Glanua** | Civil Engineer Intern · Internship | Loughrea, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489264680) |
-| **Susquehanna International Group** | Quantitative Strategy Developer Internship: Summer 2027 (Dublin) · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454667074) |
-| **OpenText** | Junior Technical Consultant - Cork · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495740227) |
-| **Douglas** | Iberia Junior Finance · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826149) |
-| **Universia España** | Junior Financial Transactions Analyst- EY GDS Spain - Hybrid · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504286404) |
-| **Deloitte** | Junior Contabilidad y Finanzas · Entry level | Greater Bilbao Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444591746) |
-| **Ebury** | Junior Operations Analyst · Entry level | León, Castilla And Leon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437839315) |
-| **KPMG España** | Graduate Program Strategy &amp; Value Creation - Strategy Madrid - Septiembre 2027 · Graduate program | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505030199) |
-| **CON&amp;SEL15, Consultoría y Selección** | Analista Funcional Junior Contabilidad · Entry level | Tres Cantos, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504780353) |
-| **Talenom España** | Prácticas Fiscal-contable · Internship | Oviedo, Principality Of Asturias, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505843796) |
-| **AXA** | Financial Controlling &amp; Performance Management Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442720791) |
-| **EY** | Intern - Assurance - LP -SC, BOL 1 · Internship | Bo, Principality Of Asturias, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818013) |
-| **EY** | Prácticas Auditoría Sector Público · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471989789) |
-| **Deloitte** | Glow UP \| Prácticas Assurance Sector Público Madrid · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495798194) |
-| **Zurich Insurance** | Group Functions - Intern Auditor · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481367437) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](europe.md)   ·   2 / 26   ·   [Next](europe-3.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](europe.md)   ·   2 / 29   ·   [Next](europe-3.md)

@@ -1,100 +1,85 @@
 # Data Science & Analytics
 
-839 listings   ·   Updated 31 December 2026
+826 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-5.md)   ·   6 / 10   ·   [Next](data-science-analytics-7.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   [Previous](data-science-analytics-5.md)   ·   6 / 12   ·   [Next](data-science-analytics-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Nord Security** | Data Scientist \| Junior-Mid\| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502250651) |
-| **Saily** | Data Scientist \| Junior-Mid \| Saily · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502246684) |
-| **Innovations for Poverty Action** | Data Scientist I · Entry level | Nigeria | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501252401) |
-| **Innovations for Poverty Action** | Data Scientist I · Entry level | Kenya | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250450) |
-| **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501278280) |
-| **DP World** | Business Analytics &amp; PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953622) |
-| **MedTourEasy Dwarka** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499961387) |
-| **MedTourEasy Punjab** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499957053) |
-| **MedTourEasy Singapore** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500300294) |
-| **MedTourEasy AP** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501237411) |
-| **Greentern** | Data Analyst Intern (Freshers only) · Internship | Bengaluru, Karnataka, India | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499937256) |
-| **Labcorp** | Associate Data Analyst · Entry level | Bengaluru, Karnataka, India | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501934926) |
-| **Gartner** | Associate Data Analyst · Entry level | Gurgaon, Haryana, India | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493536744) |
-| **Monee** | Data Analyst, Monee (2027 Graduate) · Entry level | Singapore, Singapore | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444958990) |
-| **Omterra** | Business Intelligence Developer Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500991123) |
-| **Morgan Stanley** | Advanced Analytics (AA&amp;I) and Innovation, Associate, Technical Specialist · Entry level | Bengaluru, Karnataka, India | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477678499) |
-| **TIAA** | Associate - RADaR – Data &amp; Analytics, R&amp;C · Entry level | Mumbai Metropolitan Region, India | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463816873) |
-| **CPF Board** | \[2027 H1 Term-time Internship\] Data Analytics Intern · Internship | Singapore, Singapore | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456958036) |
-| **targetjobs UK** | Data Science Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500581517) |
-| **Louis Vuitton** | Stage - Assistant(e) Chef.fe de Projet Data Science (F/H) – Avril 2027 · Internship | Paris, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501559285) |
-| **Procter &amp; Gamble** | Analytics &amp; Insights Internship - Cat. Protette (L. 68/99) · Internship | Rome, Latium, Italy | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498794178) |
-| **MedTourEasy Navi Mumbai** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499554695) |
-| **MedTourEasy Singapore** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499551523) |
-| **College KakshA** | Data Analyst Intern – Statistical Analysis &amp; Visualization · Internship | Maharashtra, India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500569528) |
-| **College KakshA** | Data Analyst Intern – Python &amp; SQL · Internship | India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500571552) |
-| **College KakshA** | Data Analyst Intern – Business Intelligence · Internship | India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500579277) |
-| **Maxgen technologies Pvt. Ltd.** | Business Analytics Internship in Ahmedabad, Rajkot · Internship | Ahmedabad, Gujarat, India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501554665) |
-| **Maxgen technologies Pvt. Ltd.** | Business Analytics Internship in Ahmedabad, Rajkot · Internship | Rajkot, Gujarat, India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501566134) |
-| **Barclays** | Quantitative Analytics Analyst Graduate Programme 2027 Singapore · Graduate program | Singapore, Singapore | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499178412) |
-| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analytics and Programme Operations Intern (WPD) · Internship | Singapore, Singapore | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499111852) |
-| **Continental** | Digital Transformation &amp; Analytics Intern · Internship | Singapore, , Singapore | 2026-12-12 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166582179) |
-| **Staffline Solutions** | Data Science Intern · Internship | United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499146177) |
-| **Abbott** | Statistician Internship - Year in industry placement - start mid-2027 · Internship | Witney, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501339799) |
-| **Newmark** | Real Estate Data Analyst - Internship Programme 2027 · Internship | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500170245) |
-| **Abbott** | Statistical Programmer Internship - Year in industry placement - start mid-2027 · Internship | Witney, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501333974) |
-| **Vonhaus** | Junior Data Analyst · Entry level | Manchester Area, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501377669) |
-| **Avery Dennison** | Data Science Internship - 6 months (H/F) · Internship | Champ-Sur-Drac, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501330385) |
-| **Renault Trucks** | Stage Data Scientist Bac+4/5 (H/F) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501393474) |
-| **CCPA Group** | Stagiaire Data Scientist – Modélisation de données d’élevage F/H · Internship | Essé, Brittany, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501331824) |
-| **AXA en France** | Data analyst - Lutte contre la fraude (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498722953) |
-| **Danone** | STAGE - Data Analyst - Mars 2027 - (H/F) · Internship | Évian-Les-Bains, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492433302) |
-| **Diehl Defence** | Praktikant (m/w/d) im Bereich Business Intelligence · Internship | Röthenbach An Der Pegnitz, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500163760) |
-| **German Aerospace Center (DLR)** | Master-/Bachelorarbeit (w/m/d): Data Science mit Fokus auf NOTAM-Analysen · PFE | Jena, Thuringia, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501384249) |
-| **Ededge Groups** | Data Analyst Intern · Internship | Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499789444) |
-| **BMW Group** | Praktikant Data Analytics und Customer Insights in der Fahrzeugentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499158032) |
-| **Hyra** | Junior Data Analyst · Entry level | Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501534091) |
-| **Swiss Life Deutschland** | (Junior) Data Analyst (m/w/d) (befristet) · Entry level | Hannover, Lower Saxony, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487145502) |
-| **Achmea** | Wo Afstudeerstagiair Data Analyse &amp; Klantbinding · Internship | Apeldoorn, Gelderland, Netherlands | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501357166) |
-| **BrightStone Group** | Junior / Medior Data Analyst / Data Modeler Credit Data · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499136492) |
-| **BNP Paribas Personal Finance** | Internship Business Intelligence Reporting Analyst · Internship | Rotterdam, South Holland, Netherlands | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499143157) |
-| **Fortray Global Service Limited** | Graduate Statistician (Entry-Level) · Entry level | County Dublin, Ireland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500150864) |
-| **The Global Fund** | Associate Advisor, People Data and Analytics - GL C - Defined Duration until December 2029 · Entry level | Geneva, Geneva, Switzerland | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500163642) |
-| **Procter &amp; Gamble** | Analytics &amp; Insights Internship · Internship | Rome, Latium, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498794180) |
-| **Cerved** | Product Data Analyst Intern · Internship | San Donato Milanese, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499140972) |
-| **MedTourEasy Delhi** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498748498) |
-| **MedTourEasy Dwarka** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500118509) |
-| **Maxgen technologies Pvt. Ltd.** | Data Scientist Internship in Pune · Internship | Dhule, Maharashtra, India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500119283) |
-| **V Cube Marketing** | Data Analyst Intern · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500148119) |
-| **TechFolks AI** | Data Analyst Intern fresher · Internship | India | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498366855) |
-| **Tencent** | Data Science Intern · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480989309) |
-| **SCOR** | Data Science &amp; Engineering Intern (6 Months) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501300242) |
-| **Beyondsoft Singapore** | Data Analyst Intern · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501311858) |
-| **Skills &amp; Workforce Development Agency (SWDA)** | Data Analysis Intern (WPD) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499130017) |
-| **Seagate Technology** | Equipment Control &amp; Data Analytics Intern · Internship | Londonderry, Northern Ireland, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498755961) |
-| **targetjobs UK** | Data Science Graduate · Entry level | London Area, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499701354) |
-| **Alphalyr ✨** | Stage Data Scientist R&amp;D H/F - Modélisation Prédictive, Inférence Causale et Multimodalité · Internship | Greater Paris Metropolitan Region, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500803345) |
-| **CNP Assurances** | STAGE 6 MOIS - DATA SCIENCE H/F · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500855304) |
-| **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) · Internship | Massy, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500886629) |
-| **Ipsos bva** | STAGE - DATA SCIENCE MOBIMÉTRIE (F/H/NB) · Internship | Paris, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500452812) |
-| **Leocare** | Offre de stage Data Scientist (F/H/X) · Internship | Cesson-Sévigné, Brittany, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499617371) |
-| **EDF** | Data Scientist : analyse multi-physique des phénomènes de dépôts F/H - STAGE · Internship | St.-Denis, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498734118) |
-| **ENGIE** | Stagiaire Data Analyst · Internship | La Garenne-Colombes, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500883875) |
-| **2025 Sanofi Device Innovation Challenge** | stage 3 à 6 mois data sciences statistiques · Internship | Vitry-Sur-Seine, Île-De-France, France | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500844832) |
-| **AXA** | Trainee Aktuariat &amp; Data Science (m/w/d) · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500811517) |
-| **Ededge Learning** | Data Analytics Intern · Internship | Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500630961) |
-| **Elsevier** | Data Science Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499704740) |
-| **Stellantis &amp;You España** | Prácticas en Data Analytics, Inteligencia Artificial y Digitalización · Internship | Madrid, Community Of Madrid, Spain | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498740263) |
-| **CRIF** | Internship Data Analyst · Internship | Castel San Pietro Terme, Emilia-Romagna, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500870166) |
-| **Amazon Web Services (AWS)** | Business Intelligence Intern Italy · Internship | Milan, Lombardy, Italy | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480120319) |
-| **Britam** | Data Scientist Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500695515) |
-| **MedTourEasy Hyderabad** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497525854) |
-| **MedTourEasy Bengaluru** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500860025) |
-| **Maxgen technologies Pvt. Ltd.** | Data Scientist Internship in Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500604299) |
-| **Jobs4PanIndia** | Data Science Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500689396) |
-| **ThinkNovaa** | Data Science Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498703321) |
-| **Neo Tech AI** | Data Science Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500666133) |
-| **TalentConnect** | Junior Data Scientist · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500865246) |
-| **Rolls-Royce** | Intern - Data Analytics · Internship | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499707143) |
-| **JobSPhere** | Junior Data Scientist · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499707580) |
-| **Dexterz Technology** | Data Analyst Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500675714) |
+| **SciTech Patent Art Services Private Limited** | Junior Data Scientist · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502003161) |
+| **TrueOps Vision** | Data Analyst Intern Fresher · Internship | India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503447410) |
+| **MTAB Technology Center P LTD - MTC** | Data Analyst Intern · Internship | India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502925342) |
+| **ADVANCE.AI** | Data Analyst Intern · Internship | Singapore, Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503429847) |
+| **PwC Singapore** | Tax - Digital Tax (Data Scientist) Associate (July 2027 Intake) · Entry level | Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437555587) |
+| **QinetiQ** | Data Scientist Year in Industry Placement Malvern - UKI 2027 · Internship | Great Malvern, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502169300) |
+| **targetjobs UK** | Quantitative Analytics Associate Off Cycle Internship Programme 2027 · Internship | London Area, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502313666) |
+| **Barclays** | 2027 Customer and Digital - Data Science Graduate Programme London · Graduate program | London, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501189772) |
+| **Technip Energies** | Stage - Data Scientist - Développement de cas d'usages IA pour l'amélioration de la performance de l'établissement - F/H · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502167807) |
+| **Quinten Health** | Data Scientist Junior · Entry level | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502170170) |
+| **Thales** | STAGE – Data Analyst – F/H · Internship | Moirans, Auvergne-Rhône-Alpes, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503437779) |
+| **OTTO** | Praktikum Business Intelligence \| Advanced Analytics (w/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503233122) |
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Data Analytics and Artificial Intelligence · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461248311) |
+| **Peek &amp; Cloppenburg\* Düsseldorf** | Praktikum Customer Analytics (m/w/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503236246) |
+| **Deutsche Bahn** | Praktikum Data Analytics und Business Intelligence (w/m/d) · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503432260) |
+| **AUDI AG** | Praktikum – Digitalisierung und Data Analytics in der Produktivitätssteuerung (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501198227) |
+| **Porsche Financial Services GmbH** | Praktikum Business Intelligence · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484694779) |
+| **Swiss Life Lebensversicherung SE** | (Junior) Data Analyst (m/w/d) (befristet) · Entry level | Hannover, Lower Saxony, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503445640) |
+| **FrieslandCampina** | Intern People Analytics (all genders) · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503473320) |
+| **WatchGuard Technologies** | Junior GTM Data Analyst · Entry level | Cork, County Cork, Ireland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502373397) |
+| **Schneider Electric** | Prácticas de Data Scientist – Customer Experience STP27 · Internship | Barcelona, Catalonia, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502325441) |
+| **Morningstar** | Data Analyst Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503222484) |
+| **Procter &amp; Gamble** | Data Science Trainee · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503462760) |
+| **Stellantis** | Business Intelligence &amp; Transformation/Data Science Internship · Internship | Greater Turin Metropolitan Area, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501684189) |
+| **Fincons Group** | Data Analyst - Junior · Entry level | Ispra, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501661981) |
+| **Tiffany &amp; Co.** | Retail &amp; Merchandising Data Analyst – Intern · Internship | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501609754) |
+| **ATM - Azienda Trasporti Milanesi** | JUNIOR DATA ANALYST · Entry level | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503470611) |
+| **EndeavourOn** | Provenfluence Campaign Operations &amp; Analytics Associate (Agadir) · Entry level | Agadir, Souss-Massa, Morocco | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503424439) |
+| **Gartner** | Associate Forward Deployed Data Scientist · Entry level | Gurgaon, Haryana, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502163167) |
+| **Harij Softech Solutions** | Junior Data Scientist · Entry level | Gurgaon, Haryana, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502377051) |
+| **Happiest Minds Technologies** | ASSOCIATE DATA SCIENTIST - Biotech · Entry level | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503430829) |
+| **Newton School** | Analytics Intern · Internship | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503452192) |
+| **Deutsche Bank** | Data Analytics &amp; Platform Solutions, Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495845510) |
+| **Singtel** | Data Analyst Intern (Reporting &amp; Insights) · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470925623) |
+| **KPMG Singapore** | Consulting - Financial Services Advisory (Data Analyst) \| Off-cycle Internship (Jul 2027 - Dec 2027) · Internship | Singapore, Singapore | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503054650) |
+| **NXP Semiconductors** | Entry Level Business Intelligence Engineer (AI-Enabled) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502341745) |
+| **Maxis** | AI &amp; Data Analytics Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502320777) |
+| **U Mobile** | Internship - Data &amp; Product Analytics · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448526036) |
+| **Park Street People** | Data Science Intern · Internship | Uxbridge, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500737790) |
+| **National Physical Laboratory (NPL)** | Graduate Data Scientist · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501490658) |
+| **CRU** | Data Science Associate · Entry level | London, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500737957) |
+| **RedRock Resourcing** | Junior Data Analyst/Engineer - SQL/Python - Bristol - New Role · Entry level | City Of Bristol, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501451765) |
+| **SOCOTEC** | \[STAGE\] Data Scientist H/F · Internship | Palaiseau, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486124654) |
+| **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484353663) |
+| **La Banque Postale** | STAGE - Data Scientist F/H · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490376161) |
+| **Sogeti** | Data Scientist IA - Stage · Internship | Cesson-Sévigné, Brittany, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502716979) |
+| **Orange Business** | Data scientist junior – Valorisation des données / Flux Vision H/F · Entry level | Belfort, Bourgogne-Franche-Comté, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489632157) |
+| **Renault Group** | CS27 - STAGE - BAC+4/5 - Cadrage amont des liaisons au sols par approche data science - H/F · Internship | Le Mans, Pays De La Loire, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501809313) |
+| **Deloitte** | Consultant Junior Data Scientist – Stratégie &amp; Risque (F/H) · Entry level | La Défense, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4103280338) |
+| **Picnic Technologies** | Analytics - Future Leaders Graduate Program · Graduate program | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404312654) |
+| **STÄUBLI** | Data Analyst – Amélioration Continue (H/F) - stage · Internship | Faverges-Seythenex, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501478129) |
+| **Equativ** | Data Analyst Intern (6 months - Internship only) · Internship | Paris, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502705361) |
+| **CMA CGM** | Internship - Data Analyst / Intelligence Coordinator - Group Security and Intelligence · Internship | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501487690) |
+| **Audi Revolut F1 Team** | Intern Data Science Transmission Development · Internship | Neuburg An Der Donau, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502664108) |
+| **PwC Deutschland** | Praktikum Forensic - Data Analytics (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479364079) |
+| **PwC Deutschland** | Praktikum Forensic - Data Analytics (w/m/d) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479351513) |
+| **Linde Engineering** | Internship Data Analytics &amp; Dashboarding with Databricks (m/f/d) · Internship | Tacherting, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502640893) |
+| **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487912466) |
+| **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487903680) |
+| **Knorr-Bremse AG** | Praktikanten (m/w/d) Business Intelligence &amp; Analytics · Internship | Aldersbach, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448783699) |
+| **AUDI AG** | Internship – Observability Engineering for Cloud-Based Data Analytics (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500794183) |
+| **Syngenta** | Internship - Pipeline Data Science · Internship | Enkhuizen, North Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502646934) |
+| **ASML** | Business Analytics \| Operations Management internship: travel demand forecasting · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503016046) |
+| **Morningstar** | Data Analyst Intern - German speaker · Internship | Madrid, Community Of Madrid, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502637647) |
+| **Sphera** | Associate Data Analyst · Entry level | Pol, Galicia, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500758077) |
+| **Macquarie Group** | Junior Developer / Analyst, Data Science and Analytics · Entry level | Geneva, Geneva, Switzerland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500373609) |
+| **Mercedes-Benz Switzerland** | Praktikant/in Business Intelligence Mercedes-Benz Vans (m/w/d), 80-100% - befristet für 12 Monate · Internship | Schlieren, Zurich, Switzerland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500971126) |
+| **Nathwave Nexgen LLP.** | Data Analytics Intern · Internship | Rumes, Walloon Region, Belgium | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500776300) |
+| **Tinder** | Data Science Internship · Internship | Ghent, Flemish Region, Belgium | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486995461) |
+| **QIAGEN** | (Associate) Specialist, Data Analyst &amp; Analytics Engineering · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454305026) |
+| **Joinrs** | Junior Data Scientist (€60k-€85k) · Entry level | Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502629329) |
+| **agap2 Italia** | Data Scientist AI - Junior · Entry level | Dalmine, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500734129) |
+| **Intesa Sanpaolo** | Junior Data Analyst · Entry level | Milan, Lombardy, Italy | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500703371) |
+| **Peach Cars KE** | BI Analyst Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502620693) |
+| **TALENTMATE** | Business Analytics and PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502674483) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](data-science-analytics-5.md)   ·   6 / 10   ·   [Next](data-science-analytics-7.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   [Previous](data-science-analytics-5.md)   ·   6 / 12   ·   [Next](data-science-analytics-7.md)

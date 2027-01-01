@@ -1,100 +1,85 @@
 # Entry level
 
-3,314 listings   ·   Updated 31 December 2026
+3,029 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-11.md)   ·   12 / 37   ·   [Next](entry-level-13.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-11.md)   ·   12 / 41   ·   [Next](entry-level-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Experian** | Assistente de Recursos Humanos Júnior - Vaga Exclusiva para Pessoa com Deficiência · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166735792) |
-| **Experian** | Analista de Infraestrutura Júnior · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166698428) |
-| **Experian** | Analista de Experiencia do Cliente Júnior - B2B \| São Carlos · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000166503429) |
-| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
-| **Experian** | Analista de Desenvolvimento de Negócios Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000162390570) |
-| **Experian** | Analista de Projetos em Dados Jr (Exclusiva para Pessoas com Deficiência) - São Carlos · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000161093295) |
-| **Experian** | Junior Buyer, Procurement · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155980229) |
-| **Experian** | PV \| Executivo(a) de Vendas Externas Júnior - Goiânia/GO · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000155526042) |
-| **Experian** | Agente Backoffice Jr.- Vaga Exclusiva para Pessoas Com Deficiência (PcD) · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000142670920) |
-| **Experian** | Software Engineer I - (12 months contract) · Entry level | Cyberjaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000141870709) |
-| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Lisbon, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110) |
-| **Natixis in Portugal** | Junior Reporting Officer \| SG · Entry level | Portugal, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109) |
-| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Porto, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159154169) |
-| **SGS** | ANALISTA DE RECEBIMENTO DE AMOSTRAS JR \| ABERTA A PcD \| SBC FOOD · Entry level | São Bernardo do Campo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168902429) |
-| **SGS** | Preparation Technician, Jr- Afternoon Shift · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168800168) |
-| **SGS** | Inspetor Jr. \| Porto \| Santos/SP · Entry level | Santos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168797019) |
-| **SGS** | Analista Junior del Laboratorio INIGQ · Entry level | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168618189) |
-| **SGS** | Preparador de Muestras Junior Concentrados · Entry level | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168617419) |
-| **SGS** | Graduate Mechatronics Engineer - Robotics · Entry level | Alexandria, NSW, Australia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168458080) |
-| **SGS** | Trainee Lading Inspecteur · Entry level | Spijkenisse, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000168196775) |
-| **SGS** | Operator Trainee, MPR · Entry level | Alvin, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167513880) |
-| **SGS** | Junior Analist Microbiologie · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167379931) |
-| **SGS** | Junior Field Technician- Night Shift · Entry level | Portland, OR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167253191) |
-| **SGS** | Preparation Technician, Jr. · Entry level | Henderson, KY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167036183) |
-| **Veolia** | VIE/PANGEO Junior Operations Engineer M/W · Entry level | Killkenny, IRELAND, Ireland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168727735) |
-| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
-| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
-| **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
-| **Affirm** | Internal Auditor I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8206173003) |
-| **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
-| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
-| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
-| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
-| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
-| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
-| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
-| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
-| **Axon** | Full Stack Software Engineer I, Marketplace · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
-| **Axon** | Full Stack Software Engineer I, Partner Portal &amp; Admin · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
-| **Axon** | Graduate Site Reliability Engineer (Australia) · Entry level | Australia; Melbourne, Victoria, Australia; Sydney, New South Wales, Australia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8001665003) |
-| **Axon** | Junior Android Developer · Entry level | Romania-Bucharest Office; Romania-Timisoara Office | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7816769003) |
-| **Axon** | Mechanical Design Engineer I (Hybrid) · Entry level | Sterling, Virginia, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8196965003) |
-| **Axon** | Software Engineer I · Entry level | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7818932003) |
-| **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
-| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
-| **Careem** | Software Engineer I - Backend \| NextGen Engineering · Entry level | Karachi, Pakistan; Lahore, Pakistan | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002) |
-| **Flexport** | Area Manager - New Grad · Entry level | Phillipsburg Warehouse | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8070269) |
-| **Flexport** | Data Analyst I · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8433187) |
-| **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
-| **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
-| **GoCardless** | Integration Engineer I · Entry level | Riga, Latvia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gocardless/jobs/8346105) |
-| **Lucid Motors** | Jr. Autonomous Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299605007?gh_jid=5299605007) |
-| **Lucid Motors** | Jr. Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299659007?gh_jid=5299659007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299669007?gh_jid=5299669007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299802007?gh_jid=5299802007) |
-| **Lucid Motors** | Jr. Metal Finisher · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299439007?gh_jid=5299439007) |
-| **Lucid Motors** | Jr. Paint Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299397007?gh_jid=5299397007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5261793007?gh_jid=5261793007) |
-| **Lucid Motors** | Jr. Repair Technician · Entry level | King Abdullah Economic City, 02 | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299689007?gh_jid=5299689007) |
-| **Lucid Motors** | Jr. Underbody Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299425007?gh_jid=5299425007) |
-| **Rocket Lab Corporation** | Avionics Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003) |
-| **Rocket Lab Corporation** | Business Development Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8196889003) |
-| **Rocket Lab Corporation** | Flight Software Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
-| **Rocket Lab Corporation** | Harness Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) |
-| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
-| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
-| **Rocket Lab Corporation** | Junior Development Engineer - Neutron · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7994943003) |
-| **Rocket Lab Corporation** | Junior Manufacturing Engineer · Entry level | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8032172003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8198332003) |
-| **Rocket Lab Corporation** | Quality Engineer I · Entry level | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8221916003) |
-| **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
-| **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
-| **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
-| **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
-| **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
-| **Rocket Lab Corporation** | RF Trainee · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) |
-| **Rocket Lab Corporation** | Spacecraft GNC Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8214652003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058075003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058356003) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058455003) |
-| **Rocket Lab Corporation** | Spacecraft Structural Analysis Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7784244003) |
-| **Rocket Lab Corporation** | Spacecraft Thermal Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008852003) |
-| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8054797003) |
-| **Rocket Lab Corporation** | Test and Launch Operations Engineer I - Vehicle · Entry level | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8197832003) |
-| **Rocket Lab Corporation** | Test Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) |
-| **Rocket Lab Corporation** | Vehicle Integration Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7561114003) |
-| **Scale AI** | Software Engineer - New Grad · Entry level | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) |
+| **Delivery Hero** | Junior PRL · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
+| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989) |
+| **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
+| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
+| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
+| **Delivery Hero** | Junior Finance Analyst Serbia · Entry level | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162090624) |
+| **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
+| **Eurofins** | Scientist I - LC/MS- Environment Testing · Entry level | South Bend, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168847034) |
+| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing - Lima, OH · Entry level | Lima, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168839699) |
+| **Eurofins** | Chef de projet Supply Chain junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168758539) |
+| **Eurofins** | Chef de projet performance junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168757220) |
+| **Eurofins** | Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water &amp; Wastewater Southeast - Orlando (Altamonte Springs) FL · Entry level | Altamonte Springs, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168249932) |
+| **Eurofins** | Scientist I · Entry level | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167969274) |
+| **Eurofins** | Analista de Laboratório Júnior · Entry level | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167965282) |
+| **Eurofins** | Junior Financial Controller · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893719) |
+| **Eurofins** | Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc. · Entry level | Toronto, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167735919) |
+| **JYSK** | Store Manager Trainee · Entry level | Menen, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168735558) |
+| **JYSK** | Junior Accounting Controller · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168714599) |
+| **JYSK** | Store Manager Trainee (a) 100% für die Region Limmattal/Aargau · Entry level | Limmattal, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168491259) |
+| **JYSK** | Junior Accountant – Goods Settlements (AP) · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168219969) |
+| **JYSK** | Store Manager Trainee · Entry level | Utrecht, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168002309) |
+| **JYSK** | Store Manager Trainee · Entry level | Weert, LI, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167888499) |
+| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
+| **JYSK** | Store Manager Trainee · Entry level | Lebbeke, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167417922) |
+| **Red Bull** | Sales Trainee · Entry level | Altoona, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169164019) |
+| **Red Bull** | Sales Trainee · Entry level | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169163609) |
+| **Red Bull** | Sales Trainee · Entry level | Fort Mohave, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169149199) |
+| **Red Bull** | Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169139228) |
+| **Red Bull** | Sales Trainee · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169128029) |
+| **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168797752) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791999) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168791597) |
+| **Red Bull** | Sales Trainee · Entry level | Milwaukee, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789725) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168789189) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
+| **Red Bull** | Sales Trainee · Entry level | Waite Park, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168574399) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168320643) |
+| **Red Bull** | Logistics Supply Chain Graduate · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298869) |
+| **Red Bull** | Sales Trainee · Entry level | Saginaw, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168277920) |
+| **Red Bull** | Sales Trainee · Entry level | Taylor, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168279529) |
+| **Red Bull** | Sales Trainee · Entry level | Portage, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268812) |
+| **Red Bull** | Sales Trainee · Entry level | Traverse City, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168268479) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168266014) |
+| **Red Bull** | (Junior) Business Controller · Entry level | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168234521) |
+| **Red Bull** | Sales Trainee · Entry level | Los Angeles, California, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167975669) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
+| **Red Bull** | Sales Trainee · Entry level | Maple Grove, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167920269) |
+| **Red Bull** | Sales Trainee · Entry level | Chicopee, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167755589) |
+| **Red Bull** | Junior Key Account Manager – Velkoobchody a specializované retailové sítě · Entry level | Prague, Prague, Czechia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167689120) |
+| **Red Bull** | Sales Trainee · Entry level | Sterling Heights, MI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167515689) |
+| **Red Bull** | Sales Trainee · Entry level | Bridgewater, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167481094) |
+| **Red Bull** | (Junior) Regional Marketing Manager - Bielefeld · Entry level | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167450375) |
+| **Red Bull** | Sales Trainee · Entry level | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269449) |
+| **Red Bull** | Sales Trainee · Entry level | Ogden, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167269239) |
+| **Red Bull** | Sales Trainee · Entry level | Wilmington, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167256369) |
+| **Red Bull** | Junior Rayonmanager (Sales Activator) - Den Haag/Leiden · Entry level | The Hague, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167098884) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167020524) |
+| **Red Bull** | Sales Trainee · Entry level | Harrisburg, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017029) |
+| **Red Bull** | Sales Trainee - Bronx, NY · Entry level | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167017018) |
+| **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166750650) |
+| **Red Bull** | Sales Trainee · Entry level | Houston, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166717687) |
+| **Red Bull** | Sales Trainee · Entry level | Arlington Heights, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166692502) |
+| **Red Bull** | Sales Trainee · Entry level | Dover, NH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166515854) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166437665) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166436920) |
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166438809) |
+| **Red Bull** | Sales Trainee · Entry level | Irwindale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166298160) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166286115) |
+| **Red Bull** | Inside Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166054637) |
+| **Red Bull** | Sales Trainee · Entry level | Tulsa, OK, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166050949) |
+| **Red Bull** | Sales Trainee · Entry level | Eagan, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166044249) |
+| **Red Bull** | Sales Trainee · Entry level | Weston, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166025851) |
+| **Red Bull** | Sales Trainee · Entry level | Worcester, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165837870) |
+| **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
+| **Red Bull** | Sales Trainee · Entry level | Scarborough, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-11.md)   ·   12 / 37   ·   [Next](entry-level-13.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-11.md)   ·   12 / 41   ·   [Next](entry-level-13.md)

@@ -1,8 +1,8 @@
 # Argentina
 
-4 listings   ·   Updated 31 December 2026
+4 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Argentina)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -11,4 +11,4 @@
 | **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167722867) |
 | **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167491584) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Argentina)   ·   1 / 1

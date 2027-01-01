@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 99   ·   [Next](all-29.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-27.md)   ·   28 / 109   ·   [Next](all-29.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **CERN** | Short Term Internship 2027 - Mechanical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159635099) |
-| **CERN** | Short Term Internship 2027 - Information Technologies · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159634239) |
-| **CERN** | Short Term Internship 2027 - Health, Safety, Environment &amp; Sustainability · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159633159) |
-| **CERN** | Short Term Internship 2027 - Electronics Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159632039) |
-| **CERN** | Short Term Internship 2027 - Electrical Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159628364) |
-| **CERN** | Short Term Internship 2027 - Data Science, AI &amp; Analytics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159629244) |
-| **CERN** | Short Term Internship 2027 - Civil Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159628329) |
-| **CERN** | Short Term Internship 2027 - Chemical, Materials &amp; Process Engineering · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159627309) |
-| **CERN** | Short Term Internship 2027 - Experimental Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159619519) |
-| **CERN** | Short Term Internship 2027 - Applied Physics · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159422712) |
-| **CERN** | Apprentissage - Agent en Information Documentaire (AID) · Apprenticeship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000151796289) |
-| **CERN** | Early Career Professionals - Technical Field – Spontaneous Applications · Entry level | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000139041215) |
-| **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
-| **Delivery Hero** | Junior Paralegal - Milano · Entry level | Milano, , Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168556648) |
-| **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
-| **Delivery Hero** | Intern Sales Executive Romania · Internship | Bucharest, , Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168495397) |
-| **Delivery Hero** | Q-Commerce Intern · Internship | Bishkek, , Kyrgyzstan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499248) |
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
-| **Delivery Hero** | Intern, Product Operations (Vendor) · Internship | Berlin, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
-| **Delivery Hero** | Intern, Paid Social &amp; Paid Search · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168167322) |
-| **Delivery Hero** | Intern, Talent Acquisition · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000167353299) |
-| **Delivery Hero** | Intern, People Experience · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166892867) |
-| **Delivery Hero** | Backend Engineer I (They/She/He) · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166713649) |
-| **Delivery Hero** | Junior Occupational Health and Safety · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451674) |
-| **Delivery Hero** | Junior PRL · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
-| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
-| **Delivery Hero** | Intern, APAC Payroll · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166379783) |
-| **Delivery Hero** | Intern, Operations Excellence · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380409) |
-| **Delivery Hero** | Intern, QC Analytics · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166373469) |
-| **Delivery Hero** | Intern, IT Service Delivery · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166369723) |
-| **Delivery Hero** | Intern, Logistics Real Time Operations · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166119879) |
-| **Delivery Hero** | Intern, Business Development · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116846) |
-| **Delivery Hero** | Intern, Account Management · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166116899) |
-| **Delivery Hero** | Intern, FBS (O2C Processes) · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165901939) |
-| **Delivery Hero** | Intern, People Partner · Internship | Bangsar South, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165689344) |
-| **Delivery Hero** | HR Intern · Internship | Singapore, , Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165629348) |
-| **Delivery Hero** | Intern Sales Top Accounts North Portugal · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165086369) |
-| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989) |
-| **Delivery Hero** | Intern, Workplace · Internship | Phnom Penh, Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164291270) |
-| **Delivery Hero** | Strategy &amp; Project Management Intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164023431) |
-| **Delivery Hero** | Growth Analyst - Romania · Internship | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163729815) |
-| **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
-| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
-| **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
-| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
-| **Delivery Hero** | Junior Finance Analyst Serbia · Entry level | Belgrade, , Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162090624) |
-| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
-| **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
-| **Eurofins** | Stage Analista Chimico - Biologics · Internship | Vimodrone, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169089128) |
-| **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
-| **Eurofins** | Stage - Chef de projets (H/F) - Sainte-Croix-en-Plaine (68) · Internship | Sainte-Croix-en-Plaine, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896329) |
-| **Eurofins** | Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
-| **Eurofins** | Stage - Chef de projets Qualité (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895825) |
-| **Eurofins** | Référent Technique (H/F) - Vennecy (45) · Internship | Vennecy, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895400) |
-| **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
-| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Ivry-sur-Seine, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168892009) |
-| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168891889) |
-| **Eurofins** | Chef.fe de Projets QHSE en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168875791) |
-| **Eurofins** | Scientist I - LC/MS- Environment Testing · Entry level | South Bend, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168847034) |
-| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing - Lima, OH · Entry level | Lima, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168839699) |
-| **Eurofins** | Chef de projet Supply Chain junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168758539) |
-| **Eurofins** | Chef de projet performance junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168757220) |
-| **Eurofins** | Chef.fe de Projets Amélioration continue en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168749099) |
-| **Eurofins** | Chef.fe de Projets Amélioration Continue en stage · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168745933) |
-| **Eurofins** | Chef.fe de Projets Amélioration Continue Process en stage · Internship | Les Ulis, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168748150) |
-| **Eurofins** | 4 to 6-month Internship – Digital Transformation &amp; IT Deployment · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168747589) |
-| **Eurofins** | Stage Ingénieur.e Amélioration Continue Process · Internship | Tours, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168700259) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Graauw, ZE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696259) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Rotterdam, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696069) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Antwerp, Flanders, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168695949) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Barendrecht, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168693047) |
-| **Eurofins** | Chargé de clientèle et pilotage de la performance - Support Client - Stage · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168691421) |
-| **Eurofins** | Biochemistry Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168311339) |
-| **Eurofins** | Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water &amp; Wastewater Southeast - Orlando (Altamonte Springs) FL · Entry level | Altamonte Springs, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168249932) |
-| **Eurofins** | Scientist I · Entry level | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167969274) |
-| **Eurofins** | Analista de Laboratório Júnior · Entry level | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167965282) |
-| **Eurofins** | HR-stagiair(e) · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167939819) |
-| **Eurofins** | Working Student (m/f/d) Data Management &amp; International Project Support · Working student | Hamburg, HH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167918906) |
-| **Eurofins** | Werkstudent (m/w/d) Datenmanagement &amp; internationale Projektunterstützung · Working student | Hamburg, HH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167920819) |
-| **Eurofins** | Junior Financial Controller · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893719) |
-| **Eurofins** | MBO Stage Mechatronica · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
-| **Eurofins** | MBO Stagiair(e) Allround Laborant · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893479) |
-| **Eurofins** | MBO Stagiair(e) Allround Laborant · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893429) |
-| **Eurofins** | MLO Stage Chemisch Fysisch Analist · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892494) |
-| **Eurofins** | 2e jaars stage Chemische analyses – MBO niveau 2/3 · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892910) |
-| **Eurofins** | MBO Stage Chemie - Bodem Fysische Analyses (BFA) · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892999) |
-| **Eurofins** | HBO Meewerkstage Chemische Analyse Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892579) |
-| **Eurofins** | Hbo Stage Chemisch Analist Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892130) |
-| **Eurofins** | MBO 4 Stage Chemisch Analist Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892035) |
-| **Eurofins** | MBO Stage Analytische Chemie · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892189) |
+| **Modal** | ML Research Intern · Internship | New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) |
+| **Notion** | Software Engineer, Early Career (AI) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) |
+| **Notion** | Software Engineer, Growth (Early Career) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
+| **Notion** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) |
+| **Notion** | Software Engineer, New Grad (Dec 2026) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) |
+| **Notion** | Software Engineering Intern, Full Stack (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
+| **Notion** | Software Engineering Intern, iOS (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) |
+| **Notion** | Product Design Intern (Summer 2027) · Internship | New York, New York | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) |
+| **Quora** | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) · Entry level | Remote - Multiple Locations | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
+| **Replit** | Support Engineer I (FC, Weekend Shift) · Entry level | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4) |
+| **Replit** | Cohort 0 · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c) |
+| **Vestiaire Collective** | Process and Tools Engineer Intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/vestiairecollective/cdd8e2ec-5539-45e0-9a84-91d87443ecbf) |
+| **Zoox** | AI Engineering Intern, Operational Safety \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
+| **Zoox** | Data Science Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
+| **Zoox** | Data Scientist Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
+| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
+| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
+| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
+| **Zoox** | Industrial Design Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) |
+| **Zoox** | Information Technology &amp; Applications Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
+| **Zoox** | Process Improvement - Customer Support \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
+| **Zoox** | Process Improvement Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
+| **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
+| **Zoox** | Service Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
+| **Zoox** | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
+| **Zoox** | Software Engineer Intern, Software Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
+| **Zoox** | Supply Chain AI Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
+| **Zoox** | Systems &amp; Safety Engineering Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
+| **Zoox** | UX Designer Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) |
+| **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |
+| **Airbnb** | Brand Marketing Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
+| **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
+| **Airbnb** | Legal Intern, General Counsel · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
+| **Airbnb** | Legal Intern, Policy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
+| **Airbnb** | Legal Intern, Privacy · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
+| **Airbnb** | Legal Intern, Tax · Internship | United States | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
+| **Airbnb** | Partnerships Enablement Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) |
+| **Airbnb** | Sales Development Intern, Services, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) |
+| **Airbnb** | Sales Development Intern, Services, Italy · Internship | Milan, Italy | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) |
+| **Carta** | AMEA Implementations Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8213839003) |
+| **Carta** | Junior Inbound Compliance Analyst (KYC) · Entry level | Sandy, Utah; Seattle, Washington; New York, NY | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/7904721003) |
+| **Carta** | Junior Paralegal, Compliance (Analyst) · Entry level | Hamilton, NJ; Seattle,WA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8231365003) |
+| **Carta** | Marketing Intern · Internship | Singapore | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/carta/jobs/8154341003) |
+| **CoreWeave** | Facilities Command Center Engineer I, Nights · Entry level | Kenilworth, NJ | 2026-12-28 | [Employer ↗](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) |
+| **Dataiku** | Finance Intern, Tax, Treasury and Accounts Payable · Internship | United States, New York | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
+| **Dataiku** | Software Engineer Intern - France, Paris · Internship | France, Paris | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
+| **Duolingo** | Creative Technology, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) |
+| **Duolingo** | Motion Designer Thrive Intern · Internship | Detroit, MI | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) |
+| **Duolingo** | Technical Animator, Thrive Intern · Internship | Pittsburgh, PA | 2026-12-28 | [Employer ↗](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) |
+| **Figma** | Product Design Intern (2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) |
+| **Figma** | Software Engineer Intern (London, United Kingdom) (Summer 2027) · Internship | London, England | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
+| **Figma** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, CA • New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
+| **Lyft** | Content Design Intern (Summer 2027) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
+| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
+| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
+| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
+| **Lyft** | Hardware Field Quality Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
+| **Lyft** | Industrialization Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
+| **Lyft** | Software Engineer Intern, Frontend (Summer 2027) · Internship | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002) |
+| **Lyft** | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
+| **Lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
+| **Lyft** | Stagiaire en ingénierie de la qualité terrain, matériel (été 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
+| **Lyft** | Stagiaire en ingénierie d'industrialisation (été 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) |
+| **Lyft** | UX Research Intern (Summer 2027) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
+| **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) · Internship | Singapore, Central, Singapore | 2026-12-28 | [Employer ↗](https://motional.com/open-positions?gh_jid=8223062003) |
+| **Pinterest** | Machine Learning Intern 2027 (Dublin) · Internship | Dublin, IE | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8244922) |
+| **Pinterest** | Master's Data Science Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138097) |
+| **Pinterest** | Master's Machine Learning Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138090) |
+| **Pinterest** | Product Manager Intern 2027 (USA) · Internship | San Francisco, CA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443069) |
+| **Pinterest** | Sales Analytics Intern 2027 (USA) · Internship | San Francisco, CA, US; Remote, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214783) |
+| **Pinterest** | Software Engineering Intern 2027 (Toronto) · Internship | Toronto, ON, CA | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138039) |
+| **Pinterest** | Software Engineer Intern, AI Enablement (USA) · Internship | San Francisco, CA, US; Seattle, WA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443043) |
+| **Pinterest** | UX Quantitative Research Intern (USA) · Internship | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8140217) |
+| **Stripe** | Finance &amp; Strategy Intern · Internship | San Francisco, New York | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8496305) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-27.md)   ·   28 / 99   ·   [Next](all-29.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-27.md)   ·   28 / 109   ·   [Next](all-29.md)

@@ -1,8 +1,8 @@
 # Canada
 
-36 listings   ·   Updated 31 December 2026
+35 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Canada)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -28,13 +28,12 @@
 | **Stripe** | Software Engineer, Early Career — Immediate Start · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8212517) |
 | **Stripe** | Software Engineer, Intern (Summer) · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130805) |
 | **Stripe** | Software Engineer, New Grad · Entry level | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8157838) |
-| **AccorHotel** | Apprentice I - Culinary Unrestricted (Full-time) · Apprenticeship | Victoria, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169047199) |
 | **Databricks** | Software Engineering Intern (2027) · Internship | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 | **MongoDB** | 2027 - Sales Intern, Toronto · Internship | Toronto | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446170) |
 | **Eurofins** | Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc. · Entry level | Toronto, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167735919) |
 | **Red Bull** | Sales Trainee - Contract · Entry level | Kamloops, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168783623) |
-| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
-| **Red Bull** | Sales Trainee · Entry level | Scarborough, , Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
+| **Red Bull** | Sales Trainee - Contract · Entry level | Scarborough, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167948803) |
+| **Red Bull** | Sales Trainee · Entry level | Scarborough, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
 | **Red Bull** | Sales Trainee - Contract · Entry level | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164889243) |
 | **Epic Games** | Machine Learning Intern · Internship | Montreal,Quebec,Canada | 2026-12-28 | [Employer ↗](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | **Roblox** | \[2027\] Software Engineer, Rendering - Early Career · Entry level | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
@@ -43,4 +42,4 @@
 | **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Canada)   ·   1 / 1

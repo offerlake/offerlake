@@ -1,100 +1,85 @@
 # Internship
 
-5,059 listings   ·   Updated 31 December 2026
+4,651 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 57   ·   [Next](internship-6.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-4.md)   ·   5 / 63   ·   [Next](internship-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Bosch Japan** | 【BTC】Internship: Bosch Training Center East Asia · Internship | Yokohama, Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495501054) |
-| **Major League Baseball (MLB)** | 2027 Internship - Events &amp; Marketing (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488271864) |
-| **Major League Baseball (MLB)** | 2027 Internship - Sponsorship Sales (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488286207) |
-| **ByteDance** | Solutions Architect Intern (BytePlus, Japan) - 2027 Start · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475061176) |
-| **New Energy Nexus** | Climate Tech &amp; Open Innovation Program Intern (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506688231) |
-| **Hitachi Energy** | Internship Sales Support Engineer (HV） · Internship | Hitachi, Ibaraki, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498539480) |
-| **Hitachi Energy** | Long term Internship Continuous Improvement (SV) · Internship | Hitachi, Ibaraki, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684986) |
-| **Societe Generale** | Coverage Bank Support - Trainee/Intern · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474721473) |
-| **Amazon** | 【2029年卒 \| インターンシップ】Construction Manager Intern · Internship | Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506352433) |
-| **Masterfirm** | Accounting Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505548470) |
-| **AIA Shared Services** | Internship - Accounting or Finance · Internship | Putrajaya, Putrajaya Federal Territory, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482727031) |
-| **Danone** | Intern, R2R-FC · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482426780) |
-| **Hewlett Packard Enterprise** | Finance Internship - Controllership (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506800407) |
-| **ACCA Careers** | Internship for Audit &amp; Account (JB / Penang / KL / Setia Alam) · Internship | Ulu Tiram, Johore, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386767) |
-| **Toll Group** | Finance Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493416016) |
-| **LUXASIA** | Internship Finance · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325491700) |
-| **The HEINEKEN Company** | Intern - Accounts Payable · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497387619) |
-| **CMA CGM** | Finance Intern - Expression of Interest · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507006009) |
-| **Global Amity Sdn Bhd** | Internship For Finance · Internship | Nilai, Negri Sembilan, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505595983) |
-| **Zuellig Pharma** | Compliance Analyst (Internship - 6 months) · Internship | Shah Alam, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498414740) |
-| **KPMG Malaysia** | KPMG In Malaysia - Tax - Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505831518) |
-| **Roche** | Travel &amp; Expense Compliance Intern (Mandarin Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4289794672) |
-| **Roche** | Travel &amp; Expense Compliance Intern (Korea Speaker) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473738932) |
-| **Deloitte** | T&amp;L: Intern, Business Tax · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435652294) |
-| **Astro** | Astro Family Internship Programme 2027 – Corporate Functions · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472630997) |
-| **Douglas Loh &amp; Associates** | Tax Intern · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505541487) |
-| **KPMG Malaysia** | KPMG In Malaysia - Advisory - Risk Consulting - Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504940995) |
-| **Recruit Express Hong Kong** | HR Recruitment Consultant (Intern/ Graduate) · Internship | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495144764) |
-| **Hong Kong Center for Construction Robotics** | HR Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498425397) |
-| **AIA Hong Kong** | Product Pricing, Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4249138954) |
-| **CICC** | Wealth Management-Project Intern- Digital Finance Centre · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505551149) |
-| **Hiwin Financial Consultant Company** | 2027Wealth Management Internship program · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473729860) |
-| **Flow Traders** | Trading Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446611326) |
-| **BlackRock** | 2027 Summer Internship Program - APAC · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482447143) |
-| **Macquarie Group** | Equities Data Analytics Intern – Client Strategy · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505063241) |
-| **AlixPartners** | Risk Advisory Intern · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404673925) |
-| **ERM** | Intern - ESG Advisory · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504270461) |
-| **BetterPaymentNetwork** | Client Onboarding Intern - (KYB / KYC / Operations) · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505324) |
-| **targetjobs UK** | London Investment Banking Summer Analyst, Fund Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245666) |
-| **targetjobs UK** | 2027 Graham Capital Summer Internship · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505263846) |
-| **Wall Street Oasis** | Equity Research Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504702611) |
-| **Caprae Capital Partners** | Buyside Analyst Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586512) |
-| **Cummins Europe** | Placement Student- Finance, Costing and Inventory · Internship | Daventry, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497588297) |
-| **Brevan Howard** | 2027 Summer Internship Program – Trading, London · Internship | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465633350) |
-| **Wealthmax Financial Advisers Limited** | Internship –(Client Advisory)- Financial Services · Internship | Brentford, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666312) |
-| **CooperVision** | Finance Rotational Placement (12 Month FTC) · Internship | Fareham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490764545) |
-| **CooperVision** | Finance Placement CSI (12 Month FTC) · Internship | Fareham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490764372) |
-| **targetjobs UK** | MBO Assistant - Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505577981) |
-| **Citi** | Technology - Application Development, Placement Analyst, Belfast 2027 · Internship | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486921409) |
-| **Susquehanna International Group** | Quantitative Strategy Developer Internship: Summer 2027 (London) · Internship | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454661117) |
-| **Schroders** | Internship: People &amp; Culture - 6 months (January - June 2027) · Internship | Paris, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464615282) |
-| **LIMAGRAIN** | Stage Assistant(e) Ressources Humaines Opérations (H/F) · Internship | Portes-Lès-Valence, Auvergne-Rhône-Alpes, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506808167) |
-| **SAUR** | Human Resources Intern · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497432965) |
-| **MSA NORD-PAS DE CALAIS** | Stage Assistant développement RH (F/H) · Internship | Capinghem, Hauts-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506690866) |
-| **Colombus Consulting** | Chargé.e RH Généraliste – Stage · Internship | Paris, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497514581) |
-| **Socomec Group** | Stage chargé de missions RH Industrie F/H/X · Internship | Benfeld, Grand Est, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481385014) |
-| **Crédit Agricole des Côtes d'Armor** | Stage au sein du Service des Ressources Humaines H/F · Internship | Ploufragan, Brittany, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490383930) |
-| **DODIN CAMPENON BERNARD** | Stagiaire RH F/H · Internship | Toulouse, Occitanie, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504332856) |
-| **Crédit Agricole d'Aquitaine** | Stage Master Assistant Ressources Humaines H/F · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586501) |
-| **Cofidis Group** | Stage Chargé/chargée de recrutement F/H · Internship | Villeneuve-D’Ascq, Hauts-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497527053) |
-| **Stellantis** | Stage : Chargé de mission RH – Recrutement Emploi Jeunes et déploiement d'une enquête interne · Internship | Poissy, Île-De-France, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472921269) |
-| **Thales** | STAGE - Chargé de projets RH -F/H · Internship | Toulouse, Occitanie, France | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498591469) |
-| **AccorHotel** | Stagiaire Achats H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229484) |
-| **AccorHotel** | Stagiaire RSE H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229632) |
-| **AccorHotel** | Events, Marketing &amp; Sales Stagiair · Internship | Amsterdam, NH, Netherlands | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169211199) |
-| **Bosch Group** | Support &amp; Sales Operations Internship · Internship | Beograd, , Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169228759) |
-| **Bosch Group** | Intern for Direct Delivery Transport · Internship | Beograd, , Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206670) |
-| **Bosch Group** | Junior Controller Internship · Internship | Milano, Lombardia, Italy | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206559) |
-| **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
-| **Bosch Group** | \[QMM\] Admin Intern (Power BI) · Internship | Ho Chi Minh, , Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) |
-| **ALTEN** | Stagiaire UAT - Recette · Internship | Fes, Fez-Meknès, Morocco | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000169252489) |
-| **Red Bull** | Red Bull Student Marketeer – ABC Paulista (Todas as Universidades) · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173254) |
-| **Red Bull** | Red Bull Student Marketeer - USCS · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169173019) |
-| **Red Bull** | Red Bull Student Marketeer - Universidade Metodista · Internship | São Caetano do Sul, SP, Brazil | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169172769) |
-| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169184939) |
-| **Metso** | Internship - Implementation of Digital Solutions in process industry (m/w/d) · Internship | Oberursel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501583) |
-| **Albert Heijn** | Stage Data Analist Sourcing Intelligence · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474751771) |
-| **Lely** | Graduation Internship: Automated Feeding in Dairy Cattle · Internship | Maassluis, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498165731) |
-| **Arcadis** | Stage - Digitale transformatie van infra kostendata · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478995515) |
-| **Damen** | (Graduation) Internship Digital Ship Structural Hull Monitoring · Internship | Vlissingen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472152996) |
-| **Tower Research Capital** | Intern · Internship | Bandon, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464355666) |
-| **Valeo** | R&amp;D System Test - Student Placement · Internship | Tuam, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498210971) |
-| **Arcadis** | Summer Intern - Instrumentation Engineer APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462210534) |
-| **Mitsui Chemicals Group** | Internship Analyst Automated Driving (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478470094) |
-| **Cuatrecasas** | Prácticas IT: Inteligencia Artificial · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490394071) |
-| **Mitsui Chemicals Group** | Internship Data Tooling Engineer (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478448949) |
-| **Ericsson** | Change Maker Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408688187) |
-| **Zelestra** | M&amp;A Intern · Internship | Bilbao, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506353373) |
-| **Merck Healthcare** | Internship - ADC modeling (m/f/d) · Internship | Corsier, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473516520) |
-| **Nestlé** | Spatial Intelligence Intern · Internship | Orbe, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506665578) |
+| **Schaeffler** | Governance and Compliance Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498177744) |
+| **Danone** | HR Intern Portugal · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498238096) |
+| **Bank of China (Europe) S.A. - Lisbon Branch** | Internship · Internship | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506811613) |
+| **Salsa Jeans** | Invoicing Specialist – Estágio +Talento IEFP com foco em Faturação SAPHANA! · Internship | Trofa, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010281) |
+| **assis business partners** | Estágio Profissional Contabilidade \| Porto · Internship | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506692741) |
+| **Iberdrola** | Estágio \| Regulação e Mercados · Internship | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506829462) |
+| **Zumub** | 2026 Work-Integrated Curricular Internships – University Protocol Required · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505819437) |
+| **Kurppa Hosk** | Internship Spring 2027, Brand Design, Stockholm · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490746904) |
+| **BCG X** | Forward Deployed AI Engineer, Internship, Sweden - BCG X · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4389301624) |
+| **J.LINDEBERG** | B2B Digital Wholesale Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482072757) |
+| **Logitech** | Marketing Intern (Young Professional Programme - 12 month contract) · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474364388) |
+| **Sonnedix** | Accounting Intern · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473517209) |
+| **Burger King Restaurants Italia** | Accounting Intern · Internship | Greater Milan Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694983) |
+| **Adecco** | Stage Amministrazione e Contabilità · Internship | Greater Rome Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786812) |
+| **Granstudio** | Account Intern · Internship | Turin, Piedmont, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695180) |
+| **Humanitas Research Hospital** | Accounting Intern · Internship | Rozzano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494869343) |
+| **Campari Group** | Consolidated IFRS and CSRD Reporting Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506898834) |
+| **KPMG Italy** | Auditor Intern · Internship | Bergamo, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472521501) |
+| **KPMG Italy** | Auditor Intern · Internship | Padua, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472529164) |
+| **Modexus Solutions** | Legal &amp; Compliance Intern · Internship | Pocenia, Friuli-Venezia Giulia, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506698237) |
+| **OBI Italia** | STAGE UFFICIO LEGALE &amp; COMPLIANCE · Internship | Cologno Monzese, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506832023) |
+| **Saipem** | STAGE – CORPORATE AFFAIRS &amp; GOVERNANCE · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464624625) |
+| **Zurich Insurance** | ZURICH BANK \| Stage Insurance Products 1 · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505591616) |
+| **Gruppo Cosmopol** | Addetto/a Pratiche Prefettizie e Gestione Visite Mediche Junior – Tirocinio extra curriculare (Urbe vigilanza S.p.A) – 162880 · Internship | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505817110) |
+| **Inetum** | Sujet 24 : Consultant SIRH Stagiaire · Internship | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811308) |
+| **TUI** | Process Engineering End-of-Studies Internship Process Excellence O2C · PFE | Sousse Metropolitan Area, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490316798) |
+| **Inetum** | Sujet 2 : Consultant Technique SAP Stagiaire · Internship | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503187043) |
+| **Rossignol Agency** | Stagiaire en marketing et commerce · Internship | Sousse, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506604965) |
+| **Smartdoc Dental** | Stage Sales and Customer Success · Internship | Hammamet, Nabeul, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753128) |
+| **SEGULA Technologies** | Offre de stage RH (Administration &amp; Recrutement) · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479552133) |
+| **SEGULA Technologies** | Offre de Stage – Assistant(e) Ressources Humaines · Internship | Agadir, Souss-Massa, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429981359) |
+| **Expleo Group** | PFE HR / TA 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495492670) |
+| **Deloitte** | Stage PFE chargé(e) de formation · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489004792) |
+| **Inetum** | Stagiaire Support Administratif RH &amp; ADV (H/F) · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492056415) |
+| **Sofrecom Maroc** | Campagne de Stage PFE 2027 · PFE | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506359362) |
+| **BIOCODEX** | Stagiaire des Affaires Réglementaires · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465819345) |
+| **Games Station Commercial Brokers** | Localization &amp; Community Operations Intern · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505064377) |
+| **SEGULA Technologies** | Stagiaire RH · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431117960) |
+| **Expleo Group** | PFE Finance 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496149007) |
+| **KPMG au Maroc** | Stagiaire Tax – GMS \| Stage PFE \| F/H · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505036177) |
+| **Societe Generale** | Stage PFE – Business Analyst Finance de Marché (Sales Credit Management) · PFE | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506879004) |
+| **Deloitte** | Stagiaire PFE en Audit (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566634) |
+| **Inetum** | Stagiaire Comptabilité · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492051508) |
+| **Deloitte** | Stagiaire PFE en Audit IT F/H · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481153714) |
+| **Boston Consulting Group (BCG)** | Visiting Associate, Internship, Morocco · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437397350) |
+| **Inetum** | PFE CIO Advisory DATA · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494546192) |
+| **VISEO** | Stage PFE Rémunéré \| Consultant(e) Support Technico-Fonctionnel Cegid Retail Y2 / Cegid Orli · PFE | Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238991) |
+| **HESTIM** | Offre de Stage PFE – Génie Civil- · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386588) |
+| **Scalian** | PFE Internship - Quality Management · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506349894) |
+| **Guardian Industries** | GIU Semester Internship 2027 · Internship | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505800115) |
+| **Mercedes-Benz Egypt** | Trainer Intern (1 Year) · Internship | 6Th Of October, Al Jizah, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504729728) |
+| **IBM** | Package Consultant-SAP HANA SCM SD Internship · Internship | Giza, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504731563) |
+| **Raya Holding for Financial Investments** | HR Graduate Intern · Internship | Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015241) |
+| **Network International** | Delivery and Portfolio Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697545) |
+| **Network International** | Application Support Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506621026) |
+| **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |
+| **Choice Talents LTD** | NYSC Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005942) |
+| **Social Savvy Mediapadi** | videographer intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507022202) |
+| **Choice Talents LTD** | Graduate Accounting Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005937) |
+| **Kavak.com** | Business Intern – Marketing &amp; Finance · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504262491) |
+| **TotalEnergies** | Internship - Internal Control &amp; Finance Audits · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483107569) |
+| **Brevan Howard** | 2027 Summer Internship Program – Trading, Abu Dhabi · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465636282) |
+| **Hilton** | Finance Intern / Trainee · Internship | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506358122) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Sharjah Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506636329) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506634361) |
+| **Accertify, Inc.** | Early Talent &amp; Internships \| Talent Community · Internship | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506834484) |
+| **JD.COM** | Talent Acquisition Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505855108) |
+| **JD.COM** | Talent Acquisition (JD YOUNG Internship Program) · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566965) |
+| **Procter &amp; Gamble** | P&amp;G LEADgen Internship Program 2027 (Jeddah) · Internship | Jiddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463067987) |
+| **BlackRock** | 2027 Summer Internship Program - EMEA · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482427978) |
+| **Aajil \| عاجل** | Growth &amp; Operations Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845988) |
+| **Bayut KSA - بيوت السعودية** | Legal Coordinator (تدريب تعاوني) · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504730543) |
+| **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506612805) |
+| **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Kurla, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506616699) |
+| **D Square Consulting Services Pvt Ltd** | Intern - Accountant · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505072276) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](internship-4.md)   ·   5 / 57   ·   [Next](internship-6.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-4.md)   ·   5 / 63   ·   [Next](internship-6.md)

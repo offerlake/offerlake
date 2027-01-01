@@ -1,17 +1,36 @@
 # Cybersecurity
 
-553 listings   ·   Updated 31 December 2026
+492 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity.md)   ·   2 / 7   ·   [Next](cybersecurity-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   [Previous](cybersecurity.md)   ·   2 / 7   ·   [Next](cybersecurity-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sea** | Security Engineering Intern · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506138677) |
+| **Cyber Security Agency of Singapore (CSA)** | Safer Cyberspace Division Intern, CSA · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487430967) |
+| **TikTok** | AI Security Analysis Engineer Graduate (TikTok Shop-Security) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504905482) |
+| **Ensign InfoSecurity** | Associate SOC Analyst · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489427919) |
+| **National Grid** | Cyber Security Summer Internship, Warwick · Internship | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487159373) |
+| **National Grid** | Graduate Cyber Security Operational Technology, Network Operations &amp; Intelligence, Warwick · Entry level | Warwick, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487158407) |
+| **Games Workshop** | Junior Information Security Analyst · Entry level | Nottingham, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505478402) |
+| **National Grid** | Graduate System &amp; Cyber, Interconnectors, Lincolnshire · Entry level | Quadring, England, United Kingdom | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487163340) |
+| **TerX** | Stage - Ingénieur d'affaires stagiaire (Cybersécurité) · Internship | Levallois-Perret, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505488418) |
+| **ON2IT Cybersecurity International** | Traineeship Cybersecurity · Internship | Zaltbommel, Gelderland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464545299) |
+| **Breinstein** | Traineeship Cyber Security · Internship | Utrecht, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503596279) |
+| **Thales** | Junior Cyber Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505687770) |
+| **Capgemini** | Associate Cybersecurity Operations Analyst · Entry level | Langreo, Principality Of Asturias, Spain | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505933572) |
+| **Mare Group** | Junior IT Infrastructure, Network &amp; Cybersecurity Engineer - Tirocinio · Internship | Salerno, Campania, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505934032) |
+| **Axcent Company** | Junior Automotive Cybersecurity Engineer - Torino · Entry level | Turin, Piedmont, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505423273) |
+| **Digital360 GOV** | Cybersecurity Junior Consultant · Entry level | Greater Rome Metropolitan Area, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503507607) |
+| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Cybersecurity Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504469495) |
+| **PayPal** | Cyber Security Engineer – Intern · Internship | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505428470) |
 | **RSM US LLP** | Associate 1, Managed security · Entry level | Bengaluru, Karnataka, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504668431) |
 | **STTGDC** | Intern, Cybersecurity – 1H 2027 · Internship | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490828894) |
 | **PwC Singapore** | Network Information Security Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496276995) |
 | **Hays** | Cybersecurity Specialist (CTI), Open to Fresh Graduates · Entry level | Kowloon, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505917220) |
 | **National Grid** | Graduate System &amp; Cyber, Interconnectors, Kent · Entry level | Sellindge, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487154540) |
 | **Aplim / EcoleDirecte** | Chargé de la Sécurité des Systèmes d'Information (H/F) – Stage · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505188693) |
+| **La Banque Postale** | Stage - Chargé.e de conformité Réglementaire en Cybersécurité - F/H · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504815942) |
 | **Thales** | Ingénieur Cybersécurité Junior – VOC (H/F) · Entry level | Élancourt, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505109983) |
 | **BrainPower** | Ingenieur Securite R&amp;D Junior · Entry level | Massy, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505103799) |
 | **RENK Group** | Verfasser (m/w/d) einer Abschlussarbeit Master im Bereich OT-Security von Prüfständen · PFE | Greater Munich Metropolitan Area, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503189145) |
@@ -20,8 +39,6 @@
 | **Weerts Group** | Junior Cybersecurity Officer · Entry level | Liege Metropolitan Area, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504446134) |
 | **Nortal** | Junior Application Security Engineer · Entry level | Poland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503179286) |
 | **Celfocus** | Application Security \| Curricular Internship · Internship | Porto, Porto, Portugal | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444395727) |
-| **ResilientX Security** | Technical Content Writer, Cyber Security – Stage · Internship | Turin, Piedmont, Italy | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505182591) |
-| **Blox Space** | Junior Cyber Risk Analyst · Entry level | Metropolitan City Of Turin, Piedmont, Italy | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504840263) |
 | **ADENTIS Italia** | Junior Cybersecurity Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504429846) |
 | **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity Graduate Program (German Speaker) · Graduate program | Cairo, Cairo, Egypt | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487165027) |
 | **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cyber Security - Cloud Security Associate (German Speaker) · Entry level | Cairo, Cairo, Egypt | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487161230) |
@@ -35,16 +52,19 @@
 | **Thales** | Stage Bac+5 - Développement d’une plateforme de virtualisation Cyber – F/H · Internship | Gennevilliers, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480534596) |
 | **Hitachi Rail** | Stage Ingénieur DEVSECOPS auto test de patch Cybersécurité · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502875894) |
 | **Hitachi Rail** | Stagiaire Cybersécurité - Algorithmes Post-Quantiques H/F · Internship | Brétigny-Sur-Orge, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502889355) |
+| **Chrome Technologies** | CONSEILLER TECHNIQUE JUNIOR EN CYBERSÉCURITÉ · Entry level | Greater Le Havre Area, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503675213) |
 | **Thales** | STAGE - Mise en oeuvre de la crypto PQC pour le Data Centric Security (F/H) · Internship | Palaiseau, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488088441) |
 | **Objektkultur Software GmbH** | Praktikum, Werkstudierende – Cloud Infrastruktur &amp; Security (m/w/d) – Einstieg ab Herbst 2027 möglich · Internship | Karlsruhe, Baden-Württemberg, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502885659) |
-| **Wavestone** | Associate Consultant Cyber Security (all genders) · Entry level | Greater Munich Metropolitan Area, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476027099) |
 | **IBSA Group** | Jr Information Security Governance Specialist · Entry level | Lugano, Ticino, Switzerland | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502840574) |
 | **Deloitte** | New Graduates \| Cyber &amp; Telecom Networks · Entry level | Faro, Faro, Portugal | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504805107) |
+| **Rumos** | Junior Cybersecurity Consultant · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502867610) |
 | **Rexel Italia** | STAGE Datacom &amp; Security Specialist LAZIO · Internship | Rome, Latium, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504555919) |
 | **TalentMatching.org** | Junior Security Analyst · Entry level | Lecce, Apulia, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504566839) |
 | **College KakshA** | Cyber Security Analyst Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503669706) |
 | **Jobgether** | Trainee Security Analyst · Entry level | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503651854) |
 | **Kroll** | Network Security Engineer I · Entry level | Mumbai Metropolitan Region, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477380543) |
+| **EY** | Intern - Technology Consulting, AI &amp; Cybersecurity (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503629680) |
+| **EY** | Intern - Technology Consulting, Cybersecurity (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503632502) |
 | **Staffline Solutions** | Cyber Security Intern · Internship | United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502590921) |
 | **Sweco** | Graduate Security Engineer · Entry level | London Area, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477388126) |
 | **McKesson** | Graduate Cyber Security Analyst (Cyber Academy) · Entry level | Cork, County Cork, Ireland | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504355111) |
@@ -58,43 +78,8 @@
 | **VINCI Energies** | Ingénieur cybersécurité (stage) F/H · Internship | St.-Denis, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504351121) |
 | **Thales** | STAGE - Ingénieur Cybersécurité GRC F/H · Internship | Toulouse, Occitanie, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504304209) |
 | **julhiet sterwen** | Stage - Gouvernance et pilotage des DSI, Sécurité de l’information - H/F · Internship | Paris, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504161134) |
+| **Forvis Mazars en France** | Consultant(e) Junior Cybersécurité - Nantes - 2026 H/F · Entry level | Nantes, Pays De La Loire, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4422890893) |
 | **VINCI Energies** | Ingénieur sécurité &amp; réseaux Junior F/H · Entry level | Vénissieux, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504336689) |
 | **VINCI Energies** | Ingénieur sécurité &amp; réseaux Junior F/H F/H · Entry level | Le Bourget-Du-Lac, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504345267) |
-| **Qualcomm** | FY27 Intern - Product Security - 6 months, Germany · Internship | Berlin, Berlin, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502950808) |
-| **Hunkemöller** | Internship IT - Information Security · Internship | Hilversum, North Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503990202) |
-| **Qualcomm** | FY27 Intern - Product Security - 6 months, Germany · Internship | Amsterdam, North Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502948798) |
-| **BCV - Banque Cantonale Vaudoise** | Stagiaire universitaire 12 mois : Cybersécurité · Internship | Lausanne, Vaud, Switzerland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502977719) |
-| **ECS** | Junior Security Operations Engineer · Entry level | Bruges, Flemish Region, Belgium | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502522500) |
-| **BEGEAR** | Junior Security Engineer – Web Application Firewall/ API Security/AKAMAI · Entry level | Greater Rome Metropolitan Area, Italy | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502545518) |
-| **ThinkNovaa Pvt. Ltd.** | Cybersecurity Intern · Internship | India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503360520) |
-| **Weskill** | Cyber Security Intern · Internship | Andhra Pradesh, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503353269) |
-| **ProArch** | Trainee Security Analyst · Entry level | Hyderabad, Telangana, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504107772) |
-| **American Express** | Cybersecurity Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502972494) |
-| **Arrowpoint Investment Partners** | Cybersecurity and GRC Intern (Security Analyst) - Singapore · Internship | Singapore | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503992422) |
-| **Mercari, Inc.** | Class of 2028 / Security Engineer Internship- Mercari Group · Internship | Minato, Tokyo, Japan | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4407185352) |
-| **targetjobs UK** | Cybersecurity &amp; AI Analyst Intern - Intern Placement 12 Months - Summer 27 · Internship | London Area, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502905845) |
-| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433230351) |
-| **DV Trading LLC** | Security Engineer Intern - Summer 2027 · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469020513) |
-| **allpay Limited** | Junior Cyber Defence Analyst · Entry level | Hereford, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503724937) |
-| **Node4** | Junior SOC Analyst · Entry level | Derby, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503758871) |
-| **MakiPeople** | Security Engineer - Final year Intern · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503793088) |
-| **Almond** | Stage - Cloud Security — Sécuriser un environnement cloud en continu, de la configuration à l’exploitation H/F · Internship | Sèvres, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502049980) |
-| **ACTIA Energy** | Stage Cybersécurité · Internship | Le Puy-Sainte-Réparade, Provence-Alpes-Côte D'Azur, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503727392) |
-| **Lutessa** | Stagiaire IT - Ingénieur Réseau Sécurité H/F · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503756297) |
-| **Clyde &amp; Co** | Junior Associate - Cyber · Entry level | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502370571) |
-| **Deutsche Apotheker- und Ärztebank - apoBank** | Trainee IT Security Operations (Start 01.04.2027) (m/w/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487286608) |
-| **ESE Engineering und Software-Entwicklung GmbH** | (Junior) Cybersecurity Engineer Operational Technology (m/w/d) · Entry level | Brunswick, Lower Saxony, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503767818) |
-| **Materna** | Junior Information Security Officer (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501690558) |
-| **SPORTFIVE** | Junior Information Security Analyst (m/f/d) · Entry level | Hamburg, Hamburg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502451358) |
-| **Belastingdienst** | Junior system engineer mainframe security · Entry level | Apeldoorn, Gelderland, Netherlands | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503795711) |
-| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433221723) |
-| **Babel** | Cybersecurity GRC Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503482942) |
-| **Revolut** | Internship Programme 2027: Information Security Engineer (Appsec) · Internship | Porto, Porto, Portugal | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4433220744) |
-| **CRIF** | Information Security Governance Internship · Internship | Bologna, Emilia-Romagna, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503727889) |
-| **MSC Cruises** | Cyber Security Defense WAF Junior Specialist · Entry level | Naples, Campania, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487244914) |
-| **CENSUS** | 🚀 CENSUS UAE Cybersecurity Engineering Internship Program: Learn. Hack. Secure! UAE · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487270200) |
-| **VE3** | Cyber Security Testing Intern · Internship | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503960779) |
-| **Descrptive®** | Junior Cyber Security Analyst · Entry level | Delhi, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502339766) |
-| **Xploreteq** | Associate Solutions Engineer – AI Security · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501685455) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](cybersecurity.md)   ·   2 / 7   ·   [Next](cybersecurity-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   [Previous](cybersecurity.md)   ·   2 / 7   ·   [Next](cybersecurity-3.md)

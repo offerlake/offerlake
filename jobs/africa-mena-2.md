@@ -1,11 +1,26 @@
 # Africa & Middle East
 
-559 listings   ·   Updated 31 December 2026
+506 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena.md)   ·   2 / 7   ·   [Next](africa-mena-3.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](africa-mena.md)   ·   2 / 7   ·   [Next](africa-mena-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SEGULA Technologies** | Stagiaire RH · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431117960) |
+| **Inetum** | IT Talent Sourcer Junior (H/F) – Marché Français · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500719592) |
+| **Deloitte** | Auditeur Junior H/F · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418518170) |
+| **Expleo Group** | PFE Finance 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496149007) |
+| **KPMG au Maroc** | Stagiaire Tax – GMS \| Stage PFE \| F/H · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505036177) |
+| **Societe Generale** | Stage PFE – Business Analyst Finance de Marché (Sales Credit Management) · PFE | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506879004) |
+| **Deloitte** | Stagiaire PFE en Audit (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566634) |
+| **Inetum** | Stagiaire Comptabilité · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492051508) |
+| **Deloitte** | Stagiaire PFE en Audit IT F/H · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481153714) |
+| **Attijariwafa bank** | Auditeur junior/Auditrice junior · Entry level | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506371163) |
+| **Boston Consulting Group (BCG)** | Visiting Associate, Internship, Morocco · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437397350) |
+| **Inetum** | PFE CIO Advisory DATA · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494546192) |
+| **VISEO** | Stage PFE Rémunéré \| Consultant(e) Support Technico-Fonctionnel Cegid Retail Y2 / Cegid Orli · PFE | Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238991) |
+| **HESTIM** | Offre de Stage PFE – Génie Civil- · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386588) |
+| **Scalian** | PFE Internship - Quality Management · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506349894) |
 | **Deloitte** | Billing Junior Analyst F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489509066) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498590424) |
 | **dubizzle Egypt** | Junior Talent Acquisition Specialist · Entry level | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473799103) |
@@ -66,35 +81,5 @@
 | **IBM** | AI Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034839) |
 | **AtlaCyber** | Stagiaire · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506868004) |
 | **Alexandria Business Association- SME Project)** | Junior Red Team &amp; Penetration Testing Engineer · Entry level | Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803441) |
-| **Alexandria Business Association- SME Project)** | Junior Oracle Database Administrator · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803510) |
-| **Gaming Laboratories International, LLC** | Math Analyst I - South Africa · Entry level | Midrand, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308804) |
-| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
-| **BETSoftware** | Junior Product Specialist · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495785796) |
-| **Diageo** | STEM Apprentice · Apprenticeship | Ruaraka, Nairobi County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220883) |
-| **Diageo** | STEM Apprentice · Apprenticeship | Kisumu, Kisumu County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498218861) |
-| **Amana Healthcare** | Junior Financial Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504798608) |
-| **Parsons Corporation** | Junior AI Specialist (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845183) |
-| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455453875) |
-| **ByteDance** | Solution Architect Intern (BytePlus) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474559221) |
-| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
-| **Honeywell Technologies** | Cyber Security Architect/Engineer I - UAE National Only · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490305782) |
-| **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4370329661) |
-| **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
-| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
-| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
-| **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
-| **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
-| **SEGULA Technologies** | Ingénieur Junior – Génie Industriel / Génie Mécanique · Entry level | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496382083) |
-| **SEGULA Technologies** | Stagiaire Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467277120) |
-| **SEGULA Technologies** | Offre d’emploi : Technicien Génie Mécanique Junior (H/F) · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491587789) |
-| **SEGULA Technologies** | Pilote Fonction Élémentaire (PFE) – Pédalier et Frein de Parc · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502636941) |
-| **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
-| **SEGULA Technologies** | Stage technique pré-embauche · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455296877) |
-| **SEGULA Technologies** | Stage PFE – Technicien en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425394) |
-| **Atlas énergies** | Commercial junior - CIVP · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378471711) |
-| **Inetum** | PMO - stage PFE · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503507761) |
-| **SEGULA Technologies** | Technicien Mécanique Junior · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500429345) |
-| **Maymana** | stagiaire en infographie · Internship | Rabat Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684854) |
-| **SEGULA Technologies** | CAMPAGNE PFE 2026-2027 : C'EST PARTI. · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485632153) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena.md)   ·   2 / 7   ·   [Next](africa-mena-3.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](africa-mena.md)   ·   2 / 7   ·   [Next](africa-mena-3.md)

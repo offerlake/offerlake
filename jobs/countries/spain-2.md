@@ -1,21 +1,40 @@
 # Spain
 
-306 listings   ·   Updated 31 December 2026
+288 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](spain.md)   ·   2 / 4   ·   [Next](spain-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Spain)   ·   [Previous](spain.md)   ·   2 / 4   ·   [Next](spain-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
-| **Delivery Hero** | Backend Engineer I (They/She/He) · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166713649) |
-| **Delivery Hero** | Junior Occupational Health and Safety · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451674) |
-| **Delivery Hero** | Junior PRL · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
-| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989) |
+| **METRICA** | Desarrollador/a SAP ABAP Junior \| S/4HANA · CFM/TRM · CDS y OData 100% REMOTO · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505590132) |
+| **BNP Paribas** | Internship Robotics IT Hub · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002101) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 High Energy Rigs SW Engineer Intern. · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488589955) |
+| **Analog Devices** | FY27 Engineering Intern – Hardware, Software &amp; Systems · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454603436) |
+| **Analog Devices** | Software Quality Assurance (SQA) Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488962236) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418832553) |
+| **Fitness Tech** | Desarrollador/a de Software Junior \| Backend &amp; Full-Stack · Entry level | Ribarroja, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505017000) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 Network and Storage Systems Intern - Mission-Critical Data Integration · Internship | Getafe, Community Of Madrid, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489325132) |
+| **PrimeIT España** | Data Engineer Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686664) |
+| **Aubay Spain** | Junior Data Engineer (con Inglés Avanzado) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010031) |
+| **Analog Devices** | Software QA Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072135) |
+| **Aubay Spain** | JR Devops Engineer (con Inglés) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505004249) |
+| **Excelia** | GRC Cybersecurity Junior - Bilbao · Entry level | Bilbao, Basque Country, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426861657) |
+| **Thales** | THALES DEFENCE TALENT PROGRAMME 2019/20 · Internship | Leganés, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690614888) |
+| **Thales** | THALES RAILWAY TALENT PROGRAMME 2019/20 · Internship | Madrid, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690613683) |
+| **SumUp** | Junior Credit Management Analyst w/ German · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8899634002?gh_jid=8899634002) |
+| **SumUp** | Junior Inbound Sales Representative · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8476738002?gh_jid=8476738002) |
+| **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
+| **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
+| **Delivery Hero** | Backend Engineer I (They/She/He) · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166713649) |
+| **Delivery Hero** | Junior Occupational Health and Safety · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451674) |
+| **Delivery Hero** | Junior PRL · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166451690) |
+| **Delivery Hero** | Android Engineer I, Local Shops - Quick Commerce · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164846989) |
 | **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
 | **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
 | **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
-| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
-| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
+| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
+| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
 | **Devoteam** | Becario Managed Services · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167621759) |
 | **Devoteam** | Becari@ Atlassian Consultant · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000159421154) |
 | **KOSTAL Group** | Student Program Departamento Compras (all genders) · Internship | Sentmenat, CT, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000163656119) |
@@ -62,39 +81,5 @@
 | **Telefónica** | Agentic AI Engineering Internship 1 · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504080040) |
 | **Capgemini** | Prácticas Desarrollo Software 1º FP 1 · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504843502) |
 | **Capgemini** | Prácticas Desarrollo Software 2º FP · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505113512) |
-| **Sopra Steria** | Programador/a Java junior con francés · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456573499) |
-| **W Hunt España** | Ingeniero de Software Junior · Entry level | Greater Valencia Metropolitan Area, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504452335) |
-| **Derecho Virtual** | Desarrollador/a junior de automatizaciones, CRM, apps e IA aplicada · Entry level | Seville, Andalusia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504809462) |
-| **Sage** | Graduate Machine Learning Engineer (Start: 8 Feb 2027) · Entry level | Barcelona, Catalonia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505177909) |
-| **knowmad mood** | Desarrollador/a Backend Java Junior (A Coruña) · Entry level | A Coruña, Galicia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504082337) |
-| **Technip Energies** | Becario Data Analyst · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503160985) |
-| **Alex AI** | Data Analyst Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503197351) |
-| **Glovo** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504457137) |
-| **Eurostars Hotel Company** | AI Engineer Junior · Entry level | Vigo, Galicia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031665) |
-| **Capgemini** | Prácticas Desarrollo Software 1º FP 1 · Internship | Barcelona, Catalonia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505189430) |
-| **eXperience IT Solutions** | Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2 · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504833444) |
-| **DIGITAL55** | DevOps Engineer Junior · Entry level | Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505182632) |
-| **METRICA** | Técnico/a DevOps de soporte L2 (junior) \| 100 % remoto desde España · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031049) |
-| **YUXUS** | AI &amp; Automation Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504583224) |
-| **BSH Electrodomésticos España, S.A.** | Prácticas en Arquitectura de Sistemas e IA · Internship | Zaragoza, Aragon, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504586478) |
-| **Signify** | Digitalization, Data &amp; AI Intern – Quality &amp; Operations · Internship | Valladolid, Castilla And Leon, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504801227) |
-| **Excelia** | Backend Junior - Node.js, Python, .NET · Entry level | Pozuelo De Alarcón, Community Of Madrid, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486278015) |
-| **Aubay Spain** | Junior Back-End Engineer (Con Inglés Avanzado) · Entry level | Barcelona, Catalonia, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502868964) |
-| **Simon-Kucher** | People Analytics Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470501438) |
-| **Abalia** | Cloud Engineer Junior AWS/Azure – EBS / Kafka ( Hibrido) 02CC · Entry level | Barcelona, Catalonia, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502893128) |
-| **Airbus Defence and Space** | Junior Software Platform Integration Engineer · Entry level | Getafe, Community Of Madrid, Spain | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468932922) |
-| **Revolut** | Graduate Programme 2027: Applied AI Engineer · Graduate program | Spain | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478431984) |
-| **Universia España** | Technology Risk - Junior Data &amp; IA · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500751006) |
-| **Akamai Technologies** | Software Engineering Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504116511) |
-| **Capgemini Engineering** | Intern Physical AI - Visión artificial · Internship | Cadiz, Andalusia, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504117903) |
-| **Capgemini Engineering** | Intern Physical AI - Robótica · Internship | Cadiz, Andalusia, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504135358) |
-| **HP** | Graduate Software Robotics Engineer · Entry level | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504135494) |
-| **Capitole** | Junior AI Developer - RPA &amp; Microsoft Copilot · Entry level | Barcelona, Catalonia, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502517504) |
-| **Boehringer Ingelheim** | Junior Software Engineer · Entry level | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503984559) |
-| **Domingo Alonso Group** | Business Intelligence Analyst (Junior) · Entry level | Las Palmas De Gran Canaria, Canary Islands, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502962654) |
-| **Metyis** | Associate Data Scientist · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502990761) |
-| **Telefónica** | Analista BI Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503301036) |
-| **Almirall** | OPERATIONS DATA ENGINEERING TRAINEE · Entry level | Barcelona, Catalonia, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479114977) |
-| **KPMG España** | Junior Data Engineer · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470970625) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](spain.md)   ·   2 / 4   ·   [Next](spain-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Spain)   ·   [Previous](spain.md)   ·   2 / 4   ·   [Next](spain-3.md)

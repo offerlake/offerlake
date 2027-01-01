@@ -1,8 +1,8 @@
 # Portugal
 
-215 listings   ·   Updated 31 December 2026
+203 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](portugal-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Portugal)   ·   1 / 3   ·   [Next](portugal-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -81,20 +81,5 @@
 | **Unit4** | People Experience Advisor Intern · Internship | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498568159) |
 | **emagine** | Junior Operations Integration Engineer · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4409350716) |
 | **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Porto, Porto, Portugal | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825676) |
-| **NielsenIQ** | Junior, CS Insights Analytics · Entry level | Lisbon, 11, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168315099) |
-| **NielsenIQ** | NIQ Early Career Program: Internship - Retail Vertical Analytic Consultant (6 to 12 months) · Internship | Lisbon, Avenida Fontes Pereira de Melo 32, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167823399) |
-| **SIXT** | Intern Accounts Receivable (m/f/d) - French speaker · Internship | Lisbon, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165003939) |
-| **Bosch Group** | Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
-| **Bosch Group** | Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551214) |
-| **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
-| **Bosch Group** | Extracurricular Internship: Industrialization Project Management (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168509770) |
-| **Bosch Group** | Estágio Extracurricular: Implementação de Estratégia de Manutenção para Laboratórios de Engenharia (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220279) |
-| **Bosch Group** | Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.) · Internship | Braga, Braga, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168209124) |
-| **Delivery Hero** | Intern Sales Top Accounts North Portugal · Internship | Porto, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000165086369) |
-| **Devoteam** | Procurement Trainee · Entry level | Lisboa, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000166215689) |
-| **Devoteam** | Human Resources Trainee · Internship | Lisboa, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000161121719) |
-| **Natixis in Portugal** | Junior Liquidity Metrics Analyst \| Finance · Entry level | Lisbon, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110) |
-| **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 · Internship | Moscavide, Lisbon District, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
-| **Natixis in Portugal** | Junior Reporting Officer \| SG · Entry level | Portugal, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](portugal-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Portugal)   ·   1 / 3   ·   [Next](portugal-2.md)

@@ -1,11 +1,41 @@
 # Africa & Middle East
 
-559 listings   ·   Updated 31 December 2026
+506 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-2.md)   ·   3 / 7   ·   [Next](africa-mena-4.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](africa-mena-2.md)   ·   3 / 7   ·   [Next](africa-mena-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Alexandria Business Association- SME Project)** | Junior Oracle Database Administrator · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803510) |
+| **Gaming Laboratories International, LLC** | Math Analyst I - South Africa · Entry level | Midrand, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308804) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
+| **BETSoftware** | Junior Product Specialist · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495785796) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Ruaraka, Nairobi County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220883) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Kisumu, Kisumu County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498218861) |
+| **Amana Healthcare** | Junior Financial Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504798608) |
+| **Parsons Corporation** | Junior AI Specialist (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845183) |
+| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455453875) |
+| **ByteDance** | Solution Architect Intern (BytePlus) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474559221) |
+| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
+| **Honeywell Technologies** | Cyber Security Architect/Engineer I - UAE National Only · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490305782) |
+| **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4370329661) |
+| **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
+| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
+| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
+| **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
+| **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
+| **SEGULA Technologies** | Ingénieur Junior – Génie Industriel / Génie Mécanique · Entry level | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496382083) |
+| **SEGULA Technologies** | Stagiaire Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467277120) |
+| **SEGULA Technologies** | Offre d’emploi : Technicien Génie Mécanique Junior (H/F) · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491587789) |
+| **SEGULA Technologies** | Pilote Fonction Élémentaire (PFE) – Pédalier et Frein de Parc · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502636941) |
+| **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
+| **SEGULA Technologies** | Stage technique pré-embauche · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455296877) |
+| **SEGULA Technologies** | Stage PFE – Technicien en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425394) |
+| **Atlas énergies** | Commercial junior - CIVP · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378471711) |
+| **Inetum** | PMO - stage PFE · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503507761) |
+| **SEGULA Technologies** | Technicien Mécanique Junior · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500429345) |
+| **Maymana** | stagiaire en infographie · Internship | Rabat Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684854) |
+| **SEGULA Technologies** | CAMPAGNE PFE 2026-2027 : C'EST PARTI. · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485632153) |
 | **Maya Suites** | Stagiaire Création de contenu photo &amp; vidéo · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505273060) |
 | **Eliott &amp; Markus** | Stagiaire assistant(e) chef de projet 360° · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507023339) |
 | **NGBS** | Stagiaire Business Development (PFE) · PFE | Fez, Fès-Meknès, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507017639) |
@@ -51,50 +81,5 @@
 | **Network International** | DevOps Infrastructure Intern (Aggregation) · Internship | Cape Town, Western Cape, South Africa | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697546) |
 | **Network International** | DevOps Infrastructure Intern (Gateway) · Internship | Cape Town, Western Cape, South Africa | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506687941) |
 | **TAT IT Technolgies** | IT Associate – AI &amp; Process Automation ,IT Infrastructure &amp; Cybersecurity · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563993) |
-| **Streams Consulting** | Artificial Intelligence Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007007) |
-| **Egis Group** | Stagiaire en Fiscalité · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168268524) |
-| **Egis Group** | Pre Graduate - Project Management / Emirati · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166123569) |
-| **Egis Group** | Mechanical Engineer Intern - Saudi National · Internship | Riyadh, Riyadh Province, Saudi Arabia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164237249) |
-| **Lesaffre** | Stagiaire en Marketing · Internship | Khemis El-Khechna, Boumerdès Province, Algeria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133323939) |
-| **Lesaffre** | Health &amp; Safety Digitalization Intern – NextGen Talent Internship Program 2026 · Internship | El Sheikh Zayed City, Giza Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133220428) |
-| **Lesaffre** | Electromechanical Engineering Intern - Equipment Data Management · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133184393) |
-| **Lesaffre** | Lean Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031778) |
-| **Lesaffre** | Human Resources Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031678) |
-| **Tamara** | Merchant Acquisition Intern · Internship | Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085374101) |
-| **Tamara** | Merchant Acquisition Intern · Internship | Sharjah, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085861101) |
-| **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085864101) |
-| **AccorHotel** | Junior Florist · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168897889) |
-| **MAZARS** | Stage de fin d'études Auditeur Financier non sectorisé – Profil Ingénieur (H/F) – Casablanca – Janvier 2027 · PFE | Casablanca, CASABLANCA, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000164281979) |
-| **MAZARS** | Stage de fin d'études Auditeur Financier non sectorisé (H/F) - Casablanca - Janvier 2027 · PFE | Casablanca, CASABLANCA, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000157168769) |
-| **MAZARS** | Stage de fin d'études - Audit SI - Forvis Mazars Collaborative Team Maroc Casablanca - Janvier 2027 H/F · PFE | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156270410) |
-| **MAZARS** | Auditeur Financier Junior (H/F) – Octobre 2026 · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000122016563) |
-| **MAZARS** | Auditeur SI Junior - Forvis Mazars Collaborative Team Casablanca - Septembre 2026 H/F · Entry level | Casablanca, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000119101577) |
-| **SQLI** | Stagiaire marketing B2B, support aux activités commerciales · Internship | Rabat, , Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000168729519) |
-| **SGS** | Marketing Intern-Six Months Project · Internship | Maadi, Cairo Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167381920) |
-| **Lucid Motors** | Jr. Autonomous Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299605007?gh_jid=5299605007) |
-| **Lucid Motors** | Jr. Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299659007?gh_jid=5299659007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299669007?gh_jid=5299669007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299802007?gh_jid=5299802007) |
-| **Lucid Motors** | Jr. Metal Finisher · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299439007?gh_jid=5299439007) |
-| **Lucid Motors** | Jr. Paint Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299397007?gh_jid=5299397007) |
-| **Lucid Motors** | Jr. Underbody Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299425007?gh_jid=5299425007) |
-| **Scale AI** | Software Engineering Intern (Summer 2027) · Internship | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) |
-| **Scale AI** | Software Engineer - New Grad · Entry level | Doha, Qatar | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) |
-| **Google** | Junior CAD Engineer, University Graduate, Google Cloud · Entry level | Tel Aviv, Israel | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud) |
-| **Medius** | PFE 2027 – RD-08 Single-Use and Single-Merchant Expense Cards · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8833389-pfe-2027-rd-08-single-use-and-single-merchant-expense-cards) |
-| **Medius** | PFE 2027 – IT-05 Modernizing Power BI Reporting with Microsoft Fabric Apps · PFE | Tunis | 2026-12-28 | [Employer ↗](https://career.medius.com/jobs/8743939-pfe-2027-it-05-modernizing-power-bi-reporting-with-microsoft-fabric-apps) |
-| **SOTEFI SELECTA** | Apprentis Conducteurs Machine de Production · Apprenticeship | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250612/apprentis-conducteurs-machine-de-production) |
-| **SOQUIBAT** | Technicien Supérieur Débutant · Entry level | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/251531/technicien-sup%C3%A9rieur-d%C3%A9butant) |
-| **KILANI GROUP** | Junior Finance &amp; Gestion Associative · Entry level | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/251346/junior-finance-gestion-associative) |
-| **ATTIJARI BANK** | Campagne de recrutement des stagiaires PFE · PFE | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250498/campagne-de-recrutement-des-stagiaires-pfe) |
-| **MMH NOVACARE** | Stagiaire en Ressources Humaines · Internship | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/251549/stagiaire-en-ressources-humaines) |
-| **MMH NOVACARE** | Stage comptabilité · Internship | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/250583/stage-comptabilit%C3%A9) |
-| **GROUP BANI** | Comptable Junior · Entry level | Tunisia | 2026-12-28 | [Keejob ↗](https://www.keejob.com/offres-emploi/251533/comptable-junior) |
-| **NeufCom** | Stage marketing digital (H/F) – 2 à 6 mois, télétravail ou hybride, Bac+2 à Bac+5 \| Ben Arous · Internship | Ben Arous, Ben Arous, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090572/stage-marketing-digital-h-f-2-%C3%A0-6-mois-t%C3%A9l%C3%A9travail-ou-hybride-bac-2-%C3%A0-bac-5-ben-arous) |
-| **FOBBEX** | Stage PFE en génie civil (H/F) – construction métallique, ROBOT Structural Analysis, Revit et Tekla \| Tunis · PFE | Tunis, Tunis, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090602/stage-pfe-en-g%C3%A9nie-civil-h-f-construction-m%C3%A9tallique-robot-structural-analysis-revit-et-tekla-tunis) |
-| **INTERNATIONAL DELIGHTS (CHO group)** | Chargé(e) de marketing international junior (H/F) – campagnes digitales, salons et études de marché, débutant accepté \| Tunis · Entry level | Tunis, Tunis, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090601/charg%C3%A9-e-de-marketing-international-junior-h-f-campagnes-digitales-salons-et-%C3%A9tudes-de-march%C3%A9-d%C3%A9butant-accept%C3%A9-tunis) |
-| **Cabinet IBC** | Stagiaire en comptabilité (H/F) – stage de fin d’études rémunéré, licence ou master \| Centre Urbain Nord, Tunis · PFE | Centre Urbain Nord, Tunis, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2015750/stagiaire-en-comptabilit%C3%A9-h-f-stage-de-fin-d-%C3%A9tudes-r%C3%A9mun%C3%A9r%C3%A9-licence-ou-master-centre-urbain-nord-tunis) |
-| **Concorde Industrielle** | Ingénieur(e) qualité produits (H/F) – AMDEC, fiabilité et ISO 9001, débutant accepté \| Sousse · Entry level | Sousse, Sousse, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090498/ing%C3%A9nieur-e-qualit%C3%A9-produits-h-f-amdec-fiabilit%C3%A9-et-iso-9001-d%C3%A9butant-accept%C3%A9-sousse) |
-| **Société industrielle de moulage en platre** | Opérateur(trice) machine de façonnage du placo (H/F) – débutant accepté, formation assurée \| Dar Chaabane El Fehri · Entry level | Dar Chaabane El Fehri, Nabeul, Tunisie | 2026-12-28 | [Tanitjobs ↗](https://www.tanitjobs.com/job/2090474/op%C3%A9rateur-trice-machine-de-fa%C3%A7onnage-du-placo-h-f-d%C3%A9butant-accept%C3%A9-formation-assur%C3%A9e-dar-chaabane-el-fehri) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](africa-mena-2.md)   ·   3 / 7   ·   [Next](africa-mena-4.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](africa-mena-2.md)   ·   3 / 7   ·   [Next](africa-mena-4.md)

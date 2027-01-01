@@ -1,38 +1,44 @@
 {
   "by_field": {
-    "AI & Machine Learning": 1338,
-    "Banking & Insurance": 78,
-    "Civil Engineering": 13,
-    "Communication & Media": 42,
-    "Consulting & Strategy": 446,
-    "Customer Success": 80,
-    "Cybersecurity": 553,
-    "Data Engineering": 228,
-    "Data Science & Analytics": 839,
-    "Design": 51,
-    "DevOps, Cloud & Networks": 521,
-    "Finance & Accounting": 272,
-    "Healthcare & Life Sciences": 81,
-    "Human Resources": 192,
-    "Industrial Engineering": 314,
-    "Legal & Compliance": 73,
-    "Marketing": 147,
-    "Mechanical & Electrical": 251,
-    "Other": 972,
-    "Product Management": 52,
-    "Sales & Business Development": 317,
-    "Software Engineering": 1868,
-    "Supply Chain & Logistics": 95
+    "AI & Machine Learning": 1017,
+    "Banking & Insurance": 94,
+    "Civil Engineering": 18,
+    "Communication & Media": 48,
+    "Consulting & Strategy": 388,
+    "Customer Success": 77,
+    "Cybersecurity": 492,
+    "Data Engineering": 226,
+    "Data Science & Analytics": 826,
+    "Design": 50,
+    "DevOps, Cloud & Networks": 443,
+    "Education & Research": 8,
+    "Environment & Sustainability": 16,
+    "Finance & Accounting": 294,
+    "Healthcare & Life Sciences": 74,
+    "Hospitality & Tourism": 13,
+    "Human Resources": 180,
+    "Industrial Engineering": 280,
+    "Legal & Compliance": 79,
+    "Marketing": 146,
+    "Mechanical & Electrical": 222,
+    "Operations & Administration": 47,
+    "Other": 710,
+    "Product Management": 51,
+    "Project Management": 21,
+    "Sales & Business Development": 368,
+    "Software Engineering": 1853,
+    "Supply Chain & Logistics": 93
   },
   "by_source": {
-    "Arbeitnow": 108,
+    "Arbeitnow": 130,
     "Ashby": 57,
     "Google Careers": 33,
     "Greenhouse": 488,
+    "Jobicy": 5,
     "Keejob": 8,
     "Lever": 125,
-    "LinkedIn": 6831,
-    "SmartRecruiters": 1164,
+    "LinkedIn": 6118,
+    "SmartRecruiters": 1161,
     "Tanitjobs": 6,
     "Teamtailor": 3
   },
@@ -40,64 +46,76 @@
     "business": {
       "date": "2026-12-31",
       "failed": 16,
+      "planned": null,
       "successful": 0
     },
     "careers-a": {
       "date": "2026-12-31",
       "failed": 0,
+      "planned": null,
       "successful": 62
     },
     "careers-b": {
       "date": "2026-12-31",
       "failed": 0,
+      "planned": null,
       "successful": 62
     },
     "careers-c": {
       "date": "2026-12-31",
       "failed": 0,
+      "planned": null,
       "successful": 62
     },
     "careers-d": {
       "date": "2026-12-31",
       "failed": 0,
+      "planned": null,
       "successful": 63
     },
     "data": {
-      "date": "2026-12-31",
-      "failed": 17,
+      "date": "2027-01-01",
+      "failed": 14,
+      "planned": null,
       "successful": 0
     },
     "industry": {
       "date": "2026-12-31",
       "failed": 16,
+      "planned": null,
       "successful": 0
     },
     "partners": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "failed": 0,
-      "successful": 1
+      "planned": 2,
+      "successful": 2
     },
     "product": {
       "date": "2026-12-31",
       "failed": 16,
+      "planned": null,
       "successful": 0
     },
     "refresh": {
       "date": "2026-12-31",
       "failed": 1,
+      "planned": null,
       "successful": 1
     },
     "software": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "failed": 15,
+      "planned": null,
       "successful": 0
     },
     "tunisia": {
       "date": "2026-12-31",
       "failed": 2,
+      "planned": null,
       "successful": 50
     }
   },
-  "total": 8823,
-  "updated": "2026-12-31"
+  "total": 8134,
+  "updated": "2027-01-01"
 }

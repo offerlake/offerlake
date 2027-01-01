@@ -1,11 +1,17 @@
 # Rest of Europe
 
-2,307 listings   ·   Updated 31 December 2026
+2,153 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 26   ·   [Next](europe-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 29   ·   [Next](europe-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rabobank** | Junior DevOps Engineer - Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507378965) |
+| **Deloitte** | (Junior) DevOps Engineer · Entry level | Breda, North Brabant, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505778705) |
+| **Paxon** | Junior Dotnet Developer · Entry level | Greater Madrid Metropolitan Area, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507801711) |
+| **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
+| **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
+| **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
 | **SIXT** | Prácticas Departamento Flota - Car Control (m/f/d) · Internship | Palma, IB, Spain | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000160221959) |
 | **JYSK** | Store Manager Trainee · Entry level | Roermond, LI, Netherlands | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169517309) |
 | **JYSK** | Store Manager Trainee (a) 100% für die Region Aargau · Entry level | Zofingen, AG, Switzerland | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169507979) |
@@ -13,6 +19,14 @@
 | **JYSK** | Store Manager Trainee (a) 80-100% für die Filiale Herisau · Entry level | Herisau, AR, Switzerland | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169439127) |
 | **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
 | **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
+| **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
+| **The Trainee Company** | Junior Data Engineer · Entry level | Drachten, Friesland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131) |
+| **The Trainee Company** | Junior Solution Architect · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-solution-architect-assen-331243) |
+| **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
+| **The Trainee Company** | Stage Recruitment (vanaf september 2026) · Internship | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/stage-recruitment-vanaf-september-2026-bunnik-353835) |
+| **The Trainee Company** | Junior Beheerder DevOps · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846) |
+| **The Trainee Company** | Junior Platform Engineer · Entry level | Den Haag, Zuid-Holland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689) |
+| **The Trainee Company** | Junior Specialist Informatiebeveiliging · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-specialist-informatiebeveiliging-assen-288350) |
 | **Creative Clicks B.V.** | Performance Marketing &amp; AI Automation Intern · Internship | Amsterdam, Noord-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003) |
 | **LessonUp** | Werkstudent Office &amp; Event Management (8-12 uur pw) · Working student | Den Haag, Zuid-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/lessonup/werkstudent-office-event-management-8-12-uur-pw-den-haag-384700) |
 | **ABB** | Financial Planning &amp; Analysis Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500474597) |
@@ -63,38 +77,9 @@
 | **Eurofins** | Junior Business Support Specialist (m/f) · Entry level | Malbork, Pomeranian Voivodeship, Poland | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169363782) |
 | **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – Großraum Wels/Linz · Entry level | Wels, Oberösterreich, Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169401130) |
 | **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – Großraum Vorarlberg · Entry level | Bregenz, Vorarlberg, Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169400420) |
-| **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – 8055 Seiersberg · Entry level | Seiersberg, , Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169400969) |
+| **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – 8055 Seiersberg · Entry level | Seiersberg, Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169400969) |
 | **JYSK** | Store Manager Trainee · Entry level | Gembloux, Région Wallonne, Belgium | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169286679) |
 | **SEB** | SEB Tech Trainee Programme 2027-28: Junior Engineer – AI, Innovation &amp; Cross-Team Delivery \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491509061) |
 | **SEB** | SEB Tech Trainee Programme 2027-28: Cloud Data Engineer \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298457) |
-| **Hippocrates Holding S.p.A. \| B Corp** | Junior Medical Retail Operations Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086765) |
-| **Intesa Sanpaolo** | Junior Machine Learning · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505098325) |
-| **Intesa Sanpaolo** | Junior AI &amp; Automation Engineer · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505088762) |
-| **LKAB** | Thesis work - Investigation of degradation in refractory materials in LKAB rotary kilns · PFE | Luleå, Norrbotten County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489725973) |
-| **Above** | Industrial Design Internship · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4348941512) |
-| **ASSA ABLOY Group** | Intern Mobility Engineer · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491148944) |
-| **WSP i Sverige** | Junior VVS-konstruktör · Entry level | Dalarna County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474288287) |
-| **Joinrs** | Junior Supply Chain (Logistics, Procurement, Operations) - Da €28k a €80k · Entry level | Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507364023) |
-| **STEF** | GIOVANI NEOLAUREATI/E AD ALTO POTENZIALE (GRADUATE PROGRAM) Fidenza · Graduate program | Fidenza, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601710) |
-| **Rhenus Logistics** | Jr. Supplier Compliance Control Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506512522) |
-| **Röchling Automotive** | Junior Equipment Engineer · Entry level | Laives, Trentino-Alto Adige, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505021198) |
-| **Agenzia regionale per il lavoro Sardegna** | Junior Project Engineer · Entry level | Carbonia, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507353710) |
-| **Archimede - Agenzia per il lavoro -filiale di Udine** | INGEGNERE CIVILE JUNIOR – settore commercio · Entry level | Boara Pisani, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507308127) |
-| **DRD Recruiting** | INGEGNERE EDILE JUNIOR - SETTORE SICUREZZA CANTIERI-30980.09.MT · Entry level | Rimini, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507379033) |
-| **AniCura Italia** | Internship Rotazionale (BO) · Internship | Sasso Marconi, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444584647) |
-| **AniCura Italia** | Internship Specialistico - Neurologia (MS) · Internship | Carrara, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437584474) |
-| **AniCura** | Internship Specialistico - Cardiologia (VA) · Internship | Samarate, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488975833) |
-| **AniCura** | Internship Rotazionale (UD) · Internship | Visco, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488978730) |
-| **Simon-Kucher** | Intern/Associate Consultant (m/f/d) Healthcare &amp; Life Sciences · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481043657) |
-| **BIANALISI SPA** | Stage Front Office Specialist · Internship | Pietrasanta, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505592510) |
-| **Medi-Market Italia** | Stage Addetto/a alle vendite -Monza · Internship | Monza, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506519336) |
-| **Eurofins BioPharma Product Testing Italy** | Stage Analista Chimico - Biologics · Internship | Vimodrone, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504795118) |
-| **Swiss Startup Association** | Marketing Intern (80-100%) · Internship | Zürich | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.ch/jobs/companies/swiss-startup-association/marketing-intern-80-100-zurich-308729) |
-| **Northwave Cyber Security** | Werkstudent Junior Financieel Controller · Working student | Utrecht, Utrecht, Netherlands | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/werkstudent-junior-financieel-controller-utrecht-269285) |
-| **wppmedia** | Stagiair Social project management StudioM · Internship | Amsterdam | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/wppmedia/stagiair-social-project-management-studiom-amsterdam-425176) |
-| **Athora Netherlands** | Werkstudent Pricing &amp; Data Analytics · Working student | Amsterdam, Noord-Holland, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598) |
-| **Revolut** | Internship Programme 2027: Product Designer · Internship | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418827651) |
-| **Signify** | Europe Marketing Communications internship · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024866) |
-| **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825672) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 26   ·   [Next](europe-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 29   ·   [Next](europe-2.md)

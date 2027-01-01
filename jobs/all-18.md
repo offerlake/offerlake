@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-17.md)   ·   18 / 99   ·   [Next](all-19.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-17.md)   ·   18 / 109   ·   [Next](all-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Intern, Information Management · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666842) |
-| **Motorola Solutions** | Software Engineer Fresh Graduate · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466049423) |
-| **UOB** | UOB Smart Bankers Internship Programme 2027 · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325874776) |
-| **NETS** | Software Tester Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554026) |
-| **Bitdeer (NASDAQ: BTDR)** | AI Engineering Graduate Talent Trainee · Entry level | Penang, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445704496) |
-| **TG Malaysia** | Junior .Net Developer \| 1 Year Contract · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505543973) |
-| **Hewlett Packard Enterprise** | Data Analytics Intern (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506693889) |
-| **VisionGroup** | Business Analyst Intern (AI Chatbot &amp; Callbot) · Internship | Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505561567) |
-| **RHB Banking Group** | Associate Data Scientist · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335861577) |
-| **ByteDance** | Datacenter Operations Engineer (DCO) Graduate (Infrastructure Engineering) - 2027 Start · Entry level | Kulai, Johore, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475066013) |
-| **DXC Technology** | Security Analyst - Japanese Speaker (Fresh Grad May 2027) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411338817) |
-| **Adecco** | Junior Analyst Programmer - C#/Java · Entry level | Hong Kong, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505572162) |
-| **Pulsar** | Junior Developer · Entry level | Hong Kong, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504746814) |
-| **Hong Kong Exchanges and Clearing Limited (HKEX)** | Associate - Security Engineer - Security Services - IT - 12 months contract · Entry level | Hong Kong, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506810203) |
-| **The Hong Kong University of Science and Technology** | Associate IT Specialist - Information Technology Services Office · Entry level | Tai Po District, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505548944) |
-| **AbbVie** | Stagiaire Ingénieur Méthodes Maintenance – Fiabilité &amp; Performance Industrielle (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017628559) |
-| **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) |
-| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
-| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
-| **AbbVie** | Junior Production Manager (all genders) - unbefristet, Vollzeit · Entry level | Ludwigshafen, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017554625) |
-| **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
-| **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
-| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
-| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515126) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
-| **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
-| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488296) |
-| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
-| **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
-| **Believe** | Assistant.e marketing label - Stage · Internship | Paris, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
-| **Believe** | Digital Marketing Intern · Internship | Bangkok, , Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
-| **Continental** | Estágio em Vendas · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
-| **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
-| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bückeburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168711100) |
-| **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
-| **Continental** | Intern de Automatización - Ingeniería de Procesos en Extrusión - Recetas (estudiante activo) · Internship | San Luis Potosí, S.L.P., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168574089) |
-| **Continental** | HR Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168557553) |
-| **Continental** | Trade Marketing Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168523218) |
-| **Continental** | Berufsausbildung Fachinformatiker für Daten- und Prozessanalyse (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469610) |
-| **Continental** | Berufsausbildung Industriemechaniker (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168470209) |
-| **Continental** | Berufsausbildung Mechatroniker (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469637) |
-| **Continental** | Berufsausbildung Elektroniker für Betriebstechnik (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469769) |
-| **Continental** | Berufsausbildung Zerspanungsmechaniker (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469749) |
-| **Continental** | Berufsausbildung – Kunststoff- und Kautschuktechnologe (m/w/d) · Apprenticeship | Korbach, HESSEN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168469679) |
-| **Continental** | PROGRAMA TRAINEE DE MANUFATURA 2027 · Entry level | Camaçari, BA, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167868234) |
-| **Continental** | Field Sales Trainee - Passenger &amp; Light Truck Tire · Entry level | Fort Mill, SC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167753209) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167671699) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bremen, HB, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167670679) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Emden, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167670449) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Melle, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167668619) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Offenburg, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167668010) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Friedrichshafen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167667003) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Garching bei München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167666066) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167665010) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Kolbermoor, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167664333) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Traunstein, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167665219) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bernburg (Saale), SA, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167664857) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Walldorf, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167655611) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Kaiserslautern, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167658189) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Saarbrücken, SL, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656766) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Burghausen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167657355) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Aschaffenburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167657439) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bramsche, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167657229) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656054) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656625) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Freiburg im Breisgau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167655160) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656419) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Ratzeburg, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167651975) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167655539) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Leverkusen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167654741) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Ibbenbüren, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167654699) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Schönebeck (Elbe), SA, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167654339) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Berlin, BE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167654059) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Magdeburg, SA, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167653879) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Eichendorf, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167652210) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Passau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167650795) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Offenburg, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167652629) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kolbermoor, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167652419) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Piding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167652069) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Traunstein, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167651819) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Freilassing, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167650409) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Bischofswiesen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167647049) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Pocking, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646869) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Bad Driburg, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646728) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kassel, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646459) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kempten (Allgäu), BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643685) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167645559) |
+| **Odoo** | Junior Business Analyst · Entry level | Berchem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507019495) |
+| **TalentQuest BeNeLux** | Junior Life Sciences Consultant/Master Farmaceutische Wetenschappen · Entry level | Flemish Brabant, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504787795) |
+| **Evergreen Garden Care** | Junior Category Manager · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506368518) |
+| **United Imaging Healthcare Europe** | Site Planning Junior Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505871274) |
+| **ZURU Edge** | Sales Specialist - Internship · Internship | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490358988) |
+| **NVIDIA** | Sales Operations Intern - 2027 · Internship | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497501315) |
+| **Franklin Templeton** | Intern – Request for Proposal EMEA · Internship | Poznań, Wielkopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495839224) |
+| **Benefit Systems SA** | Junior Account Manager · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497521338) |
+| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505848452) |
+| **Westinghouse Electric Company** | APX PMO Process &amp; Standards Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4410291875) |
+| **Westinghouse Electric Company** | Procurement Assistant French/Spanish- Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437380569) |
+| **Schaeffler** | Local IT Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498515441) |
+| **Revolut** | Graduate Programme 2027: Product Owner (UX) · Graduate program | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418826688) |
+| **Revolut** | Graduate Programme 2027: Product Owner (UX) · Graduate program | Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418837411) |
+| **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418844131) |
+| **Major Group** | Estagiário de engenharia civil · Internship | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483497017) |
+| **Air Apps** | Junior Social Media Associate · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501694144) |
+| **Experis Portugal** | Delegado Comercial Júnior – Dispositivos Médicos (Otorrinolaringologia) \| Lisboa · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501501463) |
+| **MAAB Consulting** | ESTÁGIO CURRICULAR (não remunerado) – CONSULTOR DE COMÉRCIO INTERNACIONAL · Internship | Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683881) |
+| **VICTORIA Seguros** | Estágio na área das Vendas \| Novos Canais · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505592425) |
+| **BNP Paribas CIB** | Relationship Officer Trainee · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506827499) |
+| **Unit4** | People Experience Advisor Intern · Internship | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498568159) |
+| **Kurppa Hosk** | Junior Creative Team · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490333085) |
+| **VNTRS** | Praktik - AI Sales VT 2027 och HR 2027 · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505577164) |
+| **go-e** | Junior Sales Assistant - Nordics (m/f/d) · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499158665) |
+| **go-e** | Junior Sales Assistant - Nordics (m/f/d) · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499166203) |
+| **Scaffcalc** | Junior Customer Success / Customer Activation Representative · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507007906) |
+| **Trelleborg Sealing Solutions** | AI Enablement Analyst (Early Career) · Entry level | Trelleborg, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497549498) |
+| **ILPRA** | Product Manager Junior · Entry level | Vigevano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504298656) |
+| **leManoosh** | Junior Designer Accessories Alpine (M/F/X) · Entry level | Giavera Del Montello, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816161) |
+| **Soluzioni Differenti** | PROGETTISTA MECCANICO JUNIOR · Entry level | Imola, Emilia-Romagna, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061307) |
+| **DRD Recruiting** | PROGETTISTA MECCANICO JUNIOR-16456.02.GS · Entry level | Zevio, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489440332) |
+| **Nestlé** | Purina - Stage Marketing FELIX Brand (Main Meal &amp; Snacks) · Internship | Assago, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506667542) |
+| **EssilorLuxottica** | Trade Marketing Internship · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251604) |
+| **Campari Group** | Channel and Customer Marketing Off-Trade Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009497) |
+| **Bonduelle** | Stage Digital Marketing · Internship | San Paolo D'Argon, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496134423) |
+| **Modexus Solutions** | Marketing &amp; Brand Analyst Intern · Internship | Pocenia, Friuli-Venezia Giulia, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684701) |
+| **Safilo** | Stage - Licensed Brand Management · Internship | Padua, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498252665) |
+| **Neulabs** | Amazon specialist (stage) · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498850740) |
+| **Campari Group** | Consumer Events Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018189) |
+| **Nestlé** | Stage Trade Marketing - Category Purina · Internship | Assago, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506675120) |
+| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505842726) |
+| **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505853370) |
+| **Cargill** | Junior Dairy Management Consultant - Lombardia Nord/Ovest · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463477216) |
+| **MetodoHR** | Account Manager Junior · Entry level | Varese, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504671756) |
+| **Vitamina C - PR &amp; Communication** | Dutch-Speaking PR Intern \| Outdoor Sports · Internship | Turin, Piedmont, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506608789) |
+| **Comecer** | Junior Graphic &amp; Multimedia Specialist - Stage · Internship | Castel Bolognese, Emilia-Romagna, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593522) |
+| **STIGA** | Content Writer Intern · Internship | Castelfranco Veneto, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495183868) |
+| **Italiacamp** | Communities Intern · Internship | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504732810) |
+| **Banca Mediolanum** | Stage Segreteria Tecnica Di Presidenza · Internship | Basiglio, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446082033) |
+| **Monethical Agri** | Business Development &amp; Marketing (Stage) · Internship | Umbria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505068785) |
+| **Atlas énergies** | Commercial junior - CIVP · Entry level | Tunis, Tunis, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378471711) |
+| **Inetum** | PMO - stage PFE · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503507761) |
+| **SEGULA Technologies** | Technicien Mécanique Junior · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500429345) |
+| **Maymana** | stagiaire en infographie · Internship | Rabat Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684854) |
+| **SEGULA Technologies** | CAMPAGNE PFE 2026-2027 : C'EST PARTI. · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485632153) |
+| **Maya Suites** | Stagiaire Création de contenu photo &amp; vidéo · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505273060) |
+| **Eliott &amp; Markus** | Stagiaire assistant(e) chef de projet 360° · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507023339) |
+| **NGBS** | Stagiaire Business Development (PFE) · PFE | Fez, Fès-Meknès, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507017639) |
+| **Neximo \| PropTech Maroc • Portail immobilier &amp; CRM pour les professionnels de l’immobilier** | Business Developer &amp; Customer Success (H/F) – Stage avec possibilité d'embauche · Internship | Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691946) |
+| **Capital Guard** | Junior Technical Office &amp; Pre-sales Engineer · Entry level | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505090069) |
+| **OSTAZI** | Marketing Intern · Internship | Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506398905) |
+| **IT Valley** | Marketing Specialist-MASSCOMMUNICATION GRAD · Entry level | Giza, Al Jizah, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507034062) |
+| **Microsoft** | Technical Support Engineer Intern for People with Disabilities (Ignite Program) · Internship | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491085462) |
+| **Wilderness** | Internship: Travel &amp; Tourism Graduates · Internship | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505036403) |
+| **Discovery Limited** | HVAC TVET Intern · Internship | Sandton, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496417547) |
+| **Discovery Limited** | Electrician TVET Intern · Internship | Sandton, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496460134) |
+| **Smollan** | Client Liaison Graduate · Entry level | Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474728397) |
+| **Compass Medical Waste Services Recruitment** | Trainee Sales Executive - Free State · Entry level | Bloemfontein, Free State, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506813089) |
+| **Compass** | Trainee Sales Executive - Free State · Entry level | Bloemfontein, Free State, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505054161) |
+| **Mascor** | Mascor Toyota: Trainee Salesperson · Entry level | Greytown, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002341) |
+| **Zutari** | Junior Civil Engineer (Geometric, Roads &amp; Highways Design) \| Talent Pool Expression of Interest · Entry level | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490583544) |
+| **Travel Distribution News** | Editorial and Research Interns · Internship | Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083240) |
+| **Capital Seaboard &amp; G. Cefalu &amp; Bro., Inc. (CGC Holdings, Inc)** | Junior Sales Representative Req# 21173 · Entry level | Nzalae/ Nzawa Locations, Kitui County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588250) |
+| **Revolut** | Graduate Programme 2027: Product Owner (UX) · Graduate program | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418842250) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-17.md)   ·   18 / 99   ·   [Next](all-19.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-17.md)   ·   18 / 109   ·   [Next](all-19.md)

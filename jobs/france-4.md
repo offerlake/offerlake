@@ -1,17 +1,70 @@
 # France
 
-1,324 listings   ·   Updated 31 December 2026
+1,182 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france-3.md)   ·   4 / 16   ·   [Next](france-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159140299) |
+| **MAZARS** | Alternant Auditeur Financier - Lille - Septembre 2027 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159132125) |
+| **MAZARS** | Stagiaire - Auditeur Financier - Lille – Janvier 2028 (H/F) · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159129578) |
+| **MAZARS** | Auditeur Financier Junior - Lille - Septembre 2027 (H/F) · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159124677) |
+| **MAZARS** | Stage de fin d’études ou césure (6 mois) – Analyste Corporate Finance M&amp;A - début 2027 - H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158515130) |
+| **MAZARS** | Forvis Mazars Avocats - Stage de fin d'études - Mobilité internationale et fiscalité individuelle– Début 2027 - Lyon - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158493129) |
+| **MAZARS** | Collaborateur Comptable - Junior - H/F - Bordeaux · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156830919) |
+| **MAZARS** | Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156346029) |
+| **MAZARS** | Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155802437) |
+| **MAZARS** | Stage Expertise Comptable - Caen - Janvier/février 2027 H/F · Internship | Bretteville-sur-Odon, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155426929) |
+| **MAZARS** | Stage final élève/avocat - Droit Fiscal - 26/27 - F/H · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000153786144) |
+| **MAZARS** | Stagiaire de fin d'études Ingénieur Analyste Financier Transaction Services -2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000152221119) |
+| **MAZARS** | Auditeur Financier Junior - septembre 2026 - Lons-le-Saunier · Entry level | Lons-le-Saunier, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000151650719) |
+| **MAZARS** | Stagiaire de Césure en Audit Financier - 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000149897450) |
+| **MAZARS** | Auditeur financier Junior - Le Puy en Velay - Disponibilité immédiate - H/F · Entry level | Le Puy-en-Velay, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000148252132) |
+| **MAZARS** | Stagiaire chargé de projets RSE – Septembre 2026 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000147468599) |
+| **MAZARS** | Stage de Fin d'Etudes Auditeur Financier Junior - Non Sectorisé - Janvier 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000140647449) |
+| **MAZARS** | Stage de fin d'études - Audit SI - Nantes - Janvier 2027 H/F · PFE | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000132820099) |
+| **MAZARS** | Alternant(e) DCG / DSCG Agricole - Champagnole - Maîche - Pontarlier - Vesoul 2026 H/F · Apprenticeship | Champagnole, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000124372880) |
+| **MAZARS** | Stagiaire Auditeur financier Ingénieur - Paris - Mars/Avril 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000121192887) |
+| **MAZARS** | Consultant Comptable Junior - Paris -2026 H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000106060307) |
+| **MAZARS** | Junior Expertise Comptable - Lille – Sept / Nov 2026 - H/F · Entry level | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000094658014) |
+| **OECD** | Internship Programme · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000159414159) |
+| **OECD** | Le Programme de stages · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000101643868) |
+| **SQLI** | Développeur Full-Stack Java / Angular - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166015831) |
+| **SQLI** | Stage de pré-embauche – Développeur Fullstack Java/Angular F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000164575119) |
+| **SQLI** | Stage International finance business partner &amp; performance manager (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000159894813) |
+| **SQLI** | Stage Communication &amp; change project manager · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158101539) |
+| **Alan** | Insurance Graduate Program · Graduate program | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/207a6ec4-1831-44a3-af4e-4ec42e7b7528) |
+| **Alan** | CEO Founder Associate - Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/9c4eb7ab-2297-4981-ac31-ef57a349f9c9) |
+| **Alan** | General Secretary Associate intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/142ad7db-6962-43d9-90f7-b69f0b66261f) |
+| **Alan** | CTO Founder Associate - internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16) |
+| **Alan** | Security Associate - Internship · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/a725479a-de87-45d9-afe6-e3273dc6d704) |
+| **BlaBlaCar** | Paid Acquisition Intern (Western Europe) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9) |
+| **BlaBlaCar** | Stagiaire Communication &amp; Marketing (6 mois) - Paris, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/blablacar/517fe4e3-2611-4fed-933c-ef0455b46aad) |
+| **Mirakl** | ​​Privacy Legal Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/mirakl/jobs/5490504004) |
+| **ALTEN** | Chef de projet industrialisation électrique F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168704529) |
+| **ALTEN** | Ingénieur méthodes produit (H/F) · Internship | Étrelles, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168481310) |
+| **ALTEN** | Stage Edge Computing – Supervision Énergétique (H/F) · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168185034) |
+| **ALTEN** | Chargé(e) de recrutement - STAGE · Internship | Valbonne, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000167676049) |
+| **ALTEN** | STAGE - Chargé de recrutement (H/F) · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000167376912) |
+| **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
+| **Eurofins** | Stage - Chef de projets (H/F) - Sainte-Croix-en-Plaine (68) · Internship | Sainte-Croix-en-Plaine, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896329) |
+| **Eurofins** | Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
+| **Eurofins** | Stage - Chef de projets Qualité (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895825) |
+| **Eurofins** | Référent Technique (H/F) - Vennecy (45) · Internship | Vennecy, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895400) |
+| **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
+| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Ivry-sur-Seine, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168892009) |
+| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168891889) |
+| **Eurofins** | Chef.fe de Projets QHSE en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168875791) |
+| **Eurofins** | Chef de projet Supply Chain junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168758539) |
+| **Eurofins** | Chef de projet performance junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168757220) |
+| **Eurofins** | Chef.fe de Projets Amélioration continue en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168749099) |
 | **Eurofins** | Chef.fe de Projets Amélioration Continue en stage · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168745933) |
 | **Eurofins** | Chef.fe de Projets Amélioration Continue Process en stage · Internship | Les Ulis, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168748150) |
 | **Eurofins** | 4 to 6-month Internship – Digital Transformation &amp; IT Deployment · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168747589) |
 | **Eurofins** | Stage Ingénieur.e Amélioration Continue Process · Internship | Tours, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168700259) |
 | **Eurofins** | Chargé de clientèle et pilotage de la performance - Support Client - Stage · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168691421) |
-| **JYSK** | Vendeur Alternant (H/F) - CDI · Apprenticeship | Saint Pierre du Mont, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169099680) |
+| **JYSK** | Vendeur Alternant (H/F) - CDI · Apprenticeship | Saint Pierre du Mont, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169099680) |
 | **Red Bull** | Logistics Supply Chain Graduate · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168298869) |
 | **Ubisoft** | UI Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000167239737) |
 | **Ubisoft** | Game Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000166453320) |
@@ -27,74 +80,6 @@
 | **HelloFresh** | Delivery Operations Business Analyst Intern France et Benelux(M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/7741137?gh_jid=7741137) |
 | **HelloFresh** | Junior Supply Chain Planner (M/F/X) · Entry level | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8508746?gh_jid=8508746) |
 | **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
-| **Avery Dennison** | Graduate Program Européen – Opérations &amp; Production (H/F) · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) |
-| **Avery Dennison** | Graduate Program - Operations / Manufacturing · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169132979) |
-| **Avery Dennison** | Stage Qualité - Champ-sur-Drac - 3 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168757285) |
-| **Avery Dennison** | Gestionnaire de Paie junior H/F · Entry level | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168553129) |
-| **Avery Dennison** | Stage Qualité - 1 à 3 mois (H/F) · Internship | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167098459) |
-| **Avery Dennison** | Stage EHS - 4 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000162112719) |
-| **Avery Dennison** | Stage Amélioration Continue - 6 mois (H/F) · Internship | CHAMP SUR DRAC, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000161739750) |
-| **Devoteam** | Stage de fin d’études – Consultant.e Hyperautomation / RPA Engineer · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167636979) |
-| **Devoteam** | Alternance — Ingénieur Delivery / Avant-Vente Agentic Workplace Transformation (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000166467219) |
-| **Devoteam** | Consultant en Transformation Digitale - Stage de fin d’études (H/F) · PFE | Levallois-Perret, Île-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165085519) |
-| **Devoteam** | Stage – Consultant ServiceNow H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165008369) |
-| **Devoteam** | Stage - Consultant ServiceNow &amp; Agents IA H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000164787289) |
-| **Devoteam** | Sales Specialist Junior - Luxe F/H · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000163638736) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000156280695) |
-| **Devoteam** | Stage – Développeur Web (ServiceNow) F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000154641809) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150700010) |
-| **Devoteam** | Stage – Consultant technique ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150424089) |
-| **Devoteam** | Stage – ingénieur conseil en processus H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150337609) |
-| **Veolia** | Stage - Ingénieur Méthodes H/F · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168758773) |
-| **Veolia** | Stage - Assistant chargé d'affaires CVC H/F · Internship | Rillieux-la-Pape, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168748989) |
-| **Veolia** | Stagiaire - Conduite du Changement SAP Consolidation F/H · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168534077) |
-| **Veolia** | Stage - Ingénieur hydraulique (H/F) · Internship | Sainte-Maxime, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168209629) |
-| **Veolia** | Alternance - Marketing opérationnel &amp; communication (H/F) · Apprenticeship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167923561) |
-| **Veolia** | Stage Prévention Santé Sécurité (H/F) · Internship | Truyes, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167906587) |
-| **Veolia** | Stage Prévention Santé Sécurité (H/F) · Internship | Saint-Eusèbe, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167907749) |
-| **Veolia** | Stage - Marketing opérationnel &amp; communication (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167880659) |
-| **Veolia** | Stagiaire marketing stratégique &amp; communication commerciale (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167852979) |
-| **Veolia** | STAGE Procédés du traitement de l'eau F/H · Internship | La Garde, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167673454) |
-| **Veolia** | Stagiaire Méthode et Suivi Travaux (6 mois) · Internship | Nice, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167626129) |
-| **Veolia** | Stagiaire QHSE (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621470) |
-| **Veolia** | Alternant Technicien de maintenance Poids-Lourds F/H · Internship | Roncq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167432846) |
-| **Veolia** | Stagiaire - ingénieur méthodes (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167403242) |
-| **Mistral AI** | Applied Scientist (Internship), EMEA · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) |
-| **Lease a Bike** | Stage Communication &amp; Marketing (3) · Internship | Paris, Île-de-France, Frankrijk | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/lease-a-bike/stage-communication-marketing-3-paris-267345) |
-| **Alta Ares** | ML Engineer - Internship · Internship | Paris | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049) |
-| **MBDA** | Stage Logiciel : Développement logiciel d'un simulateur réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473785961) |
-| **MBDA** | Stage Logiciel : Développement et amélioration des outils d'ingénierie réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474528177) |
-| **Thales** | STAGE - Ingénieur développement logiciel Java / Java Swing - F/H · Internship | Massy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473770210) |
-| **Thales** | STAGE - Développement Logiciel et IHM pour Simulateurs de vol F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482747315) |
-| **NAVAL GROUP** | STAGE - Developpeur Logiciel - DIGITAL ACADEMIE - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488933386) |
-| **NAVAL GROUP** | STAGE - Concepteur développeur Logiciel Système d'information H/F · Internship | Cherbourg, Normandy, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072002) |
-| **CEA** | Stage Bac+5 – Développement d'une application de gestion des données scientifiques H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489276091) |
-| **OPmobility** | INTERNSHIP - Validation Engineer: Artificial Intelligence (M/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472603185) |
-| **Esker** | Stagiaire 6 mois F/H – IA agentique et réduction de la dette technique C++ · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497532920) |
-| **Thales** | STAGE – Développement Logiciel pour Simulateur Avionique - F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482148355) |
-| **Betclic Group** | Stage - Data Scientist F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482847707) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474181472) |
-| **GE HealthCare** | Stage - Ingénieur(e) Techniques Avancées en Deep Learning / IA en Imagerie 3D · Internship | Buc, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490741387) |
-| **Astek** | Stage - Stage Fin d’études / Ingénieur innovation en informatique, sciences des données - Paris, France (H/F) · PFE | Paris, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462228742) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche en Bio-informatique et Modélisation (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464482711) |
-| **Artefact** | Intern Data Analyst - Paris · Internship | Paris, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465867466) |
-| **Thales** | STAGE - Développement d'un modèle de coût et d'indicateurs de performances pour le pilotage de projets - F/H · Internship | Moirans, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490714544) |
-| **Stellantis** | Stage : Développement d'un tableau de bord sur la base de powerBI · Internship | Poissy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471746885) |
-| **Vallourec** | Data Analyst - Stage H/F · Internship | Meudon, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483120256) |
-| **Thales** | STAGE - Développement d'outil de capitalisation données drones - F/H · Internship | Élancourt, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490397537) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Agents pour le développement ML H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474192090) |
-| **Thales** | STAGE – Ingénieur en détection d’attaques adverses en temps réel : scores de confiance en Machine Learning (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490765601) |
-| **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474197000) |
-| **Thales** | STAGE - Développement d’une chaîne d’IA de transformation de vidéos en connaissances pour un système RAG multimodal basé sur des LLM - F/H · Internship | Gémenos, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490399660) |
-| **Stellantis** | Stage : Creative AI &amp; Generative Design · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472922244) |
-| **Thales** | STAGE – Ingénieur DevOps F/H · Internship | Brest, Brittany, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482751036) |
-| **Wavestone** | Stage de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux &amp; Workplace - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485004330) |
-| **MBDA** | Stage Logiciel : Détection d'emprunte OS moderne en mode boîte noire via le réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474765635) |
-| **VINCI Construction** | STAGE PREVENTION SECURITE - DIAGWAY F/H · Internship | Montigny-Le-Bretonneux, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492441014) |
-| **KNDS France** | lngénieur Gouvernance Cybersécurité de Systèmes Embarqués Junior F/H · Entry level | Versailles, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488941716) |
-| **Doctolib** | Software Engineering Intern - Fullstack (x/f/m) - Paris · Internship | Levallois-Perret, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490391551) |
-| **MBDA** | Stage Logiciel : Amélioration d'un démonstrateur de vidéos en réalité virtuelle F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473962167) |
-| **Datadog** | Software Engineering Intern · Internship | Paris, France | 2026-12-26 | [Employer ↗](https://careers.datadoghq.com/detail/8114186?gh_jid=8114186) |
-| **Thales** | STAGE – Développement Logiciel et Simulation - F/H · Internship | Cergy, Île-De-France, France | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482429932) |
+| **Avery Dennison** | Graduate Program Européen – Opérations &amp; Production (H/F) · Graduate program | Champ-sur-Drac, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france-3.md)   ·   4 / 15   ·   [Next](france-5.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france-3.md)   ·   4 / 16   ·   [Next](france-5.md)

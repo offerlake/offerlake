@@ -1,8 +1,8 @@
 # Kenya
 
-23 listings   ·   Updated 31 December 2026
+21 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Kenya)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -27,7 +27,5 @@
 | **Entry-level Jobs in Kenya - campusbiz.co.ke** | Software Developer Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497368917) |
 | **UN Environment Programme** | INFORMATION TECHNOLOGY SUPPORT ASSOCIATE · Entry level | Nairobi, Nairobi County, Kenya | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497122111) |
 | **University of Alaska Fairbanks Petroleum Engineering** | Embedded Software Engineering Intern · Internship | Oserian Engineering, Nakuru, Kenya | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497895225) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Information and Communications Technology (ICT) Intern · Internship | Nairobi, Nairobi County, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495301767) |
-| **Entry-level Jobs in Kenya - campusbiz.co.ke** | Undergraduate Internship Programme, Jan - March 2027 · Internship | Molo, Nakuru, Kenya | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495098977) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Kenya)   ·   1 / 1

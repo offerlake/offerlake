@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-76.md)   ·   77 / 99   ·   [Next](all-78.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-76.md)   ·   77 / 109   ·   [Next](all-78.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Sunrock** | Software Engineering Intern (AI-assisted development) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500265893) |
-| **TicketSwap** | Backend Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499330436) |
-| **RAI Amsterdam** | Junior Full-stack Developer (.NET / Next.js) · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499379688) |
-| **Growy** | Data Science &amp; Computer Vision Intern (Vertical Farming) 💻 🤖 🌱 · Internship | Amsterdam, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500275202) |
-| **MSD Netherlands** | Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services · Internship | Boxmeer, North Brabant, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500021360) |
-| **MSD Animal Health Nederland** | Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services · Internship | Boxmeer, North Brabant, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500042867) |
-| **Visa** | Consulting &amp; Analytics Summer Intern (Dutch Speakers) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492066728) |
-| **Nelson Schoenen BV** | Junior Business Intelligence Specialist · Entry level | Hoofddorp, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500249145) |
-| **Danone** | Data Engineering Intern · Internship | Utrecht, Utrecht, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500443342) |
-| **Itility** | Junior Data Engineer · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500031780) |
-| **Arcadis** | Internship - AI Afstudeerstage · Internship | Amsterdam, North Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497954237) |
-| **Arcadis** | Internship - AI Afstudeerstage · Internship | Arnhem, Gelderland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497956100) |
-| **Arcadis** | Internship - AI Afstudeerstage · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497956101) |
-| **Hi Tech-IT** | Junior Cloud Engineer · Entry level | 'S-Hertogenbosch, North Brabant, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499850163) |
-| **TNO** | Internship \| Formal verification of hardware security · Internship | The Hague, South Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500438373) |
-| **Stedin** | Stagiair Cybersecurity Awareness · Internship | Rotterdam, South Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500009954) |
-| **TNO** | Stage \| Formele methodes voor hardware security · Internship | The Hague, South Holland, Netherlands | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500420896) |
-| **Global Payments Inc.** | Infrastructure Operations Internship · Internship | Dublin, County Dublin, Ireland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500402761) |
-| **Optum** | Associate Software Engineer · Entry level | Letterkenny, County Donegal, Ireland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500267578) |
-| **Spanish Point Technologies** | Graduate Site Reliability Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499337224) |
-| **Vortech PCI Group** | Junior Java Backend Developer · Entry level | Barcelona, Catalonia, Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500422911) |
-| **CAS Training** | Desarrollador/a Junior Full Stack Java – BBVA \| 100% Remoto · Entry level | Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940459) |
-| **Gioseppo** | Prácticas – Data Science &amp; Artificial Intelligence · Internship | Elche, Valencian Community, Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499363815) |
-| **Glovo** | Product Data Scientist I · Entry level | Barcelona, Catalonia, Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499331360) |
-| **Volkswagen Group España Distribución** | CRM and Power BI Internship · Internship | Barcelona, Catalonia, Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499364488) |
-| **Evolve** | Junior Cybersecurity Analyst · Entry level | Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500255302) |
-| **Grupo Digital** | Microsoft Security Analyst junior \_ Madrid \*\* Híbrido - Madrid,Madrid,28000,ES · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499384687) |
-| **Digitec Galaxus AG** | (Junior) Software Engineer - Last Mile (w/m/d) · Entry level | Zurich, Zurich, Switzerland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497949332) |
-| **V-ZUG** | Praktikant:in Quality Management &amp; Data Analytics · Internship | Zug, Zug, Switzerland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499385069) |
-| **JobCloud SA \| jobup.ch - jobs.ch** | Junior Data Analyst (80 - 100%) · Entry level | Geneva, Geneva, Switzerland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497944791) |
-| **Rocken®** | Junior Platform Engineer für Lehrabgänger \| Linux &amp; Container (m/w/d) · Entry level | Zug, Zug, Switzerland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499609057) |
-| **Cofidis Belgium** | Stagiaire Chef de Pojet IA · Internship | Orcq, Walloon Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499027099) |
-| **Accenture Belgium** | Internship - Intelligent Infrastructure Services · Internship | Brussels, Brussels Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499341568) |
-| **Candriam** | ESG Quant Analyst Intern – AI and Data F/M · Internship | Brussels, Brussels Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500426761) |
-| **RMT Labs** | Junior Data Engineer (m/v/x) · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499330980) |
-| **RMT Labs** | Junior MLOps Engineer (m/v/x) · Entry level | Mechelen, Flemish Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499349165) |
-| **DHL Express** | Cybersecurity Intern – Red Team · Internship | Diegem, Flemish Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500282605) |
-| **DHL Express** | Cybersecurity Intern – CSIRT · Internship | Diegem, Flemish Region, Belgium | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500293284) |
-| **Atos** | Junior AI Builder \| Forge AI · Entry level | Opole, Opolskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497982750) |
-| **Atos** | Junior AI Builder \| Forge AI · Entry level | Gdańsk, Pomorskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497993314) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior Data Engineer · Internship | Katowice, Śląskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499399438) |
-| **Alarm.com** | Junior Software Engineer · Entry level | Cracow, Małopolskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474080344) |
-| **Allegro** | Junior Software Engineer (Python) - AI Shopping Assistant · Entry level | Warsaw Metropolitan Area, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500400493) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior Business Intelligence Consultant · Internship | Katowice, Śląskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499392653) |
-| **CGI** | Junior Data Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500222738) |
-| **Visa** | Consulting &amp; Analytics Associate Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500273470) |
-| **Atos** | Junior AI Builder \| Forge AI · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498300061) |
-| **Lufthansa Group Business Services** | Information Security Internship (m/f/diverse) · Internship | Cracow, Małopolskie, Poland | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497464675) |
-| **Affinity** | Junior Java Developer · Entry level | Lisbon, Portugal | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246700) |
-| **Intermedia Intelligent Communications** | DevOps Engineer 1 (Infrastructure &amp; Deployment) · Entry level | Coimbra, Coimbra, Portugal | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497489232) |
-| **Kungsbacka kommun** | Praktik inom digital utveckling, data och AI – med möjlighet till anställning · Internship | Kungsbacka, Halland County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499368554) |
-| **The Shirt Factory International AB** | Internship: AI &amp; E-commerce (Textile background) · Internship | Stockholm County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497461339) |
-| **Volvo Group** | Master Thesis - AI &amp; Electromagnetic Simulation for RF Performance · PFE | Gothenburg, Västra Götaland County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500278078) |
-| **Nordea** | Junior IT Infrastructure Specialist - timanställning till IT Operations · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246755) |
-| **UNOX S.p.A.** | AI &amp; Automation Intern · Internship | Padua, Veneto, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497472181) |
-| **NTT DATA Europe &amp; Latam** | New Graduate - Information Technology/STEM · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500440707) |
-| **BC Soft Srl** | Java junior developer Cat. Prot. DL 68/99 · Entry level | Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497948333) |
-| **Blue Reply IT** | Junior Agentic AI Passionate (L.68/99 art.1) · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975427) |
-| **ADHR GROUP** | UN/A IT PROGRAMMATORE JUNIOR · Entry level | Gaiarine, Veneto, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975396) |
-| **Hays** | Junior Oracle DBA &amp; PL/SQL Developer · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497989479) |
-| **agap2 Italia** | Junior AWS Cloud / Infrastructure Engineer · Entry level | Rome, Latium, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497998219) |
-| **Warp Tech** | Sistemista IT Junior / Junior System Administrator – Neolaureati in Informatica · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500285098) |
-| **Protiviti Italia** | Junior Cybersecurity Consultant · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497979899) |
-| **Randstad Digital Italia** | Operatore NOC/SOC Junior (M/F/NB) · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940473) |
-| **HUBER+SUHNER** | PFE Intern –Design and Development of a Power BI Defect Dashboard (4-5 Months) · PFE | Sousse, Tunisia | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497920185) |
-| **Forterro** | Junior Software Engineer (.net) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500413617) |
-| **QuantumBlack, AI by McKinsey** | Software Engineer I - QuantumBlack · Entry level | Cairo, Cairo, Egypt | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500041138) |
-| **QuantumBlack, AI by McKinsey** | Data Scientist I - QuantumBlack · Entry level | Cairo, Cairo, Egypt | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500042118) |
-| **Jendamark Automation** | Graduate Intern: AI Engineer · Internship | Port Elizabeth, Eastern Cape, South Africa | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500269049) |
-| **Jendamark Automation** | Graduate in Training: Software Developer · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500230954) |
-| **ByteDance** | AI Agent Engineering - Project Intern (CIS) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475052625) |
-| **ByteDance** | Enterprise Services AI Agent Engineer - Project Intern (CIS) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500037549) |
-| **MedTourEasy Chennai** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497909874) |
-| **MedTourEasy Gurugram** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497992036) |
-| **Snadeeq capital** | .NET Developer Trainee (Training Leading to Employment) · Entry level | Riyadh Region, Saudi Arabia | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497939445) |
-| **Maxgen technologies Pvt. Ltd.** | Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar · Internship | Ahmedabad, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500082811) |
-| **Maxgen technologies Pvt. Ltd.** | Full Stack Development Internship in Ahmedabad, Anand, Gandhinagar · Internship | Gandhinagar, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500097378) |
-| **Onified.ai** | Backend Developer Intern · Internship | Gurugram, Haryana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499320191) |
-| **Butler AI** | Software Engineer Intern · Internship | India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499374744) |
-| **Pronnel** | Backend Developer Intern · Internship | Noida, Uttar Pradesh, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499302107) |
-| **CLO Virtual Fashion** | Software Development Engineer – Intern · Internship | Bengaluru, Karnataka, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499329798) |
-| **Unisys** | Associate Engineer Software Applications Engineer · Entry level | Bengaluru East, Karnataka, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500246767) |
-| **Startup Times** | Junior Software Developer · Entry level | Noida, Uttar Pradesh, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499326031) |
-| **HiLo Platform Inc** | Junior React Native Developer · Entry level | Hyderabad, Telangana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494828010) |
-| **ACMEDIAN** | Junior Full Stack Developer · Entry level | Panchkula, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499345278) |
-| **WebNxt** | Web Development Intern · Internship | Bengaluru, Karnataka, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500421120) |
-| **Maxgen technologies Pvt. Ltd.** | ML/AI Internship in Ahmedabad, Rajkot · Internship | Rajkot, Gujarat, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500089570) |
-| **Onified.ai** | AI/ML Intern · Internship | Gurugram, Haryana, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499302992) |
-| **Rconsoft Solution** | Gen AI Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497967519) |
-| **Mente Consultancies** | Paid internship - Machine Learning and Programming · Internship | New Delhi, Delhi, India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499314540) |
+| **TAT IT Technolgies** | Junior Cloud DevSecOps Engineer-CI/CD &amp; Mobile Release Automation · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501447161) |
+| **FinArc OS** | Full Stack Engineer Intern · Internship | Mumbai, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501479843) |
+| **Think41** | Full Stack Development Internship in Bangalore · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503005233) |
+| **GE Vernova** | Software Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500977840) |
+| **Superkreatives** | Junior Web Development Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501448199) |
+| **FynTune Solution Private Limited** | Java Development Internship in Thane, Navi Mumbai, Mumbai, Panvel · Internship | Thane, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503009101) |
+| **FynTune Solution Private Limited** | Java Development Internship in Thane, Navi Mumbai, Mumbai, Panvel · Internship | Navi Mumbai, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503010083) |
+| **Kodo** | Data Science + AI Intern · Internship | Mumbai Metropolitan Region, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501451604) |
+| **Procore Technologies** | Software Engineer 1 · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502658231) |
+| **Crystal Group** | Junior Full Stack Developer · Entry level | Kolkata Metropolitan Area, West Bengal, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500726824) |
+| **StackInfinity** | Associate Software Engineer · Entry level | Vishakhapatnam, Andhra Pradesh, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500385904) |
+| **FynTune Solution Private Limited** | Java Development Internship in Thane, Navi Mumbai, Mumbai, Panvel · Internship | Panvel, Maharashtra, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502793798) |
+| **Xander Continental LLP** | Data Science Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501805276) |
+| **Maxgen technologies Pvt. Ltd.** | ML/AI Internship in Ahmedabad, Rajkot, Anand · Internship | Anand, Gujarat, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503002546) |
+| **Maxgen technologies Pvt. Ltd.** | ML/AI Internship in Ahmedabad, Rajkot, Anand · Internship | Rajkot, Gujarat, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503008130) |
+| **PATH** | Data Analytics &amp; AI Intern (Monitoring &amp; Evaluation) · Internship | Greater Delhi Area, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502662167) |
+| **TalentXM AI** | Artificial Intelligence Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501457807) |
+| **Motorola Solutions** | GenAI &amp; Machine Learning Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502702606) |
+| **PayPal** | Data Science Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502729161) |
+| **Motorola Solutions** | AI Automation - Intern · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502693909) |
+| **SAP** | Data and Applied Science Associate · Entry level | Devanahalli, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499970424) |
+| **Wonder Worth Solutions** | L1 – Junior Machine Learner · Entry level | Vellore, Tamil Nadu, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502665757) |
+| **Chalhoub Group** | Associate Data Engineer (Data Intelligence) · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484377942) |
+| **Xander Continental LLP** | Data Analyst intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501810052) |
+| **RSM US LLP** | SMI Data Analyst 1 · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491866085) |
+| **Maxgen technologies Pvt. Ltd.** | ML/AI Internship in Ahmedabad, Rajkot, Anand · Internship | Ahmedabad, Gujarat, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503005248) |
+| **Chalhoub Group** | Associate - Data Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484386599) |
+| **Dun &amp; Bradstreet** | Data Engineer I (R-19886) · Entry level | Hyderabad, Telangana, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502678600) |
+| **American Express** | Data Engineer I · Entry level | Gurugram, Haryana, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501479380) |
+| **Johnson &amp; Johnson** | Junior SAP Datasphere Developer · Entry level | Nandigama, Telangana, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502649418) |
+| **Johnson &amp; Johnson** | Junior SAP Datasphere Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502647436) |
+| **PwC Acceleration Center India** | Databricks + AI - Associate · Entry level | Bengaluru East, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492646133) |
+| **PwC Acceleration Center India** | Snowflake Developer – DBT Associate · Entry level | Andhra Pradesh, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500706746) |
+| **Interview Kickstart** | Intern - Agentic AI · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501444220) |
+| **Jobgether** | Associate - GenAI Engineer · Entry level | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501418411) |
+| **BrandStory Digital** | Junior Associate - AI Agent Builder/Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502662644) |
+| **ReyMould** | Devops Intern · Internship | Hyderabad, Telangana, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500723020) |
+| **Motorola Solutions** | Internship Trainee - Data Infrastructure · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502696654) |
+| **SkillNexGen** | Cloud Support Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501814110) |
+| **Magna International** | Intern, IT Infrastructure &amp; Engineering · Internship | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502632080) |
+| **Forterro** | Associate, Cloud Ops · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502631284) |
+| **Fortee** | Associate, Cloud Ops · Entry level | Bengaluru East, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502620930) |
+| **Miratech** | Junior DevOps Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500735363) |
+| **Goldman Sachs** | Engineering-L2-Bengaluru-Associate-Software Engineering · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501420907) |
+| **Blue Yonder** | Associate Technical Consultant - Cloud - Application Support,OMS,Sql · Entry level | Bengaluru, Karnataka, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502650669) |
+| **Xander Continental LLP** | Cyber Security Intern · Internship | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501494650) |
+| **Amazon Web Services (AWS)** | Data Center Security Intern, Data Center Security · Internship | Mumbai Metropolitan Region, India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501955738) |
+| **Obrela** | Associate Security Engineer · Entry level | India | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502656495) |
+| **Shopee** | Backend Engineer Intern, Digital Bank (Spring 2027) · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501482458) |
+| **Rockwell Automation** | AI &amp; Embedded Engineering Intern · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502654530) |
+| **Rockwell Automation** | Software Engineering Intern · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502639993) |
+| **NCS Group** | AI Software Engineer (Nucleus Graduate Programme) (Nov 2026 &amp; Jan 2027 Intake) · Graduate program | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481633698) |
+| **Shopee** | Product Analyst Intern, Traffic &amp; Content - Business Intelligence AI Bot (Fall 2026) · Internship | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4440213049) |
+| **Infineon Technologies** | Internship - Data Engineering · Internship | Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486164151) |
+| **Temasek** | Associate (12 months contract), Organisation &amp; People (AI &amp; Data Analytics) · Entry level | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419696734) |
+| **NCS Group** | AI Data Engineer (Nucleus Graduate Programme) · Graduate program | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486307930) |
+| **Beyondsoft Singapore** | Junior Software Engineer \[20261042355\] · Entry level | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502649869) |
+| **Manpower Singapore** | Junior Systems Engineer (Linux / Infrastructure) · Entry level | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502295744) |
+| **Virtuos Kuala Lumpur** | Internship - Game Programming · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473120566) |
+| **Ant International** | SRE Engineer Intern (Fund Risk) · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480401833) |
+| **Shiji Group** | Junior Cloud Infrastructure Engineer · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501461134) |
+| **Tap Growth ai** | Junior Core Services Developer · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501432791) |
+| **SPX Express** | Data Analytics Intern - SPX Express · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4376441396) |
+| **Malaysian Life Reinsurance Group Berhad** | Internship at ML Re \| 2027 Intakes · Internship | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501428065) |
+| **Ensign InfoSecurity** | Junior Security Engineer (IAM) · Entry level | Petaling Jaya, Selangor, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501411432) |
+| **Samsara** | Software Engineering Internship - London · Internship | London, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503068344) |
+| **targetjobs UK** | Internship - Software Engineer · Internship | Oxford, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502148107) |
+| **Roku** | Software Engineering Internship Program (Summer 2027) · Internship | Cambridge, United Kingdom | 2026-12-16 | [Employer ↗](https://www.weareroku.com/jobs/8345963?gh_jid=8345963) |
+| **Roku** | Software Engineering Internship Program (Summer 2027) · Internship | Manchester, United Kingdom | 2026-12-16 | [Employer ↗](https://www.weareroku.com/jobs/8345967?gh_jid=8345967) |
+| **Confidential** | Data Engineering Intern · Internship | United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501167621) |
+| **targetjobs UK** | Graduate Software Engineer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501874350) |
+| **Reply** | Graduate Cloud and AI Engineer · Entry level | Manchester Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452245340) |
+| **Reply** | Graduate AI &amp; Software Engineer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501163358) |
+| **QinetiQ** | Embedded Software Engineering Graduate - UKI 2027 · Entry level | Great Malvern, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502112829) |
+| **SR2** | Software Engineer (Early Career) \| AI CyberSecurity · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501144823) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-76.md)   ·   77 / 99   ·   [Next](all-78.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-76.md)   ·   77 / 109   ·   [Next](all-78.md)

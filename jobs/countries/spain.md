@@ -1,11 +1,15 @@
 # Spain
 
-306 listings   ·   Updated 31 December 2026
+288 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](spain-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Spain)   ·   1 / 4   ·   [Next](spain-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Paxon** | Junior Dotnet Developer · Entry level | Greater Madrid Metropolitan Area, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507801711) |
+| **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
+| **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
+| **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
 | **SIXT** | Prácticas Departamento Flota - Car Control (m/f/d) · Internship | Palma, IB, Spain | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000160221959) |
 | **Douglas** | Iberia Junior Finance · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826149) |
 | **Universia España** | Junior Financial Transactions Analyst- EY GDS Spain - Hybrid · Entry level | Málaga, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504286404) |
@@ -77,24 +81,5 @@
 | **Four Seasons** | Communication Intern (PBX) - Four Seasons Resort Mallorca at Formentor (2027) · Internship | Baleares, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499459919) |
 | **dentsu** | Programa de prácticas - Boost Camp Dentsu Media · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489019636) |
 | **Axpo Group** | Digital transformation PMO Intern(f/m/d) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465036006) |
-| **METRICA** | Desarrollador/a SAP ABAP Junior \| S/4HANA · CFM/TRM · CDS y OData 100% REMOTO · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505590132) |
-| **BNP Paribas** | Internship Robotics IT Hub · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002101) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 High Energy Rigs SW Engineer Intern. · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488589955) |
-| **Analog Devices** | FY27 Engineering Intern – Hardware, Software &amp; Systems · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454603436) |
-| **Analog Devices** | Software Quality Assurance (SQA) Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488962236) |
-| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418832553) |
-| **Fitness Tech** | Desarrollador/a de Software Junior \| Backend &amp; Full-Stack · Entry level | Ribarroja, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505017000) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Network and Storage Systems Intern - Mission-Critical Data Integration · Internship | Getafe, Community Of Madrid, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489325132) |
-| **PrimeIT España** | Data Engineer Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686664) |
-| **Aubay Spain** | Junior Data Engineer (con Inglés Avanzado) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010031) |
-| **Analog Devices** | Software QA Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072135) |
-| **Aubay Spain** | JR Devops Engineer (con Inglés) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505004249) |
-| **Excelia** | GRC Cybersecurity Junior - Bilbao · Entry level | Bilbao, Basque Country, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426861657) |
-| **Thales** | THALES DEFENCE TALENT PROGRAMME 2019/20 · Internship | Leganés, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690614888) |
-| **Thales** | THALES RAILWAY TALENT PROGRAMME 2019/20 · Internship | Madrid, Comunidad de Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Thales/743999690613683) |
-| **SumUp** | Junior Credit Management Analyst w/ German · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8899634002?gh_jid=8899634002) |
-| **SumUp** | Junior Inbound Sales Representative · Entry level | Barcelona, Barcelona, Spain | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8476738002?gh_jid=8476738002) |
-| **Delivery Hero** | Intern Catalog Content Global HQ · Internship | Barcelona, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168722981) |
-| **Delivery Hero** | Intern Account Manager Regions Spain · Internship | Madrid, , Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168509994) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 4   ·   [Next](spain-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Spain)   ·   1 / 4   ·   [Next](spain-2.md)

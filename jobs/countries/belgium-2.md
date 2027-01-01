@@ -1,11 +1,26 @@
 # Belgium
 
-152 listings   ·   Updated 31 December 2026
+147 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](belgium.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Belgium)   ·   [Previous](belgium.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **VeroTech** | Junior Embedded Software Developer · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499712163) |
+| **Airswift** | Junior Quantitative Data Analyst · Entry level | Brussels, Brussels Region, Belgium | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505967788) |
+| **Telenet group** | Data Scientist Intern · Internship | Mechelen, Flemish Region, Belgium | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505925458) |
+| **Johnson &amp; Johnson Innovative Medicine** | Internship - Integrated Data Analytics and Reporting · Internship | Beerse, Flemish Region, Belgium | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488891588) |
+| **La Lorraine Bakery Group** | Junior Data Engineer – Commercial &amp; Support Functions · Entry level | Ninove, Flemish Region, Belgium | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504460520) |
+| **Barco** | Internship - Software Engineering: SlideRightQA · Internship | Kortrijk, Flemish Region, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470019461) |
+| **King Baudouin Foundation** | Stage ‘Applied AI’ (h/f/x) · Internship | Brussels, Brussels Region, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505113052) |
+| **LIZY** | Data engineer Intern · Internship | Ixelles, Brussels Region, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504869238) |
+| **supersam.ai** | Junior AI Engineer-Brussels- Become our next CTO · Entry level | Brussels, Brussels Region, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504023401) |
+| **Degroof Petercam** | VIE - Junior Investment Data Analyst · Entry level | Brussels, Brussels Region, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504463014) |
+| **Weerts Group** | Junior Cybersecurity Officer · Entry level | Liege Metropolitan Area, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504446134) |
+| **Volvo Trucks** | Internship - Business Intelligence · Internship | Ghent, Flemish Region, Belgium | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504589502) |
+| **Free-Work** | Cloud &amp; Full-stack Engineer Junior - Bruxelles (IT) / Freelance · Entry level | Auderghem, Belgium | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504571010) |
+| **Free-Work** | Développeur Full Stack Python / React Junior – Bruxelles (IT) / Freelance · Entry level | Auderghem, Belgium | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504558575) |
+| **Aubay Luxembourg** | Chargé(e) d'inventaire réseau ICS/OT junior · Entry level | Namur, Walloon Region, Belgium | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504564838) |
 | **Talan** | .NET Developer I Dutch Speaking · Entry level | Brussels, Brussels Region, Belgium | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4415655702) |
 | **Christeyns** | Junior Business Data Analyst · Entry level | Ghent Metropolitan Area, Belgium | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492011226) |
 | **Nokia Bell Labs** | Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms · Internship | Antwerp, Flemish Region, Belgium | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502546559) |
@@ -63,10 +78,5 @@
 | **ICT Talents** | Junior/Medior SOC Analyst · Entry level | Antwerp, Flemish Region, Belgium | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497309152) |
 | **Profectus IT** | Developpeur Java Junior/medior · Entry level | Namur, Walloon Region, Belgium | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497656629) |
 | **European Cyber Security Organisation (ECSO)** | Cybersecurity Market Development Trainee · Entry level | Brussels, Brussels Region, Belgium | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497652827) |
-| **Merlin Innovation** | AI Engineer Intern · Internship | Brussels Metropolitan Area, Belgium | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496535027) |
-| **Beehire** | Junior Software Engineer - Forward Deployed · Entry level | Brussels, Brussels Region, Belgium | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494522264) |
-| **HELHa social Mons - ISSHA** | Développeur logiciel junior C / MATLAB-Simulink · Entry level | Charleroi, Walloon Region, Belgium | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496329988) |
-| **AI-D** | AI Engineer (Stage) · Internship | Hasselt, Flemish Region, Belgium | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494268706) |
-| **ING Belgium** | Intern IT Risk &amp; Application Security Analyst · Internship | Brussels, Brussels Region, Belgium | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495354727) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](belgium.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Belgium)   ·   [Previous](belgium.md)   ·   2 / 2

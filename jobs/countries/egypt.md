@@ -1,8 +1,8 @@
 # Egypt
 
-62 listings   ·   Updated 31 December 2026
+54 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Egypt)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -60,13 +60,5 @@
 | **Gini Talent** | Junior Software Engineer · Entry level | Egypt | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498123985) |
 | **Systems Limited - Egypt** | junior IOS Developer · Entry level | 6Th Of October, Al Jizah, Egypt | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497633601) |
 | **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cyber GRC Associate (German Speaker) · Entry level | Cairo, Cairo, Egypt | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487155314) |
-| **geidea** | Network Operation Center Intern · Internship | Cairo, Egypt | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496718118) |
-| **Money Fellows** | Data Science Intern · Internship | New Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496329624) |
-| **Money Fellows** | Security Intern · Internship | New Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496319999) |
-| **York Towers** | Software Engineer (Junior/Mid) — AI-Native Full-Stack · Entry level | Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495962867) |
-| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Full Stack Developer (Python - Node+React) - Associate · Entry level | Cairo, Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487157322) |
-| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity - IDAM - Associate (German Speaker) · Entry level | Cairo, Egypt | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495968245) |
-| **Ahram Security Group** | Junior Oracle Developer · Entry level | 10Th Of Ramadan, Sharkia, Egypt | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494292022) |
-| **The American University in Cairo** | Junior Analyst, AI-Assisted Reporting - Office of Innovative Learning Experiences · Entry level | Cairo, Egypt | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495602646) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Egypt)   ·   1 / 1

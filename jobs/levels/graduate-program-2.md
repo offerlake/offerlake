@@ -1,11 +1,28 @@
 # Graduate program
 
-154 listings   ·   Updated 31 December 2026
+148 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](graduate-program.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Graduate+program)   ·   [Previous](graduate-program.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Eurofins** | General Management Traineeship (Food) · Graduate program | Antwerp, Flanders, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168695949) |
+| **Eurofins** | General Management Traineeship (Food) · Graduate program | Barendrecht, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168693047) |
+| **Red Bull** | Growth &amp; Revenue Graduate Program · Graduate program | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167408689) |
+| **Avery Dennison** | Graduate Program Européen – Opérations &amp; Production (H/F) · Graduate program | Champ-sur-Drac, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) |
+| **Avery Dennison** | Graduate Program - Operations / Manufacturing · Graduate program | Champ-sur-Drac, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169132979) |
+| **Avery Dennison** | European Graduate Program - Finance · Graduate program | Oegstgeest, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000165784659) |
+| **Avery Dennison** | Graduate Program: R&amp;D and Operations Trainee · Graduate program | Oegstgeest, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000164535410) |
+| **Avery Dennison** | European Graduate Program - Operations / Manufacturing · Graduate program | Oegstgeest, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000153195775) |
+| **EY** | Technology Consulting Graduate Programme - Northern Ireland - September 2027 intake · Graduate program | Londonderry, Northern Ireland, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474322096) |
+| **targetjobs UK** | 2027 Technology Graduate Programme · Graduate program | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238976) |
+| **targetjobs UK** | 2027 Customer and Digital - Data Science Graduate Programme · Graduate program | Glasgow, Scotland, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265757) |
+| **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting- CTS · Graduate program | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490545542) |
+| **Ryanair - Europe's Favourite Airline** | IT Labs Graduate Programme 2027 · Graduate program | Swords, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470091525) |
+| **targetjobs UK** | Security Graduate Scheme · Graduate program | Bristol, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504993990) |
+| **targetjobs UK** | Digital Leadership Graduate Scheme – Cyber Risk Management · Graduate program | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505217977) |
+| **Swift** | Graduate Programme · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481563308) |
+| **Emirates** | Business Insights Analyst - Emiratization Graduate Programme · Graduate program | Dubai, Dubai, United Arab Emirates | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470866415) |
 | **FDM Group** | IT Production Engineering Graduate Programme (Feb 2027 Start Date) · Graduate program | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487675867) |
 | **Archer** | 2027 Customer and Digital - Data Science Graduate Programme London · Graduate program | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504427344) |
 | **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, Cybersecurity Graduate Program (German Speaker) · Graduate program | Cairo, Cairo, Egypt | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487165027) |
@@ -62,13 +79,5 @@
 | **targetjobs UK** | Leeds Software Engineering Graduate Programme 2027 - 2028 · Graduate program | Leeds, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496902378) |
 | **LGT Capital Partners** | Graduate Programme - Private Market Operations · Graduate program | Dublin, County Dublin, Ireland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497845764) |
 | **FDM Group** | Software Engineering Graduate Programme (Jan &amp; Mar Start Date) · Graduate program | Hong Kong, Hong Kong | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497615291) |
-| **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting – Modelling and Technology · Graduate program | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489184464) |
-| **Defence Infrastructure Organisation (DIO)** | Digital Leadership Graduate Scheme – Cyber Risk Management · Graduate program | London, England, United Kingdom | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496508532) |
-| **targetjobs UK** | Graduate Programme Technical Leadership (Data Science) · Graduate program | Coventry, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495977496) |
-| **Oxford Economics** | 2027 UK Graduate Programme (London &amp; Belfast) · Graduate program | London, England, United Kingdom | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494521829) |
-| **Siemens** | Think Tank and Business Excellence / AI Change Management Trainee (m/f/d) · Graduate program | Aveiro, Aveiro, Portugal | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461604041) |
-| **Aon** | Aon Graduate Programme 2027 - Talent Advisory Consulting · Graduate program | London, England, United Kingdom | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480173768) |
-| **Revolut** | Graduate Programme 2027: Technology Services Specialist (IT Systems Engineer) · Graduate program | Poland | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461942402) |
-| **targetjobs UK** | Quantitative Trader/Researcher Graduate Programme 2027 · Graduate program | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495339941) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](graduate-program.md)   ·   2 / 2
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Graduate+program)   ·   [Previous](graduate-program.md)   ·   2 / 2

@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 99   ·   [Next](all-36.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-34.md)   ·   35 / 109   ·   [Next](all-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
-| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
-| **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
-| **Affirm** | Internal Auditor I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8206173003) |
-| **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
-| **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
-| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
-| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
-| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
-| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
-| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
-| **Axon** | DSP Engineer - Werkstudent · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7779874003) |
-| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
-| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
-| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
-| **Axon** | Full Stack Software Engineer I, Marketplace · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
-| **Axon** | Full Stack Software Engineer I, Partner Portal &amp; Admin · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
-| **Axon** | Graduate Site Reliability Engineer (Australia) · Entry level | Australia; Melbourne, Victoria, Australia; Sydney, New South Wales, Australia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8001665003) |
-| **Axon** | Junior Android Developer · Entry level | Romania-Bucharest Office; Romania-Timisoara Office | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7816769003) |
-| **Axon** | Mechanical Design Engineer I (Hybrid) · Entry level | Sterling, Virginia, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8196965003) |
-| **Axon** | R&amp;D Werkstudent, Kassel · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/6307547003) |
-| **Axon** | Software Engineer I · Entry level | Bucharest, Bucharest, Romania | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7818932003) |
-| **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
-| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
-| **Brex** | Operations Intern · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
-| **Brex** | Software Engineer, Internship - 2027 · Internship | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
-| **Careem** | Software Engineer I - Backend \| NextGen Engineering · Entry level | Karachi, Pakistan; Lahore, Pakistan | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002) |
-| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
-| **Cloudflare** | Intern Program Manager (12 month contract) · Internship | Hybrid | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
-| **Cloudflare** | Product Manager Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) |
-| **Cloudflare** | Product Manager Intern (2027) - Lisbon, PT · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
-| **Cloudflare** | Product Manager Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
-| **Cloudflare** | Software Engineer Intern (2027) · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
-| **Cloudflare** | Software Engineer Intern (2027) - Austin, TX · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
-| **Cloudflare** | Software Engineer Intern (2027) - London, UK · Internship | In-Office | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
-| **Dropbox** | Global Collections Analyst Intern (Summer 2027) · Internship | Remote - Ireland | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
-| **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) · Internship | Remote - US: All locations | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
-| **Flexport** | Area Manager - New Grad · Entry level | Phillipsburg Warehouse | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8070269) |
-| **Flexport** | Data Analyst I · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8433187) |
-| **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
-| **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
-| **GoCardless** | Integration Engineer I · Entry level | Riga, Latvia | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/gocardless/jobs/8346105) |
-| **Lucid Motors** | Accounting Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) |
-| **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
-| **Lucid Motors** | AME Intern - Powertrain · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| **Lucid Motors** | AME Intern - Tech Developmnent · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
-| **Lucid Motors** | AME Intern - Vehicle ExT · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
-| **Lucid Motors** | Business Analyst Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) |
-| **Lucid Motors** | Financial Planning &amp; Analysis Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) |
-| **Lucid Motors** | Financial Services Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) |
-| **Lucid Motors** | Fleet Operations Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306660007?gh_jid=5306660007) |
-| **Lucid Motors** | HR &amp; Internal Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306664007?gh_jid=5306664007) |
-| **Lucid Motors** | Indirect Procurement Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007) |
-| **Lucid Motors** | Integrated Content &amp; Communications Intern · Internship | Amsterdam, NH | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007) |
-| **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| **Lucid Motors** | Intern, ADAS Product Benchmarking &amp; Analytics, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
-| **Lucid Motors** | Intern, ADAS Systems, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
-| **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
-| **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
-| **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
-| **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
-| **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
-| **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
-| **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
-| **Lucid Motors** | Intern, Infotainment Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| **Lucid Motors** | Intern, Infotainment SW Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007) |
-| **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
-| **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
-| **Lucid Motors** | Intern, IT Help Desk Level 3, Summer 2027 · Internship | Casa Grande, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
-| **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
-| **Lucid Motors** | Intern, IT Salesforce Engineering, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007) |
-| **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) |
-| **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) |
-| **Lucid Motors** | Intern, OTA Test and Validation Automation, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) |
-| **Lucid Motors** | Intern, Simulation &amp; Virtualization Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) |
-| **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
-| **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
-| **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
-| **Lucid Motors** | Intern, Supply Chain - Summer 2027 · Internship | Southfield, MI | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
-| **Lucid Motors** | Intern, Vehicle Motion Controls Engineer, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007) |
-| **Lucid Motors** | Jr. Autonomous Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299605007?gh_jid=5299605007) |
-| **Lucid Motors** | Jr. Maintenance Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299659007?gh_jid=5299659007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299669007?gh_jid=5299669007) |
-| **Lucid Motors** | Jr. Manufacturing Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299802007?gh_jid=5299802007) |
-| **Lucid Motors** | Jr. Metal Finisher · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299439007?gh_jid=5299439007) |
-| **Lucid Motors** | Jr. Paint Technician · Entry level | Saudi Arabia | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5299397007?gh_jid=5299397007) |
+| **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
+| **Eurofins** | Stage Analista Chimico - Biologics · Internship | Vimodrone, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169089128) |
+| **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
+| **Eurofins** | Stage - Chef de projets (H/F) - Sainte-Croix-en-Plaine (68) · Internship | Sainte-Croix-en-Plaine, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896329) |
+| **Eurofins** | Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
+| **Eurofins** | Stage - Chef de projets Qualité (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895825) |
+| **Eurofins** | Référent Technique (H/F) - Vennecy (45) · Internship | Vennecy, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168895400) |
+| **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
+| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Ivry-sur-Seine, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168892009) |
+| **Eurofins** | Chef de projet Marketing - Stage - F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168891889) |
+| **Eurofins** | Chef.fe de Projets QHSE en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168875791) |
+| **Eurofins** | Scientist I - LC/MS- Environment Testing · Entry level | South Bend, IN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168847034) |
+| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing - Lima, OH · Entry level | Lima, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168839699) |
+| **Eurofins** | Chef de projet Supply Chain junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168758539) |
+| **Eurofins** | Chef de projet performance junior (F/H) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168757220) |
+| **Eurofins** | Chef.fe de Projets Amélioration continue en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168749099) |
+| **Eurofins** | Chef.fe de Projets Amélioration Continue en stage · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168745933) |
+| **Eurofins** | Chef.fe de Projets Amélioration Continue Process en stage · Internship | Les Ulis, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168748150) |
+| **Eurofins** | 4 to 6-month Internship – Digital Transformation &amp; IT Deployment · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168747589) |
+| **Eurofins** | Stage Ingénieur.e Amélioration Continue Process · Internship | Tours, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168700259) |
+| **Eurofins** | General Management Traineeship (Food) · Graduate program | Graauw, ZE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696259) |
+| **Eurofins** | General Management Traineeship (Food) · Graduate program | Rotterdam, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696069) |
+| **Eurofins** | General Management Traineeship (Food) · Graduate program | Antwerp, Flanders, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168695949) |
+| **Eurofins** | General Management Traineeship (Food) · Graduate program | Barendrecht, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168693047) |
+| **Eurofins** | Chargé de clientèle et pilotage de la performance - Support Client - Stage · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168691421) |
+| **Eurofins** | Biochemistry Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168311339) |
+| **Eurofins** | Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water &amp; Wastewater Southeast - Orlando (Altamonte Springs) FL · Entry level | Altamonte Springs, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168249932) |
+| **Eurofins** | Scientist I · Entry level | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167969274) |
+| **Eurofins** | Analista de Laboratório Júnior · Entry level | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167965282) |
+| **Eurofins** | HR-stagiair(e) · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167939819) |
+| **Eurofins** | Working Student (m/f/d) Data Management &amp; International Project Support · Working student | Hamburg, HH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167918906) |
+| **Eurofins** | Werkstudent (m/w/d) Datenmanagement &amp; internationale Projektunterstützung · Working student | Hamburg, HH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167920819) |
+| **Eurofins** | Junior Financial Controller · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893719) |
+| **Eurofins** | MBO Stage Mechatronica · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
+| **Eurofins** | MBO Stagiair(e) Allround Laborant · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893479) |
+| **Eurofins** | MBO Stagiair(e) Allround Laborant · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167893429) |
+| **Eurofins** | MLO Stage Chemisch Fysisch Analist · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892494) |
+| **Eurofins** | 2e jaars stage Chemische analyses – MBO niveau 2/3 · Internship | Wageningen, GE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892910) |
+| **Eurofins** | MBO Stage Chemie - Bodem Fysische Analyses (BFA) · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892999) |
+| **Eurofins** | HBO Meewerkstage Chemische Analyse Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892579) |
+| **Eurofins** | Hbo Stage Chemisch Analist Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892130) |
+| **Eurofins** | MBO 4 Stage Chemisch Analist Metalen · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892035) |
+| **Eurofins** | MBO Stage Analytische Chemie · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167892189) |
+| **Eurofins** | MBO Stage Chemie - Asfalt &amp; Uitloog · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167890755) |
+| **Eurofins** | MBO Stage Fysisch Laboratorium · Internship | Amersfoort, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167891629) |
+| **Eurofins** | Ausbildung zum Chemielaborant (m/w/d) · Apprenticeship | Tübingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167826650) |
+| **Eurofins** | Ausbildung zum Chemielaborant (m/w/d) · Apprenticeship | Freiberg, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167825510) |
+| **Eurofins** | Design &amp; Construction Intern · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760689) |
+| **Eurofins** | Facilities Intern (Internal Construction &amp; Renovation) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167760234) |
+| **Eurofins** | Facilities Intern (Mechanical Systems &amp; Preventive Maintenance) · Internship | Lancaster, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167759530) |
+| **Eurofins** | Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc. · Entry level | Toronto, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167735919) |
+| **JYSK** | Vendeur Alternant (H/F) - CDI · Apprenticeship | Saint Pierre du Mont, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169099680) |
+| **JYSK** | Store Manager Trainee · Entry level | Menen, Vlaanderen, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168735558) |
+| **JYSK** | Junior Accounting Controller · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168714599) |
+| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Ludwigshafen (18 Std) · Working student | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168713509) |
+| **JYSK** | Store Manager Trainee (a) 100% für die Region Limmattal/Aargau · Entry level | Limmattal, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168491259) |
+| **JYSK** | Junior Accountant – Goods Settlements (AP) · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168219969) |
+| **JYSK** | Store Manager Trainee · Entry level | Utrecht, UT, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168002309) |
+| **JYSK** | Store Manager Trainee · Entry level | Weert, LI, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167888499) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – München · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167879839) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Alzenau · Internship | Alzenau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874240) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Würzburg · Internship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875799) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Dieburg · Internship | Dieburg, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875389) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Miltenberg · Internship | Miltenberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167875019) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Kitzingen · Internship | Kitzingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874599) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Ludwigshafen am Rhein · Internship | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167873074) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bad Neustadt · Internship | Bad Neustadt an der Saale, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874069) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bruckmühl · Apprenticeship | Bruckmühl, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167855589) |
+| **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Dachau · Apprenticeship | Dachau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167854799) |
+| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167669889) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Oppenheim · Internship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167650249) |
+| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bensheim · Internship | Bensheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167648095) |
+| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
+| **JYSK** | Stage Retail · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167615319) |
+| **JYSK** | Stage Retail · Internship | Kampen, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167477259) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-34.md)   ·   35 / 99   ·   [Next](all-36.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-34.md)   ·   35 / 109   ·   [Next](all-36.md)

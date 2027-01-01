@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-41.md)   ·   42 / 99   ·   [Next](all-43.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-41.md)   ·   42 / 109   ·   [Next](all-43.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **ENGIE España** | GRC Cybersecurity Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490005158) |
-| **Volkswagen Group España Distribución** | Information Technology &amp; Digital Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504995359) |
-| **Embotech** | Perception Software Internship – ATS (Autonomous Tractor Solution) · Internship | Zürich Metropolitan Area, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506150874) |
-| **Embotech** | Perception Software Internship – AVM (Automated Vehicle Marshalling) · Internship | Zürich Metropolitan Area, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506168844) |
-| **HICO Group AG** | Junior Consultant Planung &amp; AI (100%) (w/m/d), CH, hybrid · Entry level | Ermatingen, Thurgau, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811803) |
-| **Universität St.Gallen (HSG)** | Internship: Agentic AI, Digital Transformation &amp; Digital Sovereignty (m/f/d) · Internship | Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506315523) |
-| **SQLI** | Software Testing &amp; QA Internship · Internship | Diepenbeek, Vlaanderen, Belgium | 2026-12-25 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000160904189) |
-| **Octave** | Junior Software Developer - BricsCAD (C++) · Entry level | Ghent, Flemish Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481386670) |
-| **Swift** | Graduate Programme · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481563308) |
-| **Ypto** | Junior Cyber Security Specialist · Entry level | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504220485) |
-| **EngRadar** | Software Engineer Intern - Warsaw Security · Internship | Warsaw, Mazowieckie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506185795) |
-| **Snowflake** | Software Engineering Intern – Data Ingestion &amp; Platform Infrastructure (Warsaw, Summer 2027) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489978909) |
-| **Intel** | Intern Software QA Test Engineer · Internship | Gdańsk, Pomorskie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481123212) |
-| **Tieto** | Junior Software Engineer, C embedded - Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473249932) |
-| **Goldman Sachs** | Engineering - Security Engineering - Warsaw- Associate - VIDM - IAM · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4417179202) |
-| **KPMG Portugal** | Graduates Programme 2027 - Portugal · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505954958) |
-| **Winthrop Technologies** | Winthrop Technologies: Engineering Internship Programme 2027 · Internship | Gävle, Gävleborg County, Sweden | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481132503) |
-| **Fastweb + Vodafone** | INTERNSHIP – AI Algorithm &amp; Generative AI Engineer Junior · Internship | Milan, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464343526) |
-| **SACMI** | Tirocinio curriculare - Observability intelligente in ambienti cloud e on-premise · Internship | Imola, Emilia-Romagna, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245427) |
-| **DXC Technology** | Graduate Academy – Full Stack &amp; AI Assisted Development · Entry level | Rome, Latium, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480488466) |
-| **SimCorp** | Associate Sofia Developer · Entry level | Pistoia, Tuscany, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489641753) |
-| **TXT GROUP** | Junior Embedded Software Engineer · Entry level | Campi Bisenzio, Tuscany, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496939654) |
-| **Legrand** | Business Intelligence e AI Intern - Controllo gestione Commerciale · Internship | Varese, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506315272) |
-| **The HEINEKEN Company** | Business Intelligence Trainee Off Trade · Entry level | Sesto San Giovanni, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481107021) |
-| **PwC Italy** | M&amp;A Deal Analytics Associate \| Transaction Services - Milano \[ADV\] · Entry level | Milan, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472766861) |
-| **Engineering Group** | Business Continuity &amp; Cyber Risk Internship · Internship | Milan, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488390359) |
-| **SERVIZI ITALIA S.P.A.** | AI Governance &amp; Data Protection Intern · Internship | Soragna, Emilia-Romagna, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442739716) |
-| **Dash Sports** | Computer Vision &amp; AI Intern – Football Player Tracking · Internship | Sfax, Sfax, Tunisia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506187304) |
-| **TRIGO** | AI Automation Engineer Junior (H/F) · Entry level | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504229426) |
-| **UM6P - University Mohammed VI Polytechnic** | CBS - Postdoctoral Position, Artificial Intelligence Applied to Retrosynthesis Reaction Prediction · PFE | Morocco | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506320812) |
-| **LexisNexis** | Junior Software Engineer · Entry level | Western Cape, South Africa | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505231019) |
-| **RELX** | Junior Software Engineer · Entry level | Western Cape, South Africa | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505218470) |
-| **Property Finder** | Associate, Commercial Analytics · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444436089) |
-| **Property Finder** | Associate, Product Analytics · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482084703) |
-| **Chirpn IT Solutions** | Software Development Internship in Jodhpur, Rajasthan · Internship | Jodhpur, Rajasthan, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506321525) |
-| **College KakshA** | MERN Stack Developer Intern – Dynamic Web Applications · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505243288) |
-| **ReOrbit** | Software Intern · Internship | Bengaluru, Karnataka, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504242024) |
-| **Jobs4PanIndia** | Application Developer Intern · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505219795) |
-| **Qualcomm** | Associate Agentic Application Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497197975) |
-| **College KakshA** | Data Science Intern – Machine Learning &amp; Predictive Analytics · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505240761) |
-| **JLL** | Intern - Tech &amp; AI Automation · Internship | Gurgaon, Haryana, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506350578) |
-| **College KakshA** | Data Analyst Intern – Customer Data Analysis &amp; Insights · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505235668) |
-| **College KakshA** | Data Analyst Intern – Business Intelligence &amp; MIS Operations · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505234667) |
-| **Workora** | Data Analytics Healthcare/Pharmacy Intern · Internship | Saharanpur, Uttar Pradesh, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505233814) |
-| **Jobaaj.com** | Junior Data Analyst (SQL, Power BI) J131 · Entry level | Pune City, Maharashtra, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505210009) |
-| **College KakshA** | Prompt Engineering Intern – AI Agent Development &amp; Smart Automation · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505239791) |
-| **College KakshA** | DevOps Intern – Cloud Deployment &amp; CI/CD Automation · Internship | India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505235961) |
-| **Chirpn IT Solutions** | Software Development Internship in Jodhpur, Rajasthan · Internship | Rajasthan, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506310968) |
-| **Axentriax by Elevate Labs** | Python Programming Intern · Internship | Bengaluru, Karnataka, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504265058) |
-| **Elanco** | Junior Databricks Platform Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479412134) |
-| **ByteDance** | Software Engineer Intern (Global Payment-Compliance) - 2027 Start · Internship | Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448182189) |
-| **Thales** | Software Engineer Intern · Internship | Singapore, Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465025735) |
-| **ByteDance** | Fullstack Software Engineer Graduate (Global Payment) - 2027 Start - Graduate (Global Payment) - 2027 Start · Entry level | Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482048339) |
-| **ByteDance** | Backend Software Engineer Graduate (Data Platform, Data Management Suite) - 2027 Start · Entry level | Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448174327) |
-| **ByteDance** | Data Science Graduate (Global Payment) - 2027 Start - Graduate (Global Payment) - 2027 Start · Entry level | Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482104130) |
-| **Johnson Controls** | Business Intern, Business Analytics · Internship | Singapore, Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479463155) |
-| **ByteDance** | Agent System Backend Engineer Graduate (AML Ark) - 2027 Start · Entry level | Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4448877024) |
-| **ByteDance** | Network Reliability Engineer Intern (Network Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473993080) |
-| **Google** | Associate Data Scientist, Causal Machine Learning, Decision Science Systems, gReach Program (Japanese, English) · Entry level | Tokyo, Tokyo, Japan | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489559369) |
-| **Woven by Toyota** | AI / ML Engineer, Digital Twin Platform (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497278740) |
-| **Bybit** | Backend Enginneering Intern - Golang/Java · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238569) |
-| **Intel** | Graduate Talent (Cloud Application Development Engineer) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504993931) |
-| **WD** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488504332) |
-| **Maxis** | Network Operations &amp; Digital Assurance (Radio Service Assurance) Intern · Internship | Subang Hi-Tech, Selangor, Malaysia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497512391) |
-| **Bybit** | Backend Enginneering Intern - Golang/Java · Internship | Hong Kong, Hong Kong | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505239541) |
-| **JPMorganChase** | Quantitative Trading &amp; Research - Quantitative Developer - Associate · Entry level | Hong Kong | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465066650) |
-| **Stripe** | Software Engineer, Intern · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505986993) |
-| **theInterna** | English Speaking Full-Stack Software Engineering Intern (TypeScript) · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503822052) |
-| **Civil Service World** | Student Placement - Junior Software Developer · Internship | Plymouth, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503877234) |
-| **Mistral** | Applied Scientist (Internship), EMEA · Internship | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503852544) |
-| **Sophos** | Graduate Software Developer - IT Services · Entry level | United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504687670) |
-| **GRAYCE** | Graduate Software Engineer · Entry level | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506151743) |
-| **GRAYCE** | Graduate Software Engineer · Entry level | Basildon, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506152775) |
-| **develop** | Junior Software Engineer · Entry level | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504201820) |
-| **targetjobs UK** | Graduate Software and Platforms Engineer · Entry level | Teddington, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504953572) |
-| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) · Entry level | United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504964844) |
-| **targetjobs UK** | Graduate Software Engineer · Entry level | Maidenhead, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504957556) |
-| **Akeneo** | Associate Software Engineer (CEQ) · Entry level | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504989535) |
-| **targetjobs UK** | Graduate - Software Engineering · Entry level | Gatwick, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504946851) |
-| **Akeneo** | Associate Software Engineer (CEQ) · Entry level | Greater London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504219029) |
-| **Shoosmiths** | DMS Systems Analyst – Junior Developer · Entry level | Northampton, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497695542) |
-| **Final Frame™** | Junior Design Engineer (AI Builder) · Entry level | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505947289) |
-| **TikTok** | Data Analyst Intern (TikTok-LIVE) - 2027 Start · Internship | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504693992) |
-| **targetjobs UK** | Statistician Internship - Year in industry placement - start mid-2027 · Internship | Witney, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504950767) |
-| **the LEGO Group** | Analytics Intern · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503859327) |
-| **Addepar** | Portfolio Data Analyst Intern - Summer 2027 · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489626954) |
-| **targetjobs UK** | Graduate Data Scientist · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504958337) |
-| **Deluxe** | Junior Data Scientist · Entry level | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506176198) |
-| **targetjobs UK** | Digitalisation &amp; Data Analyst Intern - 12 month placement · Internship | Llanberis, Wales, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504952683) |
-| **OMERS** | Intern, Infrastructure Investments Summer 2027 · Internship | London, England, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494890308) |
+| **SGS** | Practicante de Licitaciones y Homologaciones · Internship | Callao, Callao, Peru | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000166534390) |
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Holambra · Internship | Holambra, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166935494) |
+| **Syngenta Group** | Apprentissage de Technologue en production chimique et pharmaceutique CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166585159) |
+| **Syngenta Group** | Employer Brand Campaigns &amp; Paid Media Intern · Internship | Budapest, Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000166446879) |
+| **Syngenta Group** | Estagiário Técnico \| Eletrotécnica (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000165310592) |
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 São Paulo · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164358296) |
+| **Syngenta Group** | Banco de Talentos Syngenta - Programa de Estágio \| 2º bimestre 2027 Paulínia · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164359286) |
+| **Syngenta Group** | Ausbildung Pflanzentechnolog/in (m/w/d) · Apprenticeship | Bad Salzuflen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000164026650) |
+| **Syngenta Group** | PIBS - Bachelorstudium in Biotechnologie an der ZHAW mit integrierten Praktika bei der Syngenta · Internship | Stein, AG, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000161505242) |
+| **Syngenta Group** | Estágio Técnico \| Química/Embalagem (Paulínia) · Internship | Paulínia, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000154748869) |
+| **Syngenta Group** | Apprentissage d’Employé-e de commerce CFC · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146912039) |
+| **Syngenta Group** | Apprentissage de Laborantin-e en chimie CFC, modèle école · Internship | Monthey, VS, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SyngentaGroup/744000146910194) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | New Orleans, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132459) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | Baton Rouge, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169132268) |
+| **Veolia** | Field Service Intern-Water Technologies · Internship | LaPlace, LA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169131299) |
+| **Veolia** | Estágio em Laboratório · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168793507) |
+| **Veolia** | Manufacturing Software Engineer Intern · Internship | Boulder, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto/Braga · Internship | Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168770274) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168772689) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769869) |
+| **Veolia** | Técnico(a) de Manutenção AVAC - Porto · Internship | Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168769069) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Porto · Internship | Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168765057) |
+| **Veolia** | Chefe de Equipa de Manutenção - Porto · Internship | Leça do Balio, Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168764960) |
+| **Veolia** | Stage - Ingénieur Méthodes H/F · Internship | Mérignac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168758773) |
+| **Veolia** | Stage - Assistant chargé d'affaires CVC H/F · Internship | Rillieux-la-Pape, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168748989) |
+| **Veolia** | Assistente Comercial - Alverca · Internship | Alverca do Ribatejo, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168739111) |
+| **Veolia** | VIE/PANGEO Junior Operations Engineer M/W · Entry level | Killkenny, IRELAND, Ireland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168727735) |
+| **Veolia** | Técnico(a) de Manutenção Eletricista - Lisboa · Internship | Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168717271) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Cascais · Internship | Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168714445) |
+| **Veolia** | Stagiaire - Conduite du Changement SAP Consolidation F/H · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168534077) |
+| **Veolia** | Técnico(a) de Manutenção Polivalente - Porto · Internship | Porto, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168211489) |
+| **Veolia** | Stage - Ingénieur hydraulique (H/F) · Internship | Sainte-Maxime, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000168209629) |
+| **Veolia** | Water Quality Intern · Internship | West Nyack, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167963420) |
+| **Veolia** | Process Innovation Co-op · Internship | Oakville, ON, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167957834) |
+| **Veolia** | Alternance - Marketing opérationnel &amp; communication (H/F) · Apprenticeship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167923561) |
+| **Veolia** | Stage Prévention Santé Sécurité (H/F) · Internship | Truyes, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167906587) |
+| **Veolia** | Stage Prévention Santé Sécurité (H/F) · Internship | Saint-Eusèbe, Bourgogne-Franche-Comté, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167907749) |
+| **Veolia** | Project Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167901359) |
+| **Veolia** | Stage - Marketing opérationnel &amp; communication (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167880659) |
+| **Veolia** | Stagiaire marketing stratégique &amp; communication commerciale (H/F) · Internship | Aubervilliers, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167852979) |
+| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167722867) |
+| **Veolia** | STAGE Procédés du traitement de l'eau F/H · Internship | La Garde, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167673454) |
+| **Veolia** | Stagiaire Méthode et Suivi Travaux (6 mois) · Internship | Nice, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167626129) |
+| **Veolia** | Stagiaire QHSE (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621470) |
+| **Veolia** | Eletricista Industrial - Loures · Internship | Loures, Lisboa, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167621049) |
+| **Veolia** | Process Engineering Intern · Internship | Minnetonka, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584969) |
+| **Veolia** | Field Engineering Intern · Internship | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584120) |
+| **Veolia** | Field Engineering Intern · Internship | Commerce City, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167583904) |
+| **Veolia** | Field Engineering Intern · Internship | Warren, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167584470) |
+| **Veolia** | Field Service Representative -Apprentice/Intern · Internship | Philadelphia, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167514709) |
+| **Veolia** | Pasante Administrativo · Internship | Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167491584) |
+| **Veolia** | Alternant Technicien de maintenance Poids-Lourds F/H · Internship | Roncq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167432846) |
+| **Veolia** | Estágio em FP&amp;A · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167426179) |
+| **Veolia** | Stagiaire - ingénieur méthodes (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167403242) |
+| **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
+| **Mistral AI** | Applied Scientist (Internship), EMEA · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) |
+| **Parloa** | Founder's Associate Intern · Internship | Berlin | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/parloa/fbf471a9-8c89-4db0-a531-c6ac94ec82aa) |
+| **Zeta** | Intern - People Partner · Internship | Bangalore - DD | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) |
+| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
+| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
+| **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
+| **Affirm** | Internal Auditor I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8206173003) |
+| **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
+| **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
+| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
+| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
+| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
+| **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
+| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
+| **Axon** | DSP Engineer - Werkstudent · Working student | Kassel, Hesse, Germany | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7779874003) |
+| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
+| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
+| **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-41.md)   ·   42 / 99   ·   [Next](all-43.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-41.md)   ·   42 / 109   ·   [Next](all-43.md)

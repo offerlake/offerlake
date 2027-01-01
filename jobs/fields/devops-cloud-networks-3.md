@@ -1,14 +1,36 @@
 # DevOps, Cloud & Networks
 
-521 listings   ·   Updated 31 December 2026
+443 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Travelport** | Cloud Platform Intern · Internship | Slough, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105444) |
+| **Oracle** | Cloud Service Centre Site Reliability Developer Intern · Internship | Reading, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503105890) |
+| **Oracle** | Account Cloud Engineer (ACE) Intern · Internship | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503123101) |
+| **Outsight** | Cloud FinOps Engineering Intern · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505112663) |
+| **Worldline** | Stagiaire - Modélisation et Monitoring de l'impact du Cloud (F/H) · Internship | Seclin, Hauts-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489102961) |
+| **Magellan** | Stage - DevOps / Ingénierie Systèmes : automatisation, monitoring et IA (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505162837) |
+| **Outsight** | Platform Engineering Intern · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505117567) |
+| **NAVAL GROUP** | STAGE – Ingénieur Logiciel ou DevOps – Tests de robustesse (Fuzz &amp; Chaos Testing) H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503117287) |
+| **Capital Fund Management (CFM)** | Internship - Quant Platform : Infrastructure visualisation · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502898675) |
+| **IQDS GmbH** | Junior DevOps Engineer (m/w/d) · Entry level | Visselhövede, Lower Saxony, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505179644) |
+| **Tencent** | SRE Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482886283) |
+| **eXperience IT Solutions** | Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2 · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504833444) |
+| **DIGITAL55** | DevOps Engineer Junior · Entry level | Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505182632) |
+| **METRICA** | Técnico/a DevOps de soporte L2 (junior) \| 100 % remoto desde España · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031049) |
+| **Opplane** | Junior DevOps Engineer · Entry level | Lisbon, Lisbon, Portugal | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504064938) |
+| **Warp Tech** | JUNIOR NETWORK / SD-WAN ANALYST · Entry level | Turin, Piedmont, Italy | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505186637) |
+| **PwC Egypt Technology and Innovation Centre (ETIC)** | ETIC, DevOps Engineer- Associate · Entry level | Cairo, Cairo, Egypt | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487163178) |
+| **LSD Open** | DevOps and Cloud Internship · Internship | Johannesburg, Gauteng, South Africa | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504443140) |
+| **F13 Technologies** | AWS Cloud Intern · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503157253) |
+| **College KakshA** | DevOps Engineer Intern \| Linux \| Git \| Docker \| AWS · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504401991) |
+| **OneUp Networks** | Internship - Desktop &amp; Cloud Support - Remote - North America · Internship | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503189098) |
+| **DBS Bank** | Associate, Site Reliability Engineer (Platform Support), SRE and Governance, Group Technology · Entry level | Singapore, Singapore | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505141789) |
+| **PERSOL APAC** | Interns, Digital Trust, Trustworthy Network, Trustworthy AI (AIGC and AI-Agent) · Internship | Singapore, Singapore | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504427498) |
 | **RHB Banking Group** | Junior Cloud Platform Engineer · Entry level | Selangor, Malaysia | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505132589) |
 | **Bybit** | Infrastructure Operations Intern · Internship | Hong Kong, Hong Kong | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504438189) |
-| **Infosys** | Associate Consultant - Generic Cloud Engineer - AWS - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502848002) |
 | **Arcadis** | Graduate Network Modeller · Entry level | London, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488214208) |
 | **Ascent People Ltd** | Junior DevOps Engineer · Entry level | Warrington, England, United Kingdom | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504592423) |
 | **La Centrale** | Stage - Développeur(se) Back-end - Cloud (6 mois) F/H · Internship | Paris, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504008801) |
@@ -18,7 +40,6 @@
 | **adesso as a service GmbH** | (Associate) (DevOps) Azure Administrator/Engineer (all genders) · Entry level | Berlin, Berlin, Germany | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486963923) |
 | **Abalia** | Cloud Engineer Junior AWS/Azure – EBS / Kafka ( Hibrido) 02CC · Entry level | Barcelona, Catalonia, Spain | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502893128) |
 | **Pascal Dietrich Consulting AG** | Junior Devops Engineer · Entry level | Thun, Berne, Switzerland | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502882409) |
-| **Free-Work** | Cloud &amp; Full-stack Engineer Junior - Bruxelles (IT) / Freelance · Entry level | Auderghem, Belgium | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504571010) |
 | **Aubay Luxembourg** | Chargé(e) d'inventaire réseau ICS/OT junior · Entry level | Namur, Walloon Region, Belgium | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504564838) |
 | **GlobalLogic** | Junior-Middle Python Developer (with QA or DevOps experience) IRC303660 · Entry level | Cracow, Małopolskie, Poland | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470322286) |
 | **Ankix** | Cloud Engineer Júnior/Associate – Híbrido (Lisboa) · Entry level | Lisbon, Portugal | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504572883) |
@@ -34,7 +55,6 @@
 | **The Ninth Seat** | Associate DevOps Engineer · Entry level | Hamburg, Hamburg, Germany | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503357847) |
 | **adesso as a service GmbH** | (Associate) (DevOps) Azure Administrator/Engineer (all genders) · Entry level | Leipzig, Saxony, Germany | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486975633) |
 | **adesso as a service GmbH** | (Associate) (DevOps) Azure Administrator/Engineer (all genders) · Entry level | Paderborn, North Rhine-Westphalia, Germany | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486960996) |
-| **Renault Group** | PFE27 - DevOps Automation Platform H/F · PFE | Grand Tunis Metropolitan Area, Tunisia | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487302833) |
 | **Auditioncrew.com** | Devops Engineer Intern · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503357713) |
 | **PwC Acceleration Center India** | MS - IT Infra/Cloud - Associate(Analyst) - ITAM - operate · Entry level | Bengaluru East, Karnataka, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477022123) |
 | **Rackspace** | Azure Cloud Engineer I · Entry level | Gurgaon Rural, Haryana, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491165848) |
@@ -61,40 +81,5 @@
 | **Thales** | STAGE - Ingénieur Cloud DevOps &amp; IA Agentique F/H · Internship | Carquefou, Pays De La Loire, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487038188) |
 | **SAP** | Working and Thesis Student (f/m/d): Platform Engineer - AI Foundation · PFE | Potsdam, Brandenburg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502521248) |
 | **Alpine Eagle** | (Junior) DevOps Engineer – Software Infrastructure (m/w/d) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503715237) |
-| **Alpine Eagle** | (Junior) DevOps Engineer – Software Infrastructure (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503499690) |
-| **KPMG España** | Tech Program - Prácticas Ciberseguridad Cloud - Enero 2027 Madrid · Internship | Madrid, Community Of Madrid, Spain | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502521365) |
-| **itnetX (Switzerland) AG** | Junior Cloud DevOps Engineer (Azure) (m/w/d) · Entry level | Opfikon, Zurich, Switzerland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502003995) |
-| **Unilin** | Young Graduate Cloud Engineer · Entry level | Wielsbeke, Flemish Region, Belgium | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502465412) |
-| **Kingfisher Recruitment** | Junior Cloud Infrastructure Engineer · Entry level | Leuven, Flemish Region, Belgium | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502503553) |
-| **Accenture Poland** | Cloud Infrastructure &amp; DevOps Internship Program (He/She/They) · Internship | Warsaw, Mazowieckie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502462203) |
-| **Motorola Solutions** | Intern Linux Platform Engineer · Internship | Cracow, Małopolskie, Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733205) |
-| **Luxoft** | Junior/Regular Cloud Observability Engineer + OpenSearch · Entry level | Poland | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503704721) |
-| **MAN Global Business Services Portugal** | Associate Specialist: SAP Analytics Cloud &amp; Datasphere · Entry level | Lisbon, Portugal | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502443129) |
-| **PwC Italy** | Cloud Infrastructure Intern - Milano · Internship | Milan, Lombardy, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479733184) |
-| **Kaleris** | CloudOps Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468144555) |
-| **SAP** | Associate Platform Engineer – IBD &amp; Ontology · Entry level | Singapore, Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502518355) |
-| **IBM** | Applied AI Specialist-Cloud FullStack Intern · Internship | Singapore, Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502518294) |
-| **Alibaba Cloud** | Data Center Infrastructure Operation Engineer (Graduate Program)-Kuala Lumpur · Graduate program | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467336404) |
-| **Arm** | QA/DevOps Intern · Internship | Sophia Antipolis, Provence-Alpes-Côte D'Azur, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478138512) |
-| **Worldline** | Stage - Public Cloud Engineer (F/H) · Internship | Seclin, Hauts-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503257032) |
-| **Free-Work** | Azure DevOps Junior (IT) / Freelance · Entry level | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501633867) |
-| **Mercedes-Benz Tech Innovation** | Pflichtpraktikum Backend Development &amp; DevOps (m/w/d/x) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502157517) |
-| **Rivian and Volkswagen Group Technologies** | Software Engineering Intern – Build &amp; Developer Infrastructure (April - September 2027) · Internship | Berlin, Berlin, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502313014) |
-| **Rowtide SQL** | Junior DevOps Engineer · Entry level | Munich, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502182917) |
-| **Semidynamics** | Junior IT Site Reliability Engineer · Entry level | Barcelona, Catalonia, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503468168) |
-| **Montarelo Recruiting** | VMware Cloud Foundation Junior Engineer (Madrid - hybrid) · Entry level | Community Of Madrid, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487558775) |
-| **Ditech Group** | Técnico DevOps Junior Soporte L2 · Entry level | Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502193093) |
-| **RUAG** | Junior DevOps Engineer C5I · Entry level | Thun, Berne, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501618950) |
-| **Bosch Home Comfort Portugal** | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) · Internship | Aveiro, Aveiro, Portugal | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503217921) |
-| **Security Accent GmbH** | PFE: Automated Multi-Tenant Kubernetes Environments · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502171433) |
-| **MicroGenesis TechSoft** | DevOps Intern · Internship | Bengaluru, Karnataka, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502388024) |
-| **Jobgether** | Junior DevOps Engineer · Entry level | India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502343944) |
-| **Bosch Japan** | 【PS-SC/EBY3-JP】Internship: Web applications for vehicle-to-cloud connectivity solutions · Internship | Yokohama, Kanagawa, Japan | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503453007) |
-| **Woven by Toyota** | Machine Learning Platform Engineer (Internship) · Internship | Tokyo, Japan | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501631987) |
-| **Jobs via eFinancialCareers** | Research Division - Analyst/Associate, Equity Research Analyst, Telecom/Internet coverage (Tokyo) · Entry level | Nishitokyo, Tokyo, Japan | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502339978) |
-| **A-Field Tech** | AI R&amp;D Engineering Intern — AI Infrastructure, Model Routing &amp; Applied Research · Internship | Hong Kong, Hong Kong | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502164568) |
-| **targetjobs UK** | National Grid Network Resilience Summer Internship · Internship | Warwick, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501484399) |
-| **Askeal** | Stage - Software Engineer Full-Stack &amp; DevOps · Internship | France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501980171) |
-| **AUDI AG** | Internship – Observability Engineering for Cloud-Based Data Analytics (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500794183) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks-2.md)   ·   3 / 6   ·   [Next](devops-cloud-networks-4.md)

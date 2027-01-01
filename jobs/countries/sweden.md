@@ -1,8 +1,8 @@
 # Sweden
 
-133 listings   ·   Updated 31 December 2026
+124 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](sweden-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Sweden)   ·   1 / 2   ·   [Next](sweden-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -81,20 +81,5 @@
 | **AstraZeneca** | Thesis Work, 15 Credits (two students) - The 30% Challenge: Reinventing Industrial Maintenance with AI · PFE | Södertälje, Stockholm County, Sweden | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504474512) |
 | **FellowBot** | Part-time Robot Developer Intern – Quadruped Robotics · Internship | Stockholm County, Sweden | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503166990) |
 | **BROCC** | Junior Analyst, Credit Risk &amp; Analytics · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504064926) |
-| **Keolis Sverige AB** | junior Data Analyst · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503185704) |
-| **Carla** | Data Engineer Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503657662) |
-| **Aurora Engineering AB** | Junior System Developer · Entry level | Lund, Skåne County, Sweden | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503397381) |
-| **Vattenfall** | Juniora ingenjörer till beräkningar och programmering inom kärnkraft · Entry level | Solna, Stockholm County, Sweden | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502925598) |
-| **Sopra Steria** | Data Engineer i Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495804188) |
-| **Incluso** | Junior System Developer · Entry level | Lund, Skåne County, Sweden | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503941730) |
-| **Incluso** | Junior System Developer · Entry level | Malmo, Skåne County, Sweden | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503940912) |
-| **Odd Orcas** | Unreal Programmer Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501611167) |
-| **Spendrups Bryggeri AB** | Junior Data &amp; AI Engineer · Entry level | Grängesberg, Dalarna County, Sweden | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502189761) |
-| **Hitachi Energy** | Thesis project - Operational data analysis of a multi-source power system using a combined knowledge of LLM and agentic AI · PFE | Greater Västerås Metropolitan Area, Sweden | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503071779) |
-| **Saga Animal Health** | Software Development Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497969635) |
-| **Lumoo** | Internship: AI-driven content and e-commerce at The Shirt Factory × Lumoo · Internship | Greater Stockholm Metropolitan Area, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500790153) |
-| **Hitachi Energy** | Thesis project - Operational data analysis of a multi-source power system using a combined knowledge of LLM and agentic AI · PFE | Ludvika, Dalarna County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503081344) |
-| **Spendrups Bryggeri AB** | Junior Data &amp; AI Engineer till Spendrups · Entry level | Grängesberg, Dalarna County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503208050) |
-| **Wolters Kluwer** | Associate Database Analysis Developer · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502153282) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](sweden-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Sweden)   ·   1 / 2   ·   [Next](sweden-2.md)

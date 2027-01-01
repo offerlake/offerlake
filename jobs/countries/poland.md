@@ -1,8 +1,8 @@
 # Poland
 
-253 listings   ·   Updated 31 December 2026
+225 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](poland-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Poland)   ·   1 / 3   ·   [Next](poland-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -81,20 +81,5 @@
 | **Tieto** | Junior Software Engineer, C- Tieto Tech Consulting (m/f/d) · Entry level | Cracow, Małopolskie, Poland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4439002760) |
 | **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161496269) |
 | **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (French and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096295) |
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Italian and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096729) |
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159095560) |
-| **Bosch Group** | Płatny Staż w dziale Service Desk (f/m) · Internship | Łódź, województwo łódzkie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
-| **Bosch Group** | Płatny staż w dziale IT - Wsparcie w obszarze CAX/PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168594549) |
-| **Bosch Group** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
-| **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
-| **Bosch Group** | Paid Internship in AI Application Team (f/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
-| **JYSK** | Junior Accounting Controller · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168714599) |
-| **JYSK** | Junior Accountant – Goods Settlements (AP) · Entry level | Gdańsk, Województwo pomorskie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168219969) |
-| **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Poland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) |
-| **DXC Technology** | Junior Java Developer with German · Entry level | Wroclaw Metropolitan Area, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463517659) |
-| **Tieto** | Junior Software Engineer, C- Tieto Tech Consulting (m/f/d) · Entry level | Szczecin, Zachodniopomorskie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482436767) |
-| **Visa** | Consulting &amp; Analytics Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490399161) |
-| **LSEG** | Associate Data Scientist · Entry level | Gdynia, Pomorskie, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472546518) |
-| **IBM** | Associate Security Specialist - Infrastructure Security · Entry level | Wroclaw Metropolitan Area, Poland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4443282934) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](poland-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Poland)   ·   1 / 3   ·   [Next](poland-2.md)

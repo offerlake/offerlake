@@ -1,19 +1,30 @@
 # Netherlands
 
-428 listings   ·   Updated 31 December 2026
+404 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 5   ·   [Next](netherlands-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Netherlands)   ·   1 / 6   ·   [Next](netherlands-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rabobank** | Junior DevOps Engineer - Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507378965) |
+| **Deloitte** | (Junior) DevOps Engineer · Entry level | Breda, North Brabant, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505778705) |
 | **JYSK** | Store Manager Trainee · Entry level | Roermond, LI, Netherlands | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169517309) |
 | **JYSK** | Store Manager Trainee · Entry level | Amsterdam, NH, Netherlands | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169502575) |
 | **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
 | **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
+| **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
+| **The Trainee Company** | Junior Data Engineer · Entry level | Drachten, Friesland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131) |
+| **The Trainee Company** | Junior Solution Architect · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-solution-architect-assen-331243) |
+| **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
+| **The Trainee Company** | Stage Recruitment (vanaf september 2026) · Internship | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/stage-recruitment-vanaf-september-2026-bunnik-353835) |
+| **The Trainee Company** | Junior Beheerder DevOps · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846) |
+| **The Trainee Company** | Junior Platform Engineer · Entry level | Den Haag, Zuid-Holland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689) |
+| **The Trainee Company** | Junior Specialist Informatiebeveiliging · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-specialist-informatiebeveiliging-assen-288350) |
 | **Creative Clicks B.V.** | Performance Marketing &amp; AI Automation Intern · Internship | Amsterdam, Noord-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003) |
 | **LessonUp** | Werkstudent Office &amp; Event Management (8-12 uur pw) · Working student | Den Haag, Zuid-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/lessonup/werkstudent-office-event-management-8-12-uur-pw-den-haag-384700) |
 | **Eurofins** | HR stagiair(e) · Internship | Amersfoort, UT, Netherlands | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169397855) |
 | **Northwave Cyber Security** | Werkstudent Junior Financieel Controller · Working student | Utrecht, Utrecht, Netherlands | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/werkstudent-junior-financieel-controller-utrecht-269285) |
+| **Heras B.V.** | Meewerk Stage Marketing &amp; Communicatie · Internship | Oirschot, Noord-Brabant, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-249085) |
 | **wppmedia** | Stagiair Social project management StudioM · Internship | Amsterdam | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/wppmedia/stagiair-social-project-management-studiom-amsterdam-425176) |
 | **Athora Netherlands** | Werkstudent Pricing &amp; Data Analytics · Working student | Amsterdam, Noord-Holland, Nederland | 2026-12-30 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598) |
 | **ENTER BV** | Trainee Recruitment &amp; (International) Onboarding · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373581) |
@@ -70,31 +81,5 @@
 | **Uptec** | Junior CAD Engineer · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507011498) |
 | **Uptec** | Junior Manufacturing Engineer · Entry level | Eindhoven Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507008582) |
 | **Sweco** | (Junior) civiele engineer · Entry level | Middelburg, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444896302) |
-| **Arcadis** | Junior Rail Engineer · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486219775) |
-| **Arcadis** | Junior Engineer Ondergrondse Infra Rail · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492311186) |
-| **Sweco** | (Junior) constructeur kunstwerken · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498418427) |
-| **Arup** | Junior Bridge Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489743622) |
-| **De Zorggroep** | Stage bij De Zorggroep · Internship | Venlo, Limburg, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445486505) |
-| **Alrijne Zorggroep** | Stage aanvragen · Internship | Leiderdorp, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296241) |
-| **Kraft Heinz** | Global nutrition intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489257973) |
-| **Danone** | Internship (Medical Affairs): Medical Affairs Intern – Epilepsy · Internship | Hoofddorp, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498209961) |
-| **Elanco** | Discovery Research - Intern · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505082468) |
-| **Enjins** | Working Student (AI Engineering) · Working student | Amsterdam, Netherlands | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/enjins/working-student-ai-engineering-amsterdam-362359) |
-| **Picnic Technologies** | Graduate Product Manager - Picnic App · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4331347194) |
-| **Supermicro** | Associate Product Manager - Key Components · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446870413) |
-| **Picnic Technologies** | Intern - Visual Design · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4298221406) |
-| **Vedder &amp; Vedder** | STAGE - Graphic Designer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052335) |
-| **Versuni** | Internship: Communication Design · Internship | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498595496) |
-| **Albert Heijn** | Stage Design/Visuele Identiteit · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465677741) |
-| **KEEN** | Graphic/Digital Design Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490322391) |
-| **Kamera Express** | Stagiair Design Team · Internship | Capelle Aan Den Ijssel, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497515633) |
-| **Wehkamp Retail Group** | Stagiair Design Private Label Fashion · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488921334) |
-| **Louwman Group** | Stagiair Grafisch vormgeving en visuele content · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500597199) |
-| **Wehkamp Retail Group** | Stagiair Circular Design · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488914464) |
-| **ENTER BV** | Trainee Recruitment &amp; Marketing · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373578) |
-| **&amp;Olives Travel** | (Junior) Marketingmedewerker · Entry level | Alkmaar, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504810128) |
-| **Polestar** | Young Graduate \| Inside Sales Representative \| Fleet Sales Netherlands · Entry level | Beesd, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571521) |
-| **Meltwater** | Junior Account Executive · Entry level | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505253565) |
-| **Grantific** | Junior Business Development Representative · Entry level | Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505067118) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 5   ·   [Next](netherlands-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Netherlands)   ·   1 / 6   ·   [Next](netherlands-2.md)

@@ -1,11 +1,34 @@
 # France
 
-1,324 listings   ·   Updated 31 December 2026
+1,182 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france.md)   ·   2 / 15   ·   [Next](france-3.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france.md)   ·   2 / 16   ·   [Next](france-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **BPCE Solutions informatiques** | STAGE - Développeur BI F/H - NANTES · Internship | Saint-Herblain, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481062094) |
+| **Dassault Systèmes** | STAGE - Ingénieur IA – Reconnaissance 3D par similitude de graphes (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466348182) |
+| **Thales** | STAGE – Ingénieur en développement et démonstration d’une IA de confiance pour drones (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490775362) |
+| **Siemens Digital Industries Software** | Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481376618) |
+| **Stellantis** | Stage : Intelligence artificielle, automatisation et développement de "use cases" · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472948450) |
+| **Thales** | STAGE SEPTEMBRE 2027 - Ingénieur - Développement d’une IA de détection de défauts par analyse Rayons X - F/H · Internship | Valence, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483119896) |
+| **MBDA** | Stage Ingénierie Système : Développement de solutions IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474773305) |
+| **GE HealthCare** | Stage: Conception et déploiement d’un assistant IA d’ingénierie · Internship | Buc, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491260837) |
+| **Atos** | Ingénieur IA &amp; DevSecOps - Stage - F/H · Internship | Strasbourg, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473148473) |
+| **BNP Paribas Real Estate** | Stagiaire en cybersécurité (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000221) |
+| **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
+| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461575934) |
+| **Thales** | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474726926) |
+| **Wavestone** | Stage de fin d'études - Consultant·e Cybersécurité - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4413152121) |
+| **Christian Dior Couture** | Stage – Assistant Chef de projet Cybersécurité, Gouvernance &amp; Intelligence Artificielle Europe H/F · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506689033) |
+| **Thales** | STAGE - Développement d'outils de pentest F/H · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482872224) |
+| **AbbVie** | Stagiaire Ingénieur Méthodes Maintenance – Fiabilité &amp; Performance Industrielle (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017628559) |
+| **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
+| **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
+| **Believe** | Assistant.e marketing label - Stage · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
 | **Continental** | Offre de stage – Chargé(e) de Communication (H/F/N) 6-12 mois · Internship | Lacroix-Saint-Ouen, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000163430289) |
 | **Egis Group** | Stage 3A - Ingénieur Projet - Suivi Contractuel - Transport H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000169083061) |
 | **Egis Group** | Stage BAC+5 - Chargé de mission Qualité Environnementale du Bâtiment - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470952) |
@@ -58,43 +81,5 @@
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061099) |
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060644) |
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060709) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060619) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Marseille, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060529) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162059580) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Strasbourg, Grand Est, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060009) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162059799) |
-| **Talan** | Stage - Fiscalité Groupe (H/F) · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000167617139) |
-| **Talan** | Stage - Conseil en Stratégie (H/F) · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000166152539) |
-| **Talan** | Stage de fin d'études - Administrateur Systèmes SAP &amp; Technologies Émergentes (H/F) · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000164069679) |
-| **Talan** | Stage de fin d'études - Administrateur Systèmes SAP &amp; Technologies Émergentes (H/F) · PFE | Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000164065532) |
-| **Talan** | Stage de fin d'études - Administrateur Systèmes SAP &amp; Technologies Émergentes (H/F) · PFE | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000164067549) |
-| **Talan** | Stage de fin d'études - Consultant technico-fonctionnel Octave Attune EAM (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163684409) |
-| **Talan** | Stage de fin d'études - Consultant IT - Transports &amp; Mobilités (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682405) |
-| **Talan** | Stage de fin d'études - Consultant IT– Assurance &amp; Santé (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682030) |
-| **Talan** | Stage de fin d'études - Consultant - Banque (H/F) · PFE | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000163682494) |
-| **Talan** | Stage - Consultant EPM - H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000160823942) |
-| **Talan** | Ingénieur d'étude F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000158488295) |
-| **Talan** | Stage de fin d’études – Consultant EPM / F/H · PFE | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000157459486) |
-| **Talan** | STAGE - Consultant ERP Finance Sage x3 - H/F · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155927173) |
-| **Talan** | Stage de fin d'études - Consultant MDM (H/F) · PFE | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155766021) |
-| **Talan** | Ingénieur DevOps F/H · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000155493579) |
-| **Talan** | Talan - Alternant Conseil en Management en Transport &amp; Mobilités · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000127837085) |
-| **Malt** | HR Internship - Talent Acquisition Specialist (January 2027) · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/malt/2ed4df4e-f6dc-469f-ba40-52dc5b5c508d) |
-| **Vestiaire Collective** | Process and Tools Engineer Intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/vestiairecollective/cdd8e2ec-5539-45e0-9a84-91d87443ecbf) |
-| **Airbnb** | Brand Marketing Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
-| **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
-| **Airbnb** | Marketing &amp; CRM Intern, Experiences · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
-| **Airbnb** | Partnerships Enablement Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) |
-| **Airbnb** | Sales Development Intern, Services, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) |
-| **Dataiku** | Software Engineer Intern - France, Paris · Internship | France, Paris | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/dataiku/jobs/5339585004) |
-| **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Créatif · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095949) |
-| **AccorHotel** | STAGE - Chargé(e) de Projets Expérience Client, Leadership, Formation &amp; Qualité · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095879) |
-| **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Stratégie · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095839) |
-| **AccorHotel** | ALTERNANCE - Commis de cuisine · Apprenticeship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000168721289) |
-| **Bosch Group** | Stage – Assistant(e) Service client et Coordination Supply Chain H/F/N · Internship | La Ferte-Bernard, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168891674) |
-| **MAZARS** | Collaborateur Comptable Junior - Rennes - Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193239) |
-| **MAZARS** | Collaborateur Comptable Junior - Rennes - 2026 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193139) |
-| **MAZARS** | Alternance - Collaborateur Expertise Comptable - Rennes - Septembre 2027 H/F · Internship | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168193029) |
-| **MAZARS** | Auditeur Financier Junior Gestion d'Actifs financiers et immobiliers - Rennes - Septembre 2027 H/F · Entry level | Rennes, Bretagne, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000168192949) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](france.md)   ·   2 / 15   ·   [Next](france-3.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france.md)   ·   2 / 16   ·   [Next](france-3.md)

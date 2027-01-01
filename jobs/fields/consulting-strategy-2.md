@@ -1,22 +1,33 @@
 # Consulting & Strategy
 
-446 listings   ·   Updated 31 December 2026
+388 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy.md)   ·   2 / 5   ·   [Next](consulting-strategy-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy)   ·   [Previous](consulting-strategy.md)   ·   2 / 6   ·   [Next](consulting-strategy-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Lesaffre** | Internship - Strategy and M&amp;A Analyst (6 months starting January 2027) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154051230) |
+| **Cargill** | Junior Dairy Management Consultant - Lombardia Nord/Ovest · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463477216) |
+| **Seatrium** | Engineer, Engineering Digital Solutions (Management Trainee) · Graduate program | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498295818) |
+| **Infosys** | Associate Consultant - Azure Cloud Network Services - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504792789) |
+| **Siemens Digital Industries Software** | Stage - AI Agent Evaluation for Simcenter Amesim f/m - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481382311) |
+| **Siemens Digital Industries Software** | Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481376618) |
+| **Enpal** | Praktikant:in für Strategische Projekte &amp; Business Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506805407) |
+| **Axians NL** | Trainee BI Consultant · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335462709) |
+| **EXL** | Associate - Business Analyst-Application Development-Backend Development · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446744290) |
+| **KPMG Singapore** | Consulting, Cyber Operational Technology \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456355965) |
+| **VisionGroup** | Business Analyst Intern (AI Chatbot &amp; Callbot) · Internship | Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505561567) |
+| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168675879) |
+| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774779) |
+| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774104) |
 | **NielsenIQ** | Junior Market Data Operations Analyst · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168232197) |
-| **NielsenIQ** | NIQ Early Career Program: Internship - Retail Vertical Analytic Consultant (6 to 12 months) · Internship | Lisbon, Avenida Fontes Pereira de Melo 32, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167823399) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Südwest · Graduate program | Mannheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167826079) |
 | **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region West · Graduate program | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167825929) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Freiburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167821801) |
 | **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region Süd-West · Graduate program | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167673937) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Münster, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167610629) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Münster, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167610629) |
 | **SIXT** | Management Trainee (Jersey City) · Graduate program | Jersey City, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167529170) |
 | **SIXT** | Management Trainee (New York) · Graduate program | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167525469) |
-| **SIXT** | Management Trainee (Fort Myers Airport RSW) · Graduate program | Fort Myers, , United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166254459) |
+| **SIXT** | Management Trainee (Fort Myers Airport RSW) · Graduate program | Fort Myers, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166254459) |
 | **SIXT** | Management Trainee · Graduate program | West Palm Beach, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165812609) |
 | **SIXT** | Trainee (m/w/d) - Start 01.10.2027 · Entry level | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165724360) |
 | **SIXT** | Management Trainee · Graduate program | Honolulu, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338329) |
@@ -31,7 +42,7 @@
 | **SIXT** | Management Trainee - North West · Graduate program | Manchester, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164523329) |
 | **SIXT** | Management Trainee - East London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522795) |
 | **SIXT** | Management Trainee - London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522599) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164328714) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Ost · Graduate program | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163652764) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163654329) |
@@ -63,38 +74,12 @@
 | **Zoox** | Safety Reporting Intern \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) |
 | **AccorHotel** | STAGE - Assistant(e) Project Manager - Pôle Stratégie · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169095839) |
 | **Bosch Group** | \[SX/EIT-MM\] SAP Consultant Intern · Internship | Tân Bình, Thành phố Hồ Chí Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168971859) |
-| **Bosch Group** | Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168225699) |
-| **Bosch Group** | Estágio Extracurricular: Implementação de Estratégia de Manutenção para Laboratórios de Engenharia (f/m/div.) · Internship | Aveiro, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220279) |
+| **Bosch Group** | Estágio Extracurricular: Implementação de Estratégia de Manutenção para Laboratórios de Engenharia (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168220279) |
 | **Intuitive** | Brand and Content Strategy Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168325879) |
-| **MAZARS** | Consultant Junior Tech Risk &amp; IT M&amp;A – Tech4Value (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000161333079) |
-| **MAZARS** | Consultant Junior Cybersécurité - 2026 - Paris - H/F · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000159433489) |
 | **MAZARS** | Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156346029) |
-| **Coinbase** | Strategic Sourcing Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
 | **SpaceX** | Spring 2027 Business Operations Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002) |
 | **SpaceX** | Summer 2027 Business Operations Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) |
-| **SumUp** | Junior Business Analyst, Payments Processing (Acquiring) · Entry level | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8978427002?gh_jid=8978427002) |
 | **Twilio** | Billing Operations Analyst 1 · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/twilio/jobs/8261245) |
-| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, , Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
-| **Delivery Hero** | Strategy &amp; Project Management Intern · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164023431) |
-| **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
-| **Eurofins** | Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44) · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
-| **Eurofins** | Chef.fe de Projets Amélioration continue en stage · Internship | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168749099) |
-| **Eurofins** | Chef.fe de Projets Amélioration Continue en stage · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168745933) |
-| **Eurofins** | Chef.fe de Projets Amélioration Continue Process en stage · Internship | Les Ulis, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168748150) |
-| **Eurofins** | Stage Ingénieur.e Amélioration Continue Process · Internship | Tours, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168700259) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Graauw, ZE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696259) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Rotterdam, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696069) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Antwerp, Flanders, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168695949) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Barendrecht, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168693047) |
-| **Palantir** | Deployment Strategist, Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) |
-| **Palantir** | Deployment Strategist, Internship - US Government · Internship | Honolulu, HI | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) |
-| **Palantir** | Deployment Strategist, New Grad - Intel, US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5d8286d6-992a-404b-94af-99c173d40299) |
-| **Ramp** | Risk Strategy Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) |
-| **Sierra** | Strategist, Agent Development (MBA Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/6c3fa1ef-5eea-4afc-967e-2d3bb920ad96) |
-| **HelloFresh** | Delivery Operations Business Analyst Intern France et Benelux(M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/7741137?gh_jid=7741137) |
-| **Devoteam** | Stage de fin d’études – Consultant.e Hyperautomation / RPA Engineer · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000167636979) |
-| **Devoteam** | Consultant en Transformation Digitale - Stage de fin d’études (H/F) · PFE | Levallois-Perret, Île-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165085519) |
-| **Devoteam** | Stage – Consultant ServiceNow H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000165008369) |
-| **Devoteam** | Stage - Consultant ServiceNow &amp; Agents IA H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000164787289) |
+| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](consulting-strategy.md)   ·   2 / 5   ·   [Next](consulting-strategy-3.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy)   ·   [Previous](consulting-strategy.md)   ·   2 / 6   ·   [Next](consulting-strategy-3.md)

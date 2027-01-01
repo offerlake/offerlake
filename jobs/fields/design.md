@@ -1,17 +1,21 @@
 # Design
 
-51 listings   ·   Updated 31 December 2026
+50 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Design)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
 | **Revolut** | Internship Programme 2027: Product Designer · Internship | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418827651) |
 | **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825672) |
 | **Vedder &amp; Vedder** | STAGE - Graphic Designer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052335) |
 | **Nestlé** | UX Design Intern · Internship | Orbe, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506639561) |
 | **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418844131) |
 | **leManoosh** | Junior Designer Accessories Alpine (M/F/X) · Entry level | Giavera Del Montello, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816161) |
+| **Maymana** | stagiaire en infographie · Internship | Rabat Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684854) |
+| **Slayfit** | Graphic Design Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504288583) |
+| **WSP in the Middle East** | Graduate Graphic Designer\_(Emirati National) · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488515133) |
 | **Grapes Worldwide** | Junior Graphic Designer · Entry level | New Delhi, Delhi, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506680773) |
 | **Pivot Apparel** | Junior Print Designer: Apparel · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505551968) |
 | **Paper Plane Tales** | Junior Graphic Designer \[Social Media &amp; Video\] · Entry level | Mumbai, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505054968) |
@@ -31,7 +35,6 @@
 | **Bosch Group** | Praktikum UX/UI Design (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
 | **Match Group** | Product Design Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/dff2b57b-17a7-4ac7-b193-1ca6f143cfc2) |
 | **Match Group** | Product Design Internship · Internship | Ghent, Belgium | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/de73e4f5-36d3-4b32-9474-e063aa5f585d) |
-| **Match Group** | User Experience Research Intern · Internship | Los Angeles, California | 2026-12-28 | [Employer ↗](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) |
 | **Databricks** | Product Design Intern (2027 Start) · Internship | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) |
 | **Databricks** | Product Design New Grad (2027 Start) · Entry level | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002) |
 | **Deliveroo** | Graduate Product Designer 2027 (London) · Entry level | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8331619) |
@@ -50,12 +53,8 @@
 | **Palantir** | Product Designer, New Grad - US Government · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) |
 | **Palantir** | Product Designer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) |
 | **CapTech Consulting** | Consulting Internship: UX/Product Design (Summer 2027) · Internship | Richmond, VA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656) |
-| **College KakshA** | Frontend Developer Intern – React.js &amp; UI Development · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503609279) |
-| **Havas Media Germany** | (Junior) Data Scientist (all gender) mit Schwerpunkt UI/UX · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504119064) |
 | **Cradle BUas** | Internship – Immersive Ocean: Playful Exploration for Kids (Designer / Gameplay Programmer) · Internship | Breda, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502685327) |
 | **Mercedes-Benz AG** | Praktikant\*in Entwicklung Infotainment &amp; UI (Pflicht-Praktikum) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496822668) |
 | **Knowit** | Junior Frontendutvecklare med UX kompetens · Entry level | Linköping, Östergötland County, Sweden | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499402067) |
-| **Mercedes-Benz AG** | Praktikant\*in UI Navigation Data Scientist für Kundendaten · Internship | Sindelfingen, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494578859) |
-| **Bosch** | Praktikum Data Analysis &amp; Software-Engineering UX · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496649125) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Design)   ·   1 / 1

@@ -1,100 +1,85 @@
 # All opportunities
 
-8,823 listings   ·   Updated 31 December 2026
+8,134 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-20.md)   ·   21 / 99   ·   [Next](all-22.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-20.md)   ·   21 / 109   ·   [Next](all-22.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Italian and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096729) |
-| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159095560) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Südwest · Graduate program | Mannheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167826079) |
-| **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region West · Graduate program | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167825929) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Freiburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167821801) |
-| **SIXT** | Werkstudent Steuern (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167679445) |
-| **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region Süd-West · Graduate program | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167673937) |
-| **SIXT** | Werkstudent Accounting (m/w/d) · Working student | Rostock, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167671109) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Münster, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167610629) |
-| **SIXT** | Management Trainee (Jersey City) · Graduate program | Jersey City, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167529170) |
-| **SIXT** | Management Trainee (New York) · Graduate program | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167525469) |
-| **SIXT** | Werkstudent EHS (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167234306) |
-| **SIXT** | Management Trainee (Fort Myers Airport RSW) · Graduate program | Fort Myers, , United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166254459) |
-| **SIXT** | Werkstudent Arbeitsschutz &amp; Sicherheitsmanagement (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166140539) |
-| **SIXT** | Management Trainee · Graduate program | West Palm Beach, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165812609) |
-| **SIXT** | Trainee (m/w/d) - Start 01.10.2027 · Entry level | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165724360) |
-| **SIXT** | Management Trainee · Graduate program | Honolulu, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338329) |
-| **SIXT** | Management Trainee · Graduate program | San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338219) |
-| **SIXT** | Management Trainee · Graduate program | San Antonio, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165258139) |
-| **SIXT** | Management Trainee · Graduate program | Boston, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165257599) |
-| **SIXT** | Management Trainee · Graduate program | Orlando, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165253854) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Gera, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165253239) |
-| **SIXT** | Management Trainee (Seattle International Airport) · Graduate program | Seattle, WA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165249420) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165251888) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165250525) |
-| **SIXT** | Management Trainee (Los Angeles International Airport) · Graduate program | Los Angeles, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165247726) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Siegburg, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165203609) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Niebüll, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165200380) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kassel, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176429) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Aurich, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176109) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Leer, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165172302) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Sylt, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165173159) |
-| **SIXT** | Management Trainee (Hartsfield-Jackson Atlanta International Airport) · Graduate program | College Park, GA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165090270) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Flensburg, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165079714) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Minden, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076296) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kaiserslautern, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076720) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Wilhelmshaven, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037067) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Mainz, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037169) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Fürth, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165030879) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Lüneburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165016999) |
-| **SIXT** | Intern Accounts Receivable (m/f/d) - French speaker · Internship | Lisbon, , Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165003939) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Delmenhorst, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165002619) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Braunschweig, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164999779) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Wolfsburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164999139) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Erlangen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164995314) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Heilbronn, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164990589) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Hildesheim, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164986790) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Magdeburg, SA, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164985829) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164969996) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Chemnitz, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164967209) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164966309) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164961374) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bochum, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164960310) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Darmstadt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959909) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959009) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164808139) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Osnabrück, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164780684) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Lübeck, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164761546) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Schwerin, MV, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757934) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Cottbus, BB, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757970) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164753324) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Jena, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164751927) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Gütersloh, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164743947) |
-| **SIXT** | Management Trainee - Scotland · Graduate program | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522380) |
-| **SIXT** | Management Trainee - North West · Graduate program | Manchester, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164523329) |
-| **SIXT** | Management Trainee - East London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522795) |
-| **SIXT** | Management Trainee - London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522599) |
-| **SIXT** | Trainee Finance Operations (m/w/d) · Entry level | Rostock, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164511712) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164487119) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Frankfurt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164348459) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164328714) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Ost · Graduate program | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163652764) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163654329) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Cologne, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163652236) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) Flughafen · Working student | Hahn, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163458104) |
-| **SIXT** | Werkstudent:in (m/w/d) Talent Acquisition – Executive Search · Internship | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163448060) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Ulm, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162315959) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162315054) |
-| **SIXT** | Management Trainee (Salt Lake City Airport) · Graduate program | Salt Lake City, UT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162167249) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162116229) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061769) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162059610) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061051) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061249) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061099) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060644) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Montpellier, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060709) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060619) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Marseille, Provence-Alpes-Côte d'Azur, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060529) |
+| **VEYNOU** | Praktikum AI Operator (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506674723) |
+| **Computer Futures** | Junior PHP Backend Entwickler (m/w/d) 55.000€ · Entry level | Bad Homburg, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686847) |
+| **Computer Futures** | Junior PHP Backend Entwickler (m/w/d) 55.000€ · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686842) |
+| **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455699274) |
+| **Deutsche Apotheker- und Ärztebank - apoBank** | Trainee KI Anwendungen IT (Start 01.04.2027) (m/w/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506688587) |
+| **FERCHAU** | (Junior) Embedded-Software-Entwickler (m/w/d) · Entry level | Giessen, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438573743) |
+| **Good in Cart** | Junior Shopify Developer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505568605) |
+| **Enpal** | Praktikant:in für Strategische Projekte &amp; Business Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506805407) |
+| **McKinsey &amp; Company** | Praktikum als Associate Intern – Tech &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475001102) |
+| **Picnic Technologies** | Analytics - Future Leaders Graduate Program · Graduate program | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4289798336) |
+| **Deutsche Bundesbank** | Traineeprogramm für Bachelorabsolventinnen und -absolventen (m/w/d) im Bereich Informationstechnologie · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504781957) |
+| **KAYAK** | Associate Security Engineer · Entry level | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474747200) |
+| **SICODA GmbH** | Informationssicherheit - Berater - Junior (m/w/d) · Entry level | Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002312) |
+| **BPM Company** | Traineeship Launchpad.io Developer · Internship | Utrecht, Utrecht, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462131953) |
+| **TenneT** | Junior Data Engineer · Entry level | Arnhem, Gelderland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695271) |
+| **Breinstein** | Traineeship Data Analytics &amp; AI · Internship | The Hague, South Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504770997) |
+| **Breinstein** | IT Traineeship Data Analytics &amp; AI · Internship | Amsterdam, North Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504771956) |
+| **Breinstein** | Traineeship Data Analytics &amp; AI · Internship | Utrecht, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504777647) |
+| **DHB Bank** | Junior CRM Data Analyst · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505565456) |
+| **Axians NL** | Trainee BI Consultant · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335462709) |
+| **Anduril Industries** | 2027 Early Career Software Development in Test · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482126351) |
+| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461863220) |
+| **Susquehanna International Group** | Software Developer Graduate: September 2027 Dublin · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454665086) |
+| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Cork, County Cork, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461869241) |
+| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Limerick, County Limerick, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461878231) |
+| **Analog Devices** | FY27 Engineering Intern – Hardware, Software &amp; Systems · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454603436) |
+| **Analog Devices** | Software Quality Assurance (SQA) Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488962236) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418832553) |
+| **Fitness Tech** | Desarrollador/a de Software Junior \| Backend &amp; Full-Stack · Entry level | Ribarroja, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505017000) |
+| **Airbus Defence and Space** | #Discover I 2027-2028 Network and Storage Systems Intern - Mission-Critical Data Integration · Internship | Getafe, Community Of Madrid, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489325132) |
+| **PrimeIT España** | Data Engineer Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686664) |
+| **Aubay Spain** | Junior Data Engineer (con Inglés Avanzado) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010031) |
+| **Analog Devices** | Software QA Intern · Internship | Valencia, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072135) |
+| **Aubay Spain** | JR Devops Engineer (con Inglés) · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505004249) |
+| **Excelia** | GRC Cybersecurity Junior - Bilbao · Entry level | Bilbao, Basque Country, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426861657) |
+| **Pinterest** | Machine Learning Intern 2027 (Zurich) · Internship | Zurich, CH | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214757) |
+| **Lombard Odier Group** | Internship - Network Engineer - Network, Observability and Security · Internship | Geneva, Switzerland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488943042) |
+| **BCV - Banque Cantonale Vaudoise** | Stage de Master (80%) - Infrastructures IT · Internship | Lausanne, Vaud, Switzerland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486356497) |
+| **MEERAB GROUP** | Jr. Azure Cloud Devops Engineer · Entry level | Brussels, Brussels Region, Belgium | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506804111) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Android) · Graduate program | Poland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418824830) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Poland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418821996) |
+| **Tieto** | Junior Software Engineer, C- Tieto Tech Consulting (m/f/d) · Entry level | Cracow, Małopolskie, Poland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4439002760) |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | Porto, Porto, Portugal | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825676) |
+| **BCG X** | Forward Deployed AI Scientist, Internship, Sweden - BCG X · Internship | Stockholm, Stockholm County, Sweden | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4389319042) |
+| **Sella** | Software Developer Jr - Trading Support · Entry level | Biella, Piedmont, Italy | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4428043232) |
+| **UMANA SPA** | PLC Software Engineer Junior · Entry level | Villa Guardia, Lombardy, Italy | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497199560) |
+| **Prestiter** | Backend Developer I TERMOLI · Entry level | Termoli, Molise, Italy | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506806167) |
+| **Stevanato Group** | Data Analyst Intern · Internship | Piombino Dese, Veneto, Italy | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554346) |
+| **Boston Consulting Group (BCG)** | Delivery AI Data Engineering Intern · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576969) |
+| **Microsoft** | Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities · Internship | Cairo, Cairo, Egypt | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491089342) |
+| **Network International** | DevOps Infrastructure Intern (Aggregation) · Internship | Cape Town, Western Cape, South Africa | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697546) |
+| **Network International** | DevOps Infrastructure Intern (Gateway) · Internship | Cape Town, Western Cape, South Africa | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506687941) |
+| **TAT IT Technolgies** | IT Associate – AI &amp; Process Automation ,IT Infrastructure &amp; Cybersecurity · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563993) |
+| **Streams Consulting** | Artificial Intelligence Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007007) |
+| **VTAG Software** | Software Development Internship · Internship | Krishna, Andhra Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743942) |
+| **NXUS** | Full Stack Developer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504724979) |
+| **Bildx AI** | Full-Stack AI Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506655273) |
+| **Kovaan** | Software Engineering Intern (AI &amp; Full-Stack) – Remote · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753445) |
+| **Brick &amp; Bolt** | Intern - Full stack Development · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580553) |
+| **Merit &amp; Match** | Python Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504794330) |
+| **Brazen Group** | Software Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505006323) |
+| **Dexterz Technology** | Frontend Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583425) |
+| **Peacock Wholesale io** | Junior Software Engineer · Entry level | Akola, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504769947) |
+| **BEMI PRIME** | Junior Backend Engineer · Entry level | Delhi, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505570059) |
+| **EXL** | Associate - Business Analyst-Application Development-Backend Development · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446744290) |
+| **Sandal Tree soft** | Internship for Non IT Students in a Software Startup ( Pune Based Candidates ) · Internship | Haveli, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719256) |
+| **EXL** | Associate Developer - A1 (DE &amp; AI) · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747025) |
+| **MacroEdtech™** | Agentic AI Research &amp; Development Intern · Internship | Pune District, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504759226) |
+| **Fully Promoted India** | Artificial Intelligence (AI) Intern · Internship | Greater Chennai Area, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552310) |
+| **GRUNDFOS** | CBS CSU Associate AI Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482866225) |
+| **JPMorganChase** | Commercial &amp; Investment Bank - Payments Data Scientist Associate · Entry level | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491070313) |
+| **Alphafoundry LLP** | Quantitative Developer Intern · Internship | Faridabad, Haryana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505544546) |
+| **MSD** | Associate Specialist, Veeva Developer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691777) |
+| **EXL** | Associate AI Data Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747023) |
+| **Forman Technology** | AI Engineer Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505560763) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   [Previous](all-20.md)   ·   21 / 99   ·   [Next](all-22.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-20.md)   ·   21 / 109   ·   [Next](all-22.md)

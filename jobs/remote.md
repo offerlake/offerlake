@@ -1,11 +1,16 @@
 # Remote roles
 
-32 listings   ·   Updated 31 December 2026
+37 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?mode=Remote)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MKS2 Technologies** | Junior DataOps Engineer · Entry level | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/173634-junior-dataops-engineer) |
+| **Binance** | Events &amp; Community Intern(Brazil) · Internship | Brazil | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172674-events-community-intern-brazil) |
+| **Nivoda** | Junior Financial Controller · Entry level | Spain, Sweden, UK | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172067-junior-financial-controller) |
+| **Drivetrain** | Engineering Intern – Gen AI for FP&amp;A Platform · Internship | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform) |
+| **ShopBack** | Software Engineer Intern · Internship | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/171777-software-engineer-intern) |
 | **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
 | **Flip GmbH** | Praktikum Strategy und M&amp;A (m/w/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128) |
 | **Flip GmbH** | Internship Strategy M&amp;A (m/f/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347) |
@@ -28,9 +33,9 @@
 | **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
 | **Samsara** | Collections Analyst I · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610) |
 | **Avery Dennison** | Associate Product Manager, Media Solutions · Entry level | Little Rock, AR, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168625859) |
-| **Experian** | Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres · Entry level | São Carlos, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167945629) |
-| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, , Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
-| **KOSTAL Group** | Finance Trainee (Accounts Receivable) · Internship | Budapest, , Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000164772155) |
+| **Experian** | Desenvolvedora Python Júnior - Vaga Afirmativa para Mulheres · Entry level | São Carlos, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000167945629) |
+| **Experian** | Engenheiro(a) Fullstack Java &amp; Angular Júnior · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000164755529) |
+| **KOSTAL Group** | Finance Trainee (Accounts Receivable) · Internship | Budapest, Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000164772155) |
 | **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
@@ -39,4 +44,4 @@
 | **SICODA GmbH** | Informationssicherheit - Junior (m/w/d) · Entry level | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/sicoda-gmbh/informationssicherheit-junior-berlin-462362) |
 | **docunest GmbH** | Werkstudent:in Marketing &amp; Content (m/w/d) · Working student | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?mode=Remote)   ·   1 / 1

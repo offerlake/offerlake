@@ -1,11 +1,21 @@
 # Working student
 
-115 listings   ·   Updated 31 December 2026
+125 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](working-student-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Working+student)   ·   1 / 2   ·   [Next](working-student-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **FINN** | Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d) · Working student | Munich | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053) |
+| **Netlight** | Working Student Business Development / Pre-Sales Support (m/f/d) · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010) |
+| **reos** | Werkstudent Vermietung (m/w/d) - Köln / Düsseldorf · Working student | Köln | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/reos/werkstudent-vermietung-koln-dusseldorf-334882) |
+| **reos** | Werkstudent Vermietung (m/w/d) - Hannover · Working student | Hannover | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/reos/werkstudent-vermietung-hannover-319923) |
+| **Rausgegangen GmbH** | Werkstudent:in Content Creation Rausgegangen Events (M/W/D) · Working student | Köln | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/werkstudentin-content-creation-rausgegangen-events-koln-187757) |
+| **dpa Deutsche Presse-Agentur GmbH** | Werkstudent (m/w/d) dpa-Custom Content · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dpa-deutsche-presse-agentur-gmbh/werkstudent-dpa-custom-content-hamburg-342649) |
+| **Calumet** | Werkstudent (m/w/d) Grafik / Art Direction · Working student | Hamburg - Office | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/calumet/werkstudent-grafik-art-direction-hamburg-office-346269) |
+| **Avelios Medical** | Working Student DevOps Engineer (all genders) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491720221) |
+| **ADAC** | Werkstudent DevOps &amp; Software Engineering (w\|m\|d) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490104240) |
+| **greenventory** | Werkstudent:in - Cloud &amp; DevOps Engineer (Azure) · Working student | Freiburg, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505750346) |
 | **Gusti Leder GmbH** | Werkstudent (m/w/d) - Human Resources · Working student | Rostock, Mecklenburg-Vorpommern, Deutschland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876) |
 | **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
 | **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
@@ -37,7 +47,7 @@
 | **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
 | **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
 | **SIXT** | Werkstudent Steuern (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167679445) |
-| **SIXT** | Werkstudent Accounting (m/w/d) · Working student | Rostock, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167671109) |
+| **SIXT** | Werkstudent Accounting (m/w/d) · Working student | Rostock, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167671109) |
 | **SIXT** | Werkstudent EHS (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167234306) |
 | **SIXT** | Werkstudent Arbeitsschutz &amp; Sicherheitsmanagement (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166140539) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Gera, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165253239) |
@@ -64,37 +74,12 @@
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Hildesheim, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164986790) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Magdeburg, SA, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164985829) |
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164969996) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Chemnitz, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164967209) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Chemnitz, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164967209) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164966309) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164961374) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bochum, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164960310) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Darmstadt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959909) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959009) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164808139) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Osnabrück, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164780684) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Lübeck, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164761546) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Schwerin, MV, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757934) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Cottbus, BB, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757970) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164753324) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Jena, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164751927) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Gütersloh, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164743947) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164487119) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Frankfurt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164348459) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) Flughafen · Working student | Hahn, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163458104) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Ulm, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162315959) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162315054) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Göttingen, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161842549) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161229274) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Freiburg im Breisgau, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161230691) |
-| **Bosch Group** | Werkstudent im Bereich Marketing und Kommunikation (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684739) |
-| **Bosch Group** | Werkstudent Projektabwicklung (w/m/div.) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168482075) |
-| **Bosch Group** | Werkstudent Business Unit Controlling (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268419) |
-| **Bosch Group** | Working Student at Bosch Sales Mobility Aftermarket · Working student | Solna, Stockholms län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226240) |
-| **Bosch Group** | Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- &amp; Lenksysteme Vehicle Motion (w/m/div) · Working student | Abstatt, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226829) |
-| **Bosch Group** | Werkstudent im Bereich Ramp-Up und Produktbetreuung (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168185719) |
-| **Bosch Group** | Werkstudent Produktmanagement MEMS-Sensoren (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168181249) |
-| **Eurofins** | Working Student (m/f/d) Data Management &amp; International Project Support · Working student | Hamburg, HH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167918906) |
-| **Eurofins** | Werkstudent (m/w/d) Datenmanagement &amp; internationale Projektunterstützung · Working student | Hamburg, HH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000167920819) |
-| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Ludwigshafen (18 Std) · Working student | Ludwigshafen am Rhein, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000168713509) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](working-student-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Working+student)   ·   1 / 2   ·   [Next](working-student-2.md)

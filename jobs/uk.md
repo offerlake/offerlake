@@ -1,11 +1,17 @@
 # United Kingdom
 
-816 listings   ·   Updated 31 December 2026
+720 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 10   ·   [Next](uk-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 10   ·   [Next](uk-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Boston Consulting Group (BCG)** | Forward Deployed AI Scientist, Internship, United Kingdom - BCG X · Internship | London, England, United Kingdom | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466538496) |
+| **Archer** | 2027 Customer and Digital - Data Science Summer Internship Programme Glasgow · Internship | Glasgow, Scotland, United Kingdom | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506784134) |
+| **Ededge Groups** | Data Science Intern · Internship | United Kingdom | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506506382) |
+| **Keyrock** | Quantitative Analyst Intern (Digital Assets Market Making - HFT) · Internship | London Area, United Kingdom | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505368976) |
+| **Boston Consulting Group (BCG)** | Forward Deployed AI Engineer, Internship, United Kingdom - BCG X · Internship | London, England, United Kingdom | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4390725142) |
+| **Nivoda** | Junior Financial Controller · Entry level | Spain, Sweden, UK | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172067-junior-financial-controller) |
 | **Acturis** | Graduate Technical Business Analyst, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-london-2026-419884) |
 | **Acturis** | Graduate Technical Business Analyst, Birmingham, 2026 · Entry level | Birmingham , England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-birmingham-2026-birmingham-494893) |
 | **Acturis** | Graduate Technical Business Analyst, Insurance Products, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661) |
@@ -63,7 +69,6 @@
 | **THE·TEAM** | Junior Data Analyst · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506676605) |
 | **hyperexponential** | People Operations Associate (AI and Automation) · Entry level | London Area, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473806220) |
 | **Infosys** | Associate Consultant - Azure Cloud Network Services - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504792789) |
-| **BlackRock** | Associate/ Vice President, AI Infrastructure Engineer, Software Engineering – Aladdin · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4442449947) |
 | **targetjobs UK** | Graduate - Cyber Security · Entry level | Gatwick, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554057) |
 | **Egis Group** | Junior Project Controller · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168735999) |
 | **Egis Group** | Register Your Interest - Egis Graduate Programme 2027 · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000166466159) |
@@ -76,25 +81,5 @@
 | **Stripe** | Software Engineer, Intern · Internship | London | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8130867) |
 | **Bosch Group** | Sales Coordinator and Business Administration · Internship | Coventry, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168738159) |
 | **Deliveroo** | Graduate Product Designer 2027 (London) · Entry level | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8331619) |
-| **Deliveroo** | Software Engineering Summer Internship 2027 (London) · Internship | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) |
-| **ALTEN** | Junior Project Manager - Energy · Entry level | Bridgwater, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168737847) |
-| **ALTEN** | Junior Gas Turbine Performance Engineer · Entry level | Derby, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168472341) |
-| **Palantir** | Forward Deployed Infrastructure Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) |
-| **Palantir** | Forward Deployed Software Engineer, Internship - UK Government · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) |
-| **Palantir** | Forward Deployed Software Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) |
-| **Palantir** | Product Designer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) |
-| **Palantir** | Product Designer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76161763-bafa-4ebb-a2ce-2a25e315b7d7) |
-| **Palantir** | Software Engineer, Internship · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) |
-| **Palantir** | Software Engineer, Internship - Infrastructure · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) |
-| **Palantir** | Software Engineer, Internship - Query Engines · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) |
-| **Palantir** | Software Engineer, Internship - Sovereign AI Systems · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) |
-| **Palantir** | Software Engineer, New Grad · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e) |
-| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) |
-| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) |
-| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d) |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db) |
-| **Sierra** | Software Engineer Intern, Agent (London 2027) · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
-| **Wayve** | Intern, FORGE · Internship | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 10   ·   [Next](uk-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 10   ·   [Next](uk-2.md)

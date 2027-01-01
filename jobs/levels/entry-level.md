@@ -1,11 +1,30 @@
 # Entry level
 
-3,314 listings   ·   Updated 31 December 2026
+3,029 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 37   ·   [Next](entry-level-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   1 / 41   ·   [Next](entry-level-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ByteDance** | Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start · Entry level | Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475522252) |
+| **Monee** | Credit Risk Data Scientist, Monee (2027 Graduate) · Entry level | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444975319) |
+| **ByteDance** | Applied Machine Learning Orchestration Graduate (AML) - 2027 Start · Entry level | Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457318639) |
+| **NXP Semiconductors** | Entry-Level Data Scientist – Semiconductor Engineering &amp; Automation · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491174884) |
+| **Arup** | Graduate Transport Planner (2027 Intake) · Entry level | Hong Kong | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489762068) |
+| **Netlight** | Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d) · Entry level | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537) |
+| **VanSprint GmbH** | Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit · Entry level | Darmstadt | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249) |
+| **Westwing Group SE** | Junior Retail Operations &amp; Analytics Manager (all genders) · Entry level | Munich Office | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/westwing-group-se/junior-retail-operations-analytics-manager-all-genders-munich-office-439591) |
+| **Voodoo** | Game Developer - Junior profile (0-2 years experience) · Entry level | Paris | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066) |
+| **MKS2 Technologies** | Junior DataOps Engineer · Entry level | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/173634-junior-dataops-engineer) |
+| **Nivoda** | Junior Financial Controller · Entry level | Spain, Sweden, UK | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172067-junior-financial-controller) |
+| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Berlin Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487741151) |
+| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Greater Munich Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487735284) |
+| **Rabobank** | Junior DevOps Engineer - Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507378965) |
+| **Deloitte** | (Junior) DevOps Engineer · Entry level | Breda, North Brabant, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505778705) |
+| **Paxon** | Junior Dotnet Developer · Entry level | Greater Madrid Metropolitan Area, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507801711) |
+| **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
+| **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
+| **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
 | **AccorHotel** | Junior Sous Chef · Entry level | Banff, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169525329) |
 | **AccorHotel** | Graduate Opportunities 2027– Hospitality &amp; Tourism · Entry level | Jasper, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169449509) |
 | **AccorHotel** | Graduate Student Hospitality and Culinary Opportunities - Spring/Summer Start 2027 · Entry level | Lake Louise, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169427409) |
@@ -25,7 +44,7 @@
 | **Red Bull** | Sales Trainee · Entry level | Fort Worth, TX, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169453299) |
 | **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169445469) |
 | **Red Bull** | Sales Trainee · Entry level | Sierra Vista, AZ, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169436719) |
-| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, , India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
+| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
 | **Stochastic** | Junior Quantitative Python Engineer · Entry level | Cairo, Egypt | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507507018) |
 | **Tana** | Junior Software Developer – Tana Talent Pool · Entry level | Kenya | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507365437) |
 | **Future Pipe Industries** | Field Services Engineer I · Entry level | 6Th Of October, Cairo, Egypt | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506587427) |
@@ -62,39 +81,5 @@
 | **BNP Paribas CIB** | COO - BM US Global Markets Trainee Academy · Entry level | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507067539) |
 | **BNP Paribas** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507055711) |
 | **Incluso** | Junior Product Safety &amp; Compliance Specialist · Entry level | Jönköping, Jönköping County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697073) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: Full Stack Developer – Financial Crime Prevention \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491292779) |
-| **Bird &amp; Bird** | Junior Trainee · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499403131) |
-| **Sharp Recruitment &amp; Consultants AB** | Paralegal / Junior jurist med inriktning mot kommersiella avtal · Entry level | Solna, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495156933) |
-| **All consulting srl** | Addetto/a Risorse Umane junior per retail · Entry level | Misterbianco, Sicily, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506224714) |
-| **Pirola Pennuto Zei &amp; Associati** | HR Consultancy &amp; Payroll - Trainee - Roma · Entry level | Rome, Latium, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446799326) |
-| **Blossom** | Junior Accountant · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507061363) |
-| **CYBERTEC** | Junior Supply Chain Application Consultant · Entry level | Trieste, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506509288) |
-| **BonelliErede** | Trainee Lawyer/Junior Associate - Business Unit di Contenzioso seriale · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086265) |
-| **Linklaters Italy** | Junior Associate - Antitrust &amp; Foreign Investment · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488950530) |
-| **BonelliErede** | Junior Lawyer - Energia, Infrastrutture e Project Finance · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495173300) |
-| **Scatec ASA** | Junior Legal Counsel · Entry level | Tunis, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880480) |
-| **KPMG au Maroc** | Consultant Junior – People Strategy &amp; Transformation F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495277441) |
-| **Forvis Mazars Group** | Junior ERP Support Specialist (NetSuite ERP) · Entry level | Casablanca Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505092600) |
-| **AbbVie** | Scientist I (Temporary Position) · Entry level | Barceloneta, Barceloneta, Puerto Rico | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017653856) |
-| **AccorHotel** | Graduate Student Hospitality Opportunities - Spring/Summer Start 2027 · Entry level | Lake Louise, AB, Canada | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169290469) |
-| **Eurofins** | Entry Level Associate Scientist: Biochemistry · Entry level | Lancaster, PA, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169415915) |
-| **Eurofins** | Junior Business Support Specialist (m/f) · Entry level | Malbork, Pomeranian Voivodeship, Poland | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169363782) |
-| **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – Großraum Wels/Linz · Entry level | Wels, Oberösterreich, Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169401130) |
-| **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – Großraum Vorarlberg · Entry level | Bregenz, Vorarlberg, Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169400420) |
-| **JYSK** | STORE MANAGER TRAINEE (m/w/d) VOLLZEIT (38,5 Std) – 8055 Seiersberg · Entry level | Seiersberg, , Austria | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169400969) |
-| **JYSK** | Store Manager Trainee · Entry level | Gembloux, Région Wallonne, Belgium | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169286679) |
-| **Red Bull** | On-Premise Sales Trainee - Brooklyn, NY · Entry level | New York, NY, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169278898) |
-| **Red Bull** | Sales Trainee · Entry level | Evansville, IN, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169266404) |
-| **SGS** | Laboratory Technician, Jr · Entry level | Fruitland, NM, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169415199) |
-| **SGS** | TÉCNICO JUNIOR DE CAMPO (ANAVANLAB - QUITO) · Entry level | CUMBAYA, Pichincha, Ecuador | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169409879) |
-| **SGS** | Technicien CND PT et ou RT junior Aero - Déplacement France entière - session février 2027 H/F · Entry level | Les Sorinières, Pays de la Loire, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169364480) |
-| **Veolia** | Entry Level Wastewater Technician · Entry level | Madison, SD, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169283579) |
-| **Veolia** | Entry Level Wastewater Technician · Entry level | Sioux Falls, SD, United States | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169283349) |
-| **Lucid Motors** | Jr. Sealer Manual Application Autonomous Technician - PAINT · Entry level | Saudi Arabia | 2026-12-30 | [Employer ↗](https://lucidmotors.com/careers/search/5299405007?gh_jid=5299405007) |
-| **Rocket Lab Corporation** | Mechanical Development &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-30 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8053936003) |
-| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Tempe, AZ | 2026-12-30 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8245055003) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: Junior Engineer – AI, Innovation &amp; Cross-Team Delivery \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491509061) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: Cloud Data Engineer \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298457) |
-| **Hippocrates Holding S.p.A. \| B Corp** | Junior Medical Retail Operations Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086765) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 37   ·   [Next](entry-level-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   1 / 41   ·   [Next](entry-level-2.md)

@@ -1,11 +1,13 @@
 # Graduate program
 
-154 listings   ·   Updated 31 December 2026
+148 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](graduate-program-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Graduate+program)   ·   1 / 2   ·   [Next](graduate-program-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Hong Leong Bank Berhad** | Graduate Trainee, Voice of Customer · Graduate program | Federal Territory Of Kuala Lumpur, Malaysia | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500258302) |
+| **EY** | 2027 Hong Kong Graduate Program – HR &amp; People Consulting – Hong Kong · Graduate program | Hong Kong, Hong Kong | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506501588) |
 | **STEF** | GIOVANI NEOLAUREATI/E AD ALTO POTENZIALE (GRADUATE PROGRAM) Fidenza · Graduate program | Fidenza, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601710) |
 | **Revolut** | Graduate Programme 2027: Product Designer · Graduate program | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418825672) |
 | **Revolut** | Graduate Programme 2027: Software Engineer (Java) · Graduate program | United Arab Emirates | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419304313) |
@@ -47,10 +49,10 @@
 | **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region West · Graduate program | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167825929) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Freiburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167821801) |
 | **SIXT** | Management Trainee Filiale Flughafen (m/w/d) Region Süd-West · Graduate program | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167673937) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Münster, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167610629) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Münster, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167610629) |
 | **SIXT** | Management Trainee (Jersey City) · Graduate program | Jersey City, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167529170) |
 | **SIXT** | Management Trainee (New York) · Graduate program | New York, NY, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167525469) |
-| **SIXT** | Management Trainee (Fort Myers Airport RSW) · Graduate program | Fort Myers, , United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166254459) |
+| **SIXT** | Management Trainee (Fort Myers Airport RSW) · Graduate program | Fort Myers, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000166254459) |
 | **SIXT** | Management Trainee · Graduate program | West Palm Beach, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165812609) |
 | **SIXT** | Management Trainee · Graduate program | Honolulu, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338329) |
 | **SIXT** | Management Trainee · Graduate program | San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165338219) |
@@ -64,7 +66,7 @@
 | **SIXT** | Management Trainee - North West · Graduate program | Manchester, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164523329) |
 | **SIXT** | Management Trainee - East London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522795) |
 | **SIXT** | Management Trainee - London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522599) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, , Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
+| **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164328714) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Ost · Graduate program | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163652764) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163654329) |
@@ -79,22 +81,5 @@
 | **Alan** | Insurance graduate program 🇧🇪 · Graduate program | Anywhere in Belgium | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/d6503250-7e22-45da-bad7-b4c80d8e3401) |
 | **Eurofins** | General Management Traineeship (Food) · Graduate program | Graauw, ZE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696259) |
 | **Eurofins** | General Management Traineeship (Food) · Graduate program | Rotterdam, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696069) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Antwerp, Flanders, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168695949) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Barendrecht, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168693047) |
-| **Red Bull** | Growth &amp; Revenue Graduate Program · Graduate program | Milan, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167408689) |
-| **Avery Dennison** | Graduate Program Européen – Opérations &amp; Production (H/F) · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169130971) |
-| **Avery Dennison** | Graduate Program - Operations / Manufacturing · Graduate program | Champ-sur-Drac, , France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000169132979) |
-| **Avery Dennison** | European Graduate Program - Finance · Graduate program | Oegstgeest, , Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000165784659) |
-| **Avery Dennison** | Graduate Program: R&amp;D and Operations Trainee · Graduate program | Oegstgeest, , Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000164535410) |
-| **Avery Dennison** | European Graduate Program - Operations / Manufacturing · Graduate program | Oegstgeest, , Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000153195775) |
-| **EY** | Technology Consulting Graduate Programme - Northern Ireland - September 2027 intake · Graduate program | Londonderry, Northern Ireland, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474322096) |
-| **targetjobs UK** | 2027 Technology Graduate Programme · Graduate program | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505238976) |
-| **targetjobs UK** | 2027 Customer and Digital - Data Science Graduate Programme · Graduate program | Glasgow, Scotland, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265757) |
-| **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting- CTS · Graduate program | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490545542) |
-| **Ryanair - Europe's Favourite Airline** | IT Labs Graduate Programme 2027 · Graduate program | Swords, County Dublin, Ireland | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470091525) |
-| **targetjobs UK** | Security Graduate Scheme · Graduate program | Bristol, England, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504993990) |
-| **targetjobs UK** | Digital Leadership Graduate Scheme – Cyber Risk Management · Graduate program | London Area, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505217977) |
-| **Swift** | Graduate Programme · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481563308) |
-| **Emirates** | Business Insights Analyst - Emiratization Graduate Programme · Graduate program | Dubai, Dubai, United Arab Emirates | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470866415) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 2   ·   [Next](graduate-program-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Graduate+program)   ·   1 / 2   ·   [Next](graduate-program-2.md)

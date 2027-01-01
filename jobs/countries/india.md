@@ -1,12 +1,12 @@
 # India
 
-989 listings   ·   Updated 31 December 2026
+877 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=India)   ·   1 / 12   ·   [Next](india-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, , India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
+| **SGS** | Junior Procurement Officer · Entry level | Hyderabad, India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
 | **Plum** | SDE Intern – Backend &amp; AI Engineering · Internship | Bengaluru, Karnataka, India | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505385304) |
 | **Quick Alert Ai** | Full Stack Development Internship in Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507544303) |
 | **India's Future Investors - Money Entertainment Reality Show** | Software Developer Internship · Internship | India | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506231059) |
@@ -81,20 +81,5 @@
 | **Cysigil** | Associate Security Engineer (L2) · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505591044) |
 | **Endava** | Junior Service Desk Analyst · Entry level | Bengaluru, Karnataka, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000167589710) |
 | **Intuitive** | Field Service Engineer 1 · Entry level | Mumbai, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168239479) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Chandigarh, CH, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165945660) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Ahmedabad, GJ, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165724739) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Kolkata, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165684569) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108599) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108349) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108099) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107809) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, , India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169107309) |
-| **Taboola** | Junior Sales Manager · Entry level | Mumbai, India | 2026-12-28 | [Employer ↗](https://www.taboola.com/careers/job/8032366?gh_jid=8032366) |
-| **Google** | Search and PMAX Specialist, LCS India · Entry level | Gurugram, Haryana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/80720527290704582-search-and-pmax-specialist-lcs-india) |
-| **Google** | Data and AI Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) |
-| **India's Future Investors - Money Entertainment Reality Show** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505297240) |
-| **AI Startup Impact** | Software Engineer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505504642) |
-| **College KakshA** | MERN Stack Developer Intern \| MongoDB \| Express.js \| React.js \| Node.js · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505518359) |
-| **Deckoviz Space Labs** | React Native Mobile Developer Intern · Internship | India | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504707126) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 11   ·   [Next](india-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=India)   ·   1 / 12   ·   [Next](india-2.md)

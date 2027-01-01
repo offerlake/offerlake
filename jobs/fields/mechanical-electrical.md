@@ -1,12 +1,14 @@
 # Mechanical & Electrical
 
-251 listings   ·   Updated 31 December 2026
+222 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](mechanical-electrical-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Mechanical+%26+Electrical)   ·   1 / 3   ·   [Next](mechanical-electrical-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Nuro** | 2027 Summer Intern, Embedded Software Engineer · Internship | Mountain View, California (HQ) | 2026-12-31 | [Employer ↗](https://nuro.ai/careersitem?gh_jid=8470421) |
+| **FINN** | Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d) · Working student | Munich | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053) |
+| **Rocket Lab Corporation** | Spacecraft Operations Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
+| **Rocket Lab Corporation** | Spacecraft Operations Intern Summer 2027 · Internship | Littleton, CO | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) |
 | **Zutari** | Junior Mechanical Engineer \| Bulk Water Conveyance &amp; Distribution · Entry level | Pretoria, Gauteng, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484011564) |
 | **Fiducial** | Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration &amp; Field Testing) · Internship | Delft | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303) |
 | **WD** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490401282) |
@@ -15,7 +17,6 @@
 | **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Automotive · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378348400) |
 | **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505242595) |
 | **Multiselect Bouw &amp; Infra** | Junior Adviseur Energietransitie · Entry level | Breda, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505255088) |
-| **ALTEN** | Stagiaire UAT - Recette · Internship | Fes, Fez-Meknès, Morocco | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000169252489) |
 | **Rocket Lab Corporation** | Electrical Engineer I · Entry level | Tempe, AZ | 2026-12-29 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) |
 | **TotalEnergies** | Energy Data Portfolio Intern · Internship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482859396) |
 | **Arm** | GPU Hardware Intern · Internship | Lund, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489026535) |
@@ -80,21 +81,5 @@
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Schneverdingen, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167629440) |
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Hamm, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167628228) |
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167627948) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Regensburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167627429) |
-| **Continental** | Berufsausbildung – Verfahrensmechaniker für Kunststoff- und Kautschuktechnik ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166939830) |
-| **Continental** | Berufsausbildung Mechatroniker ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166942019) |
-| **Continental** | Berufsausbildung Industriemechaniker (m/w/d) · Apprenticeship | Runding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000139029349) |
-| **Continental** | Berufsausbildung Industriemechaniker (m/w/d) · Apprenticeship | Runding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000074465807) |
-| **Egis Group** | Mechanical Engineer Intern - Saudi National · Internship | Riyadh, Riyadh Province, Saudi Arabia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000164237249) |
-| **Lesaffre** | Electromechanical Engineering Intern - Equipment Data Management · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133184393) |
-| **Western Digital** | Summer 2027 Intern - Signal Processing Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
-| **Western Digital** | Research Intern, Hardware Development Engineering (Studying Master's Degree) · Internship | Phra Nakhon Si Ayutthaya,, BangPa-in, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166809988) |
-| **Western Digital** | Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR) · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
-| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
-| **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
-| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
-| **Zoox** | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] · Internship | Foster City, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
-| **Lyft** | Hardware Field Quality Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 3   ·   [Next](mechanical-electrical-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Mechanical+%26+Electrical)   ·   1 / 3   ·   [Next](mechanical-electrical-2.md)

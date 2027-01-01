@@ -1,8 +1,8 @@
 # Philippines
 
-5 listings   ·   Updated 31 December 2026
+5 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Philippines)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
@@ -12,4 +12,4 @@
 | **HelloFresh** | Junior Analytics Engineer · Entry level | Manila, Manila, Philippines | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8413409?gh_jid=8413409) |
 | **Netskope** | Information Technology Trainee · Entry level | Taguig, Taguig, Philippines | 2026-12-28 | [Employer ↗](https://www.netskope.com/company/careers/open-positions?gh_jid=8487386) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   1 / 1
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Philippines)   ·   1 / 1

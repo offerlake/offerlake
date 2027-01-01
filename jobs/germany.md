@@ -1,11 +1,32 @@
 # Germany
 
-1,131 listings   ·   Updated 31 December 2026
+1,039 listings   ·   Updated 01 January 2027
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 13   ·   [Next](germany-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 14   ·   [Next](germany-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **FINN** | Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d) · Working student | Munich | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053) |
+| **Netlight** | Working Student Business Development / Pre-Sales Support (m/f/d) · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010) |
+| **Netlight** | Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d) · Entry level | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537) |
+| **dpa Deutsche Presse-Agentur GmbH** | Werkstudent (m/w/d) dpa-Custom Content · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dpa-deutsche-presse-agentur-gmbh/werkstudent-dpa-custom-content-hamburg-342649) |
+| **Calumet** | Werkstudent (m/w/d) Grafik / Art Direction · Working student | Hamburg - Office | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/calumet/werkstudent-grafik-art-direction-hamburg-office-346269) |
+| **Schaeffler** | Praktikum - Softwareentwicklung Automatisierte Mobilität (d/m/w) · Internship | Karlsruhe, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456727502) |
+| **IBM** | Internship - Software Developer (f/m/x) · Internship | Ehningen, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473654506) |
+| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Internship, AWS EC2 · Internship | Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495559561) |
+| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Intern - Germany · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476502779) |
+| **acemate.ai** | Software Engineer (Intern / Working Student) · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061655) |
+| **SIXT** | Praktikum als Applied AI Engineer (m/w/d) · Internship | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438674690) |
+| **Avelios Medical** | Working Student DevOps Engineer (all genders) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491720221) |
+| **ADAC** | Werkstudent DevOps &amp; Software Engineering (w\|m\|d) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490104240) |
+| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Intern - Germany · Internship | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476507539) |
+| **Deutsche Börse Group** | Praktikum - Cash Market Services - AI &amp; Automation (f/m/d) · Internship | Frankfurt, Hesse, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492049097) |
+| **PwC Deutschland** | Praktikant / Werkstudent Cloud Transformation (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494903242) |
+| **PwC Deutschland** | Praktikant / Werkstudent Cloud Transformation (w/m/d) · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494789726) |
+| **greenventory** | Werkstudent:in - Cloud &amp; DevOps Engineer (Azure) · Working student | Freiburg, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505750346) |
+| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Berlin Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487741151) |
+| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Greater Munich Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487735284) |
+| **Teampicnic** | (Junior) Talent Acquisition Specialist (m/w/d) · Entry level | Hamburg, Hamburg | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-hamburg-hamburg-453029) |
 | **Gusti Leder GmbH** | Werkstudent (m/w/d) - Human Resources · Working student | Rostock, Mecklenburg-Vorpommern, Deutschland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876) |
 | **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
 | **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
@@ -60,41 +81,5 @@
 | **Deutsche Bank** | Das Deutsche Bank Praktikum (d/m/w) in Legal 2027 · Internship | Ruhr Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463972824) |
 | **EY** | Praktikant IT-Beratung/Prüfung Schwerpunkt Banken oder Versicherungen (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378400161) |
 | **tesa** | Praktikant (m/w/d) – Rechtsabteilung mit Schwerpunkt Vertragsrecht · Internship | Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497360138) |
-| **LVM Versicherung** | Rechtspflegepraktikum/Juristisches Praktikum (m/w/d) - Beginn 2027 · Internship | Münster, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438210493) |
-| **Porsche Financial Services GmbH** | Praktikum Datenschutz · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4425716415) |
-| **AccorHotel** | Apprentice (m/f/d) Hotel Management from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169215139) |
-| **Grainset Data** | Junior Data Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505862477) |
-| **Grainset Data** | Junior Data Platform Engineer · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505865389) |
-| **Brenntag** | Trainee AI in Finance (m/w/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499242324) |
-| **Metso** | Internship - Implementation of Digital Solutions in process industry (m/w/d) · Internship | Oberursel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501583) |
-| **BMW Group** | Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496118925) |
-| **AZURIT HANSA Gruppe** | Pflegehilfskraft mit einjähriger Ausbildung (m/w/d) · Apprenticeship | Leipzig, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024017) |
-| **AZURIT HANSA Gruppe** | Pflegehilfskraft mit einjähriger Ausbildung (m/w/d) · Apprenticeship | Gotha, Thuringia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015495) |
-| **STADA Group** | Pharmazeut im Praktikum - Qualitätskontrolle (w/m/d) · Internship | Bad Vilbel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464215604) |
-| **STADA Group** | Pharmazeut im Praktikum - Analytical Science &amp; Technology (w/m/d) · Internship | Bad Vilbel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464232530) |
-| **Vetter Pharma** | Praktikum Qualitätskontrolle mit Schwerpunkt Digitale Transformation (m/w/d) · Internship | Ravensburg, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463898327) |
-| **Beiersdorf** | Pharmazeut im Praktikum Quality Management Health Care (w/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496105284) |
-| **Merck Healthcare** | Pharmazie‑Praktikum (gem. §4 Apotheken‑Approbationsverordnung) - Pflichtpraktikum (6 Monate) (m/w/d) · Internship | Darmstadt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4419488150) |
-| **Daiichi Sankyo Europe GmbH** | Pharmazie-Praktikum im Bereich Pharma Packaging · Internship | Pfaffenhofen An Der Ilm, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4409364827) |
-| **Medipolis** | PhiP, Pharmazeut:in im Praktikum Jena (m/w/d) · Internship | Jena, Thuringia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048113) |
-| **idealo internet GmbH** | Werkstudent:in – Account Management &amp; Kundensupport (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/werkstudentin-account-management-kundensupport-berlin-314227) |
-| **bamtoo GmbH** | Werkstudent:in Social Media &amp; Creator Management (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/werkstudentin-social-media-creator-management-berlin-362652) |
-| **OctoGate IT Security Systems GmbH** | Werkstudent IT-System-Management / IT &amp; Business (m/w/d) · Working student | 33100, Nordrhein-Westfalen, Deutschland | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/octogate-it-security-systems-gmbh/werkstudent-it-system-management-it-business-33100-36070) |
-| **IndieKidz GmbH** | Unpaid Internship- AI-Stable diffusion &amp; Generative AI Image generation · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649) |
-| **Eneto GmbH** | Werkstudent Growth Associate (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-341024) |
-| **Atrya** | Internship – Founders' Associate (m/f/d) · Internship | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/atrya/internship-founders-associate-berlin-310821) |
-| **Shopwise GmbH** | Werkstudent (m/w/d) SEO-/GEO-Content im E-Commerce · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/shopwise-gmbh/werkstudent-seo-geo-content-im-e-commerce-berlin-424563) |
-| **Silvernova GmbH** | Junior Marketing Manager (m/w/d) · Entry level | Munich | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/silvernova-gmbh/junior-marketing-manager-munich-304228) |
-| **Bilancor GmbH** | Werkstudent:in Paid Growth &amp; Content (m/w/d) – Meta Ads, Creatives &amp; AI · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bilancor-gmbh/werkstudentin-paid-growth-content-meta-ads-creatives-ai-berlin-232587) |
-| **OPUS ONE Recruitment GmbH** | (Junior) Anlageberater (m/w/d) · Entry level | Munich | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/junior-anlageberater-munich-228041) |
-| **L'Oréal** | PRAKTIKUM (M/W/D) Digital Marketing - Start ab Februar/März/April für 6 Monate · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463514774) |
-| **VEYNOU** | Praktikum Marketing (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506678432) |
-| **Kempinski Hotels** | Trainee Marketing im Rahmen eines Pflichtpraktikums (w/m/d) (internship) ab März 2027 · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505848673) |
-| **Allianz Versicherungs AG** | Praktikant im Marketing - Kampagnen &amp; Social Media für Junge Familien (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052191) |
-| **Mars** | Praktikum im Bereich Marketing für die Marke BE-KIND DACH · Internship | Unterhaching, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489747836) |
-| **YKONE** | PraktikantIn Influencer Marketing (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061162) |
-| **Wemolo** | Intern Marketing (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495797564) |
-| **Uplane** | AI Marketing Strategist Intern - Berlin (German Speaking) · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505837099) |
-| **mika AI** | (Junior-) Sales Development Representative (all genders) Outbound &amp; Messen, B2B SaaS für KMU · Entry level | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504734766) |
 
-[← Home](../README.md)   ·   [Download search](../offerlake.html?raw=true)   ·   1 / 13   ·   [Next](germany-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 14   ·   [Next](germany-2.md)

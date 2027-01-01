@@ -1,84 +1,85 @@
 # Entry level
 
-3,314 listings   ·   Updated 31 December 2026
+3,029 listings   ·   Updated 01 January 2027
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-36.md)   ·   37 / 37
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-36.md)   ·   37 / 41   ·   [Next](entry-level-38.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Harmonic** | Junior C++ Engineer · Entry level | Bengaluru, Karnataka, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4434985321) |
-| **Metyis** | Associate Data Scientist · Entry level | Bengaluru, Karnataka, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479346046) |
-| **CBTS** | Jr Data Analyst - Data Visualization · Entry level | Chennai, Tamil Nadu, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479385078) |
-| **NTT DATA, Inc.** | Associate cloud Security Engineer · Entry level | Greater Hyderabad Area, India | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494265380) |
-| **Randstad Malaysia** | Mid-Junior Full Stack Software Engineer (Node.js/React.js) · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-11-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496059592) |
-| **Speechmatics** | Machine Learning Graduate - FutureVoices · Entry level | Cambridge, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495832654) |
-| **Speechmatics** | Machine Learning Graduate - FutureVoices · Entry level | London, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495841381) |
-| **Aurora Energy Research** | Graduate Software Engineering Programme (Oxford, 2027) · Entry level | Oxford, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479345944) |
-| **Tesco Technology** | Software Development Engineer I · Entry level | Welwyn Garden City, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495306743) |
-| **Tesco** | Software Development Engineer I · Entry level | Welwyn Garden City, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495320104) |
-| **EngRadar** | Associate Software Engineer · Entry level | Warwick-On-Eden, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496013394) |
-| **Hays** | Graduate Embedded Software Engineer (C, Python) · Entry level | Hampshire, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495824742) |
-| **AVEVA** | Cloud Operations &amp; Infrastructure Graduate - UK · Entry level | Cambridge, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495320732) |
-| **Jefferies** | Junior Algorithmic Developer, Analyst, London · Entry level | London, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435565608) |
-| **targetjobs UK** | Graduate Machine Learning Researcher · Entry level | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495356420) |
-| **algo1** | Graduate Machine Learning Engineer · Entry level | London Area, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495890174) |
-| **Information Tech Consultants** | Junior Machine Learning Engineer · Entry level | England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494205889) |
-| **Royal London** | Graduate - Enterprise Leadership Programme - Technology &amp; AI · Entry level | Alderley Edge, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495832446) |
-| **Royal London** | Graduate - Enterprise Leadership Programme - Technology &amp; AI · Entry level | Edinburgh, Scotland, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495819983) |
-| **Cisco** | Graduate Site Reliability Engineer · Entry level | London, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836674) |
-| **targetjobs UK** | Junior Cyber Security Engineer - Manchester · Entry level | Manchester, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495362022) |
-| **Safran.AI (ex Preligens)** | Junior Deep Learning Scientist (H/F) · Entry level | Paris, Île-De-France, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496001237) |
-| **PROXIAD** | Data Engineer GCP Junior (H/F) · Entry level | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495843083) |
-| **Instaffo** | (Junior) Full Stack Developer (m/w/d) · Entry level | Landshut, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470964425) |
-| **CHECK24** | (Junior) Full Stack Entwickler (m/w/d) Ferienwohnungen · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495836535) |
-| **Haystack** | Junior Software Engineer · Entry level | Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495034671) |
-| **PROCITEC GmbH** | Junior Software Engineer – DevOps &amp; C++ (m/w/d) · Entry level | Pforzheim, Baden-Württemberg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494211175) |
-| **Sinnkontor** | Junior Data Scientist (m/w/d) - Tegtmeier Internet Solutions GmbH · Entry level | Hamburg, Hamburg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494255048) |
-| **Sinnkontor** | Junior Machine Learning Engineer (m/w/d) - Tegtmeier Internet Solutions GmbH · Entry level | Hamburg, Hamburg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494242633) |
-| **Grainset Data** | Junior BI Developer · Entry level | Hamburg, Hamburg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495371669) |
-| **Grainset Data** | Junior BI Engineer · Entry level | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495363979) |
-| **Grainset Data** | Junior Data Engineer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495363980) |
-| **Grainset Data** | Junior Data Platform Engineer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495368632) |
-| **Grainset Data** | Associate Data Engineer · Entry level | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495386033) |
-| **BCG Platinion** | AI Associate (all genders) - BCG Platinion · Entry level | Berlin, Berlin, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4435556168) |
-| **The Ninth Seat** | Junior DevOps Specialist · Entry level | Munich, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495372704) |
-| **The Ninth Seat** | Junior Platform Engineer · Entry level | Munich, Bavaria, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495374068) |
-| **The Ninth Seat** | Junior Infrastructure Engineer · Entry level | Hamburg, Hamburg, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495372330) |
-| **Amadeus Fire** | Junior Information Security &amp; ISMS Specialist (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495832660) |
-| **Capgemini** | Junior Data Scientist - NL · Entry level | Utrecht, Utrecht, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495334015) |
-| **Capgemini** | Junior Data Engineer - NL · Entry level | Utrecht, Utrecht, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495326276) |
-| **Metyis** | Data Engineering Associate · Entry level | Amsterdam, North Holland, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452912336) |
-| **Accenture the Netherlands** | Junior/Medior Azure Cloud Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495354151) |
-| **Jobster** | Junior Pentester - Utrecht - Jobbird.com · Entry level | Utrecht, Utrecht, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495335027) |
-| **Jobster** | Junior Pentester - Utrecht - Jobbird.com · Entry level | Papekop, Utrecht, Netherlands | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495377232) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Ireland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495329665) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Madrid, Community Of Madrid, Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495327654) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495331652) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Barcelona, Catalonia, Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495345049) |
-| **Mática Partners** | Data Engineer Jr · Entry level | Spain | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493886157) |
-| **Teleflex** | (Junior) Production &amp; Supply Planner - Planning &amp; Analytics · Entry level | Bülach, Zurich, Switzerland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470969807) |
-| **Qualtrics** | Software Engineer I · Entry level | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495845177) |
-| **GlobalLogic** | \[PS\] Associate/Junior Ignition Developer IRC309424 · Entry level | Cracow, Małopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495308885) |
-| **JPMorganChase** | Intelligent Automation &amp; Analytics Associate (GenAI, Python/SQL) · Entry level | Warsaw, Mazowieckie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4425970350) |
-| **Procter &amp; Gamble** | Analytics Engineer Trainee · Entry level | Warsaw, Mazowieckie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494202655) |
-| **Sii Poland** | Junior Data Engineer (f/m/x) · Entry level | Poznań, Wielkopolskie, Poland | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493896775) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495336339) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Lisboa, Lisbon, Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495325681) |
-| **TensorOps** | Junior Data Scientist · Entry level | Portugal | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495831575) |
-| **Visa** | Data Science Graduate · Entry level | Stockholm, Stockholm County, Sweden | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495850112) |
-| **agap2 Italia** | Junior Full Stack Developer Python · Entry level | Milan, Lombardy, Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494217257) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Turin, Piedmont, Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495325684) |
-| **Bending Spoons** | Graduate software engineer · Entry level | Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495326722) |
-| **Miroglio Group** | Junior Data &amp; AI Engineer · Entry level | Alba, Piedmont, Italy | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480192232) |
-| **New York University Abu Dhabi** | Junior Research Scientist in the Division of Science (Computer Science) - Dr. Sarah Nadi · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486756833) |
-| **StatusNeo** | Junior Backend Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495086133) |
-| **StatusNeo** | Junior Mobile App Developer · Entry level | India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495068837) |
-| **Teleradiology Solutions** | Junior AI Engineer – Applied AI (Non-Clinical) · Entry level | Bengaluru, Karnataka, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493898159) |
-| **PwC Acceleration Center India** | TOT - Power BI Associate · Entry level | Bengaluru East, Karnataka, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494212372) |
-| **PwC Acceleration Center India** | Snowflake+Databricks+AI - Associate 2 · Entry level | Gurugram, Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477096818) |
-| **BlackRock** | Java &amp; Snowflake Engineer, Aladdin Data, Associate · Entry level | Gurgaon, Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496025330) |
-| **Fujitsu** | Associate Technical Consultant (SAP BTP &amp; AI with SAP Joule) · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487760207) |
-| **Spydra** | Azure DevOps Engineer (Terraform + Kubernetes) – JR 1505760 · Entry level | Hyderabad, Telangana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493870807) |
-| **Intel** | Graduate Talent (Software Enabling Engineer) · Entry level | Taman Pulau Pinang, Penang, Malaysia | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495026700) |
+| **Conscious Engines** | Junior Research Engineer - Computer Vision &amp; OCR · Entry level | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499236357) |
+| **Turium Ai** | Graduate LLM Engineer (IIT Graduates) · Entry level | Hyderabad, Telangana, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498413515) |
+| **YASH Technologies** | Associate Consultant - SCM AI Job · Entry level | Pune Division, Maharashtra, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498411281) |
+| **YASH Technologies Middle East** | Associate Consultant - SCM AI Job · Entry level | Pune Division, Maharashtra, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496464625) |
+| **Strategy** | AI Engineer I · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498491196) |
+| **Elephant in the Boardroom** | Jr Azure DevOps Engineer (Azure &amp; Cybersecurity) · Entry level | Chennai, Tamil Nadu, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498072777) |
+| **MetLife** | Jr. DevOps Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499237761) |
+| **Bayer** | Junior OT Infrastructure &amp; Tools Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499297034) |
+| **7-Eleven Global Solution Center – India** | Platform Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496440197) |
+| **eSec Forte® Technologies** | SOC Trainee · Entry level | Gurugram, Haryana, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498098180) |
+| **ZS** | Decision Analytics Associate · Entry level | Minato, Tokyo, Japan | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496456264) |
+| **Bank Negara Malaysia** | Associate Risk Analyst/Risk Analyst, Operational Risk Unit \| Technology &amp; Cyber Supervision · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498063852) |
+| **Mizuho** | Analyst / Junior System Developer, System Development Team, Application Delivery &amp; Development Section · Entry level | Kowloon, Hong Kong | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498055182) |
+| **Lalamove** | Research Associate / Statistician (Operational Risk Focused) · Entry level | Hong Kong, Hong Kong | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456463990) |
+| **targetjobs UK** | Technical Graduate - Technology Engineer - Software, Cloud &amp; Infrastructure 2027 · Entry level | Penzance, England, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497781937) |
+| **Hunter Bond** | Software Engineer (2-4 years exp Computer Science grad) Quant Trading : C++, Python, C#, Rust, KDB+ : £100k · Entry level | London Area, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496135366) |
+| **SmileAI** | (Entry Level) AI Automation Engineer · Entry level | United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498919241) |
+| **Women in Tech** | Technical Graduate - Cloud Engineer - Belfast - January 2027 start date · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497561564) |
+| **targetjobs UK** | Undergraduate - Data &amp; AI Governance · Entry level | Bracknell, England, United Kingdom | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497763877) |
+| **Hyra** | Junior Software Engineer · Entry level | Saxony, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498960810) |
+| **FERCHAU** | (Junior) Embedded Software Entwickler (m/w/d) · Entry level | Heilbronn, Baden-Württemberg, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438570798) |
+| **Wavestone** | Junior Consultant Financial Services &amp; AI Transformations (all genders) · Entry level | Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487457731) |
+| **Lane One** | AI Associate - Voice-Agents (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496185653) |
+| **IQVIA** | Associate Software Engineer (.NET) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487317784) |
+| **Thales** | Junior SOC Analyst · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498914749) |
+| **Tieto** | Junior/Regular C Software Engineer, L1 -Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4430464637) |
+| **IRIUM Portugal** | Java Back End - Junior · Entry level | Lisbon, Lisbon, Portugal | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498975149) |
+| **Ericsson** | Software Technical Driver \| Early Career Program · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497552383) |
+| **TurinTech SpA** | Junior Embedded Software Engineer - Aerospace &amp; Defence · Entry level | Rome, Latium, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490748819) |
+| **Teoresi Group** | Junior Software Embedded Engineer · Entry level | Bergamo, Lombardy, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493867948) |
+| **Randstad Digital Italia** | Junior Mobile Developer · Entry level | Latium, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4493879465) |
+| **WPP Media** | Associate, Digital Planning &amp; Analytics · Entry level | Milan, Lombardy, Italy | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496134681) |
+| **NOK Human Capital** | Junior Oracle EBS Developer · Entry level | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498971029) |
+| **MedTourEasy Abu Dhabi** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497754477) |
+| **Points Information Technology** | Junior IT Security Specialist · Entry level | Riyadh, Saudi Arabia | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496406164) |
+| **Brudite Private Limited** | Associate Software Engineer · Entry level | Jaipur, Rajasthan, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496401695) |
+| **Duck Creek Technologies** | Devops Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464209096) |
+| **Duck Creek Technologies** | Devops Engineer I · Entry level | Mumbai Metropolitan Region, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464205190) |
+| **CITIC Securities International** | Associate, Quant Developer, Delta One, Equity Derivatives · Entry level | Hong Kong, Hong Kong | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497794115) |
+| **CITIC Securities International** | Associate, Quant Developer, Equity Derivatives · Entry level | Hong Kong, Hong Kong | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497744132) |
+| **Gravitas Recruitment Group (Global) Ltd** | Junior Software Engineer · Entry level | England Metropolitan Area, Kingston Upon Hull, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496104967) |
+| **Free-Work UK** | Junior Software Developer with C# C++ Java or Delphi · Entry level | London, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498509782) |
+| **Women in Tech** | Technical Graduate - Geospatial Software Engineer - Bristol - 2027 · Entry level | Bristol, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497558679) |
+| **targetjobs UK** | Graduate Software Engineering Programme 2027 · Entry level | Brighton, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498890964) |
+| **Boeing** | Simulation Software Engineer (Entry level) · Entry level | Crawley, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497706972) |
+| **SoCode Recruitment** | Graduate AI Research Engineer · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497512478) |
+| **Candour** | Junior Software Engineer · Entry level | Bradford, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498549123) |
+| **Hawksworth** | Engineer (Snr Associate level) - .NET, C#, Azure, AI - London (Hybrid) - £50k - £62k + Bonus + 21% pension + package · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497521981) |
+| **targetjobs UK** | SAP Graduate Technology Consultant Programme September 2027 · Entry level | Brighton, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497520789) |
+| **PwC UK** | Contract Data &amp; Analytics – Associate · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497559651) |
+| **Morgan Stanley** | Automation Engineer - Data Engineering - Associate · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463832385) |
+| **Jumpstart** | AI &amp; Automation Associate at VC backed AI Consultancy startup (£45-55k) · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498512647) |
+| **Rolls-Royce** | Associate Cloud Security Engineer · Entry level | Derby, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498574159) |
+| **CyPro** | Graduate SOC Analyst · Entry level | London Area, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496150395) |
+| **Archer** | Global Cybersecurity Education and Awareness Associate · Entry level | Bournemouth, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498882321) |
+| **Proactive.IT Appointments Ltd.** | Junior Cyber Security Analyst · Entry level | Aylesbury, England, United Kingdom | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498534057) |
+| **Sia** | Junior Software Engineer · Entry level | Paris, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498513538) |
+| **TotalEnergies** | Développeur Back-End Python Débutant – H/F · Entry level | Palaiseau, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498569589) |
+| **Free-Work** | Développeur PL/SQL Junior - Solutions Innovantes pour le BTP · Entry level | Biguglia, Corsica, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497719326) |
+| **NAVER LABS Europe** | Junior Research Scientist - Embodied Reasoning F/M · Entry level | Meylan, Auvergne-Rhône-Alpes, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4431693850) |
+| **Deloitte** | Junior – Analyste Cybersécurité &amp; Gestion des Risques F/H · Entry level | La Défense, Île-De-France, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497585333) |
+| **MICHELIN Connected Fleet** | Administrateur Réseau et Sécurité Junior (H/F) · Entry level | Val-De-Reuil, Normandy, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497538514) |
+| **Green Method Technologies** | Cyber Security Analyst - Junior - greenmethod · Entry level | Job, Auvergne-Rhône-Alpes, France | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497710213) |
+| **Inwerk GmbH** | (Junior) Softwareentwickler (m/w/d) – Webshop &amp; KI-gestützte Entwicklung · Entry level | Meerbusch, North Rhine-Westphalia, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495781912) |
+| **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Dresden, Saxony, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451698526) |
+| **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4324865716) |
+| **DZ BANK AG** | Junior Data Analyst - Datenqualität &amp; KI im Risikocontrolling m/w/d · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498512857) |
+| **mindsquare AG** | Trainee IT Consultant KI / AI (m/w/d) · Entry level | Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497529698) |
+| **UL CyberPark** | Junior iOS Developer · Entry level | Erp, North Brabant, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497736984) |
+| **Rabobank** | Junior DevOps Engineer AI Platform – Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498560359) |
+| **Jobster** | Vacature: Junior Pentester - Utrecht - Jobbird.com · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497504165) |
+| **Northern Trust** | Cyber Risk Associate · Entry level | Limerick, County Limerick, Ireland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495788722) |
+| **Evolve** | Junior Security Analyst · Entry level | Spain | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498519827) |
+| **Sonova Group** | Trainee - Software Development for Automated Charger Testing (m/f/d) · Entry level | Stäfa, Zurich, Switzerland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498537579) |
+| **Swiss Post Cybersecurity** | Junior Network &amp; Security Engineer · Entry level | Aarau, Aargau, Switzerland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497528403) |
 
-[← Home](../../README.md)   ·   [Download search](../../offerlake.html?raw=true)   ·   [Previous](entry-level-36.md)   ·   37 / 37
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-36.md)   ·   37 / 41   ·   [Next](entry-level-38.md)

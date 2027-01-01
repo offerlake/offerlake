@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#061524">
+<meta name="theme-color" content="#101010">
 <meta name="description" content="Find internships, PFE projects and entry-level jobs across the world. Filter by country, field and experience, then apply at the source.">
 <meta property="og:image" content="https://offerlake.github.io/offerlake/assets/brand/social-preview.png">
 <title>Offerlake · Internships and first jobs</title>
@@ -22,14 +22,15 @@
 <header>
 <div class="container">
 <nav>
-<a class="logo" href="./"><img src="assets/brand/offerlake-icon.svg" width="40" height="40" alt="">offerlake</a>
+<a class="logo" href="./"><img src="assets/brand/offerlake-light.svg" width="158" height="45" alt="Offerlake"></a>
 <button id="saved" aria-pressed="false"><svg><use href="#bookmark"/></svg>Saved <span id="savedCount">0</span></button>
+<button id="applied" aria-pressed="false">Applied <span id="appliedCount">0</span></button>
 <button id="toggle" aria-label="Switch color theme"><svg><use href="#theme"/></svg></button>
 <a class="github" href="https://github.com/offerlake/offerlake">GitHub <svg><use href="#arrow"/></svg></a>
 </nav>
 <div class="intro">
-<p>INTERNSHIPS &amp; ENTRY-LEVEL JOBS</p>
-<h1>Find your first role<span>.</span></h1>
+<p>INTERNSHIPS &nbsp; / &nbsp; PFE &nbsp; / &nbsp; ENTRY LEVEL</p>
+<h1>Find your <em>first role.</em></h1>
 <div id="status" role="status">Loading opportunities…</div>
 </div>
 </div>
@@ -43,30 +44,44 @@
 <button id="reset">Reset</button>
 </div>
 <div class="filters">
-<button data-filter="country" data-value="Tunisia">🇹🇳 Tunisia</button>
+<button data-filter="country" data-value="Tunisia">Tunisia</button>
 <button data-filter="pfe" data-value="1">PFE &amp; thesis</button>
-<button data-filter="level" data-value="Internship">Internships</button>
-<button data-filter="level" data-value="Entry level">Entry level</button>
+<button data-filter="direct" data-value="1">Employer links</button>
+<button data-filter="closing" data-value="1">Closing soon</button>
 <select id="level" aria-label="Opportunity type"><option value="">All levels</option></select>
 <select id="mode" aria-label="Work mode"><option value="">Workplace</option></select>
 <select id="age" aria-label="Date added"><option value="">Any date</option><option value="1">Added today</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option></select>
 </div>
+<div id="refine">
+<button id="more" aria-expanded="false" aria-controls="advanced">More filters +</button>
+<button id="share">Copy search link</button>
+<a href="https://github.com/offerlake/offerlake/blob/main/jobs/coverage.md">How we check roles ↗</a>
+</div>
+<div id="advanced" hidden>
+<label>Source<select id="source"><option value="">Any source</option></select></label>
+<label>Last seen<select id="recent"><option value="">Any time</option><option value="3">Past 3 days</option><option value="7">Past 7 days</option></select></label>
+<label>Company<input type="search" id="company" placeholder="Company name"></label>
+<label><input type="checkbox" id="hideApplied"> Hide applied roles</label>
+</div>
+<div id="notice" role="status"></div>
+<div id="tracker" hidden><span>Application history stays in this browser. Export includes past listings.</span><button id="export">Export CSV ↓</button></div>
 </section>
 <section aria-label="Listings">
-<div class="toolbar"><h2 id="count" aria-live="polite">Opportunities</h2><select id="sort" aria-label="Sort listings"><option value="">Newest first</option><option value="company">Company A–Z</option><option value="direct">Employer links first</option></select></div>
+<div class="toolbar"><h2 id="count" aria-live="polite">Opportunities</h2><select id="sort" aria-label="Sort listings"><option value="">Recently added</option><option value="company">Company A–Z</option><option value="direct">Employer links first</option><option value="deadline">Deadline first</option></select></div>
 <div id="jobs"></div>
 <div id="pages"></div>
 </section>
 </main>
-<footer class="container">Every offer, one lake. <span>Dates show when we found a role. Check availability and eligibility with the employer.</span></footer>
+<footer class="container">Every offer, one lake. <span>Your bookmarks and applications stay in this browser. Confirm eligibility and availability with the employer.</span></footer>
 <template id="listing">
 <article>
 <div class="initial" aria-hidden="true"></div>
 <div class="info"><div class="meta"><strong></strong><span class="when"></span></div>
 <h3><a target="_blank" rel="noopener noreferrer"></a></h3>
 <div class="tags"><span class="location"><svg><use href="#pin"/></svg><span></span></span></div>
+<div class="facts"><span></span><a class="report" target="_blank" rel="noopener noreferrer">Report</a></div>
 </div>
-<div class="actions"><button class="save"><svg><use href="#bookmark"/></svg></button><a class="apply" target="_blank" rel="noopener noreferrer">Apply <svg><use href="#arrow"/></svg></a></div>
+<div class="actions"><button class="track">Mark applied</button><button class="save"><svg><use href="#bookmark"/></svg></button><a class="apply" target="_blank" rel="noopener noreferrer">Apply <svg><use href="#arrow"/></svg></a></div>
 </article>
 </template>
 </body></html>
