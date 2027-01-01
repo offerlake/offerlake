@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-33.md)   ·   34 / 41   ·   [Next](entry-level-35.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **JobSPhere** | Junior Data Scientist · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499707580) |
+| **JobSPhere** | Junior Machine Learning Engineer · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500850432) |
+| **Amazon** | Data Engineer I, SPIV Data Engineering · Entry level | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487761167) |
 | **Mobility Global** | Associate Data Engineer · Entry level | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498770274) |
 | **PwC Acceleration Center India** | Databricks+Azure AI - Associate · Entry level | Andhra Pradesh, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498779038) |
 | **Kitron Group** | Trainee – Computer Vision Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498357293) |
@@ -78,8 +81,5 @@
 | **Protiviti Italia** | Junior Cybersecurity Consultant · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497979899) |
 | **Randstad Digital Italia** | Operatore NOC/SOC Junior (M/F/NB) · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940473) |
 | **Forterro** | Junior Software Engineer (.net) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500413617) |
-| **QuantumBlack, AI by McKinsey** | Software Engineer I - QuantumBlack · Entry level | Cairo, Cairo, Egypt | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500041138) |
-| **QuantumBlack, AI by McKinsey** | Data Scientist I - QuantumBlack · Entry level | Cairo, Cairo, Egypt | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500042118) |
-| **Jendamark Automation** | Graduate in Training: Software Developer · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500230954) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-33.md)   ·   34 / 41   ·   [Next](entry-level-35.md)

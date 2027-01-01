@@ -1,11 +1,15 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-12.md)   ·   13 / 41   ·   [Next](entry-level-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | Sales Trainee · Entry level | Weston, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166025851) |
+| **Red Bull** | Sales Trainee · Entry level | Worcester, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165837870) |
+| **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
+| **Red Bull** | Sales Trainee · Entry level | Scarborough, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165768908) |
 | **Red Bull** | Sales Trainee · Entry level | Dallas, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165342589) |
 | **Red Bull** | Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165096839) |
 | **Red Bull** | Sales Trainee - Contract · Entry level | Vancouver, BC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000164889243) |
@@ -77,9 +81,5 @@
 | **Canonical** | Junior Product Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6980706) |
 | **Canonical** | Junior Project Manager · Entry level | Home Based - Americas; Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5861481) |
 | **Canonical** | Junior Ubuntu Software Engineer · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6707669) |
-| **Canonical** | Software Engineer - Python - Cloud - graduate level · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/3257589) |
-| **Canonical** | Ubuntu Sales Engineer (Entry-Level) · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5643282) |
-| **HelloFresh** | Junior Analytics Engineer · Entry level | Manila, Manila, Philippines | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8413409?gh_jid=8413409) |
-| **HelloFresh** | Junior Facility Employee (f/m/x) · Entry level | Bleiswijk, South Holland, Netherlands | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8128063?gh_jid=8128063) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-12.md)   ·   13 / 41   ·   [Next](entry-level-14.md)

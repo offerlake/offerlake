@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-90.md)   ·   91 / 109   ·   [Next](all-92.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MilegiJob.com** | Software Developer – Intern · Internship | Gurgaon, Haryana, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500455664) |
+| **Azentrix** | Full Stack Engineer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500851927) |
+| **Dexterz Technology** | Full Stack Web Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500692338) |
+| **Jobs4PanIndia** | Back End Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500670939) |
 | **MilegiJob.com** | Full Stack Developer Intern · Internship | Pune Division, Maharashtra, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500460566) |
 | **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer Associate · Entry level | Noida, Uttar Pradesh, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499726236) |
 | **Simpro Business Solutions Private Limited** | Junior Software Engineer · Entry level | Cuttack, Odisha, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499675919) |
@@ -77,9 +81,5 @@
 | **foodpanda** | Intern, QC Analytics · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498376116) |
 | **iMotorbike** | AI Automation Intern · Internship | Shah Alam, Selangor, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498723005) |
 | **Nokia** | Technical Support &amp; Tools Engineering Intern (Fixed Networks) · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498714721) |
-| **Prudential BSN Takaful Berhad** | PBTB \| Intern IT Security · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498703909) |
-| **Johnson Electric** | Intern - Data Engineer · Internship | Hong Kong, Hong Kong | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498338888) |
-| **Goldman Sachs** | Global Banking &amp; Markets, Securities Lending Software Engineer, Analyst/ Associate, Hong Kong · Entry level | Hong Kong | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499649406) |
-| **LegacyX UK** | Software Developer Intern (6-Month Internship) · Internship | London Area, United Kingdom | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500259325) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-90.md)   ·   91 / 109   ·   [Next](all-92.md)

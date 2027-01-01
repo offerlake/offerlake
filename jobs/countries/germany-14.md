@@ -1,11 +1,15 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-13.md)   ·   14 / 14
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Wavestone** | Junior Consultant Financial Services &amp; AI Transformations (all genders) · Entry level | Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487457731) |
+| **Lane One** | AI Associate - Voice-Agents (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496185653) |
+| **Bosch** | Praktikum Softwareentwicklung im Projektmanagement-Umfeld · Internship | Reutlingen, Baden-Württemberg, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497524252) |
+| **Mercedes-Benz AG** | Praktikant\*in Softwareentwicklung zur CAD-basierten Fahrzeugabsicherung · Internship | Sindelfingen, Baden-Württemberg, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498906016) |
 | **Infineon Technologies** | Internship – AI-Assisted Collaborative Workflows (f/m/div) · Internship | Dresden, Saxony, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498874971) |
 | **Mercedes-Benz AG** | Praktikant\*in Charging, Software-Updates und Testing an zukünftigen Elektrofahrzeugen · Internship | Sindelfingen, Baden-Württemberg, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496150492) |
 | **Inwerk GmbH** | (Junior) Softwareentwickler (m/w/d) – Webshop &amp; KI-gestützte Entwicklung · Entry level | Meerbusch, North Rhine-Westphalia, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495781912) |

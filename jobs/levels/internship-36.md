@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-35.md)   ·   36 / 63   ·   [Next](internship-37.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | Software Development and Integration Engineer (Intern) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461105646) |
 | **Tencent** | Backend Engineer Intern · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475594041) |
 | **EY** | Intern - Technology Consulting, AI &amp; Cybersecurity (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503629680) |
 | **Tencent** | WeChat - Data Science Intern (Summer 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503650759) |
@@ -80,6 +81,5 @@
 | **QIMA** | AI Engineer - Internship (F/M) · Internship | Hong Kong, Hong Kong | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495800845) |
 | **Flok Health** | Software Engineering Summer Internship · Internship | Cambridge, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502509710) |
 | **targetjobs UK** | Software Engineering Internship (Summer 2027) · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503337174) |
-| **Aggreko** | Software Engineering Intern- Summer 2027 · Internship | Glasgow, Scotland, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504188062) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-35.md)   ·   36 / 63   ·   [Next](internship-37.md)

@@ -1,6 +1,6 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 109   ·   [Next](all-2.md)
 

@@ -1,11 +1,13 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-22.md)   ·   23 / 63   ·   [Next](internship-24.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **KOSTAL Group** | Abschlussarbeit mit vorgeschaltetem Praktikum im Bereich "Entwicklung smarter Konzepte für Montage- und Prüfanlagen" · PFE | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167102599) |
+| **KOSTAL Group** | Practicante de Nuevos Proyectos Logisticos · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167033199) |
 | **KOSTAL Group** | Estagiário em Qualidade de Fornecedores · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165243564) |
 | **KOSTAL Group** | Estagiário de Logística · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165116259) |
 | **KOSTAL Group** | Finance Trainee (Accounts Receivable) · Internship | Budapest, Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000164772155) |
@@ -79,7 +81,5 @@
 | **Veolia** | Estágio em FP&amp;A · Internship | São Paulo, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167426179) |
 | **Veolia** | Stagiaire - ingénieur méthodes (H/F) · Internship | Le Mans, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167403242) |
 | **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
-| **Mistral AI** | Applied Scientist (Internship), EMEA · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) |
-| **Parloa** | Founder's Associate Intern · Internship | Berlin | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/parloa/fbf471a9-8c89-4db0-a531-c6ac94ec82aa) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-22.md)   ·   23 / 63   ·   [Next](internship-24.md)

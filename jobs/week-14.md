@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-13.md)   ·   14 / 50   ·   [Next](week-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4370329661) |
+| **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
+| **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
+| **iDWTeam** | JUNIOR AI ENGINEERS · Entry level | Thiruvananthapuram, Kerala, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507018260) |
+| **GE Vernova** | Intern · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505515023) |
+| **Infosys** | EDA Data Replication Platform (Junior Level) · Entry level | Hyderabad, Telangana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505814550) |
+| **KPMG Singapore** | Tax - Tax Reimagined \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456370077) |
 | **Applied Materials South East Asia** | College Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484374905) |
 | **Lam Research** | Engineering Intern 1 · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576492) |
 | **Micron Technology** | Intern - RDA (Real-Time Defect Analysis) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463291845) |
@@ -74,12 +81,5 @@
 | **Ecolab** | Supply Planning Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490366835) |
 | **Empowering Knowledge Automotive S.L.U** | Ingeniero/a Junior - Automoción · Entry level | Martorell, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009841) |
 | **Mondelēz International** | Taste The Future Engineering &amp; Operations Leadership Graduate Program – Viana, Spain – September 2026 · Graduate program | Viana, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420289610) |
-| **Iddtek - Talento al Servicio de la Industria** | Ingeniero/a de Mantenimiento Junior · Entry level | Barakaldo, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502023052) |
-| **Serveo** | Ingeniera/o de Mantenimiento Junior - Madrid · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505881126) |
-| **Amazon** | Graduate Engineering Manager · Entry level | Figueres, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506835876) |
-| **Henkel** | Intern Maintenance Aero · Internship | Montornès Del Vallès, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506840248) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 INTERNSHIP PROJECTS ASSEMBY LINE A400M RETRO · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488902495) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 Eurodrone Process Engineer Intern · Internship | Seville, Andalusia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488596843) |
-| **Valeo** | Prácticas Ingeniero/a de Métodos · Internship | Zaragoza, Aragon, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4179101139) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-13.md)   ·   14 / 50   ·   [Next](week-15.md)

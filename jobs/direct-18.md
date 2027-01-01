@@ -6,6 +6,8 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Palantir** | Forward Deployed Software Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) |
+| **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Warp Speed · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) |
 | **Palantir** | Information Security Engineer, Internship · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
@@ -79,7 +81,5 @@
 | **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
 | **Sierra** | APX (New Grad 2027) · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015) |
 | **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
-| **Sierra** | Software Engineer, Agent (New Grad 2027) · Entry level | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) |
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-17.md)   ·   18 / 25   ·   [Next](direct-19.md)

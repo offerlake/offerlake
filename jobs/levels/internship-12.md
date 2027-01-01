@@ -1,11 +1,14 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-11.md)   ·   12 / 63   ·   [Next](internship-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Atos** | Ingénieur IA &amp; DevSecOps - Stage - F/H · Internship | Strasbourg, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473148473) |
+| **BNP Paribas Real Estate** | Stagiaire en cybersécurité (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000221) |
+| **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461575934) |
 | **Thales** | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474726926) |
 | **Wavestone** | Stage de fin d'études - Consultant·e Cybersécurité - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4413152121) |
@@ -78,8 +81,5 @@
 | **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
 | **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-11.md)   ·   12 / 63   ·   [Next](internship-13.md)

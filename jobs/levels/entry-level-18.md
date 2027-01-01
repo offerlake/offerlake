@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-17.md)   ·   18 / 41   ·   [Next](entry-level-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **The HEINEKEN Company** | Business Intelligence Trainee Off Trade · Entry level | Sesto San Giovanni, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481107021) |
+| **PwC Italy** | M&amp;A Deal Analytics Associate \| Transaction Services - Milano \[ADV\] · Entry level | Milan, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472766861) |
+| **TRIGO** | AI Automation Engineer Junior (H/F) · Entry level | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504229426) |
 | **LexisNexis** | Junior Software Engineer · Entry level | Western Cape, South Africa | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505231019) |
 | **RELX** | Junior Software Engineer · Entry level | Western Cape, South Africa | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505218470) |
 | **Property Finder** | Associate, Commercial Analytics · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444436089) |
@@ -78,8 +81,5 @@
 | **Airswift** | Junior Quantitative Data Analyst · Entry level | Brussels, Brussels Region, Belgium | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505967788) |
 | **GlobalLogic** | Junior C++ Engineer IRC308400 · Entry level | Cracow, Małopolskie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488382694) |
 | **AkzoNobel** | Junior Reports Developer · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504925108) |
-| **Adentis Portugal** | Junior .NET Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504973921) |
-| **Adentis Portugal** | Junior Java Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504991207) |
-| **KWAN** | Junior Software Engineer · Entry level | Porto, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503815766) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-17.md)   ·   18 / 41   ·   [Next](entry-level-19.md)

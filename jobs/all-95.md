@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-94.md)   ·   95 / 109   ·   [Next](all-96.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | 2027 Software Engineering Graduate · Entry level | Crawley, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475538193) |
+| **Women in Tech** | Junior Software Developer - Ministry of Defence - EO · Entry level | Hereford, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499861529) |
+| **RSK Group** | Graduate Power Platform Developer · Entry level | Manchester, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498634179) |
+| **Thales** | 2027 Software Engineering Graduate · Entry level | Stockport, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475529623) |
 | **Plus One Recruitment** | Junior/ Web Developer- WordPress · Entry level | Banbury, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498674773) |
 | **Manchester Digital** | Junior Software Developer - Ministry of Defence - EO · Entry level | Manchester, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498674712) |
 | **BlackRock** | 2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London · Internship | London, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468685606) |
@@ -77,9 +81,5 @@
 | **Haystack People** | Junior/Medior AI .NET Developer · Entry level | North Holland, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497412752) |
 | **Momentum** | AI Engineer Junior · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499841905) |
 | **SYMSON** | Data Science Intern (Master's thesis) · PFE | Rotterdam, South Holland, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496481363) |
-| **Genmab** | Intern, Discovery Data Science (Project: Spatial Transcriptomics for Antibody Based Drug Discovery and Development in Solid Tumors) · Internship | Utrecht, Utrecht, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498613855) |
-| **TECHLETES** | Scriptie-stage Data &amp; AI · Internship | Hoofddorp, North Holland, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499872788) |
-| **ASML** | Data Analyst &amp; Business Intelligence – Early Career Position · Entry level | Veldhoven, North Brabant, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499466867) |
-| **EX Epic Inc.** | Automation &amp; Process Data Engineering Internship – Las Palmas de Gran Canaria, Spain · Internship | Amsterdam Area, Netherlands | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499809076) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-94.md)   ·   95 / 109   ·   [Next](all-96.md)

@@ -1,11 +1,14 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-9.md)   ·   10 / 63   ·   [Next](internship-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **The British College of Gavà** | Social Media Internship · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429797040) |
+| **AXA** | HR &amp; Communication Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492063154) |
+| **Four Seasons** | Communication Intern (PBX) - Four Seasons Resort Mallorca at Formentor (2027) · Internship | Baleares, Balearic Islands, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499459919) |
 | **dentsu** | Programa de prácticas - Boost Camp Dentsu Media · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489019636) |
 | **Axpo Group** | Digital transformation PMO Intern(f/m/d) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465036006) |
 | **Nestlé** | UX Design Intern · Internship | Orbe, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506639561) |
@@ -78,8 +81,5 @@
 | **Jumeirah** | Intern - F&amp;B Service - Jumeirah Al Qasr · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505005419) |
 | **GUEST READY** | Operations Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506351986) |
 | **Odoo** | Tech Sales Interns · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504771302) |
-| **EDITION** | Front Desk Intern - The Abu Dhabi EDITION · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505801400) |
-| **noon** | Sales Intern - Noon Food, Dine Out · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506812494) |
-| **Dal دال** | Business Development Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506641702) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-9.md)   ·   10 / 63   ·   [Next](internship-11.md)

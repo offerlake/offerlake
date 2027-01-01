@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-32.md)   ·   33 / 63   ·   [Next](internship-34.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | STAGE - Ingénieur Développement Logiciel &amp; IA appliqué Gestion de flotte de Drones - F/H · Internship | Gennevilliers, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504856684) |
 | **BPCE Solutions informatiques** | STAGE - Développeur logiciel (F/H) - Dijon · Internship | Dijon, Bourgogne-Franche-Comté, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503132777) |
 | **MBDA** | Stage Logiciel : Développement application Web F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472084574) |
 | **Dashdoc** | End of studies Software Engineer Intern - Shippers Team - Paris · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504057608) |
@@ -80,6 +81,5 @@
 | **Telefónica** | Agentic AI Engineering Internship 1 · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504080040) |
 | **Capgemini** | Prácticas Desarrollo Software 1º FP 1 · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504843502) |
 | **Capgemini** | Prácticas Desarrollo Software 2º FP · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505113512) |
-| **Technip Energies** | Becario Data Analyst · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503160985) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-32.md)   ·   33 / 63   ·   [Next](internship-34.md)

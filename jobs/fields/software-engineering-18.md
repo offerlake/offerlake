@@ -1,12 +1,11 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-17.md)   ·   18 / 25   ·   [Next](software-engineering-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Sogeti** | Développeuse / Développeur Fullstack .Net - Stage · Internship | Nancy, Grand Est, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4458134081) |
 | **Thales** | STAGE - Analyse d’algorithmes de traitement d’images et portage sur cible informatique - F/H · Internship | Élancourt, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485222506) |
 | **Thales** | STAGE - Ingénieur développement d'outils d'intégration - F/H · Internship | Brest, Brittany, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492984436) |
 | **C24 Bank GmbH** | (Junior) Mobile App Developer (m/w/d) iOS · Entry level | Frankfurt, Hesse, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499505895) |
@@ -81,5 +80,6 @@
 | **Ericsson** | Junior Developer - Packet Core · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500189075) |
 | **PwC Italy** | Full Stack Developer - Associate · Entry level | Milan, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501517150) |
 | **NHOA Energy** | Junior Software &amp; SCADA Developer · Entry level | Cosio Valtellino, Lombardy, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500115713) |
+| **Randstad Inhouse** | Ingegnere Informatico Junior · Entry level | Turin, Piedmont, Italy | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170060) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-17.md)   ·   18 / 25   ·   [Next](software-engineering-19.md)

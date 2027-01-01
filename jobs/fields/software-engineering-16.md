@@ -1,12 +1,11 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-15.md)   ·   16 / 25   ·   [Next](software-engineering-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Quell** | Graduate R&amp;D Software Engineer · Entry level | Cambridge, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4449868298) |
 | **Concurrent** | Graduate Embedded Software Engineer · Entry level | Theale, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503065747) |
 | **Manchester University NHS Foundation Trust** | Junior RPA Developer · Entry level | Manchester, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503088618) |
 | **Samsara** | Software Engineering Internship - London · Internship | Colchester, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503071215) |
@@ -81,5 +80,6 @@
 | **FFR - Fédération Française de Rugby** | Stage 6 mois - Assistant data et développement des territoires (H/F) · Internship | Marcoussis, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501947906) |
 | **Bosch** | Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250830) |
 | **Bosch** | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML &amp; Python · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501249801) |
+| **Porsche AG** | Praktikum Motorsport Software &amp; Applikation · Internship | Weissach, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499974288) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-15.md)   ·   16 / 25   ·   [Next](software-engineering-17.md)

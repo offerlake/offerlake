@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-88.md)   ·   89 / 109   ·   [Next](all-90.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Thales** | 2027 Software Engineering Graduate · Entry level | Templecombe, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475533442) |
+| **LSEG** | Engineering Graduate Programme (Edinburgh) · Graduate program | Edinburgh, Scotland, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499717742) |
+| **Free-Work UK** | Junior Mobile Developer · Entry level | City Of Westminster, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498354406) |
+| **targetjobs UK** | Summer 2027 Java Developer Internship · Internship | London Area, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499660093) |
 | **Seagate Technology** | Equipment Control &amp; Data Analytics Intern · Internship | Londonderry, Northern Ireland, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498755961) |
 | **targetjobs UK** | Data Science Graduate · Entry level | London Area, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499701354) |
 | **targetjobs UK** | Machine Learning Graduate · Entry level | Peterborough, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499711150) |
@@ -77,9 +81,5 @@
 | **ALEX &amp; GROSS GmbH** | Junior Consultant - AI Solutions (m/w/d) für CENTO AI · Entry level | Mannheim, Baden-Württemberg, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499726230) |
 | **Bliro** | Internship - AI GTM (m/f/d) · Internship | Munich, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498749001) |
 | **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung · PFE | Dortmund, NRW, Germany | 2026-12-10 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
-| **Haystack** | Junior DevOps Engineer · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500629795) |
-| **The Ninth Seat** | Junior DevOps Engineer · Entry level | Frankfurt, Hesse, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498396399) |
-| **Haystack** | Junior Cloud Engineer · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500643686) |
-| **Munich Re** | Intern Cyber Continuous Monitoring - Predictive Cyber Platform (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500867039) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-88.md)   ·   89 / 109   ·   [Next](all-90.md)

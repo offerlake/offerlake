@@ -1,11 +1,15 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-5.md)   ·   6 / 41   ·   [Next](entry-level-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **InnoWave** | Junior SOC Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505827134) |
+| **act digital** | Junior Data Loss Prevention Analyst · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816102) |
+| **Väderstad AB** | Väderstad Junior Engineering Team · Entry level | Väderstad, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486062713) |
+| **Uppsala universitet (Uppsala University)** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566393) |
 | **Uppsala University** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506692409) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498576846) |
 | **SEB** | SEB Tech Trainee Programme 2027-28: AI Engineer with passion of AIOps \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491290920) |
@@ -77,9 +81,5 @@
 | **Selvita** | Junior Computerized Systems Validation Specialist (m/f/d)/ Młodszy Specjalista ds. Walidacji Systemów Skomputeryzowanych (m/k/d) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507021649) |
 | **Sport Zone** | Buying Assistant Trainee · Entry level | Maia, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507032274) |
 | **BNP Paribas CIB** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024790) |
-| **Hikma Pharmaceuticals** | Trainee, Engineering - IEFP (6 meses) · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504279044) |
-| **Hikma Pharmaceuticals** | Trainee, Validation - IEFP (6 meses) · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504276155) |
-| **Hikma Pharmaceuticals** | Engineer I, Packaging · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504268548) |
-| **COMSA Corporación** | Engenheiro/a Júnior de Gestão de Contratos AVAC (M/F) \| Porto · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880453) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-5.md)   ·   6 / 41   ·   [Next](entry-level-7.md)

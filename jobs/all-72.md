@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-71.md)   ·   72 / 109   ·   [Next](all-73.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **QinetiQ** | Cyber Risk Advisor Graduate - UKI 2027 · Entry level | Portsmouth, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502153902) |
+| **Kerv** | Associate SOC Analyst · Entry level | Cardiff, Wales, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503214846) |
+| **targetjobs UK** | Security Cleared Government &amp; Public Sector (GPS) - Customer Products - Full Time Graduate - Manchester · Entry level | Manchester, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501854795) |
+| **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Développeur Big Data/Fullstack F/H · Internship | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476434464) |
 | **Wiremind** | Software Engineer (H/F) - Stage - Paris · Internship | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502159598) |
 | **TotalEnergies** | Développeur(se) de plateforme de gestion et de valorisation des données analytiques OGLAB débutant H/F · Entry level | Pau, Nouvelle-Aquitaine, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503237711) |
 | **Sopra Steria** | Stage - Développeur(se) Java Fullstack – Services Financiers – Le Mans · Internship | Le Mans, Pays De La Loire, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502714116) |
@@ -77,9 +81,5 @@
 | **EY** | Technology Risk - Junior Data &amp; IA · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501489067) |
 | **Belimo** | Internship - AI Agentic Engineering (100%) · Internship | Hinwil, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502185180) |
 | **Climeworks** | Intern in Data and AI Products (80-100%) · Internship | Zurich, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503216850) |
-| **Pictet Group** | Master's Thesis - AI &amp; Automation for Customised Reporting (12 months contract) · PFE | Geneva, Geneva, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502176172) |
-| **Apple** | Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding · PFE | Zurich, Zurich, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502322603) |
-| **Trafigura** | Geneva Development Graduate Programme · Graduate program | Geneva, Geneva, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500720281) |
-| **RUAG** | Junior DevOps Engineer C5I · Entry level | Thun, Berne, Switzerland | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501618950) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-71.md)   ·   72 / 109   ·   [Next](all-73.md)

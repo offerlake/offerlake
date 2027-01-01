@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-54.md)   ·   55 / 63   ·   [Next](internship-56.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Réseau de Transport d'Électricité** | Stage - Analyses sur le dispositif de programmation et sur le mécanisme d’ajustement F/H · Internship | Paris, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498698892) |
 | **Schneider Electric** | Stage - Business Data Analyst Intern – Corporate Strategy - H/F · Internship | Rueil-Malmaison, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498690243) |
 | **Sopra Steria** | Stage - Data Engineer - Services Publics - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500023034) |
 | **MOSS** | STAGE - Ingénieur(e) IA &amp;amp; Ingénierie des Données - Conversion de Messages et Ontologies F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498694570) |
@@ -80,6 +81,5 @@
 | **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Network Infrastructure &amp; Security Engineering · Internship | Singapore, Singapore | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483383617) |
 | **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Cybersecurity Awareness, AI &amp; Digital Engagement · Internship | Singapore, Singapore | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483374930) |
 | **Woven by Toyota** | Software Engineer, Robot Platform Software (Internship) · Internship | Tokyo, Japan | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499808229) |
-| **Tin City Impact** | Interns \~ Web Development · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496885974) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-54.md)   ·   55 / 63   ·   [Next](internship-56.md)

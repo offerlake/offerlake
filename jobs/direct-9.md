@@ -6,6 +6,9 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Tamara** | Merchant Acquisition Intern · Internship | Dubai, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085374101) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Sharjah, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085861101) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi, United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/5085864101) |
 | **Tamara** | Tamara Internship Program · Internship | Riyadh Saudi Arabia, Dubai United Arab Emirates | 2026-12-28 | [Employer ↗](https://job-boards.eu.greenhouse.io/tamara/jobs/4996993101) |
 | **1X** | Fiber Scientist — Polymer Synthesis &amp; Spinning · PFE | San Carlos, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/1x/ec6e8b51-e47d-4995-88a4-9204ca3717c5) |
 | **AccorHotel** | Apprentice (m/f/d) from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169139062) |
@@ -78,8 +81,5 @@
 | **Bosch Group** | Werkstudent Business Unit Controlling (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168268419) |
 | **Bosch Group** | Płatny Staż w Zespole Rekrutacji (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) |
 | **Bosch Group** | Praktikum - Fertigungsplanung im Automobilbereich · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168255199) |
-| **Bosch Group** | AI-Native Software Engineering Intern · Internship | Tranås, Jönköpings län, Sweden | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| **Bosch Group** | Pflichtpraktikum im Bereich Sales · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168246960) |
-| **Bosch Group** | Mobility Aftermarket Workshop Sales Smart Start · Internship | İstanbul, Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168230089) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-8.md)   ·   9 / 25   ·   [Next](direct-10.md)

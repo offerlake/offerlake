@@ -1,11 +1,17 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-34.md)   ·   35 / 50   ·   [Next](week-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Delivery Hero** | Junior Strategic Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163523827) |
+| **Delivery Hero** | Junior Account Manager - Madrid · Entry level | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000163522195) |
+| **Delivery Hero** | Intern Regions Spain · Internship | Las Palmas de Gran Canaria, CN, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162726645) |
+| **Delivery Hero** | Junior Accountant O2C · Entry level | Barcelona, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162677962) |
+| **Delivery Hero** | Junior Finance Analyst Serbia · Entry level | Belgrade, Serbia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000162090624) |
+| **Delivery Hero** | Account Manager Intern Groceries Spain · Internship | Madrid, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000161139879) |
 | **Eurofins** | Analyst I (Metals Dept) Eurofins Environment Testing, Earth City MO · Entry level | Earth City, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169121079) |
 | **Eurofins** | Stage Analista Chimico - Biologics · Internship | Vimodrone, Lombardy, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169089128) |
 | **Eurofins** | Stage Ingénieur Process Méthodes – Moulins (H/F) · Internship | Moulins, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168896749) |
@@ -75,11 +81,5 @@
 | **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bad Neustadt · Internship | Bad Neustadt an der Saale, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167874069) |
 | **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Bruckmühl · Apprenticeship | Bruckmühl, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167855589) |
 | **JYSK** | AUSBILDUNG KAUFMANN/FRAU IM EINZELHANDEL (M/W/D) – Dachau · Apprenticeship | Dachau, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167854799) |
-| **JYSK** | WERKSTUDENT/IN IM VERKAUF (M/W/D) - Düsseldorf Bilk (15 Std) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167669889) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Oppenheim · Internship | Oppenheim, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167650249) |
-| **JYSK** | SCHÜLERPRAKTIKUM IM VERKAUF (M/W/D) - Bensheim · Internship | Bensheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167648095) |
-| **JYSK** | Store Manager Trainee · Entry level | Almelo, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167644309) |
-| **JYSK** | Stage Retail · Internship | Alphen aan den Rijn, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167615319) |
-| **JYSK** | Stage Retail · Internship | Kampen, OV, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000167477259) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-34.md)   ·   35 / 50   ·   [Next](week-36.md)

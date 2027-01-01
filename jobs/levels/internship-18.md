@@ -1,11 +1,14 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 63   ·   [Next](internship-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **OECD** | Le Programme de stages · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000101643868) |
+| **SQLI** | Stagiaire marketing B2B, support aux activités commerciales · Internship | Rabat, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000168729519) |
+| **SQLI** | Développeur Full-Stack Java / Angular - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166015831) |
 | **SQLI** | Stage de pré-embauche – Développeur Fullstack Java/Angular F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000164575119) |
 | **SQLI** | Stage International finance business partner &amp; performance manager (F/H) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000159894813) |
 | **SQLI** | Stage - Talent Acquisition Specialist / sourcer (H/F) · Internship | Lausanne, VD, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158450010) |
@@ -71,7 +74,6 @@
 | **Robinhood** | Enterprise Risk Management Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
 | **Robinhood** | Enterprise Security Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | **Robinhood** | External Affairs Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) |
-| **Robinhood** | Finance and Strategy Intern (Summer 2027) · Internship | Menlo Park, CA; New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
 | **Robinhood** | Financial Analyst Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
 | **Robinhood** | Financial Reporting Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) |
 | **Robinhood** | Government Affairs Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
@@ -79,7 +81,5 @@
 | **Robinhood** | Internal Communications Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | **Robinhood** | Investor Relations Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
-| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
-| **Robinhood** | Product Design Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 63   ·   [Next](internship-19.md)

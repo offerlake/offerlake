@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-8.md)   ·   9 / 50   ·   [Next](week-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **McKinsey &amp; Company** | Junior Recruiter · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223469) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498593530) |
+| **Dauch** | (Junior) Controller (m/w/d) · Entry level | Bruneck, Trentino-Alto Adige, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505503802) |
+| **Andrea Bizzotto S.p.A.** | Junior Controller · Entry level | Romano D'Ezzelino, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506814693) |
+| **Grafton Recruitment** | Junior Fund Accountant / NAV Oversight – FIA · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010693) |
+| **Sonnedix** | Accounting Intern · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473517209) |
+| **Burger King Restaurants Italia** | Accounting Intern · Internship | Greater Milan Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694983) |
 | **Boston Consulting Group (BCG)** | Accounting Trainee · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497544722) |
 | **Adecco** | Stage Amministrazione e Contabilità · Internship | Greater Rome Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786812) |
 | **Nadara** | Financial Accounting Trainee · Entry level | Greater Milan Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411535181) |
@@ -74,12 +81,5 @@
 | **TMF Group** | Junior Fund Accountant · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498710331) |
 | **TMF Group** | Junior Accounting Officer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691340) |
 | **Genesys** | (Junior) Solution Consultant · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563699) |
-| **Network International** | Application Support Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506621026) |
-| **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |
-| **Choice Talents LTD** | NYSC Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005942) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Abuja, Federal Capital Territory, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498596381) |
-| **Social Savvy Mediapadi** | videographer intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507022202) |
-| **Choice Talents LTD** | Graduate Accounting Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005937) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Mombasa, Mombasa County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498589535) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-8.md)   ·   9 / 50   ·   [Next](week-10.md)

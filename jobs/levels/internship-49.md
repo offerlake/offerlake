@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-48.md)   ·   49 / 63   ·   [Next](internship-50.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **College KakshA** | Full Stack Developer Intern – MongoDB, Express &amp; React · Internship | India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500573398) |
 | **Vetifi** | Flutter App Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500564207) |
 | **Criclive.in** | App Developer Intern · Internship | Patna, Bihar, India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499563321) |
 | **ThinkNovaa** | Application Developer Intern · Internship | India | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500548903) |
@@ -80,6 +81,5 @@
 | **BMW Group** | Praktikant Data Analytics und Customer Insights in der Fahrzeugentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499158032) |
 | **Bergman Clinics Germany** | Praktikum Business Intelligence / Data Warehouse (m/w/d) – Power-BI-Migration · Internship | Hamburg, Hamburg, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499123937) |
 | **Fendt** | Praktikant (m/w/d) Entwicklung Antriebsstrang zur Datenanalyse Schaltelemente Getriebe (SoSe 27) · Internship | Marktoberdorf, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500168509) |
-| **BMW Group** | Intern AI-Based Context Engineering and Intelligent Mobility (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499139802) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-48.md)   ·   49 / 63   ·   [Next](internship-50.md)

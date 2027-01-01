@@ -1,11 +1,17 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-39.md)   ·   40 / 50   ·   [Next](week-41.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **HelloFresh** | Product Monetization Operations intern (M/F/X) · Internship | Paris, Paris, France | 2026-12-28 | [Employer ↗](https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114) |
+| **Netskope** | Information Technology Trainee · Entry level | Taguig, Taguig, Philippines | 2026-12-28 | [Employer ↗](https://www.netskope.com/company/careers/open-positions?gh_jid=8487386) |
+| **Roblox** | \[2027\] Analytics Data Product Intern · Internship | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
+| **Roblox** | \[2027\] Engine Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
+| **Roblox** | \[2027\] Frontend Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| **Roblox** | \[2027\] Machine Learning Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | **Roblox** | \[2027\] Security Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | **Roblox** | \[2027\] Software Engineer, Early Career · Entry level | San Mateo, CA, United States | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) |
 | **Roblox** | \[2027\] Software Engineer, Rendering - Early Career · Entry level | Vancouver, British Columbia, Canada | 2026-12-28 | [Employer ↗](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
@@ -75,11 +81,5 @@
 | **Devoteam** | Becari@ Atlassian Consultant · Internship | Madrid, MD, Spain | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000159421154) |
 | **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000156280695) |
 | **Devoteam** | Stage – Développeur Web (ServiceNow) F/H · Internship | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000154641809) |
-| **Devoteam** | Stage – Chef de projet ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150700010) |
-| **Devoteam** | Stage – Consultant technique ServiceNow H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150424089) |
-| **Devoteam** | Stage – ingénieur conseil en processus H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000150337609) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108599) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108349) |
-| **Experian** | Collections Analyst 1 · Entry level | Hyderabad, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Experian/744000169108099) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-39.md)   ·   40 / 50   ·   [Next](week-41.md)

@@ -1,11 +1,18 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-15.md)   ·   16 / 109   ·   [Next](all-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
+| **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
+| **SEGULA Technologies** | Ingénieur Junior – Génie Industriel / Génie Mécanique · Entry level | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496382083) |
+| **SEGULA Technologies** | Stagiaire Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467277120) |
+| **SEGULA Technologies** | Offre d’emploi : Technicien Génie Mécanique Junior (H/F) · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491587789) |
+| **SEGULA Technologies** | Pilote Fonction Élémentaire (PFE) – Pédalier et Frein de Parc · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502636941) |
+| **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
 | **SEGULA Technologies** | Stage technique pré-embauche · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455296877) |
 | **SEGULA Technologies** | Stage PFE – Technicien en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505425394) |
 | **idealo internet GmbH** | Werkstudent:in – Account Management &amp; Kundensupport (m/w/d) · Working student | Berlin | 2026-12-29 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/werkstudentin-account-management-kundensupport-berlin-314227) |
@@ -74,12 +81,5 @@
 | **Supermicro** | Associate Product Manager - Key Components · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446870413) |
 | **Picnic Technologies** | Intern - Visual Design · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4298221406) |
 | **Vedder &amp; Vedder** | STAGE - Graphic Designer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052335) |
-| **Versuni** | Internship: Communication Design · Internship | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498595496) |
-| **Albert Heijn** | Stage Design/Visuele Identiteit · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465677741) |
-| **KEEN** | Graphic/Digital Design Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490322391) |
-| **Kamera Express** | Stagiair Design Team · Internship | Capelle Aan Den Ijssel, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497515633) |
-| **Wehkamp Retail Group** | Stagiair Design Private Label Fashion · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488921334) |
-| **Louwman Group** | Stagiair Grafisch vormgeving en visuele content · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500597199) |
-| **Wehkamp Retail Group** | Stagiair Circular Design · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488914464) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-15.md)   ·   16 / 109   ·   [Next](all-17.md)

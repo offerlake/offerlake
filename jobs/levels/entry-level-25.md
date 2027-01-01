@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-24.md)   ·   25 / 41   ·   [Next](entry-level-26.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Aplos Data** | Associate Data Engineer · Entry level | London Area, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502517280) |
+| **Lloyd's** | Junior AI Engineers · Entry level | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502486684) |
+| **Centrica** | Cloud Defence Associate Engineer · Entry level | Reading, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502431977) |
 | **Centrica** | Cloud Defence Associate Engineer · Entry level | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502442602) |
 | **allpay Limited** | Junior Cyber Defence Analyst · Entry level | Hereford, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503724937) |
 | **Node4** | Junior SOC Analyst · Entry level | Derby, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503758871) |
@@ -78,8 +81,5 @@
 | **MSD** | Associate Specialist, - AI Engineer Agentic Products-FDE · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503741393) |
 | **PwC Acceleration Center India** | TOT- AI Build Associate · Entry level | Bengaluru East, Karnataka, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502032720) |
 | **NextWave Consulting** | Junior AI Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502434671) |
-| **FIS** | Analyst I, Production Support - Windows, Cloud(Azure/AWS)- 24/7 - Rotational shift · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740826) |
-| **Descrptive®** | Junior Cyber Security Analyst · Entry level | Delhi, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502339766) |
-| **Xploreteq** | Associate Solutions Engineer – AI Security · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501685455) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-24.md)   ·   25 / 41   ·   [Next](entry-level-26.md)

@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-81.md)   ·   82 / 109   ·   [Next](all-83.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SBM Offshore** | Engineering Data Analytics &amp; Digitalization Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501246522) |
+| **Innovam \| Grootste opleider in de mobiliteit** | Stagiair AI &amp; Procesoptimalisatie - Automotive · Internship | Nieuwegein, Utrecht, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501926766) |
+| **Constanter** | Prompt Engineer and AI Solutions Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501201552) |
+| **European Space Agency - ESA** | Czech National Graduate Trainee in AI-Assisted Flight Software Development · Graduate program | Noordwijk-Binnen, South Holland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501255085) |
 | **Esprit ICT** | Junior Security Engineer · Entry level | Veenendaal, Utrecht, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500326440) |
 | **Sprint Intermediair** | Junior Field Security Specialist – Industrial &amp; OT Security @ IXON · Entry level | Beugen, North Brabant, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501966734) |
 | **Quistor** | Junior/Medior Managed Operational Security Consultant · Entry level | Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501946105) |
@@ -77,9 +81,5 @@
 | **Deloitte** | Stage PFE - Développement d’une méthodologie intégrée d’AMOA, d’optimisation des parcours utilisateurs et d’assurance qualité des solutions digitales · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501246605) |
 | **Deloitte** | Stage PFE - Optimisation de programmes de réassurance à l’aide de l’IA générative · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250509) |
 | **Deloitte** | Stage PFE - Conception d’un modèle d’évaluation de la maturité digitale, des systèmes d’information et de la préparation à l’intelligence artificielle dans le secteur de l’éducation · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501251441) |
-| **Deloitte** | Stage PFE - Modélisation ECL/ IFRS9 et développement d'un SNI) · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501240749) |
-| **Deloitte** | Stage PFE - Stratégie d’adoption de l’IA dans les banques · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501256178) |
-| **A-GOS** | Applied AI &amp; Data Science Intern · Internship | Egypt | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499939647) |
-| **Innovations for Poverty Action** | Data Scientist I · Entry level | Nigeria | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501252401) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-81.md)   ·   82 / 109   ·   [Next](all-83.md)

@@ -1,11 +1,13 @@
 # DevOps, Cloud & Networks
 
-443 listings   ·   Updated 01 January 2027
+445 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Soitec** | Stage de fin d'études - DevOps (6 mois) · PFE | Bernin, Auvergne-Rhône-Alpes, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496448590) |
+| **Orange** | CDD - Ingénieur DevOps Kubernetes junior F/H · Entry level | Châtillon, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498095785) |
 | **Reply** | Junior Cloud Cost &amp; Analytics Engineer (m/w/d) · Entry level | Greater Munich Metropolitan Area, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496457130) |
 | **Baker Tilly US** | Baker Tilly One - TDIO Intern - DevOps Engineering · Internship | Bengaluru East, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496448643) |
 | **College KakshA** | AWS Cloud Infrastructure Intern · Internship | India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496457991) |

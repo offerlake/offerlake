@@ -6,6 +6,8 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) · Internship | Remote - US: All locations | 2026-12-28 | [Employer ↗](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
+| **Flexport** | Area Manager - New Grad · Entry level | Phillipsburg Warehouse | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8070269) |
 | **Flexport** | Data Analyst I · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8433187) |
 | **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
 | **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
@@ -79,7 +81,5 @@
 | **Riot Games** | Technical Game Design Intern - Summer 2027 · Internship | Los Angeles, USA | 2026-12-28 | [Employer ↗](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) |
 | **Rocket Lab Corporation** | Additive Manufacturing Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) |
 | **Rocket Lab Corporation** | Avionics Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003) |
-| **Rocket Lab Corporation** | Business Development Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8196889003) |
-| **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-22.md)   ·   23 / 25   ·   [Next](direct-24.md)

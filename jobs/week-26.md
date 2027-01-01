@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-25.md)   ·   26 / 50   ·   [Next](week-27.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NielsenIQ** | Estágio em Inteligência de Mercado · Internship | Rio de Janeiro, RJ, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167760751) |
+| **NielsenIQ** | Junior Customer Service Associate, Data Analysis · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000166219559) |
+| **NielsenIQ** | Intern - Operations · Internship | Mexico City, CDMX, Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000163928175) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (German and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161496269) |
+| **NielsenIQ** | Aprendiz · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161082329) |
+| **NielsenIQ** | Estágio em Processos Comerciais · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000161077260) |
+| **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (French and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096295) |
 | **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Italian and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159096729) |
 | **NielsenIQ** | NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) · Internship | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000159095560) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Südwest · Graduate program | Mannheim, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000167826079) |
@@ -74,12 +81,5 @@
 | **SIXT** | Management Trainee - East London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522795) |
 | **SIXT** | Management Trainee - London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522599) |
 | **SIXT** | Trainee Finance Operations (m/w/d) · Entry level | Rostock, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164511712) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164487119) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Frankfurt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164348459) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164328714) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Ost · Graduate program | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163652764) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region Süd · Graduate program | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163654329) |
-| **SIXT** | Management Trainee Filiale (m/w/d) Region West · Graduate program | Cologne, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000163652236) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-25.md)   ·   26 / 50   ·   [Next](week-27.md)

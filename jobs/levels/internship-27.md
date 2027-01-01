@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-26.md)   ·   27 / 63   ·   [Next](internship-28.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Astro** | Astro Family Internship Programme 2027 – Technology &amp; Data · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472648216) |
 | **DXC Technology** | Hybrid Cloud &amp; Migration Services Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489278174) |
 | **ByteDance** | Datacenter Operations Engineer (DCO-MY) Intern (Infrastructure Engineering)- 2027 Start · Internship | Kulai, Johore, Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475057372) |
 | **targetjobs UK** | Software Engineer - Intern (Europe) · Internship | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265774) |
@@ -80,6 +81,5 @@
 | **Talent to Opportunity** | FRONTEND DEVELOPMENT INTERN · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601358) |
 | **Lexsi Labs** | AI Research Internship · Internship | Mumbai Metropolitan Region, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262837) |
 | **College KakshA** | Data Analyst Intern – E-Commerce &amp; Retail Data Intelligence · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505280913) |
-| **Pinnacle** | Reliability Data Analyst-Intern · Internship | Greater Hyderabad Area, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489261418) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-26.md)   ·   27 / 63   ·   [Next](internship-28.md)

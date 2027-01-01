@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-7.md)   ·   8 / 50   ·   [Next](week-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Luminus** | Internship · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498178703) |
+| **Telenet group** | Recruiter (early career opportunity) · Entry level | Mechelen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495525257) |
+| **Belfius** | Job \| Collaborateur Junior Accountant ARP Support \| Bruxelles · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505050535) |
+| **Belfius** | Job \| Medewerker Junior Accountant ARP Support \| Brussel · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818803) |
+| **PwC Belgium** | M&amp;A Graduate Rotation Program - September 2027 · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485850029) |
+| **PwC Belgium** | Junior - Accounting, Audit, Tax &amp; Finance - September 2027 · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469325071) |
+| **liberoo** | junior dossierbeheerder · Entry level | Bertem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505023855) |
 | **Deutsche Bank** | Private Banking Graduate Programme 2027 - Investment Manager Track (f/m/x) · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498231376) |
 | **Titeca Pro Accountants &amp; Experts** | Junior accountant · Entry level | Ypres, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3739547772) |
 | **Deutsche Bank** | Junior Banker - Corporate Coverage Belgium · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498227481) |
@@ -74,12 +81,5 @@
 | **SEB** | SEB Tech Trainee Programme 2027-28: Solution Developer - Payments \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298464) |
 | **SEB** | SEB Tech Trainee Programme 2027-28: Solution Developer - backend \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491299462) |
 | **Buccellati** | HR Operations Trainee · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489294140) |
-| **McKinsey &amp; Company** | Junior Recruiter · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498223469) |
-| **Canonical** | Graduate Recruitment Analyst · Entry level | Rome, Latium, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498593530) |
-| **Dauch** | (Junior) Controller (m/w/d) · Entry level | Bruneck, Trentino-Alto Adige, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505503802) |
-| **Andrea Bizzotto S.p.A.** | Junior Controller · Entry level | Romano D'Ezzelino, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506814693) |
-| **Grafton Recruitment** | Junior Fund Accountant / NAV Oversight – FIA · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010693) |
-| **Sonnedix** | Accounting Intern · Internship | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473517209) |
-| **Burger King Restaurants Italia** | Accounting Intern · Internship | Greater Milan Metropolitan Area, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694983) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-7.md)   ·   8 / 50   ·   [Next](week-9.md)

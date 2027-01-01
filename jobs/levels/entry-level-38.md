@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-37.md)   ·   38 / 41   ·   [Next](entry-level-39.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Evolve** | Junior Security Analyst · Entry level | Spain | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498519827) |
+| **Sonova Group** | Trainee - Software Development for Automated Charger Testing (m/f/d) · Entry level | Stäfa, Zurich, Switzerland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498537579) |
+| **Swiss Post Cybersecurity** | Junior Network &amp; Security Engineer · Entry level | Aarau, Aargau, Switzerland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497528403) |
 | **Rocken®** | Junior Network Specialist (m/w/d) · Entry level | Basel, Basel, Switzerland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498583562) |
 | **XTEL** | Junior Data Scientist · Entry level | Leuven, Flemish Region, Belgium | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495792407) |
 | **Arxus** | Junior Cloud Consultant · Entry level | Brussels, Brussels Region, Belgium | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495799912) |
@@ -78,8 +81,5 @@
 | **Rolls-Royce** | Associate Cloud Platform Engineer (Terraform) · Entry level | Derby, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498267378) |
 | **Free-Work UK** | Technical Graduate - Cloud Engineer - Belfast - January 2027 start date · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498279552) |
 | **targetjobs UK** | Graduate Cyber Security Analyst · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495767743) |
-| **SmartSearch** | Junior Security Engineer · Entry level | Ilkley, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497345914) |
-| **JPMorganChase** | Global Cybersecurity Education and Awareness Associate · Entry level | Bournemouth, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498500095) |
-| **Thales** | Ingénieur développement logiciel junior · Entry level | Carquefou, Pays De La Loire, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498167037) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-37.md)   ·   38 / 41   ·   [Next](entry-level-39.md)

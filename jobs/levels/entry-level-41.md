@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-40.md)   ·   41 / 41
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Vehere** | Associate Software Engineer · Entry level | Kolkata, West Bengal, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495443989) |
+| **Circle K** | Associate AI Scientist · Entry level | Gurugram, Haryana, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496936227) |
+| **Equifax** | Trainee Data Scientist · Entry level | Mumbai Metropolitan Region, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496913562) |
 | **Amazon Science** | Applied Scientist I, Print On Demand Science · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497618541) |
 | **Amazon** | Applied Scientist I, Print On Demand Science · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497253558) |
 | **SAP** | Data and Applied Science Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495185377) |

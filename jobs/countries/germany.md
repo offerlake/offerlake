@@ -1,6 +1,6 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   1 / 14   ·   [Next](germany-2.md)
 
@@ -26,6 +26,10 @@
 | **greenventory** | Werkstudent:in - Cloud &amp; DevOps Engineer (Azure) · Working student | Freiburg, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505750346) |
 | **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Berlin Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487741151) |
 | **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Greater Munich Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487735284) |
+| **Bosch Group** | Werkstudent Assistenz der Teamleitung (w/m/div.) · Internship | Walldorf, Germany | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169531709) |
+| **Digitalagentur1 GmbH** | Junior Consultant Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038) |
+| **Digitalagentur1 GmbH** | Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d) · Internship | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-351994) |
+| **Digitalagentur1 GmbH** | Junior Projektkoordinator Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-projektkoordinator-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-329551) |
 | **Teampicnic** | (Junior) Talent Acquisition Specialist (m/w/d) · Entry level | Hamburg, Hamburg | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-hamburg-hamburg-453029) |
 | **Gusti Leder GmbH** | Werkstudent (m/w/d) - Human Resources · Working student | Rostock, Mecklenburg-Vorpommern, Deutschland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876) |
 | **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
@@ -77,9 +81,5 @@
 | **UBS** | Business Management Internship –Global Family and Institutional Wealth · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498185852) |
 | **EY** | Praktikant Wirtschaftsprüfung im Bereich Banken - Assurance (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378290190) |
 | **Porsche Financial Services GmbH** | Praktikum Kreditabteilung · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496136315) |
-| **BDO Germany** | Intern / Working Student Financial Services Risk Management, Credit, Trading and Treasury (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465810211) |
-| **Deutsche Bank** | Das Deutsche Bank Praktikum (d/m/w) in Legal 2027 · Internship | Ruhr Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463972824) |
-| **EY** | Praktikant IT-Beratung/Prüfung Schwerpunkt Banken oder Versicherungen (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378400161) |
-| **tesa** | Praktikant (m/w/d) – Rechtsabteilung mit Schwerpunkt Vertragsrecht · Internship | Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497360138) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   1 / 14   ·   [Next](germany-2.md)

@@ -1,11 +1,13 @@
 # United States
 
-589 listings   ·   Updated 01 January 2027
+588 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   [Previous](united-states.md)   ·   2 / 8   ·   [Next](united-states-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
+| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
 | **Western Digital** | Summer/Fall 2027 Co-Op: Channel Integration · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
 | **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
 | **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate &amp; MBA · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148348049) |
@@ -79,7 +81,5 @@
 | **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
 | **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167741019) |
 | **Intuitive** | Manufacturing Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
-| **Intuitive** | Product Management MBA Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   [Previous](united-states.md)   ·   2 / 8   ·   [Next](united-states-3.md)

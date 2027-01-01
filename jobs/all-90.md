@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-89.md)   ·   90 / 109   ·   [Next](all-91.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Haystack** | Junior DevOps Engineer · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500629795) |
+| **The Ninth Seat** | Junior DevOps Engineer · Entry level | Frankfurt, Hesse, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498396399) |
+| **Haystack** | Junior Cloud Engineer · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500643686) |
+| **Munich Re** | Intern Cyber Continuous Monitoring - Predictive Cyber Platform (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500867039) |
 | **Bobbie Deutschland** | Pflichtpraktikumsplatz für Fachinformatiker Systemintegration (m/w/d) in Aachen · Internship | Aachen, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500686703) |
 | **Marsh** | Graduate Cyber Risk (Associate) Consultant (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500839851) |
 | **Marsh** | Graduate Cyber Risk (Associate) Consultant (m/w/d) · Entry level | Hamburg, Hamburg, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500846271) |
@@ -77,9 +81,5 @@
 | **ThinkNovaa** | Full Stack Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498707224) |
 | **SPARK+ Academia** | Backend Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499683955) |
 | **Ethereal Labs** | Mobile Developer Intern – React Native · Internship | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498742580) |
-| **MilegiJob.com** | Software Developer – Intern · Internship | Gurgaon, Haryana, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500455664) |
-| **Azentrix** | Full Stack Engineer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500851927) |
-| **Dexterz Technology** | Full Stack Web Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500692338) |
-| **Jobs4PanIndia** | Back End Developer Intern · Internship | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500670939) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-89.md)   ·   90 / 109   ·   [Next](all-91.md)

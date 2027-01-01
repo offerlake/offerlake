@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-16.md)   ·   17 / 41   ·   [Next](entry-level-18.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **iPartner Consulting** | Junior Cybersecurity Analyst – Ethical Hacking, Blue Team &amp; Red Team (Entry-Level) · Entry level | United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251572) |
+| **Checkout.com** | Engineer I, IT Engineering (Network) · Entry level | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496140864) |
+| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack Mietwagen International · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498511666) |
 | **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451689654) |
 | **Good in Cart** | Junior Web Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505299022) |
 | **Kiteback** | Junior Data Scientist · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505275818) |
@@ -78,8 +81,5 @@
 | **DXC Technology** | Graduate Academy – Full Stack &amp; AI Assisted Development · Entry level | Rome, Latium, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480488466) |
 | **SimCorp** | Associate Sofia Developer · Entry level | Pistoia, Tuscany, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489641753) |
 | **TXT GROUP** | Junior Embedded Software Engineer · Entry level | Campi Bisenzio, Tuscany, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496939654) |
-| **The HEINEKEN Company** | Business Intelligence Trainee Off Trade · Entry level | Sesto San Giovanni, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481107021) |
-| **PwC Italy** | M&amp;A Deal Analytics Associate \| Transaction Services - Milano \[ADV\] · Entry level | Milan, Lombardy, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472766861) |
-| **TRIGO** | AI Automation Engineer Junior (H/F) · Entry level | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504229426) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-16.md)   ·   17 / 41   ·   [Next](entry-level-18.md)

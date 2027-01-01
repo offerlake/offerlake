@@ -4,7 +4,7 @@
 
 - [Algeria](countries/algeria.md) · 1
 - [Argentina](countries/argentina.md) · 4
-- [Australia](countries/australia.md) · 2
+- [Australia](countries/australia.md) · 3
 - [Austria](countries/austria.md) · 25
 - [Belgium](countries/belgium.md) · 147
 - [Brazil](countries/brazil.md) · 61
@@ -18,7 +18,7 @@
 - [Denmark](countries/denmark.md) · 2
 - [Egypt](countries/egypt.md) · 54
 - [France](countries/france.md) · 1,182
-- [Germany](countries/germany.md) · 1,039
+- [Germany](countries/germany.md) · 1,043
 - [Hong Kong](countries/hong-kong.md) · 78
 - [Hungary](countries/hungary.md) · 5
 - [Iceland](countries/iceland.md) · 1
@@ -59,6 +59,6 @@
 - [Ukraine](countries/ukraine.md) · 2
 - [United Arab Emirates](countries/united-arab-emirates.md) · 120
 - [United Kingdom](countries/united-kingdom.md) · 720
-- [United States](countries/united-states.md) · 589
+- [United States](countries/united-states.md) · 588
 - [Unspecified](countries/unspecified.md) · 121
 - [Vietnam](countries/vietnam.md) · 26

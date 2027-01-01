@@ -6,6 +6,9 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Management Trainee · Graduate program | Orlando, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165253854) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Gera, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165253239) |
+| **SIXT** | Management Trainee (Seattle International Airport) · Graduate program | Seattle, WA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165249420) |
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165251888) |
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165250525) |
 | **SIXT** | Management Trainee (Los Angeles International Airport) · Graduate program | Los Angeles, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165247726) |
@@ -78,8 +81,5 @@
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162059799) |
 | **SIXT** | Management Trainee (Lihue International Airport) · Graduate program | Lihue, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161991869) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Göttingen, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161842549) |
-| **SIXT** | Management Trainee (Kahului International Airport) · Graduate program | Kahului, HI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161644459) |
-| **SIXT** | Management Trainee ( Chicago O'Hare International Airport ) · Graduate program | Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161573059) |
-| **SIXT** | Management Trainee (Denver Int Airport) · Graduate program | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000161537081) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-5.md)   ·   6 / 25   ·   [Next](direct-7.md)

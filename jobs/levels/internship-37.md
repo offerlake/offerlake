@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-36.md)   ·   37 / 63   ·   [Next](internship-38.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Aggreko** | Software Engineering Intern- Summer 2027 · Internship | Glasgow, Scotland, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504188062) |
 | **Motorola Solutions** | Intern C# Developer · Internship | Glasgow, Scotland, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504164769) |
 | **targetjobs UK** | Summer 2027 C++ Developer Internship · Internship | London Area, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502941430) |
 | **Apple** | Software Engineer Intern – AI &amp; Data Platforms (AiDP), London · Internship | London, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504318093) |
@@ -80,6 +81,5 @@
 | **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Data Analytics and Artificial Intelligence · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461249272) |
 | **TRUMPF** | Praktikum im Bereich Machine Learning und Computer Vision (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479819626) |
 | **Volkswagen Group** | Praktikum KI-gestützte Wirtschaftlichkeitsbewertung &amp; Produktentwicklung (w/m/d) · Internship | Salzgitter, Lower Saxony, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502918761) |
-| **ifm** | Praktikum Controlling (Business Intelligence) (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469749308) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-36.md)   ·   37 / 63   ·   [Next](internship-38.md)

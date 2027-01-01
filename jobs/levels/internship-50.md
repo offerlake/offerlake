@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-49.md)   ·   50 / 63   ·   [Next](internship-51.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **BMW Group** | Intern AI-Based Context Engineering and Intelligent Mobility (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499139802) |
 | **SV Werder Bremen GmbH &amp; Co KG aA** | Pflichtpraktikant\*in (m/w/d) Digitalprojekte &amp; KI · Internship | Bremen, Bremen, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499127939) |
 | **Fendt** | Praktikant (m/w/d) Vorentwicklung Robotik (Software/künstliche Intelligenz) (SoSe 2027) · Internship | Marktoberdorf, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500162864) |
 | **Fendt** | Praktikant (m/w/d) im Bereich Vorentwicklung Traktoren (Assistenzsysteme) (SoSe 2027) · Internship | Marktoberdorf, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500172455) |
@@ -80,6 +81,5 @@
 | **Skills &amp; Workforce Development Agency (SWDA)** | Data Analytics and Automation Intern (QMD) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498367821) |
 | **Skills &amp; Workforce Development Agency (SWDA)** | Data Analysis Intern (WPD) · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499130017) |
 | **Micron Technology** | Intern - NAND Product Engineering - Probe AI/ML · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500139669) |
-| **Siemens** | Cybersecurity Intern · Internship | Singapore, Singapore | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500180538) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-49.md)   ·   50 / 63   ·   [Next](internship-51.md)

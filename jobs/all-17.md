@@ -1,11 +1,18 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-16.md)   ·   17 / 109   ·   [Next](all-18.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Versuni** | Internship: Communication Design · Internship | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498595496) |
+| **Albert Heijn** | Stage Design/Visuele Identiteit · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465677741) |
+| **KEEN** | Graphic/Digital Design Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490322391) |
+| **Kamera Express** | Stagiair Design Team · Internship | Capelle Aan Den Ijssel, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497515633) |
+| **Wehkamp Retail Group** | Stagiair Design Private Label Fashion · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488921334) |
+| **Louwman Group** | Stagiair Grafisch vormgeving en visuele content · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500597199) |
+| **Wehkamp Retail Group** | Stagiair Circular Design · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488914464) |
 | **ENTER BV** | Trainee Recruitment &amp; Marketing · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490373578) |
 | **&amp;Olives Travel** | (Junior) Marketingmedewerker · Entry level | Alkmaar, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504810128) |
 | **Polestar** | Young Graduate \| Inside Sales Representative \| Fleet Sales Netherlands · Entry level | Beesd, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571521) |
@@ -74,12 +81,5 @@
 | **Marriott International** | Apprenti - CFC Spécialiste Communication Hotelière · Apprenticeship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588800) |
 | **Rocken®** | Junior Network Engineer (m/w/d) · Entry level | Solothurn, Solothurn, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505807430) |
 | **JACOPS NV** | JUNIOR STUDIE-INGENIEUR / ONTWERPLEIDER · Entry level | Deerlijk, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489746957) |
-| **Whirlpool Corporation** | Junior E-commerce Webmaster · Entry level | Grimbergen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498974356) |
-| **Proximus Group** | Proximus Graduate Program · Graduate program | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486790528) |
-| **Deutsche Bank** | Junior Campaign Management Specialist (f/m/x) · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495750519) |
-| **Odoo** | Outbound Account Executive - internship/stage · Internship | Antwerp, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803657) |
-| **Odoo** | Business Development Representative Internship · Internship | Louvain-La-Neuve, Walloon Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826013) |
-| **OC Vastgoed** | Stagebegeleider, BIV stage · Internship | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507010776) |
-| **Beobank NV/SA** | Junior commercial talent · Entry level | Tienen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507023302) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-16.md)   ·   17 / 109   ·   [Next](all-18.md)

@@ -1,11 +1,14 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-10.md)   ·   11 / 63   ·   [Next](internship-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **EDITION** | Front Desk Intern - The Abu Dhabi EDITION · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505801400) |
+| **noon** | Sales Intern - Noon Food, Dine Out · Internship | Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506812494) |
+| **Dal دال** | Business Development Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506641702) |
 | **Bare3 \| بارع** | مسؤول مبيعات متدرب · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503805250) |
 | **Absolute Veritas** | Digital Marketing Internship in Faridabad · Internship | Faridabad, Haryana, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506880448) |
 | **ZenCure Holistic Studio** | Marketing Intern – Digital Marketing &amp; Brand Promotion · Internship | Chennai, Tamil Nadu, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505867697) |
@@ -78,8 +81,5 @@
 | **Thales** | STAGE SEPTEMBRE 2027 - Ingénieur - Développement d’une IA de détection de défauts par analyse Rayons X - F/H · Internship | Valence, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483119896) |
 | **MBDA** | Stage Ingénierie Système : Développement de solutions IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474773305) |
 | **GE HealthCare** | Stage: Conception et déploiement d’un assistant IA d’ingénierie · Internship | Buc, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491260837) |
-| **Atos** | Ingénieur IA &amp; DevSecOps - Stage - F/H · Internship | Strasbourg, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473148473) |
-| **BNP Paribas Real Estate** | Stagiaire en cybersécurité (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000221) |
-| **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-10.md)   ·   11 / 63   ·   [Next](internship-12.md)

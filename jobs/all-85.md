@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-84.md)   ·   85 / 109   ·   [Next](all-86.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **STMicroelectronics France** | STAGE - Safety &amp; IA pour protection Infrastructure Ips &amp; systèmes embarqués - H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492495940) |
+| **Intrinsec** | Stage de fin d'études – Support IT &amp; Automatisation IA – H/F · PFE | Courbevoie, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170646) |
+| **Sopra Steria** | Stage - Cybersecurity Alliance &amp; Business Development - Île-De-France · Internship | Courbevoie, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501395045) |
+| **KnowWay** | AI / Data Engineering Intern (m/w/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499560563) |
 | **C24 Bank GmbH** | (Junior) Mobile App Developer (m/w/d) iOS · Entry level | Frankfurt, Hesse, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499505895) |
 | **Simon-Kucher** | Praktikum Data Engineer im Bereich Advanced Analytics (m/w/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4405124719) |
 | **Welthungerhilfe (WHH)** | Intern - Digital Learning and AI\* · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499181108) |
@@ -77,9 +81,5 @@
 | **Motorola Solutions** | Cybersecurity &amp; AI Analyst Intern - Intern Placement 12 Months - Summer 27 · Internship | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501382456) |
 | **Abbott** | Statistical Programmer Internship - Year in industry placement - start mid-2027 · Internship | Witney, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501333974) |
 | **Quantium** | Graduate Data &amp; AI Analyst (UK) · Entry level | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501354438) |
-| **targetjobs UK** | Technology Graduate Development Programme · Entry level | London Area, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500158391) |
-| **Viridien** | Imaging Geophysicist / Scientist Graduate Programme - Autumn 2027 · Graduate program | Crawley, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474491074) |
-| **Rosalind Franklin Institute** | Research Software Associate - Virtual Cell (10421) · Entry level | Harwell, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500179582) |
-| **G-P** | AI Engineer I · Entry level | United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477713171) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-84.md)   ·   85 / 109   ·   [Next](all-86.md)

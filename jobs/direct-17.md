@@ -6,6 +6,8 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | 2027 Internship, Summer - Data Science · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
+| **Red Bull** | 2027 Internship, Summer - Academy Strength &amp; Conditioning · Internship | Morristown, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090879) |
 | **Red Bull** | 2027 Internship, Summer - RDS Operations · Internship | Harrison, NJ, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167090869) |
 | **Red Bull** | Estagiário de Recursos Humanos (Bragança Paulista/SP) · Internship | Bragança Paulista, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167023629) |
 | **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167020524) |
@@ -79,7 +81,5 @@
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Chicago, IL | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial · Entry level | Warsaw, Poland | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Intel, US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382) |
-| **Palantir** | Forward Deployed Software Engineer, New Grad - UK Government · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) |
-| **Palantir** | Forward Deployed Software Engineer, New Grad - US Government · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-16.md)   ·   17 / 25   ·   [Next](direct-18.md)

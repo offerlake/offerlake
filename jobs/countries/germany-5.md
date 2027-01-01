@@ -1,11 +1,15 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-4.md)   ·   5 / 14   ·   [Next](germany-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Minden, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076296) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kaiserslautern, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076720) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Wilhelmshaven, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037067) |
+| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Mainz, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037169) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Fürth, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165030879) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Lüneburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165016999) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Delmenhorst, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165002619) |
@@ -77,9 +81,5 @@
 | **Bosch Group** | Werkstudent Produktmanagement MEMS-Sensoren (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168181249) |
 | **Bosch Group** | Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168179679) |
 | **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
-| **Databricks** | Product Management Intern (2027) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) |
-| **Databricks** | Product Manager, New Grad (2027) - Berlin · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002) |
-| **ALTEN** | Junior Inbetriebnahmeingenieur IQ (all gender) · Entry level | Berlin, BE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168478375) |
-| **Delivery Hero** | Intern, Product Operations (Vendor) · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-4.md)   ·   5 / 14   ·   [Next](germany-6.md)

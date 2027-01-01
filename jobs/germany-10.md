@@ -1,11 +1,15 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-9.md)   ·   10 / 14   ·   [Next](germany-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Data Analytics and Artificial Intelligence · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461249272) |
+| **TRUMPF** | Praktikum im Bereich Machine Learning und Computer Vision (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479819626) |
+| **Volkswagen Group** | Praktikum KI-gestützte Wirtschaftlichkeitsbewertung &amp; Produktentwicklung (w/m/d) · Internship | Salzgitter, Lower Saxony, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502918761) |
+| **Havas Media Germany** | (Junior) Data Scientist (all gender) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503999934) |
 | **ifm** | Praktikum Controlling (Business Intelligence) (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469749308) |
 | **BMW Group** | Praktikant Projektmanagement und Datenanalyse in der E-Antriebsentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502010532) |
 | **Havas Media Germany** | (Junior) Data Scientist (all gender) mit Schwerpunkt UI/UX · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504119064) |
@@ -77,9 +81,5 @@
 | **Hyra** | Junior AI Specialist · Entry level | Munich, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503475454) |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern – Build &amp; Developer Infrastructure (April - September 2027) · Internship | Berlin, Berlin, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502313014) |
 | **Rowtide SQL** | Junior DevOps Engineer · Entry level | Munich, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502182917) |
-| **Deutsche Bahn** | Praktikum Agile Softwareentwicklung (w/m/d) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503041293) |
-| **ABOUT YOU** | Junior Security Analyst - Business Continuity Focus (all genders) · Entry level | Berlin, Berlin, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502165531) |
-| **mgm technology partners** | Junior Consultant Informationssicherheit (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502320251) |
-| **Doctario GmbH** | Software Engineering Intern: AI &amp; Fullstack (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500745469) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-9.md)   ·   10 / 14   ·   [Next](germany-11.md)

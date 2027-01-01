@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-49.md)   ·   50 / 109   ·   [Next](all-51.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **A\*STAR - Agency for Science, Technology and Research** | Associate, Network Administration and Compliance · Entry level | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472704507) |
+| **NVIDIA** | Developer Technology Engineer Intern · Internship | Tokyo, Japan | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489095143) |
+| **Troffee Education** | Educational Software / Game Developer Intern · Internship | Seri Kembangan, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505241879) |
+| **Infineon Technologies** | Internship - AI, Digitalization &amp; Software Development · Internship | Melaka, Malacca, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490709242) |
 | **Zurich Insurance** | Data Science &amp; AI Internship · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454973431) |
 | **Tencent** | Tencent Cloud – Business Development Intern (Gen AI &amp; Cloud, 3 months), Malaysia · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446572986) |
 | **Addepar** | Software Engineering Intern - Summer 2027 · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489639196) |
@@ -77,9 +81,5 @@
 | **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Köln · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487836646) |
 | **The Ninth Seat** | Junior Platform Engineer · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505233892) |
 | **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Artificial Intelligence &amp; Data (m/w/d) in Frankfurt (Main) · Entry level | Frankfurt, Hesse, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487835754) |
-| **Everllence** | Schülerpraktikum: Fachinformatiker mit dualem Studium (m/w/d) - 19.07.2027 - 23.07.2027 · Internship | Augsburg, Bavaria, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473205973) |
-| **Endress+Hauser Group** | Schülerpraktikum (3-5 Tage) im Bereich Fachinformatik · Internship | Nesselwang, Bavaria, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369454139) |
-| **actago GmbH** | Junior Consultant für Datenschutz und Informationssicherheit (m/w/d) · Entry level | Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503827465) |
-| **Optiver** | Software Engineer Internship (2027 Start) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452261514) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-49.md)   ·   50 / 109   ·   [Next](all-51.md)

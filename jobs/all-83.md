@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-82.md)   ·   83 / 109   ·   [Next](all-84.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deloitte** | Stage PFE - Modélisation ECL/ IFRS9 et développement d'un SNI) · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501240749) |
+| **Deloitte** | Stage PFE - Stratégie d’adoption de l’IA dans les banques · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501256178) |
+| **A-GOS** | Applied AI &amp; Data Science Intern · Internship | Egypt | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499939647) |
+| **Innovations for Poverty Action** | Data Scientist I · Entry level | Nigeria | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501252401) |
 | **Innovations for Poverty Action** | Data Scientist I · Entry level | Kenya | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250450) |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Analytic Trainee · Entry level | United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501278280) |
 | **DP World** | Business Analytics &amp; PMO Intern · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501953622) |
@@ -77,9 +81,5 @@
 | **Capgemini** | Développeuse / Développeur Fullstack - Stage · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501779180) |
 | **Capgemini** | Développeuse / Développeur fullstack - Stage · Internship | Nancy, Grand Est, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501766760) |
 | **ACT-ON TECHNOLOGY** | Stage- Développement Full Stack- Fin d'étude - Pré-embauche · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485610219) |
-| **Capgemini** | Développeuse / Développeur fullstack - Stage · Internship | Lille, Hauts-De-France, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501769748) |
-| **Capgemini Invent** | Ingénieur logiciel front-end/fullstack - frog part of Capgemini Invent - Stage · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501782054) |
-| **Thales** | STAGE – Ingénieur en Machine Learning pour la nanophotonique (H/F) - 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477835876) |
-| **Artelys** | Stage - Étude et amélioration de la résolution d'un Security Constrained Economic Dispatch F/H · Internship | Paris, Île-De-France, France | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499604017) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-82.md)   ·   83 / 109   ·   [Next](all-84.md)

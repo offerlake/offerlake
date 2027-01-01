@@ -1,11 +1,15 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-11.md)   ·   12 / 14   ·   [Next](germany-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Porsche AG** | Praktikum Motorsport Software &amp; Applikation · Internship | Weissach, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499974288) |
+| **Porsche AG** | Praktikum Performance-Software Entwicklung Formel E · Internship | Weissach, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499977158) |
+| **1KOMMA5°** | Praktikant:in (m/w/d) AI &amp; Automation – Operations · Internship | Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499951929) |
+| **Dassault Systèmes** | Intern (m/f/d) – AI-Driven Optimization &amp; Generative 3D MODSIM (Master's Thesis Option) · PFE | Hamburg, Hamburg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486159581) |
 | **Fendt** | Praktikant (m/w/d) Machine Learning für Hardware-in-the-Loop-Systeme (SoSe 2027) · Internship | Marktoberdorf, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501257183) |
 | **Honeywell Technologies** | Intern (Master's Thesis) (m/w/d) – Generative AI in Industrial Automation \| Beckhoff TwinCAT · PFE | Lotte, North Rhine-Westphalia, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501939518) |
 | **FERI** | Junior KI-Entwickler / AI Developer (m/w/d) · Entry level | Bad Homburg, Hesse, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501954361) |
@@ -77,9 +81,5 @@
 | **Munich Re** | AI Engineer Intern (Full Stack Developer) (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500855710) |
 | **Munich Re** | AI Engineer - Operations &amp; Process Intern (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500854744) |
 | **Fabasoft Xpublisher** | Junior Software Engineer (w/m/d) · Entry level | Deggendorf, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500801658) |
-| **Scalable Capital** | Junior Backend Software Engineer (Kotlin / Java) - Banking Platform (m/f/x) · Entry level | Munich, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483543516) |
-| **Scalable Capital** | Junior Kotlin / Java Software Engineer - Custody (m/f/x) · Entry level | Berlin, Berlin, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483552360) |
-| **Sartorius** | Associate Software Engineer (x\|f\|m) · Entry level | Guxhagen, Hesse, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500868594) |
-| **Airbus Defence and Space** | Junior Software Development Engineer (d/m/w) · Entry level | Immenstaad Am Bodensee, Baden-Württemberg, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498382515) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-11.md)   ·   12 / 14   ·   [Next](germany-13.md)

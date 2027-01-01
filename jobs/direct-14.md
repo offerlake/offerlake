@@ -6,6 +6,8 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **CERN** | Short Term Internship 2027 - LEGAL · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000161308760) |
+| **CERN** | Short Term Internship 2027 - Logistics &amp; Transport · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159640320) |
 | **CERN** | Short Term Internship 2027 - Human Resources · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159638100) |
 | **CERN** | Short Term Internship 2027 - Finance, Control &amp; Audit · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159636711) |
 | **CERN** | Short Term Internship 2027 - Facilities &amp; Infrastructure Management · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159636901) |
@@ -79,7 +81,5 @@
 | **Eurofins** | 4 to 6-month Internship – Digital Transformation &amp; IT Deployment · Internship | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168747589) |
 | **Eurofins** | Stage Ingénieur.e Amélioration Continue Process · Internship | Tours, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168700259) |
 | **Eurofins** | General Management Traineeship (Food) · Graduate program | Graauw, ZE, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696259) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Rotterdam, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168696069) |
-| **Eurofins** | General Management Traineeship (Food) · Graduate program | Antwerp, Flanders, Belgium | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168695949) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-13.md)   ·   14 / 25   ·   [Next](direct-15.md)

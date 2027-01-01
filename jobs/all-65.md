@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-64.md)   ·   65 / 109   ·   [Next](all-66.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **JPMorganChase** | Data Scientist Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504354898) |
+| **Metyis** | Associate Data Scientist · Entry level | Gurugram, Haryana, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479335424) |
+| **Talent to Opportunity** | Data Analyst Intern · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504392706) |
+| **College KakshA** | Data Analyst Intern – Business Intelligence &amp; Dashboard Development · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503394888) |
 | **College KakshA** | Prompt Engineering Intern – AI Tools &amp; Workflow Automation · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503607281) |
 | **Technik Spirits MedTech Pvt. Ltd.** | AI and Process Automation Intern · Internship | Gandhinagar, Gujarat, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502948519) |
 | **Auditioncrew.com** | Devops Engineer Intern · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503357713) |
@@ -77,9 +81,5 @@
 | **BASSETTI Group** | Stage - Ingénieur Data Science Ml H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473247454) |
 | **Wavestone** | Consultant·e AI Strategy &amp; Solutions (H/F) \| CDI ou Stage · Internship | Puteaux, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504103698) |
 | **Wavestone** | Consultant·e stratégie, gouvernance et sécurité de l’IA en entreprise (H/F) - CDI ou Stage · Internship | Puteaux, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504112297) |
-| **Thales** | STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504189893) |
-| **Thales** | STAGE – Ingénieur en IA Agentique – LLM pour l'orchestration adaptive d'agents IA et la modélisation d'affordances par des ontologies (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504302343) |
-| **BASSETTI Group** | Stage - Ingénieur Data Science - IA Générative H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473253079) |
-| **Valeo** | Stage de Recherche : IA Agentique &amp; Compression de Modèles Edge AI (F/H) · Internship | Créteil, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495538630) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-64.md)   ·   65 / 109   ·   [Next](all-66.md)

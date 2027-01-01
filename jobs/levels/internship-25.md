@@ -1,11 +1,13 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-24.md)   ·   25 / 63   ·   [Next](internship-26.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rocket Lab Corporation** | Additive Manufacturing Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) |
+| **Rocket Lab Corporation** | Business Development Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Toronto, CAN | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
@@ -25,7 +27,6 @@
 | **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
 | **Rocket Lab Corporation** | Propulsion Analyst Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
 | **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
-| **Rocket Lab Corporation** | R&amp;D Engineering Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) |
 | **Rocket Lab Corporation** | Spacecraft Operations Automation Intern · Internship | Auckland, NZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) |
 | **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
 | **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) |
@@ -80,6 +81,5 @@
 | **MBDA** | Stage Logiciel : Développement logiciel d'un simulateur réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473785961) |
 | **MBDA** | Stage Logiciel : Développement et amélioration des outils d'ingénierie réseau F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474528177) |
 | **Thales** | STAGE - Ingénieur développement logiciel Java / Java Swing - F/H · Internship | Massy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473770210) |
-| **Thales** | STAGE - Développement Logiciel et IHM pour Simulateurs de vol F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482747315) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-24.md)   ·   25 / 63   ·   [Next](internship-26.md)

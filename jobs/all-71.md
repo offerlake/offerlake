@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-70.md)   ·   71 / 109   ·   [Next](all-72.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Allo Innoware** | AI Operations and Automation Intern · Internship | India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502094959) |
+| **MSD** | Associate Specialist, - AI Engineer Agentic Products-FDE · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503741393) |
+| **PwC Acceleration Center India** | TOT- AI Build Associate · Entry level | Bengaluru East, Karnataka, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502032720) |
+| **NextWave Consulting** | Junior AI Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502434671) |
 | **Kaleris** | CloudOps Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4468144555) |
 | **FIS** | Analyst I, Production Support - Windows, Cloud(Azure/AWS)- 24/7 - Rotational shift · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740826) |
 | **VE3** | Cyber Security Testing Intern · Internship | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503960779) |
@@ -77,9 +81,5 @@
 | **Leonardo** | Graduate Product Security Engineer · Entry level | Bristol, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479319514) |
 | **Leonardo** | Graduate Product Security Engineer · Entry level | Lincoln, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479311625) |
 | **Leonardo** | Graduate Product Security Engineer · Entry level | Luton, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479309818) |
-| **QinetiQ** | Cyber Risk Advisor Graduate - UKI 2027 · Entry level | Portsmouth, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502153902) |
-| **Kerv** | Associate SOC Analyst · Entry level | Cardiff, Wales, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503214846) |
-| **targetjobs UK** | Security Cleared Government &amp; Public Sector (GPS) - Customer Products - Full Time Graduate - Manchester · Entry level | Manchester, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501854795) |
-| **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Développeur Big Data/Fullstack F/H · Internship | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476434464) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-70.md)   ·   71 / 109   ·   [Next](all-72.md)

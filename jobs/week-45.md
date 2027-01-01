@@ -1,11 +1,15 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-44.md)   ·   45 / 50   ·   [Next](week-46.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8054797003) |
+| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) |
+| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Chantilly, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
+| **Rocket Lab Corporation** | Systems Engineering Intern Summer 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
 | **Rocket Lab Corporation** | Test and Launch Operations Engineer I - Vehicle · Entry level | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8197832003) |
 | **Rocket Lab Corporation** | Test Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) |
 | **Rocket Lab Corporation** | Total Rewards Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) |
@@ -77,9 +81,5 @@
 | **Spira Labs GmbH** | Werkstudent:in Software &amp; KI · Working student | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-software-ki-munich-414809) |
 | **Lionflence** | Junior Artist Manager / Influencer Manager (m/w/d) · Entry level | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-167270) |
 | **Lionflence** | Junior Artist Manager / Influencer Manager (m/w/d) · Entry level | Mülheim | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-17869) |
-| **docunest GmbH** | Werkstudent:in Marketing &amp; Content (m/w/d) · Working student | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559) |
-| **Fix Solutions GmbH (BidFix)** | Founders Associate Growth Marketing, Praktikum (m/w/d) · Internship | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092) |
-| **LawAdvisor Ventures Ltd.** | Associate Product Manager \| London · Entry level | London, England, United Kingdom | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/lawadvisor-ventures-ltd/associate-product-manager-london-158741) |
-| **Lease a Bike** | Stage Communication &amp; Marketing (3) · Internship | Paris, Île-de-France, Frankrijk | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/lease-a-bike/stage-communication-marketing-3-paris-267345) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-44.md)   ·   45 / 50   ·   [Next](week-46.md)

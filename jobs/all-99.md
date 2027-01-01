@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-98.md)   ·   99 / 109   ·   [Next](all-100.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Smart Data Solutions** | Intern AI Engineer · Internship | Sholinganallur, Tamil Nadu, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498434078) |
+| **Flam** | Artificial Intelligence Intern · Internship | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496402752) |
+| **Arise TechGlobal** | Junior AI Engineer · Entry level | Delhi, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498431972) |
+| **Conscious Engines** | Junior Research Engineer - Computer Vision &amp; OCR · Entry level | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499236357) |
 | **College KakshA** | Data Analyst Intern · Internship | Maharashtra, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498076071) |
 | **College KakshA** | Data Analyst – SQL &amp; Excel Intern · Internship | India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498469662) |
 | **Turium Ai** | Graduate LLM Engineer (IIT Graduates) · Entry level | Hyderabad, Telangana, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498413515) |
@@ -77,9 +81,5 @@
 | **Lane One** | AI Associate - Voice-Agents (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496185653) |
 | **Thales** | Internship / Graduation assignment: Software &amp; Real-Time 3D Visualization · Internship | Hengelo, Overijssel, Netherlands | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498915647) |
 | **ING Nederland** | Internship - Innovation - AI &amp; Automation · Internship | Amsterdam, North Holland, Netherlands | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496168625) |
-| **IQVIA** | Associate Software Engineer (.NET) · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487317784) |
-| **Thales** | Junior SOC Analyst · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498914749) |
-| **Adaptive Traffic Control AG** | Praktikant:in für Projekte mit unseren eigenen Software-Tools · Internship | Winterthur, Zurich, Switzerland | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498972017) |
-| **Keyrock** | Innovation Quant Developer: Intern - DeFi/Corporate Development · Internship | Brussels Metropolitan Area, Belgium | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496176590) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-98.md)   ·   99 / 109   ·   [Next](all-100.md)

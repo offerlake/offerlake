@@ -1,11 +1,13 @@
 # DevOps, Cloud & Networks
 
-443 listings   ·   Updated 01 January 2027
+445 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Google** | Data Center Technician · Entry level | Haskell, TX, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125468988388844230-data-center-technician) |
+| **Google** | Data Center Technician · Entry level | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/127039471903220422-data-center-technician) |
 | **Google** | Junior CAD Engineer, University Graduate, Google Cloud · Entry level | Tel Aviv, Israel | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud) |
 | **targetjobs UK** | Technical Graduate - Technology Engineer - Software, Cloud &amp; Infrastructure 2027 · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505506531) |
 | **Arcadis** | Graduate Network Modeller · Entry level | Warrington, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488201805) |
@@ -79,7 +81,5 @@
 | **AssureNode** | QA and DevOps Engineer (Internship) · Internship | Mumbai, Maharashtra, India | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503575994) |
 | **SAP** | Associate Platform Engineer – Skill Quality Engine · Entry level | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503528458) |
 | **TokenPulse AI** | Junior Infrastructure Operations Engineer · Entry level | Singapore, Singapore | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505926246) |
-| **Maxis** | Network Enterprise Digital Transformation Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504675281) |
-| **Futu Holdings Limited** | 2027 Fresh Grad Hire - Intelligent R&amp;D and Operations Platform Engineer · Entry level | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503559494) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks.md)   ·   2 / 6   ·   [Next](devops-cloud-networks-3.md)

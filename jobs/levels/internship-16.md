@@ -1,11 +1,14 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-15.md)   ·   16 / 63   ·   [Next](internship-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Pinterest** | Machine Learning Intern 2027 (Dublin) · Internship | Dublin, IE | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8244922) |
+| **Pinterest** | Master's Data Science Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138097) |
+| **Pinterest** | Master's Machine Learning Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138090) |
 | **Pinterest** | Product Manager Intern 2027 (USA) · Internship | San Francisco, CA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443069) |
 | **Pinterest** | Sales Analytics Intern 2027 (USA) · Internship | San Francisco, CA, US; Remote, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214783) |
 | **Pinterest** | Software Engineering Intern 2027 (Toronto) · Internship | Toronto, ON, CA | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138039) |
@@ -78,8 +81,5 @@
 | **Bosch Group** | Praktikum UX/UI Design (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
 | **Bosch Group** | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
 | **Bosch Group** | Masterarbeit Integrierte Multiskalen-Simulation des Einflusses von Prozessparametern auf die Mikrostruktur von Einsatzstählen · PFE | Renningen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168463969) |
-| **Bosch Group** | Abschlussarbeit im Bereich der Fertigungsplanung mit Fokus auf nachhaltiges Lackierkonzept. · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168461029) |
-| **Bosch Group** | \[EMN\] Hardware Internship for High-Performance Computing Platform (3–6 Months) · Internship | Ho Chi Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
-| **Bosch Group** | \[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain) · Internship | Ho Chi Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-15.md)   ·   16 / 63   ·   [Next](internship-17.md)

@@ -1,12 +1,11 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-23.md)   ·   24 / 25   ·   [Next](software-engineering-25.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Schneider Electric** | Stage - Développement Fullstack - F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496916230) |
 | **CEA** | Stage - Développement d'une Interface Graphique pour le Pilotage d'une Caméra Infrarouge H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471551082) |
 | **OVHcloud** | Stage - Développeur FullStack &amp; IA appliquée au test F/H/N · Internship | Lille, Hauts-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496945836) |
 | **Rheinmetall** | Praktikum Softwareentwicklung (m/w/d) · Internship | Neuss, North Rhine-Westphalia, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498116853) |
@@ -81,5 +80,6 @@
 | **Collins Aerospace** | Software Engineer I · Entry level | Cork, County Cork, Ireland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497801243) |
 | **LGT Capital Partners** | Graduate Programme - Private Market Operations · Graduate program | Dublin, County Dublin, Ireland | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497845764) |
 | **Electronic Arts (EA)** | Software Engineer Intern - Automation · Internship | Madrid, Community Of Madrid, Spain | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497630337) |
+| **Capgemini Engineering** | Intern Software Engineer · Internship | San Sebastián, Basque Country, Spain | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497690791) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-23.md)   ·   24 / 25   ·   [Next](software-engineering-25.md)

@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-33.md)   ·   34 / 63   ·   [Next](internship-35.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Technip Energies** | Becario Data Analyst · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503160985) |
 | **Glovo** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504457137) |
 | **Capgemini** | Prácticas Desarrollo Software 1º FP 1 · Internship | Barcelona, Catalonia, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505189430) |
 | **Mercedes-Benz Switzerland** | Praktikant/in AI &amp; Business Development (m/w/d), 100%, befristet auf 6-12 Monate · Internship | Schlieren, Zurich, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504440534) |
@@ -80,6 +81,5 @@
 | **Rexel** | Stage - Data Scientist (H/F) · Internship | Paris, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504571239) |
 | **Chantiers de l'Atlantique** | Stage - Ingénieur(e) Data Scientist - Optimisation énergétique des navires · Internship | Greater Saint-Nazaire Area, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504008802) |
 | **Airbus** | ATR - Internship - Flight Data Analysis and IA · Internship | Toulouse, Occitanie, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477716778) |
-| **AXA en France** | Data Analyst - Power BI (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502876782) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-33.md)   ·   34 / 63   ·   [Next](internship-35.md)

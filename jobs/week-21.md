@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-20.md)   ·   21 / 50   ·   [Next](week-22.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Wavestone** | Stage de fin d'études - Consultant·e Cybersécurité - Marseille · PFE | Marseille, Provence-Alpes-Côte D'Azur, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4413152121) |
+| **Christian Dior Couture** | Stage – Assistant Chef de projet Cybersécurité, Gouvernance &amp; Intelligence Artificielle Europe H/F · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506689033) |
+| **Thales** | STAGE - Développement d'outils de pentest F/H · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482872224) |
+| **ZEITGEIST LABS** | Full-Stack Software Engineer (Intern) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743469) |
+| **Databricks** | Software Engineering Intern (2027 Start) - Berlin · Internship | Berlin, Germany | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
+| **Materion Corporation** | Softwareentwicklung - Studentische Hilfskraft/ Praktikant/ Abschlussarbeit · PFE | Jena, Thuringia, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499243502) |
+| **Enpal** | Intern – Automation, AI &amp; Data Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816078) |
 | **VEYNOU** | Praktikum AI Operator (m/w/d) 3-6 Monate in Frankfurt · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506674723) |
 | **Computer Futures** | Junior PHP Backend Entwickler (m/w/d) 55.000€ · Entry level | Bad Homburg, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686847) |
 | **Computer Futures** | Junior PHP Backend Entwickler (m/w/d) 55.000€ · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686842) |
@@ -74,12 +81,5 @@
 | **Sandal Tree soft** | Internship for Non IT Students in a Software Startup ( Pune Based Candidates ) · Internship | Haveli, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719256) |
 | **EXL** | Associate Developer - A1 (DE &amp; AI) · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747025) |
 | **MacroEdtech™** | Agentic AI Research &amp; Development Intern · Internship | Pune District, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504759226) |
-| **Fully Promoted India** | Artificial Intelligence (AI) Intern · Internship | Greater Chennai Area, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552310) |
-| **GRUNDFOS** | CBS CSU Associate AI Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482866225) |
-| **JPMorganChase** | Commercial &amp; Investment Bank - Payments Data Scientist Associate · Entry level | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491070313) |
-| **Alphafoundry LLP** | Quantitative Developer Intern · Internship | Faridabad, Haryana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505544546) |
-| **MSD** | Associate Specialist, Veeva Developer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691777) |
-| **EXL** | Associate AI Data Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747023) |
-| **Forman Technology** | AI Engineer Intern · Internship | Bhubaneswar, Odisha, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505560763) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-20.md)   ·   21 / 50   ·   [Next](week-22.md)

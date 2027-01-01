@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-23.md)   ·   24 / 41   ·   [Next](entry-level-25.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Dragos, Inc.** | Associate OT Security Analyst (UK) · Entry level | United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502998537) |
+| **ekino** | ekino - CDI - Ingénieur Cloud Junior (F/X/H) · Entry level | Pantin, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502542645) |
+| **Forvis Mazars en France** | Consultant(e) Junior Cybersécurité - Nantes - 2026 H/F · Entry level | Nantes, Pays De La Loire, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4422890893) |
 | **VINCI Energies** | Ingénieur sécurité &amp; réseaux Junior F/H · Entry level | Vénissieux, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504336689) |
 | **VINCI Energies** | Ingénieur sécurité &amp; réseaux Junior F/H F/H · Entry level | Le Bourget-Du-Lac, Auvergne-Rhône-Alpes, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504345267) |
 | **Havas Media Germany** | Junior Software Engineer (all gender) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504118149) |
@@ -78,8 +81,5 @@
 | **Pearson** | Associate, AI Scientist · Entry level | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502486316) |
 | **ICF** | Associate Data Scientist · Entry level | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502497850) |
 | **targetjobs UK** | Statistician I - Graduate Entry UK · Entry level | Manchester, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502915499) |
-| **Aplos Data** | Associate Data Engineer · Entry level | London Area, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502517280) |
-| **Lloyd's** | Junior AI Engineers · Entry level | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502486684) |
-| **Centrica** | Cloud Defence Associate Engineer · Entry level | Reading, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502431977) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-23.md)   ·   24 / 41   ·   [Next](entry-level-25.md)

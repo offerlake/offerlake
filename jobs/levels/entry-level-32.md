@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-31.md)   ·   32 / 41   ·   [Next](entry-level-33.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Fabriq** | Junior Fullstack Engineer — Learn team (F/H) · Entry level | Paris, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501368356) |
+| **Forvis Mazars en France** | Analyste Junior - Forward Deployed Software Engineer -2027 - H/F · Entry level | Levallois-Perret, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499764630) |
+| **CLEEVEN** | Ingénieur Etude et Développement C/C++ Junior (F/H) · Entry level | Provence-Alpes-Côte D'Azur, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479283332) |
 | **Dataiku** | Associate GenAI Engineer · Entry level | Paris, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499145194) |
 | **Deloitte** | Consultant Junior AMOA Transformation &amp; Technologie IA/Data F/H · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500131495) |
 | **Deloitte** | Consultant Junior AMOA Transformation &amp; Technologie IA/Data F/H · Entry level | Rennes, Brittany, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500117874) |
@@ -78,8 +81,5 @@
 | **BESTSELLER** | National Business Trainee - AI Creative · Entry level | Hong Kong, Hong Kong | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501333560) |
 | **Haystack** | Junior AI Developer · Entry level | United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499709072) |
 | **targetjobs UK** | Graduate C# Developer · Entry level | Crewe, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499691650) |
-| **EQ Retirement Solutions** | Junior Software Engineer · Entry level | Crawley, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500819031) |
-| **Corriculo Recruitment** | Graduate Software Engineer · Entry level | Oxford, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498741526) |
-| **IBM** | Graduate Back-End Developer · Entry level | Hursley, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498776044) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-31.md)   ·   32 / 41   ·   [Next](entry-level-33.md)

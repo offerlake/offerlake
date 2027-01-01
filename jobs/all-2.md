@@ -1,6 +1,6 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all.md)   ·   2 / 109   ·   [Next](all-3.md)
 
@@ -8,6 +8,13 @@
 |:---|:---|:---|:---|:---|
 | **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
 | **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
+| **Bosch Group** | Werkstudent Assistenz der Teamleitung (w/m/div.) · Internship | Walldorf, Germany | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169531709) |
+| **Intuitive** | Strategic Funding &amp; Patient Access Intern · Internship | Sunnyvale, CA, United States | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169536417) |
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2027-01-01 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055035003) |
+| **Digitalagentur1 GmbH** | Junior Consultant Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038) |
+| **Digitalagentur1 GmbH** | Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d) · Internship | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-351994) |
+| **Digitalagentur1 GmbH** | Junior Projektkoordinator Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-projektkoordinator-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-329551) |
+| **Axon** | Graduate Site Reliability Engineer (Australia) · Entry level | Sydney, Australia | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/axon/graduate-site-reliability-engineer-australia-sydney-australia-28642) |
 | **NGBS** | Stagiaire Assistant Administratif et Financier (H/F) · Internship | Fez, Fès-Meknès, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507386906) |
 | **Grab** | Intern \[GIP\] - Sulawesi Commercial Support · Internship | Makassar, South Sulawesi, Indonesia | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169490269) |
 | **SIXT** | Prácticas Departamento Flota - Car Control (m/f/d) · Internship | Palma, IB, Spain | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000160221959) |
@@ -74,12 +81,5 @@
 | **JACQUEMUS** | STAGE - ASSISTANT(E) VIP (H/F) - JANVIER 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-vip-h-f-janvier-2027-paris-hq-ile-de-france-315683) |
 | **JACQUEMUS** | Stage - Assistant(E) Coordination Studio (H/F) - Janvier 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-coordination-studio-h-f-janvier-2027-paris-hq-ile-de-france-287286) |
 | **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
-| **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
-| **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
-| **The Trainee Company** | Junior Data Engineer · Entry level | Drachten, Friesland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131) |
-| **The Trainee Company** | Junior Solution Architect · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-solution-architect-assen-331243) |
-| **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
-| **The Trainee Company** | Stage Recruitment (vanaf september 2026) · Internship | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/stage-recruitment-vanaf-september-2026-bunnik-353835) |
-| **The Trainee Company** | Junior System Engineer · Entry level | Werken op afstand | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all.md)   ·   2 / 109   ·   [Next](all-3.md)

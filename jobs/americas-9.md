@@ -1,11 +1,12 @@
 # Americas
 
-715 listings   ·   Updated 01 January 2027
+714 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](americas-8.md)   ·   9 / 10   ·   [Next](americas-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
 | **Lucid Motors** | Intern, Automotive Interior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
 | **Lucid Motors** | Intern, Embedded Software, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
 | **Lucid Motors** | Intern, Exterior Design, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) |
@@ -48,7 +49,6 @@
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
 | **Rocket Lab Corporation** | Electrical Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
 | **Rocket Lab Corporation** | Export Compliance Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
-| **Rocket Lab Corporation** | Flight Software Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
 | **Rocket Lab Corporation** | Flight Software Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | **Rocket Lab Corporation** | Fluid Component Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) |
 | **Rocket Lab Corporation** | Government Operations Intern Summer 2027 · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
@@ -72,7 +72,6 @@
 | **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
 | **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
 | **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
-| **Rocket Lab Corporation** | R&amp;D Engineering Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) |
 | **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
 | **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
 | **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
@@ -81,5 +80,6 @@
 | **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058075003) |
 | **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058356003) |
 | **Rocket Lab Corporation** | Spacecraft Propulsion Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8058455003) |
+| **Rocket Lab Corporation** | Spacecraft Structural Analysis Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7784244003) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](americas-8.md)   ·   9 / 10   ·   [Next](americas-10.md)

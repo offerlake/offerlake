@@ -1,11 +1,15 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-3.md)   ·   4 / 14   ·   [Next](germany-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167644320) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Aschaffenburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167644569) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Bad Nauheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642230) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedberg (Hessen), HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643755) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Fulda, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643680) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Wehr, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641732) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedrichshafen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642914) |
@@ -77,9 +81,5 @@
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Leer, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165172302) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Sylt, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165173159) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Flensburg, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165079714) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Minden, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076296) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kaiserslautern, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076720) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Wilhelmshaven, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037067) |
-| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Mainz, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037169) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-3.md)   ·   4 / 14   ·   [Next](germany-5.md)

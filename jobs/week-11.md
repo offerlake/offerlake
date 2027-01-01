@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-10.md)   ·   11 / 50   ·   [Next](week-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Japan** | 【BTC】Internship: Bosch Training Center East Asia · Internship | Yokohama, Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495501054) |
+| **Major League Baseball (MLB)** | 2027 Internship - Events &amp; Marketing (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488271864) |
+| **Major League Baseball (MLB)** | 2027 Internship - Sponsorship Sales (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488286207) |
+| **Societe Generale** | Credit Analyst Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350029) |
+| **Societe Generale** | Trainee - Financing and Advisory · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474337416) |
+| **Societe Generale** | Finance Control Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474349094) |
+| **ByteDance** | Solutions Architect Intern (BytePlus, Japan) - 2027 Start · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475061176) |
 | **New Energy Nexus** | Climate Tech &amp; Open Innovation Program Intern (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506688231) |
 | **Hitachi Energy** | Internship Sales Support Engineer (HV） · Internship | Hitachi, Ibaraki, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498539480) |
 | **Hitachi Energy** | Long term Internship Continuous Improvement (SV) · Internship | Hitachi, Ibaraki, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506684986) |
@@ -74,12 +81,5 @@
 | **Secret Escapes** | Junior Group Accountant- Finalist · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505020009) |
 | **Menzies LLP** | Graduate Programme 2027 - ACA Audit &amp; Assurance · Graduate program | Crawley, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465619957) |
 | **PKF Littlejohn** | Audit Associate - Graduate – September 2027– FS - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480061092) |
-| **Roxwell Talent** | Junior Finance Assistant (Legal) · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499713422) |
-| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498156004) |
-| **GHD** | Graduate Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473362002) |
-| **Assystem** | Graduate Commercial Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497194463) |
-| **targetjobs UK** | Graduate Consultant · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260922) |
-| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498145464) |
-| **GHD** | Graduate Electrical Consultant · Entry level | Tyne And Wear, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490948536) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-10.md)   ·   11 / 50   ·   [Next](week-12.md)

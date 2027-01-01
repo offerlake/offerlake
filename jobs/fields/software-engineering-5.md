@@ -1,6 +1,6 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-4.md)   ·   5 / 25   ·   [Next](software-engineering-6.md)
 
@@ -66,7 +66,6 @@
 | **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
 | **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 · Internship | Newark, CA | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
 | **Rocket Lab Corporation** | Avionics Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003) |
-| **Rocket Lab Corporation** | Flight Software Engineer I · Entry level | Littleton, CO | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
 | **Rocket Lab Corporation** | Flight Software Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
 | **Rocket Lab Corporation** | Test Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) |
@@ -81,5 +80,6 @@
 | **Cantor Fitzgerald** | BGC &amp; Cantor 2027 UK Technology Summer Internship Programme - Development · Internship | London, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489800393) |
 | **targetjobs UK** | Summer 2027 Internship Programme - Customer Processing · Internship | Hatfield, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505513236) |
 | **Immunocore** | Year in industry placement \| Programme &amp; Portfolio Management · Internship | Oxford, England, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497553281) |
+| **targetjobs UK** | Quantitative Developer, Graduate · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505508414) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-4.md)   ·   5 / 25   ·   [Next](software-engineering-6.md)

@@ -1,11 +1,15 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-4.md)   ·   5 / 41   ·   [Next](entry-level-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Societe Generale** | Credit Analyst Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350029) |
+| **Societe Generale** | Trainee - Financing and Advisory · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474337416) |
+| **Societe Generale** | Finance Control Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474349094) |
+| **Natixis Corporate &amp; Investment Banking** | Trainee Middle Office Specialist · Entry level | Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498685304) |
 | **State Street** | 2027 New Graduate, Corporate Actions, Associate 1 · Entry level | Fukuoka, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506640560) |
 | **ByteDance** | HR Operations Advisor Graduate (Lifecycle Operations) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064101) |
 | **Cheng &amp; Co Group** | Junior Executive Human Resources · Entry level | Cheras, Selangor, Malaysia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554222) |
@@ -77,9 +81,5 @@
 | **BNP Paribas CIB** | Risk Quantitative Analyst Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473907472) |
 | **PrimeIT** | Junior Business Analyst · Entry level | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007999) |
 | **JTA: The Data Scientists** | Junior Analytics Engineer · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586892) |
-| **InnoWave** | Junior SOC Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505827134) |
-| **act digital** | Junior Data Loss Prevention Analyst · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816102) |
-| **Väderstad AB** | Väderstad Junior Engineering Team · Entry level | Väderstad, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486062713) |
-| **Uppsala universitet (Uppsala University)** | Junior forskningsinfrastrukturspecialist inom spatial transkriptomik · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566393) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-4.md)   ·   5 / 41   ·   [Next](entry-level-6.md)

@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-54.md)   ·   55 / 109   ·   [Next](all-56.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Jurong Port** | Intern, AI Engineer · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4294452285) |
+| **TikTok** | Data Engineer Graduate (Monetization Data) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504908366) |
+| **TikTok** | Data Warehouse Engineer Graduate (Data Platform, TikTok PGC) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504904547) |
+| **TikTok** | Data Warehouse Engineer Graduate (Data Platform, TikTok User Growth) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504905509) |
 | **TikTok** | Data Warehouse Engineer Graduate (Data Platform, TikTok LIVE) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504906471) |
 | **TikTok** | Machine Learning Engineer Graduate (TikTok BRIC Singapore) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504693972) |
 | **TikTok** | Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504698738) |
@@ -77,9 +81,5 @@
 | **Equancy \| Groupe EDG** | Stage Analytics Engineering (BI/Data) – Paris/IDF – Gratification 1100-1500€ \| 6 mois · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505445970) |
 | **EDF** | Stage - IA et optimisation du supportage des tuyauteries nucléaires par machine learning et calcul F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505629138) |
 | **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Deep learning et 3D (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464096105) |
-| **EDF** | Stage - IA et optimisation mécanique des supports points fixes nucléaires par Machine Learning F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505616943) |
-| **Framatome** | Stage - IA et optimisation du supportage des tuyauteries nucléaires par machine learning et calcul F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504486596) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – IA pour le médical (F/H) · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464093122) |
-| **Framatome** | Stage - IA et optimisation mécanique des supports points fixes nucléaires par Machine Learning F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504483776) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-54.md)   ·   55 / 109   ·   [Next](all-56.md)

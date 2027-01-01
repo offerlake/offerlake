@@ -1,6 +1,6 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   1 / 41   ·   [Next](entry-level-2.md)
 
@@ -25,6 +25,10 @@
 | **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
 | **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
 | **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2027-01-01 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055035003) |
+| **Digitalagentur1 GmbH** | Junior Consultant Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038) |
+| **Digitalagentur1 GmbH** | Junior Projektkoordinator Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-projektkoordinator-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-329551) |
+| **Axon** | Graduate Site Reliability Engineer (Australia) · Entry level | Sydney, Australia | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/axon/graduate-site-reliability-engineer-australia-sydney-australia-28642) |
 | **AccorHotel** | Junior Sous Chef · Entry level | Banff, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169525329) |
 | **AccorHotel** | Graduate Opportunities 2027– Hospitality &amp; Tourism · Entry level | Jasper, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169449509) |
 | **AccorHotel** | Graduate Student Hospitality and Culinary Opportunities - Spring/Summer Start 2027 · Entry level | Lake Louise, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169427409) |
@@ -77,9 +81,5 @@
 | **BNP Paribas** | Recruitment and Talent Sourcing Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694559) |
 | **BNP Paribas CIB** | Finance Capital Markets Products Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507069513) |
 | **Ytech** | Junior - Técnico/a de Tesouraria · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083230) |
-| **Oliveira, Reis &amp; Associados, SROC, Lda.** | Auditor Júnior - Lisboa · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025768) |
-| **BNP Paribas CIB** | COO - BM US Global Markets Trainee Academy · Entry level | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507067539) |
-| **BNP Paribas** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507055711) |
-| **Incluso** | Junior Product Safety &amp; Compliance Specialist · Entry level | Jönköping, Jönköping County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697073) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   1 / 41   ·   [Next](entry-level-2.md)

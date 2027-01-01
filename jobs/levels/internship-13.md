@@ -1,11 +1,14 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-12.md)   ·   13 / 63   ·   [Next](internship-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
 | **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
 | **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
 | **Believe** | Assistant.e marketing label - Stage · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
@@ -78,8 +81,5 @@
 | **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168675879) |
 | **Grab** | Intern \[GIP\] - Software Engineer, Android · Internship | Jakarta, Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291669) |
 | **Grab** | Intern \[GIP\] - Marketing (Batam) · Internship | Batam, Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168291109) |
-| **Grab** | Intern \[GIP\]- Marketing &amp; Partnership Execution (Manado) · Internship | Manado, Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168290879) |
-| **Grab** | Intern \[GIP\] - Marketing &amp; Partnership Execution (Balikpapan) · Internship | Balikpapan, Indonesia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000168137832) |
-| **Grab** | Intern, Special Projects &amp; Strategy · Internship | Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000165774779) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-12.md)   ·   13 / 63   ·   [Next](internship-14.md)

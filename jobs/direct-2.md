@@ -6,6 +6,9 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AccorHotel** | Apprentice (m/f/d) Hotel Management from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169215139) |
+| **AccorHotel** | Events, Marketing &amp; Sales Stagiair · Internship | Amsterdam, NH, Netherlands | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169211199) |
+| **Bosch Group** | Support &amp; Sales Operations Internship · Internship | Beograd, Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169228759) |
 | **Bosch Group** | Intern for Direct Delivery Transport · Internship | Beograd, Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206670) |
 | **Bosch Group** | Junior Controller Internship · Internship | Milano, Lombardia, Italy | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169206559) |
 | **Bosch Group** | \[Bosch HcP – Internship\] Logistics Intern · Internship | An Phuoc Commune, Vietnam | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) |
@@ -78,8 +81,5 @@
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Saarbrücken, SL, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656766) |
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Burghausen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167657355) |
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Aschaffenburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167657439) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bramsche, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167657229) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Würzburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656054) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167656625) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct.md)   ·   2 / 25   ·   [Next](direct-3.md)

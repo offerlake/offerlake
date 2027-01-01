@@ -1,6 +1,6 @@
 # Sales & Business Development
 
-368 listings   ·   Updated 01 January 2027
+369 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development)   ·   1 / 5   ·   [Next](sales-business-development-2.md)
 
@@ -9,6 +9,7 @@
 | **Procter &amp; Gamble** | IT Commercial Analytics Intern (Semester 2027) - P&amp;G Management Internship Program · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452571366) |
 | **Netlight** | Working Student Business Development / Pre-Sales Support (m/f/d) · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010) |
 | **Westwing Group SE** | Junior Retail Operations &amp; Analytics Manager (all genders) · Entry level | Munich Office | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/westwing-group-se/junior-retail-operations-analytics-manager-all-genders-munich-office-439591) |
+| **Digitalagentur1 GmbH** | Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d) · Internship | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-351994) |
 | **Grab** | Intern \[GIP\] - Sulawesi Commercial Support · Internship | Makassar, South Sulawesi, Indonesia | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169490269) |
 | **JYSK** | Store Manager Trainee · Entry level | Roermond, LI, Netherlands | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169517309) |
 | **JYSK** | Store Manager Trainee (a) 100% für die Region Aargau · Entry level | Zofingen, AG, Switzerland | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/JYSK/744000169507979) |
@@ -80,6 +81,5 @@
 | **WMF** | Praktikant (m/w/d) E-Commerce / Key Account Management · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490353981) |
 | **Polestar** | Young Graduate \| Inside Sales Representative \| Fleet Sales Netherlands · Entry level | Beesd, Gelderland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571521) |
 | **Meltwater** | Junior Account Executive · Entry level | Amsterdam Area, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505253565) |
-| **Grantific** | Junior Business Development Representative · Entry level | Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505067118) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development)   ·   1 / 5   ·   [Next](sales-business-development-2.md)

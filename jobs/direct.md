@@ -6,6 +6,9 @@
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Werkstudent Assistenz der Teamleitung (w/m/div.) · Internship | Walldorf, Germany | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169531709) |
+| **Intuitive** | Strategic Funding &amp; Patient Access Intern · Internship | Sunnyvale, CA, United States | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169536417) |
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2027-01-01 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055035003) |
 | **Grab** | Intern \[GIP\] - Sulawesi Commercial Support · Internship | Makassar, South Sulawesi, Indonesia | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Grab/744000169490269) |
 | **SIXT** | Prácticas Departamento Flota - Car Control (m/f/d) · Internship | Palma, IB, Spain | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000160221959) |
 | **Nuro** | 2027 Summer Intern, Embedded Software Engineer · Internship | Mountain View, California (HQ) | 2026-12-31 | [Employer ↗](https://nuro.ai/careersitem?gh_jid=8470421) |
@@ -78,8 +81,5 @@
 | **Rocket Lab Corporation** | Systems Engineer I · Entry level | Tempe, AZ | 2026-12-30 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8245055003) |
 | **AccorHotel** | Stagiaire Achats H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229484) |
 | **AccorHotel** | Stagiaire RSE H/F/X · Internship | Paris, IDF, France | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169229632) |
-| **AccorHotel** | Apprentice (m/f/d) Hotel Management from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169215139) |
-| **AccorHotel** | Events, Marketing &amp; Sales Stagiair · Internship | Amsterdam, NH, Netherlands | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169211199) |
-| **Bosch Group** | Support &amp; Sales Operations Internship · Internship | Beograd, Serbia | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169228759) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   1 / 25   ·   [Next](direct-2.md)

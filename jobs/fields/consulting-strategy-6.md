@@ -1,11 +1,13 @@
 # Consulting & Strategy
 
-388 listings   ·   Updated 01 January 2027
+390 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy)   ·   [Previous](consulting-strategy-5.md)   ·   6 / 6
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Mistral** | Associate AI Deployment Strategist · Entry level | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498265252) |
+| **emagine** | Consultant Technique Junior Azure DevOps (h/f) · Entry level | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497306552) |
 | **apo.com Group** | Junior ERP Entwickler &amp; Consultant (m/w/d) · Entry level | Markkleeberg, Saxony, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495464378) |
 | **Wavestone** | (Associate) Consultant SAP Security (all genders) · Entry level | Greater Munich Metropolitan Area, Germany | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495487531) |
 | **EY** | Associate Consultant - Tech Consulting - National - CNS - TC - AI and Data - Bangalore · Entry level | Bengaluru, Karnataka, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497325652) |

@@ -1,11 +1,18 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-3.md)   ·   4 / 109   ·   [Next](all-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **LVMH Perfumes &amp; Cosmetics** | Treasury Assistant (INTERNSHIP) · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504796245) |
+| **Campari Group** | Group Treasury Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507013458) |
+| **PwC Italy** | Digital Finance Junior Consultant - Internship - Rubano (Padova) - PVT · Internship | Rubano, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369221215) |
+| **Romazzino, a Belmond Hotel** | Finance Intern - Romazzino a Belmond Hotel Costa Smeralda · Internship | Arzachena, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507359250) |
+| **Bonduelle** | Stage Finance Controlling&amp;Accounting · Internship | San Paolo D'Argon, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496141291) |
+| **Kraft Heinz** | Trade Investment Intern · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463834265) |
+| **Continental Industry** | F&amp;A stage · Internship | Daverio, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506228647) |
 | **Blossom** | Junior Accountant · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507061363) |
 | **CYBERTEC** | Junior Supply Chain Application Consultant · Entry level | Trieste, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506509288) |
 | **BonelliErede** | Trainee Lawyer/Junior Associate - Business Unit di Contenzioso seriale · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086265) |
@@ -74,12 +81,5 @@
 | **Agenzia regionale per il lavoro Sardegna** | Junior Project Engineer · Entry level | Carbonia, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507353710) |
 | **Archimede - Agenzia per il lavoro -filiale di Udine** | INGEGNERE CIVILE JUNIOR – settore commercio · Entry level | Boara Pisani, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507308127) |
 | **DRD Recruiting** | INGEGNERE EDILE JUNIOR - SETTORE SICUREZZA CANTIERI-30980.09.MT · Entry level | Rimini, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507379033) |
-| **AniCura Italia** | Internship Rotazionale (BO) · Internship | Sasso Marconi, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444584647) |
-| **AniCura Italia** | Internship Specialistico - Neurologia (MS) · Internship | Carrara, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437584474) |
-| **AniCura** | Internship Specialistico - Cardiologia (VA) · Internship | Samarate, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488975833) |
-| **AniCura** | Internship Rotazionale (UD) · Internship | Visco, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488978730) |
-| **Simon-Kucher** | Intern/Associate Consultant (m/f/d) Healthcare &amp; Life Sciences · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481043657) |
-| **BIANALISI SPA** | Stage Front Office Specialist · Internship | Pietrasanta, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505592510) |
-| **Medi-Market Italia** | Stage Addetto/a alle vendite -Monza · Internship | Monza, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506519336) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-3.md)   ·   4 / 109   ·   [Next](all-5.md)

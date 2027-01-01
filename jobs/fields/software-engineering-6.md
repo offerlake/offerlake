@@ -1,12 +1,11 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-5.md)   ·   6 / 25   ·   [Next](software-engineering-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **targetjobs UK** | Quantitative Developer, Graduate · Entry level | London Area, United Kingdom | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505508414) |
 | **Thales** | STAGE - Ingénieur développement logiciel Java / Java Swing - F/H · Internship | Massy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473770210) |
 | **Thales** | STAGE - Développement Logiciel et IHM pour Simulateurs de vol F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482747315) |
 | **NAVAL GROUP** | STAGE - Developpeur Logiciel - DIGITAL ACADEMIE - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488933386) |
@@ -81,5 +80,6 @@
 | **SunsysTechsol Pvt. Ltd.** | Frontend Developer Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505287448) |
 | **TalentRabbit** | Associate Software Engineer · Entry level | Coimbatore, Tamil Nadu, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504294244) |
 | **TalentRabbit** | Associate Software Engineer · Entry level | Vadodara, Gujarat, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296197) |
+| **Miamin Systems** | Associate Software Engineer · Entry level | Noida, Uttar Pradesh, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504299100) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-5.md)   ·   6 / 25   ·   [Next](software-engineering-7.md)

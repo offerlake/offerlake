@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-27.md)   ·   28 / 63   ·   [Next](internship-29.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Pinnacle** | Reliability Data Analyst-Intern · Internship | Greater Hyderabad Area, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489261418) |
 | **Evron Capital** | AI Automation Intern · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505290133) |
 | **College KakshA** | Cloud Computing Intern – Cloud Deployment &amp; Infrastructure Solutions · Internship | India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505293300) |
 | **Stackular** | Full Stack Developer Intern · Internship | Hyderabad, Telangana, India | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489554891) |
@@ -80,6 +81,5 @@
 | **Thales** | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer · Internship | Hengelo, Overijssel, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489628351) |
 | **Kraft Heinz** | Data Analyst Intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489022477) |
 | **bol** | Stage AI-innovatie &amp; creatieve technologie · Internship | Utrecht, Utrecht, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482066185) |
-| **LANXESS** | Stage HSE &amp; AI Data Automation (MBO-4 of HBO-5) · Internship | Botlek, South Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480786650) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-27.md)   ·   28 / 63   ·   [Next](internship-29.md)

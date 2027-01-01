@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-11.md)   ·   12 / 50   ·   [Next](week-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Roxwell Talent** | Junior Finance Assistant (Legal) · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499713422) |
+| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498156004) |
+| **GHD** | Graduate Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473362002) |
+| **Assystem** | Graduate Commercial Consultant · Entry level | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497194463) |
+| **targetjobs UK** | Graduate Consultant · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260922) |
+| **Arup** | Graduate Environmental Consultant - Bristol · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498145464) |
+| **GHD** | Graduate Electrical Consultant · Entry level | Tyne And Wear, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490948536) |
 | **Arcadis** | Junior Hydrogeology Consultant · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495469767) |
 | **Arcadis** | Junior Hydrogeology Consultant · Entry level | Bristol, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495467784) |
 | **targetjobs UK** | MBO Assistant - Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505577981) |
@@ -74,12 +81,5 @@
 | **GamblingCareers.com** | Junior Product Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506881630) |
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498586535) |
 | **Mitsui Chemicals Group** | Internship Analyst Automated Driving (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478470094) |
-| **Cuatrecasas** | Prácticas IT: Inteligencia Artificial · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490394071) |
-| **Mitsui Chemicals Group** | Internship Data Tooling Engineer (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478448949) |
-| **Ericsson** | Change Maker Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408688187) |
-| **Zelestra** | M&amp;A Intern · Internship | Bilbao, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506353373) |
-| **hiberus** | Ingeniero o ingeniera de Ciberseguridad Junior · Entry level | Greater Madrid Metropolitan Area, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691402) |
-| **Digital Profiles** | Consultor/a júnior en ciberseguridad e IA · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505005862) |
-| **Johnson &amp; Johnson Innovative Medicine** | Epidemiology Trainee · Entry level | Allschwil, Basel-Country, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490595944) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-11.md)   ·   12 / 50   ·   [Next](week-13.md)

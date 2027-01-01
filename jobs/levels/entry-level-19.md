@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-18.md)   ·   19 / 41   ·   [Next](entry-level-20.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Adentis Portugal** | Junior .NET Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504973921) |
+| **Adentis Portugal** | Junior Java Developer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504991207) |
+| **KWAN** | Junior Software Engineer · Entry level | Porto, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503815766) |
 | **AdvanceWorks** | Junior Data Engineer · Entry level | Porto, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505969483) |
 | **AdvanceCare** | Junior Data Scientist · Entry level | Lisbon, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505973228) |
 | **Banco CTT** | Junior Cybersecurity Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506169450) |
@@ -78,8 +81,5 @@
 | **INFOGENE** | Ingénieur DevOps / Cloud junior (H/F) · Entry level | Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503807192) |
 | **Reply** | Junior Software Developer – Java, Cloud &amp; Enterprise Solutions (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503199730) |
 | **Eurofins** | Junior Software Developer (with German and English) · Entry level | Dresden, SN, Germany | 2026-12-23 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168744309) |
-| **STACKIT** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505412633) |
-| **Schwarz Digits** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504648065) |
-| **Tipico** | (Junior) Full Stack Developer (m/f/x) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505913271) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-18.md)   ·   19 / 41   ·   [Next](entry-level-20.md)

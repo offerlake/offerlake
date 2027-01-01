@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-56.md)   ·   57 / 63   ·   [Next](internship-58.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Carousell Group** | Data Scientist Intern · Internship | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496461105) |
 | **Maxgen technologies Pvt. Ltd.** | Machine Learning Internship in Ahmedabad · Internship | Ahmedabad, Gujarat, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499204472) |
 | **Segritech®** | AI Intern · Internship | Hyderabad, Telangana, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496491541) |
 | **Trimble Inc.** | AI Automation Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498492271) |
@@ -80,6 +81,5 @@
 | **College KakshA** | Data Analytics &amp; Business Intelligence Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497780598) |
 | **College KakshA** | Financial Data Analyst Intern · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497785382) |
 | **Maxgen technologies Pvt. Ltd.** | Data Science Internship in Kolhapur, Solapur, Pune · Internship | Pune Division, Maharashtra, India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498833540) |
-| **MediNex Workforce** | Artificial Intelligence Intern \| Entry-Level \| Freshers Welcome · Internship | India | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497789584) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-56.md)   ·   57 / 63   ·   [Next](internship-58.md)

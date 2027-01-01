@@ -1,6 +1,6 @@
 # Other
 
-709 listings   ·   Updated 01 January 2027
+702 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Other)   ·   1 / 10   ·   [Next](other-2.md)
 
@@ -26,6 +26,8 @@
 | **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
 | **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
 | **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
+| **Bosch Group** | Werkstudent Assistenz der Teamleitung (w/m/div.) · Internship | Walldorf, Germany | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169531709) |
+| **Digitalagentur1 GmbH** | Junior Projektkoordinator Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d) · Entry level | Aichach, Bayern, Deutschland | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-projektkoordinator-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-329551) |
 | **SIXT** | Prácticas Departamento Flota - Car Control (m/f/d) · Internship | Palma, IB, Spain | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000160221959) |
 | **AccorHotel** | Apprenti Réservation F/H/X · Apprenticeship | Paris, IDF, France | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169528919) |
 | **AccorHotel** | Junior Sous Chef · Entry level | Banff, AB, Canada | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169525329) |
@@ -60,7 +62,6 @@
 | **AccorHotel** | Receptionniste (H/F/X) · Internship | Aulnay-sous-Bois, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169387779) |
 | **Bosch Group** | Masterarbeit Smart Temperature Estimation in High Performance Brake Systems · PFE | Abstatt, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169371249) |
 | **BlaBlaCar** | Content Associate (6-Month Internship) · Internship | Paris, France | 2026-12-30 | [Employer ↗](https://jobs.lever.co/blablacar/793b1ba4-6f62-4730-88d4-8f9805a35f6b) |
-| **Eurofins** | Junior Business Support Specialist (m/f) · Entry level | Malbork, Pomeranian Voivodeship, Poland | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169363782) |
 | **Devoteam** | Alternance - Chargé(e) de veille technologique &amp; animation de communautés – CTO Office (H/F) · Apprenticeship | Levallois-Perret, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000169418879) |
 | **SGS** | TÉCNICO JUNIOR DE CAMPO (ANAVANLAB - QUITO) · Entry level | CUMBAYA, Pichincha, Ecuador | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169409879) |
 | **Lucid Motors** | Jr. Sealer Manual Application Autonomous Technician - PAINT · Entry level | Saudi Arabia | 2026-12-30 | [Employer ↗](https://lucidmotors.com/careers/search/5299405007?gh_jid=5299405007) |
@@ -80,6 +81,5 @@
 | **Medi-Market Italia** | Stage Addetto/a alle vendite -Monza · Internship | Monza, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506519336) |
 | **Hertz Maroc** | 📣 OFFRES DE STAGE \| Hertz Maroc 📣 · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507360765) |
 | **AWLERS** | Architecte en bâtiment H/F junior – Rabat · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372000) |
-| **PROMETEON TYRE GROUP** | Domestic Distribution Internship - Graduates · Internship | Alexandria, Alexandria, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505590248) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Other)   ·   1 / 10   ·   [Next](other-2.md)

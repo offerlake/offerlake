@@ -1,11 +1,13 @@
 # DevOps, Cloud & Networks
 
-443 listings   ·   Updated 01 January 2027
+445 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **The Ninth Seat** | Junior Platform Engineer · Entry level | Hamburg, Hamburg, Germany | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500583482) |
+| **Clínica Médis** | Junior DevOps Engineer · Entry level | Aveiro, Aveiro, Portugal | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501595646) |
 | **Visa** | Associate Infrastructure Engineer · Entry level | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501395793) |
 | **Atos** | Stage - Intégrateur DevOps F/H · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499175477) |
 | **CGI Nederland** | Junior+/Medior Cloud Landingzone Engineer (Azure, AWS, GCP)- Defensie - Dutch speaking · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501334519) |
@@ -79,7 +81,5 @@
 | **Marshall Wace** | Software/Infrastructure Graduate · Entry level | Singapore, Singapore | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466322637) |
 | **Collabera** | Junior AWS Cloud Support Engineer · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496840069) |
 | **Réseau de Transport d'Électricité** | Stage - Decision-Focused Learning pour la sélection des entités d’ajustement sous incertitude et contraintes réseau F/H · Internship | Paris, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498092617) |
-| **Soitec** | Stage de fin d'études - DevOps (6 mois) · PFE | Bernin, Auvergne-Rhône-Alpes, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496448590) |
-| **Orange** | CDD - Ingénieur DevOps Kubernetes junior F/H · Entry level | Châtillon, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498095785) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks-4.md)   ·   5 / 6   ·   [Next](devops-cloud-networks-6.md)

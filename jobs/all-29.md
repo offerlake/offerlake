@@ -1,11 +1,18 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-28.md)   ·   29 / 109   ·   [Next](all-30.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Pinterest** | Master's Machine Learning Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138090) |
+| **Pinterest** | Product Manager Intern 2027 (USA) · Internship | San Francisco, CA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443069) |
+| **Pinterest** | Sales Analytics Intern 2027 (USA) · Internship | San Francisco, CA, US; Remote, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8214783) |
+| **Pinterest** | Software Engineering Intern 2027 (Toronto) · Internship | Toronto, ON, CA | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138039) |
+| **Pinterest** | Software Engineer Intern, AI Enablement (USA) · Internship | San Francisco, CA, US; Seattle, WA, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8443043) |
+| **Pinterest** | UX Quantitative Research Intern (USA) · Internship | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8140217) |
+| **Stripe** | Finance &amp; Strategy Intern · Internship | San Francisco, New York | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8496305) |
 | **Stripe** | High School Internship, Software Engineering (Summer 2027) · Internship | Seattle, San Francisco | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8241260) |
 | **Stripe** | Master's Machine Learning Engineer, Intern · Internship | Toronto | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8333122) |
 | **Stripe** | Master's Machine Learning Engineer, Intern · Internship | San Francisco, New York City, Seattle | 2026-12-28 | [Employer ↗](https://stripe.com/jobs/search?gh_jid=8333074) |
@@ -74,12 +81,5 @@
 | **Bosch Group** | Sales &amp; Project Support Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168555689) |
 | **Bosch Group** | Junior Commercial Manager – Temporary (f/m/div.) · Entry level | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551399) |
 | **Bosch Group** | Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551214) |
-| **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
-| **Bosch Group** | Praktikum im Bereich Halbleitertechnologie - Reinraum &amp; Prozessanalytik · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541949) |
-| **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541289) |
-| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
-| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| **Bosch Group** | Administrative Assistant Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) |
-| **Bosch Group** | Praktikum in der Halbleiterprozessentwicklung – Reinraumprozesse · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168521880) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-28.md)   ·   29 / 109   ·   [Next](all-30.md)

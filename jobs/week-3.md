@@ -1,11 +1,18 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-2.md)   ·   3 / 50   ·   [Next](week-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
+| **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
+| **The Trainee Company** | Junior Data Engineer · Entry level | Drachten, Friesland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131) |
+| **The Trainee Company** | Junior Solution Architect · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-solution-architect-assen-331243) |
+| **The Trainee Company** | Werkstudent Finance · Working student | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/werkstudent-finance-bunnik-195778) |
+| **The Trainee Company** | Stage Recruitment (vanaf september 2026) · Internship | Bunnik, Utrecht, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/stage-recruitment-vanaf-september-2026-bunnik-353835) |
+| **The Trainee Company** | Junior System Engineer · Entry level | Werken op afstand | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996) |
 | **The Trainee Company** | Junior Beheerder DevOps · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846) |
 | **The Trainee Company** | Junior Platform Engineer · Entry level | Den Haag, Zuid-Holland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689) |
 | **The Trainee Company** | Junior Specialist Informatiebeveiliging · Entry level | Assen, Drenthe, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-specialist-informatiebeveiliging-assen-288350) |
@@ -74,12 +81,5 @@
 | **Campari Group** | Group FP&amp;A Reporting Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507011481) |
 | **Fiditalia** | STAGE AREA CREDITI - Corporate Credit Analyst Interno - sede di lavoro Milano · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483125959) |
 | **Bosch Italia** | Junior Controller Internship · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507351626) |
-| **LVMH Perfumes &amp; Cosmetics** | Treasury Assistant (INTERNSHIP) · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504796245) |
-| **Campari Group** | Group Treasury Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507013458) |
-| **PwC Italy** | Digital Finance Junior Consultant - Internship - Rubano (Padova) - PVT · Internship | Rubano, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369221215) |
-| **Romazzino, a Belmond Hotel** | Finance Intern - Romazzino a Belmond Hotel Costa Smeralda · Internship | Arzachena, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507359250) |
-| **Bonduelle** | Stage Finance Controlling&amp;Accounting · Internship | San Paolo D'Argon, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496141291) |
-| **Kraft Heinz** | Trade Investment Intern · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463834265) |
-| **Continental Industry** | F&amp;A stage · Internship | Daverio, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506228647) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-2.md)   ·   3 / 50   ·   [Next](week-4.md)

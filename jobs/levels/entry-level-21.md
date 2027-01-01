@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-20.md)   ·   21 / 41   ·   [Next](entry-level-22.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TotalEnergies** | Ingénieur IA Agentique - Débutant H/F · Entry level | Palaiseau, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504848117) |
+| **NSI** | Développeur IA Junior (H/F) · Entry level | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505175610) |
+| **Natixis Investment Managers** | Data Scientist Junior - CDD H/F · Entry level | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474058620) |
 | **KPMG France** | Consultant Junior Transaction Services Deal Analytics F/H · Entry level | Courbevoie, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472095033) |
 | **Extia** | Consultant BI / Consultant en IT décisionnelle junior (H/F) · Entry level | Rouen, Normandy, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4034046965) |
 | **Bénin Digital** | Développeur junior Power Plateforme et MSBI · Entry level | Montfaucon, Occitanie, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505174835) |
@@ -78,8 +81,5 @@
 | **OwnThriveProner** | Junior Java Developer · Entry level | Chennai, Tamil Nadu, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504097991) |
 | **Greendzine Technologies Pvt. Ltd.** | Software Engineer - Product development Trainee Program (PTP) · Entry level | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505194483) |
 | **M2P Fintech** | SDE 1 - Java · Entry level | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503155797) |
-| **YASH Technologies Middle East** | Trainee - AI Job · Entry level | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502880960) |
-| **MedTourEasy Bengaluru** | Data Analyst Trainee · Entry level | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503509024) |
-| **Dow** | Associate Data Engineer · Entry level | Navi Mumbai, Maharashtra, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503171788) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-20.md)   ·   21 / 41   ·   [Next](entry-level-22.md)

@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-74.md)   ·   75 / 109   ·   [Next](all-76.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **VISEO** | Stage - Data Engineer F/H · Internship | Toulouse, Occitanie, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469937131) |
+| **SOCOTEC** | \[STAGE\] - DATA Engineer F/H · Internship | Palaiseau, Île-De-France, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486130485) |
+| **Schneider Electric** | Stagiaire en données et intelligence artificielle · Internship | Carros, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501845977) |
+| **CLS Group (Collecte Localisation Satellites)** | Stage - Big Data et surveillance maritime : développement d'outils d'analyse et d'évaluation des performances - H/F · Internship | Ramonville-Saint-Agne, Occitanie, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502656156) |
 | **VINCI Facilities Ouest Rhône-Alpes** | Ingénieur IA &amp; Data F/H - Stage de fin d'études · PFE | Saint-Priest, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502648799) |
 | **Synopsys Inc** | Agentic AI for Model-Based Embedded Software Engineering Internship · Internship | Biot, Provence-Alpes-Côte D'Azur, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502639824) |
 | **INRAE** | Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations · Internship | Castanet-Tolosan, Occitanie, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502651386) |
@@ -77,9 +81,5 @@
 | **Hi Tech-IT** | Junior AI engineer · Entry level | 'S-Hertogenbosch, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501481495) |
 | **ASML** | Business Analytics \| Operations Management internship: travel demand forecasting · Internship | Veldhoven, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503016046) |
 | **Rabobank** | Junior Data Engineer \| IT Early Career Program · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502687937) |
-| **Fox-IT** | SOC Intern · Internship | Rijswijk, South Holland, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502680081) |
-| **eBay** | Intern SWE, Cloud DB &amp; Storage · Internship | Dublin, County Dublin, Ireland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500707434) |
-| **The Citco Group Limited** | IT Developer Internship · Internship | Dublin, County Dublin, Ireland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500724227) |
-| **Foundant** | Junior Security Engineer · Entry level | Ireland | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502660457) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-74.md)   ·   75 / 109   ·   [Next](all-76.md)

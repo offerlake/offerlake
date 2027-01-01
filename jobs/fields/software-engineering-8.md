@@ -1,12 +1,11 @@
 # Software Engineering
 
-1,853 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-7.md)   ·   8 / 25   ·   [Next](software-engineering-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **WD** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488504332) |
 | **Bybit** | Backend Enginneering Intern - Golang/Java · Internship | Hong Kong, Hong Kong | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505239541) |
 | **Stripe** | Software Engineer, Intern · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505986993) |
 | **theInterna** | English Speaking Full-Stack Software Engineering Intern (TypeScript) · Internship | London Area, United Kingdom | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503822052) |
@@ -81,5 +80,6 @@
 | **FastestCRM ™** | Android app development Intern · Internship | Madhya Pradesh, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503890945) |
 | **IntouchCX** | Junior Software Developer · Entry level | Hyderabad, Telangana, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504978877) |
 | **Workora** | Web Development Intern · Internship | Tirunelveli, Tamil Nadu, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503899754) |
+| **Thales** | Software Intern · Internship | Bengaluru, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489615629) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-7.md)   ·   8 / 25   ·   [Next](software-engineering-9.md)

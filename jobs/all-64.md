@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-63.md)   ·   64 / 109   ·   [Next](all-65.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **targetjobs UK** | Graduate Cyber Security Consultant · Entry level | Wrexham, Wales, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502954011) |
+| **Sweco** | Graduate Security Engineer · Entry level | London Area, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477388126) |
+| **Teads** | Software Engineer Assistant - Internship · Internship | Montpellier, Occitanie, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4407194558) |
+| **STEP UP** | Ingénieur Développement &amp; Tests Exploratoires – Junior · Entry level | Nice, Provence-Alpes-Côte D'Azur, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504142116) |
 | **MBDA** | Stage Logiciel : Portage d'un algorithme IA sur calculateur embarqué F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472034040) |
 | **Servier France** | STAGE - Biostatistique &amp; Data Science - Patients Virtuels &amp; Biomarqueurs (H/F) · Internship | Gif-Sur-Yvette, Île-De-France, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479801834) |
 | **Sanofi** | internship 6 months biomarker data sciences · Internship | Vitry-Sur-Seine, Île-De-France, France | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503992193) |
@@ -77,9 +81,5 @@
 | **Isourse** | Business Analytics Internship in Dwarka · Internship | Dwarka, Gujarat, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504382530) |
 | **Talent to Opportunity** | Junior Data Scientist · Entry level | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504388844) |
 | **Talent to Opportunity** | Junior AI Engineer · Entry level | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504389793) |
-| **JPMorganChase** | Data Scientist Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504354898) |
-| **Metyis** | Associate Data Scientist · Entry level | Gurugram, Haryana, India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479335424) |
-| **Talent to Opportunity** | Data Analyst Intern · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504392706) |
-| **College KakshA** | Data Analyst Intern – Business Intelligence &amp; Dashboard Development · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503394888) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-63.md)   ·   64 / 109   ·   [Next](all-65.md)

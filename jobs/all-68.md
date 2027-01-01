@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-67.md)   ·   68 / 109   ·   [Next](all-69.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Alibaba Cloud** | Data Center Infrastructure Operations Engineer (Graduate Program)-Malaysia · Graduate program | Greater Johor Bahru, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411700012) |
+| **Bybit** | Java Backend Development Intern - Monitoring Platform · Internship | Hong Kong, Hong Kong | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502933884) |
+| **JCAP** | Intern - Risk Performance &amp; AI Automation · Internship | Hong Kong, Hong Kong | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479765340) |
+| **Munich Re** | Business Analytics Intern - Multinational Clients · Internship | Hong Kong | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503988623) |
 | **Palantir Technologies** | Software Engineer, Internship · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4447127329) |
 | **DV Trading LLC** | Software Engineer Intern - Summer 2027 (DV Commodities) · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451612522) |
 | **hackajob** | Industrial Placement Software Engineer · Internship | Basildon, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503772312) |
@@ -77,9 +81,5 @@
 | **Criteo** | Machine Learning Engineer Intern · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470404407) |
 | **Dassault Systèmes** | STAGE - Ingénieur.e Machine Learning Evaluation de la confluence des cultures cellulaires (F/H) · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503477826) |
 | **Sanofi** | internship 3 to 4 months data science and ai · Internship | Gentilly, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503737745) |
-| **Scaleway** | Stage - AI Engineer LLM - Paris - H/F · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502909775) |
-| **Free** | Stage - AI Engineer LLM - Paris - H/F · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502505551) |
-| **Harmattan AI** | Computer Vision Intern - Monocular Depth Estimation · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503962935) |
-| **CESI** | Stage M 2 : Modélisation IA pour jumeau numérique industriel H/F · Internship | Lingolsheim, Grand Est, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487022092) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-67.md)   ·   68 / 109   ·   [Next](all-69.md)

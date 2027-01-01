@@ -1,6 +1,6 @@
 # Offerlake
 
-**[Search 8,134 roles ↗](https://offerlake.github.io/offerlake/)**   ·   [Tunisia](https://offerlake.github.io/offerlake/?country=Tunisia)   ·   [PFE & thesis](https://offerlake.github.io/offerlake/?pfe=1)   ·   [All fields](#browse-by-field)   ·   [How we check listings](jobs/coverage.md)
+**[Search 8,138 roles ↗](https://offerlake.github.io/offerlake/)**   ·   [Tunisia](https://offerlake.github.io/offerlake/?country=Tunisia)   ·   [PFE & thesis](https://offerlake.github.io/offerlake/?pfe=1)   ·   [All fields](#browse-by-field)   ·   [How we check listings](jobs/coverage.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/offerlake.png?v=camel-1">
@@ -10,7 +10,7 @@
 
 **Every offer, one lake.** Internships, final-year projects and first jobs across 59 countries. No account required.
 
-Updated **01 January 2027** · **77** added in this edition · **1,867** employer links · [Offline board](offerlake.html?raw=true) · [Watch in HD](assets/brand/offerlake.mp4?raw=true)
+Updated **01 January 2027** · **84** added in this edition · **1,867** employer links · [Offline board](offerlake.html?raw=true) · [Watch in HD](assets/brand/offerlake.mp4?raw=true)
 
 ## Start your search
 
@@ -31,11 +31,11 @@ Choose a field to browse on GitHub or a count to filter the board. Totals also i
 | Field | Internships | Entry level | All roles |
 |:---|---:|---:|---:|
 | **Technology & data** | | | |
-| [Software Engineering](jobs/fields/software-engineering.md) | [1,008](https://offerlake.github.io/offerlake/?category=Software+Engineering&level=Internship) | [798](https://offerlake.github.io/offerlake/?category=Software+Engineering&level=Entry+level) | [1,853](https://offerlake.github.io/offerlake/?category=Software+Engineering) |
+| [Software Engineering](jobs/fields/software-engineering.md) | [1,008](https://offerlake.github.io/offerlake/?category=Software+Engineering&level=Internship) | [797](https://offerlake.github.io/offerlake/?category=Software+Engineering&level=Entry+level) | [1,852](https://offerlake.github.io/offerlake/?category=Software+Engineering) |
 | [AI & Machine Learning](jobs/fields/ai-machine-learning.md) | [707](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning&level=Internship) | [294](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning&level=Entry+level) | [1,017](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning) |
 | [Data Science & Analytics](jobs/fields/data-science-analytics.md) | [565](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics&level=Internship) | [250](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics&level=Entry+level) | [826](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics) |
 | [Cybersecurity](jobs/fields/cybersecurity.md) | [245](https://offerlake.github.io/offerlake/?category=Cybersecurity&level=Internship) | [237](https://offerlake.github.io/offerlake/?category=Cybersecurity&level=Entry+level) | [492](https://offerlake.github.io/offerlake/?category=Cybersecurity) |
-| [DevOps, Cloud & Networks](jobs/fields/devops-cloud-networks.md) | [210](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks&level=Internship) | [226](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks&level=Entry+level) | [443](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks) |
+| [DevOps, Cloud & Networks](jobs/fields/devops-cloud-networks.md) | [210](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks&level=Internship) | [228](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks&level=Entry+level) | [445](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks) |
 | [Data Engineering](jobs/fields/data-engineering.md) | [88](https://offerlake.github.io/offerlake/?category=Data+Engineering&level=Internship) | [133](https://offerlake.github.io/offerlake/?category=Data+Engineering&level=Entry+level) | [226](https://offerlake.github.io/offerlake/?category=Data+Engineering) |
 | **Product & creative** | | | |
 | [Marketing](jobs/fields/marketing.md) | [123](https://offerlake.github.io/offerlake/?category=Marketing&level=Internship) | [13](https://offerlake.github.io/offerlake/?category=Marketing&level=Entry+level) | [146](https://offerlake.github.io/offerlake/?category=Marketing) |
@@ -44,11 +44,11 @@ Choose a field to browse on GitHub or a count to filter the board. Totals also i
 | [Communication & Media](jobs/fields/communication-media.md) | [34](https://offerlake.github.io/offerlake/?category=Communication+%26+Media&level=Internship) | [7](https://offerlake.github.io/offerlake/?category=Communication+%26+Media&level=Entry+level) | [48](https://offerlake.github.io/offerlake/?category=Communication+%26+Media) |
 | [Project Management](jobs/fields/project-management.md) | [14](https://offerlake.github.io/offerlake/?category=Project+Management&level=Internship) | [6](https://offerlake.github.io/offerlake/?category=Project+Management&level=Entry+level) | [21](https://offerlake.github.io/offerlake/?category=Project+Management) |
 | **Business & people** | | | |
-| [Consulting & Strategy](jobs/fields/consulting-strategy.md) | [137](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy&level=Internship) | [206](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy&level=Entry+level) | [388](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy) |
-| [Sales & Business Development](jobs/fields/sales-business-development.md) | [115](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development&level=Internship) | [160](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development&level=Entry+level) | [368](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development) |
+| [Consulting & Strategy](jobs/fields/consulting-strategy.md) | [138](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy&level=Internship) | [207](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy&level=Entry+level) | [390](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy) |
+| [Sales & Business Development](jobs/fields/sales-business-development.md) | [116](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development&level=Internship) | [160](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development&level=Entry+level) | [369](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development) |
 | [Human Resources](jobs/fields/human-resources.md) | [108](https://offerlake.github.io/offerlake/?category=Human+Resources&level=Internship) | [65](https://offerlake.github.io/offerlake/?category=Human+Resources&level=Entry+level) | [180](https://offerlake.github.io/offerlake/?category=Human+Resources) |
 | [Customer Success](jobs/fields/customer-success.md) | [22](https://offerlake.github.io/offerlake/?category=Customer+Success&level=Internship) | [9](https://offerlake.github.io/offerlake/?category=Customer+Success&level=Entry+level) | [77](https://offerlake.github.io/offerlake/?category=Customer+Success) |
-| [Operations & Administration](jobs/fields/operations-administration.md) | [32](https://offerlake.github.io/offerlake/?category=Operations+%26+Administration&level=Internship) | [13](https://offerlake.github.io/offerlake/?category=Operations+%26+Administration&level=Entry+level) | [47](https://offerlake.github.io/offerlake/?category=Operations+%26+Administration) |
+| [Operations & Administration](jobs/fields/operations-administration.md) | [36](https://offerlake.github.io/offerlake/?category=Operations+%26+Administration&level=Internship) | [14](https://offerlake.github.io/offerlake/?category=Operations+%26+Administration&level=Entry+level) | [54](https://offerlake.github.io/offerlake/?category=Operations+%26+Administration) |
 | [Hospitality & Tourism](jobs/fields/hospitality-tourism.md) | [7](https://offerlake.github.io/offerlake/?category=Hospitality+%26+Tourism&level=Internship) | [3](https://offerlake.github.io/offerlake/?category=Hospitality+%26+Tourism&level=Entry+level) | [13](https://offerlake.github.io/offerlake/?category=Hospitality+%26+Tourism) |
 | **Money & law** | | | |
 | [Finance & Accounting](jobs/fields/finance-accounting.md) | [169](https://offerlake.github.io/offerlake/?category=Finance+%26+Accounting&level=Internship) | [112](https://offerlake.github.io/offerlake/?category=Finance+%26+Accounting&level=Entry+level) | [294](https://offerlake.github.io/offerlake/?category=Finance+%26+Accounting) |
@@ -61,7 +61,7 @@ Choose a field to browse on GitHub or a count to filter the board. Totals also i
 | [Civil Engineering](jobs/fields/civil-engineering.md) | [11](https://offerlake.github.io/offerlake/?category=Civil+Engineering&level=Internship) | [6](https://offerlake.github.io/offerlake/?category=Civil+Engineering&level=Entry+level) | [18](https://offerlake.github.io/offerlake/?category=Civil+Engineering) |
 | [Environment & Sustainability](jobs/fields/environment-sustainability.md) | [12](https://offerlake.github.io/offerlake/?category=Environment+%26+Sustainability&level=Internship) | [3](https://offerlake.github.io/offerlake/?category=Environment+%26+Sustainability&level=Entry+level) | [16](https://offerlake.github.io/offerlake/?category=Environment+%26+Sustainability) |
 | **Health, education & more** | | | |
-| [Other](jobs/fields/other.md) | [436](https://offerlake.github.io/offerlake/?category=Other&level=Internship) | [229](https://offerlake.github.io/offerlake/?category=Other&level=Entry+level) | [709](https://offerlake.github.io/offerlake/?category=Other) |
+| [Other](jobs/fields/other.md) | [431](https://offerlake.github.io/offerlake/?category=Other&level=Internship) | [229](https://offerlake.github.io/offerlake/?category=Other&level=Entry+level) | [702](https://offerlake.github.io/offerlake/?category=Other) |
 | [Healthcare & Life Sciences](jobs/fields/healthcare-life-sciences.md) | [49](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences&level=Internship) | [19](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences&level=Entry+level) | [74](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences) |
 | [Education & Research](jobs/fields/education-research.md) | [8](https://offerlake.github.io/offerlake/?category=Education+%26+Research&level=Internship) | [1](https://offerlake.github.io/offerlake/?category=Education+%26+Research&level=Entry+level) | [9](https://offerlake.github.io/offerlake/?category=Education+%26+Research) |
 
@@ -69,6 +69,8 @@ Choose a field to browse on GitHub or a count to filter the board. Totals also i
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Intuitive** | Strategic Funding &amp; Patient Access Intern · Internship | Sunnyvale, CA, United States | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169536417) |
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2027-01-01 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055035003) |
 | **Procter &amp; Gamble** | Data Science Intern (Semester 2027) - P&amp;G Management Internship Program - Bachelor's Degree or above · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455268201) |
 | **Duotech Pte Ltd** | AI Intern · Internship | Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507577198) |
 | **Singapore Economic Development Board (EDB)** | Data Engineer Intern · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506299657) |
@@ -77,8 +79,6 @@ Choose a field to browse on GitHub or a count to filter the board. Totals also i
 | **HKSTP - Hong Kong Science and Technology Parks Corporation** | HKSTP Summer Internship Programme 2027 · Internship | Hong Kong | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495261522) |
 | **FINN** | Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d) · Working student | Munich | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053) |
 | **PraxisEins** | Ausbildung zur Medizinischen Fachangestellten (m/w/d) · Apprenticeship | Bottrop-Eigen | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/praxiseins/ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881) |
-| **Netlight** | Working Student Business Development / Pre-Sales Support (m/f/d) · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010) |
-| **VanSprint GmbH** | Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit · Entry level | Darmstadt | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249) |
 
 **[All listings →](jobs/all.md)**   ·   [Download offline search](offerlake.html?raw=true)
 

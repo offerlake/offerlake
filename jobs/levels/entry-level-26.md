@@ -1,11 +1,14 @@
 # Entry level
 
-3,029 listings   ·   Updated 01 January 2027
+3,032 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-25.md)   ·   26 / 41   ·   [Next](entry-level-27.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **FIS** | Analyst I, Production Support - Windows, Cloud(Azure/AWS)- 24/7 - Rotational shift · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740826) |
+| **Descrptive®** | Junior Cyber Security Analyst · Entry level | Delhi, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502339766) |
+| **Xploreteq** | Associate Solutions Engineer – AI Security · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501685455) |
 | **SAP** | Associate Platform Engineer – IBD &amp; Ontology · Entry level | Singapore, Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502518355) |
 | **PwC Singapore** | Tax - Digital Tax (Data Scientist) Associate (July 2027 Intake) · Entry level | Singapore | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437555587) |
 | **Boston Consulting Group (BCG)** | AI Engineer, 新卒, 海外大, 2027 /New Graduate 2027, BCG X, Japan · Entry level | Tokyo, Tokyo, Japan | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478433543) |
@@ -78,8 +81,5 @@
 | **Fincons Group** | Data Analyst - Junior · Entry level | Ispra, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501661981) |
 | **ATM - Azienda Trasporti Milanesi** | JUNIOR DATA ANALYST · Entry level | Milan, Lombardy, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503470611) |
 | **CoW Swap** | Junior Software/Data Engineer · Entry level | Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502698833) |
-| **MSC Cruises** | Cyber Security Defense SecOps Junior Specialist · Entry level | Naples, Campania, Italy | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487504797) |
-| **EndeavourOn** | Provenfluence Campaign Operations &amp; Analytics Associate (Agadir) · Entry level | Agadir, Souss-Massa, Morocco | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503424439) |
-| **DigiOutsource** | Junior Dynamics 365 Business Central Developer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4414593243) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-25.md)   ·   26 / 41   ·   [Next](entry-level-27.md)

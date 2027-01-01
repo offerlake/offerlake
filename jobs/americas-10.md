@@ -1,12 +1,11 @@
 # Americas
 
-715 listings   ·   Updated 01 January 2027
+714 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](americas-9.md)   ·   10 / 10
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Rocket Lab Corporation** | Spacecraft Structural Analysis Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7784244003) |
 | **Rocket Lab Corporation** | Spacecraft Thermal Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008852003) |
 | **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Tucson, AZ | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
 | **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) |

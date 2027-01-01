@@ -1,11 +1,15 @@
 # Germany
 
-1,039 listings   ·   Updated 01 January 2027
+1,043 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany.md)   ·   2 / 14   ·   [Next](germany-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **BDO Germany** | Intern / Working Student Financial Services Risk Management, Credit, Trading and Treasury (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465810211) |
+| **Deutsche Bank** | Das Deutsche Bank Praktikum (d/m/w) in Legal 2027 · Internship | Ruhr Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463972824) |
+| **EY** | Praktikant IT-Beratung/Prüfung Schwerpunkt Banken oder Versicherungen (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378400161) |
+| **tesa** | Praktikant (m/w/d) – Rechtsabteilung mit Schwerpunkt Vertragsrecht · Internship | Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497360138) |
 | **LVM Versicherung** | Rechtspflegepraktikum/Juristisches Praktikum (m/w/d) - Beginn 2027 · Internship | Münster, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438210493) |
 | **Porsche Financial Services GmbH** | Praktikum Datenschutz · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4425716415) |
 | **AccorHotel** | Apprentice (m/f/d) Hotel Management from September 2027 · Apprenticeship | Munich, BY, Germany | 2026-12-29 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169215139) |
@@ -77,9 +81,5 @@
 | **ResolveOps** | Junior Software Developer, Integrations · Entry level | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505839722) |
 | **CARIAD** | Internship - App Store &amp; Companion App Development (m/f/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488510437) |
 | **Emerson** | Internship: High-Performance Data Movement for 6G Wireless Systems · Internship | Dresden, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498527888) |
-| **MB Energy** | Working Student (m/w/d) Data Engineering &amp; DevOps · Working student | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506821754) |
-| **CHAPTERS Group AG** | AI Platform Working Student (German speaking) · Working student | Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504713056) |
-| **revel8** | Working Student Software Engineering (all genders) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453073916) |
-| **TRUMPF** | Praktikum Implementierung von SW-Serienstand-Tests für Werkzeugmaschinen (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473994073) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany.md)   ·   2 / 14   ·   [Next](germany-3.md)

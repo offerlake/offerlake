@@ -1,11 +1,12 @@
 # Internship
 
-4,651 listings   ·   Updated 01 January 2027
+4,652 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-37.md)   ·   38 / 63   ·   [Next](internship-39.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ifm** | Praktikum Controlling (Business Intelligence) (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469749308) |
 | **BMW Group** | Praktikant Projektmanagement und Datenanalyse in der E-Antriebsentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502010532) |
 | **KPMG Deutschland** | Praktikum Fullstack Development (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502971377) |
 | **Qualcomm** | FY27 Intern - Product Security - 6 months, Germany · Internship | Berlin, Berlin, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502950808) |
@@ -80,6 +81,5 @@
 | **DV Trading LLC** | Security Engineer Intern - Summer 2027 · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469020513) |
 | **Leonardo** | Industrial Placement Test Software Engineer · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479911294) |
 | **Criteo** | Software Engineer Intern - Backend or Fullstack · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469913914) |
-| **Sopra Steria** | Stage - Développeur(se) Full Stack &amp; IA agentique - Air Traffic Management - Toulouse · Internship | Colomiers, Occitanie, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740153) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-37.md)   ·   38 / 63   ·   [Next](internship-39.md)

@@ -1,11 +1,17 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-37.md)   ·   38 / 109   ·   [Next](all-39.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Ubisoft** | Level Artist Assistant - Stage 6 mois (F/M/NB) · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000155698619) |
+| **Ubisoft** | Junior QC Specialist (PC Requirements Team) · Entry level | Odesa, Odesa Oblast, Ukraine | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000136462818) |
+| **Ubisoft** | Junior QC Specialist (PC Requirements Team) · Entry level | Kyiv, Kyiv city, Ukraine | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000136457501) |
+| **Brevo** | CSR &amp; Philanthropy Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/brevo/4eae3061-4509-4af2-9cfd-9247aefb6180) |
+| **Brevo** | Forward Deployed Engineer Intern · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae) |
+| **Kpler** | Contract Analyst (Junior Paralegal) · Entry level | Houston | 2026-12-28 | [Employer ↗](https://jobs.lever.co/kpler/01b41ab1-7860-43b2-a0be-bc2c974b1686) |
 | **Kpler** | Product Analyst Intern – Price &amp; Transaction · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661) |
 | **Lemlist** | BDR intern · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06) |
 | **Palantir** | Deployment Strategist, Internship · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) |
@@ -75,11 +81,5 @@
 | **Palantir** | Software Engineer, New Grad - Defense · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3) |
 | **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) |
 | **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | Palo Alto, CA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d) |
-| **Palantir** | Software Engineer, New Grad - Infrastructure · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b) |
-| **Palantir** | Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Washington, D.C. | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | Seattle, WA | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
-| **Palantir** | Software Engineer, New Grad - Production Infrastructure · Entry level | New York, NY | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) |
-| **Palantir** | Software Engineer, New Grad - Query Engines · Entry level | London, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-37.md)   ·   38 / 109   ·   [Next](all-39.md)

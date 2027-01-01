@@ -1,11 +1,15 @@
 # All opportunities
 
-8,134 listings   ·   Updated 01 January 2027
+8,138 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-92.md)   ·   93 / 109   ·   [Next](all-94.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Wavestone** | Stage de fin d'études - Consultant.e Cybersécurité - Lyon · PFE | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497947009) |
+| **Alstom** | Stage 6 mois - Ingénieur.e cybersécurité ferroviaire (F/H) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500211610) |
+| **STMicroelectronics France** | STAGE - Combiner IA et Fuzzing - F/H · Internship | Rennes, Brittany, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500044442) |
+| **Thales** | STAGE - Ingénieur IA &amp; Automatisation des Tests Cyber - F/H · Internship | Cholet, Pays De La Loire, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483718637) |
 | **AstraZeneca** | Stagiaire Cybersécurité · Internship | Greater Dunkerque Area, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499372422) |
 | **Devoteam** | Stage - Consultant technico-fonctionnel ServiceNow - Autonomous Security H/F · Internship | Levallois-Perret, IDF, France | 2026-12-09 | [Employer ↗](https://jobs.smartrecruiters.com/Devoteam/744000166273760) |
 | **Thales** | STAGE - Ingénieur en rétro-ingénierie logicielle - recherche de vulnérabilités F/H · Internship | Rennes, Brittany, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483560611) |
@@ -77,9 +81,5 @@
 | **NTT DATA Europe &amp; Latam** | New Graduate - Information Technology/STEM · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500440707) |
 | **BC Soft Srl** | Java junior developer Cat. Prot. DL 68/99 · Entry level | Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497948333) |
 | **Blue Reply IT** | Junior Agentic AI Passionate (L.68/99 art.1) · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975427) |
-| **ADHR GROUP** | UN/A IT PROGRAMMATORE JUNIOR · Entry level | Gaiarine, Veneto, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975396) |
-| **Hays** | Junior Oracle DBA &amp; PL/SQL Developer · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497989479) |
-| **agap2 Italia** | Junior AWS Cloud / Infrastructure Engineer · Entry level | Rome, Latium, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497998219) |
-| **Warp Tech** | Sistemista IT Junior / Junior System Administrator – Neolaureati in Informatica · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500285098) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-92.md)   ·   93 / 109   ·   [Next](all-94.md)

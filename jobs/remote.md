@@ -1,6 +1,6 @@
 # Remote roles
 
-37 listings   ·   Updated 01 January 2027
+38 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?mode=Remote)   ·   1 / 1
 
@@ -11,6 +11,7 @@
 | **Nivoda** | Junior Financial Controller · Entry level | Spain, Sweden, UK | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172067-junior-financial-controller) |
 | **Drivetrain** | Engineering Intern – Gen AI for FP&amp;A Platform · Internship | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform) |
 | **ShopBack** | Software Engineer Intern · Internship | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/171777-software-engineer-intern) |
+| **Intuitive** | Strategic Funding &amp; Patient Access Intern · Internship | Sunnyvale, CA, United States | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169536417) |
 | **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
 | **Flip GmbH** | Praktikum Strategy und M&amp;A (m/w/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128) |
 | **Flip GmbH** | Internship Strategy M&amp;A (m/f/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347) |

@@ -1,11 +1,15 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-46.md)   ·   47 / 50   ·   [Next](week-48.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Good in Cart** | Junior Full-stack Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505295596) |
+| **Good in Cart** | Junior E-commerce Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501838) |
+| **TRUMPF** | Praktikum Data driven Machine Diagnosis in Python (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473985455) |
+| **McKinsey &amp; Company** | Praktikum als Fellow Intern - Tech &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475002098) |
 | **McKinsey &amp; Company** | Junior Fellow - Tech &amp; AI (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474792518) |
 | **Grainset Data** | Junior BI Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505522305) |
 | **TRUMPF** | Praktikum im Bereich Data Engineering für eine Maschinendiagnoseplattform (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473995053) |
@@ -77,9 +81,5 @@
 | **ByteDance** | Data AI Engineer Intern (Global Payment) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475053591) |
 | **ByteDance** | Backend Inference Framework Engineer Graduate (AML Inference) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475045948) |
 | **ByteDance** | Machine Learning Backend Engineer Graduate (AML MLdev) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545738) |
-| **ByteDance** | Backend Software Engineer (SRE) Intern (Technical Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064145) |
-| **ByteDance** | Site Reliability Engineer Intern (Video and Edge, CDN Platform) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475050672) |
-| **ByteDance** | Site Reliability Engineer Graduate (Video and Edge, CDN Platform) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475058378) |
-| **ByteDance** | Site Reliability Engineer Intern, System - System Service Global (Infrastructure Engineering), 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545815) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-46.md)   ·   47 / 50   ·   [Next](week-48.md)

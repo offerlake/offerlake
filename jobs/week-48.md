@@ -1,11 +1,15 @@
 # Added in the past week
 
-3,677 listings   ·   Updated 01 January 2027
+3,681 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-47.md)   ·   48 / 50   ·   [Next](week-49.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ByteDance** | Backend Software Engineer (SRE) Intern (Technical Infrastructure) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475064145) |
+| **ByteDance** | Site Reliability Engineer Intern (Video and Edge, CDN Platform) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475050672) |
+| **ByteDance** | Site Reliability Engineer Graduate (Video and Edge, CDN Platform) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475058378) |
+| **ByteDance** | Site Reliability Engineer Intern, System - System Service Global (Infrastructure Engineering), 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545815) |
 | **ByteDance** | Security Analyst Project Intern (Global Corporate Security Operations Center) - 2027 Start · Internship | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475047793) |
 | **Income Insurance Limited** | Summer Internship 2027 - Security Analyst · Internship | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490721010) |
 | **KPMG Singapore** | Consulting, Cyber Defence \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456378028) |
@@ -77,9 +81,5 @@
 | **Good in Cart** | Junior Web Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505299022) |
 | **ifm** | Praktikant, Bachelorand oder Masterand in der technischen Entwicklung (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4355003081) |
 | **TRUMPF** | Praktikum oder Abschlussarbeit KI &amp; Datenfusion in der Laserapplikationsentwicklung (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473971975) |
-| **Liebherr Group** | Praktikum im Bereich Digital Analytics &amp; Business Intelligence · Internship | Ulm, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489272811) |
-| **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - Produktentwicklung Befestigungstechnik (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479395072) |
-| **Kiteback** | Junior Data Scientist · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505275818) |
-| **CHECK24** | (Junior) Data Scientist (m/w/d) – Generative AI Mietwagen International · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498508742) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-47.md)   ·   48 / 50   ·   [Next](week-49.md)

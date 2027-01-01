@@ -6,13 +6,13 @@
 - [Banking & Insurance](fields/banking-insurance.md) · 94
 - [Civil Engineering](fields/civil-engineering.md) · 18
 - [Communication & Media](fields/communication-media.md) · 48
-- [Consulting & Strategy](fields/consulting-strategy.md) · 388
+- [Consulting & Strategy](fields/consulting-strategy.md) · 390
 - [Customer Success](fields/customer-success.md) · 77
 - [Cybersecurity](fields/cybersecurity.md) · 492
 - [Data Engineering](fields/data-engineering.md) · 226
 - [Data Science & Analytics](fields/data-science-analytics.md) · 826
 - [Design](fields/design.md) · 50
-- [DevOps, Cloud & Networks](fields/devops-cloud-networks.md) · 443
+- [DevOps, Cloud & Networks](fields/devops-cloud-networks.md) · 445
 - [Education & Research](fields/education-research.md) · 9
 - [Environment & Sustainability](fields/environment-sustainability.md) · 16
 - [Finance & Accounting](fields/finance-accounting.md) · 294
@@ -23,10 +23,10 @@
 - [Legal & Compliance](fields/legal-compliance.md) · 79
 - [Marketing](fields/marketing.md) · 146
 - [Mechanical & Electrical](fields/mechanical-electrical.md) · 222
-- [Operations & Administration](fields/operations-administration.md) · 47
-- [Other](fields/other.md) · 709
+- [Operations & Administration](fields/operations-administration.md) · 54
+- [Other](fields/other.md) · 702
 - [Product Management](fields/product-management.md) · 51
 - [Project Management](fields/project-management.md) · 21
-- [Sales & Business Development](fields/sales-business-development.md) · 368
-- [Software Engineering](fields/software-engineering.md) · 1,853
+- [Sales & Business Development](fields/sales-business-development.md) · 369
+- [Software Engineering](fields/software-engineering.md) · 1,852
 - [Supply Chain & Logistics](fields/supply-chain-logistics.md) · 93

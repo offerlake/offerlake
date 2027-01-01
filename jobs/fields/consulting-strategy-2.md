@@ -1,11 +1,13 @@
 # Consulting & Strategy
 
-388 listings   ·   Updated 01 January 2027
+390 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy)   ·   [Previous](consulting-strategy.md)   ·   2 / 6   ·   [Next](consulting-strategy-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TalentQuest BeNeLux** | Junior Life Sciences Consultant/Master Farmaceutische Wetenschappen · Entry level | Flemish Brabant, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504787795) |
+| **MAAB Consulting** | ESTÁGIO CURRICULAR (não remunerado) – CONSULTOR DE COMÉRCIO INTERNACIONAL · Internship | Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683881) |
 | **Cargill** | Junior Dairy Management Consultant - Lombardia Nord/Ovest · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463477216) |
 | **Seatrium** | Engineer, Engineering Digital Solutions (Management Trainee) · Graduate program | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498295818) |
 | **Infosys** | Associate Consultant - Azure Cloud Network Services - Belfast/London · Entry level | London, England, United Kingdom | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504792789) |
@@ -79,7 +81,5 @@
 | **MAZARS** | Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156346029) |
 | **SpaceX** | Spring 2027 Business Operations Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002) |
 | **SpaceX** | Summer 2027 Business Operations Internship/Co-op · Internship | Flexible - Any SpaceX Site | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) |
-| **Twilio** | Billing Operations Analyst 1 · Entry level | Remote - Mexico | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/twilio/jobs/8261245) |
-| **Delivery Hero** | Intern, Strategy &amp; Planning · Internship | Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000166380579) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy)   ·   [Previous](consulting-strategy.md)   ·   2 / 6   ·   [Next](consulting-strategy-3.md)

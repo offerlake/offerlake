@@ -4,13 +4,13 @@
     "Banking & Insurance": 94,
     "Civil Engineering": 18,
     "Communication & Media": 48,
-    "Consulting & Strategy": 388,
+    "Consulting & Strategy": 390,
     "Customer Success": 77,
     "Cybersecurity": 492,
     "Data Engineering": 226,
     "Data Science & Analytics": 826,
     "Design": 50,
-    "DevOps, Cloud & Networks": 443,
+    "DevOps, Cloud & Networks": 445,
     "Education & Research": 9,
     "Environment & Sustainability": 16,
     "Finance & Accounting": 294,
@@ -21,24 +21,24 @@
     "Legal & Compliance": 79,
     "Marketing": 146,
     "Mechanical & Electrical": 222,
-    "Operations & Administration": 47,
-    "Other": 709,
+    "Operations & Administration": 54,
+    "Other": 702,
     "Product Management": 51,
     "Project Management": 21,
-    "Sales & Business Development": 368,
-    "Software Engineering": 1853,
+    "Sales & Business Development": 369,
+    "Software Engineering": 1852,
     "Supply Chain & Logistics": 93
   },
   "by_source": {
-    "Arbeitnow": 130,
+    "Arbeitnow": 134,
     "Ashby": 57,
     "Google Careers": 33,
-    "Greenhouse": 488,
+    "Greenhouse": 486,
     "Jobicy": 5,
     "Keejob": 8,
     "Lever": 125,
     "LinkedIn": 6118,
-    "SmartRecruiters": 1161,
+    "SmartRecruiters": 1163,
     "Tanitjobs": 6,
     "Teamtailor": 3
   },
@@ -52,27 +52,31 @@
       "successful": 0
     },
     "careers-a": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "failed": 0,
-      "planned": null,
+      "finished_at": "2027-01-01T15:03:12.202480+00:00",
+      "planned": 62,
       "successful": 62
     },
     "careers-b": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "failed": 0,
-      "planned": null,
+      "finished_at": "2027-01-01T15:55:59.535975+00:00",
+      "planned": 62,
       "successful": 62
     },
     "careers-c": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "failed": 0,
-      "planned": null,
+      "finished_at": "2027-01-01T16:44:15.959411+00:00",
+      "planned": 62,
       "successful": 62
     },
     "careers-d": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "failed": 0,
-      "planned": null,
+      "finished_at": "2027-01-01T17:29:41.857596+00:00",
+      "planned": 63,
       "successful": 63
     },
     "data": {
@@ -92,7 +96,7 @@
     "partners": {
       "date": "2027-01-01",
       "failed": 0,
-      "finished_at": "2027-01-01T09:26:11.344085+00:00",
+      "finished_at": "2027-01-01T18:13:51.720180+00:00",
       "planned": 2,
       "successful": 2
     },
@@ -124,6 +128,6 @@
       "successful": 51
     }
   },
-  "total": 8134,
+  "total": 8138,
   "updated": "2027-01-01"
 }

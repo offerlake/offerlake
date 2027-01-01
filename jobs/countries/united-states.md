@@ -1,6 +1,6 @@
 # United States
 
-589 listings   ·   Updated 01 January 2027
+588 listings   ·   Updated 01 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   1 / 8   ·   [Next](united-states-2.md)
 
@@ -9,6 +9,8 @@
 | **MKS2 Technologies** | Junior DataOps Engineer · Entry level | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/173634-junior-dataops-engineer) |
 | **Drivetrain** | Engineering Intern – Gen AI for FP&amp;A Platform · Internship | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform) |
 | **ShopBack** | Software Engineer Intern · Internship | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/171777-software-engineer-intern) |
+| **Intuitive** | Strategic Funding &amp; Patient Access Intern · Internship | Sunnyvale, CA, United States | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169536417) |
+| **Rocket Lab Corporation** | Systems Engineer I · Entry level | Long Beach, CA | 2027-01-01 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055035003) |
 | **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027) · Entry level | New York City, New York; San Francisco, California | 2026-12-31 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | **Eurofins** | Analytical Chemist, Entry Level · Entry level | Easton, MD, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169481759) |
 | **Red Bull** | Sales Trainee · Entry level | Bolingbrook, IL, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000169534309) |
@@ -79,7 +81,5 @@
 | **Western Digital** | Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR) · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
 | **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer · Internship | Fremont, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
 | **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
-| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
-| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   1 / 8   ·   [Next](united-states-2.md)

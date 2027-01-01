@@ -1,6 +1,6 @@
 # Added today
 
-77 listings   ·   Updated 01 January 2027
+84 listings   ·   Updated 01 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=1)   ·   1 / 2   ·   [Next](today-2.md)
 

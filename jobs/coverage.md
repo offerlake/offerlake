@@ -17,9 +17,9 @@ Edition of 01 January 2027. We run scheduled searches each day. Some sources lim
 | Primary source | Listings |
 |---|---:|
 | LinkedIn | 6,118 |
-| SmartRecruiters | 1,161 |
-| Greenhouse | 488 |
-| Arbeitnow | 130 |
+| SmartRecruiters | 1,163 |
+| Greenhouse | 486 |
+| Arbeitnow | 134 |
 | Lever | 125 |
 | Ashby | 57 |
 | Google Careers | 33 |
@@ -35,10 +35,10 @@ A partial run can still add roles. A completed check means the source responded,
 | Collection | Last result (UTC) | Coverage |
 |---|---|---|
 | business | 2027-01-01 | Failed |
-| careers-a | 2026-12-31 | Completed |
-| careers-b | 2026-12-31 | Completed |
-| careers-c | 2026-12-31 | Completed |
-| careers-d | 2026-12-31 | Completed |
+| careers-a | 2027-01-01 | Completed · 62 of 62 checks |
+| careers-b | 2027-01-01 | Completed · 62 of 62 checks |
+| careers-c | 2027-01-01 | Completed · 62 of 62 checks |
+| careers-d | 2027-01-01 | Completed · 63 of 63 checks |
 | data | 2027-01-01 | Partial |
 | industry | 2027-01-01 | Failed |
 | partners | 2027-01-01 | Completed · 2 of 2 checks |
