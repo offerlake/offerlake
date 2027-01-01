@@ -3,6 +3,13 @@ const fields = ["q","level","category","country","age","mode","sort","source","c
 const fold = s => s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"");
 const size = 30;
 let query = new URLSearchParams(location.search);
+// Older bookmarks can request both filters. Keep the application history visible.
+if (query.get("applied") && query.has("hideApplied")) {
+  query.delete("hideApplied");
+  if (location.protocol !== "file:") {
+    history.replaceState(null,"",location.pathname + "?" + query + location.hash);
+  }
+}
 let saved = new Set();
 let applied = new Set();
 let applications = {};
@@ -111,6 +118,7 @@ function render() {
     $(key+"Count").textContent=number(jobs.filter(j=>set.has(j.id)).length);
     $(key).setAttribute("aria-pressed",!!get(key));
   }
+  $("hideApplied").disabled=!!get("applied");
   $("hideApplied").checked=!!get("hideApplied");
   $("tracker").hidden=!get("applied");
   $("export").disabled=!applied.size;

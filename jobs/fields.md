@@ -13,7 +13,7 @@
 - [Data Science & Analytics](fields/data-science-analytics.md) · 826
 - [Design](fields/design.md) · 50
 - [DevOps, Cloud & Networks](fields/devops-cloud-networks.md) · 443
-- [Education & Research](fields/education-research.md) · 8
+- [Education & Research](fields/education-research.md) · 9
 - [Environment & Sustainability](fields/environment-sustainability.md) · 16
 - [Finance & Accounting](fields/finance-accounting.md) · 294
 - [Healthcare & Life Sciences](fields/healthcare-life-sciences.md) · 74
@@ -24,7 +24,7 @@
 - [Marketing](fields/marketing.md) · 146
 - [Mechanical & Electrical](fields/mechanical-electrical.md) · 222
 - [Operations & Administration](fields/operations-administration.md) · 47
-- [Other](fields/other.md) · 710
+- [Other](fields/other.md) · 709
 - [Product Management](fields/product-management.md) · 51
 - [Project Management](fields/project-management.md) · 21
 - [Sales & Business Development](fields/sales-business-development.md) · 368

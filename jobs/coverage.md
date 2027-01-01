@@ -30,22 +30,22 @@ Edition of 01 January 2027. We run scheduled searches each day. Some sources lim
 
 ## Last collection results
 
-A partial run can still add roles. A completed check means the source responded, even if no eligible roles were found. Earlier runs only recorded whether an entire batch succeeded.
+A partial run can still add roles. A completed check means the source responded, even if no eligible roles were found. Failed or cancelled runs supply no listings. We flag collections with no result since yesterday (UTC).
 
 | Collection | Last result (UTC) | Coverage |
 |---|---|---|
-| business | 2026-12-31 | Partial |
+| business | 2027-01-01 | Failed |
 | careers-a | 2026-12-31 | Completed |
 | careers-b | 2026-12-31 | Completed |
 | careers-c | 2026-12-31 | Completed |
 | careers-d | 2026-12-31 | Completed |
 | data | 2027-01-01 | Partial |
-| industry | 2026-12-31 | Partial |
+| industry | 2027-01-01 | Failed |
 | partners | 2027-01-01 | Completed · 2 of 2 checks |
-| product | 2026-12-31 | Partial |
+| product | 2027-01-01 | Failed |
 | refresh | 2026-12-31 | Partial |
 | software | 2027-01-01 | Partial |
-| tunisia | 2026-12-31 | Partial |
+| tunisia | 2027-01-01 | Partial · 51 of 52 checks |
 
 ## Corrections and safety
 

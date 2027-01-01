@@ -11,7 +11,7 @@
     "Data Science & Analytics": 826,
     "Design": 50,
     "DevOps, Cloud & Networks": 443,
-    "Education & Research": 8,
+    "Education & Research": 9,
     "Environment & Sustainability": 16,
     "Finance & Accounting": 294,
     "Healthcare & Life Sciences": 74,
@@ -22,7 +22,7 @@
     "Marketing": 146,
     "Mechanical & Electrical": 222,
     "Operations & Administration": 47,
-    "Other": 710,
+    "Other": 709,
     "Product Management": 51,
     "Project Management": 21,
     "Sales & Business Development": 368,
@@ -44,8 +44,10 @@
   },
   "checks": {
     "business": {
-      "date": "2026-12-31",
-      "failed": 16,
+      "date": "2027-01-01",
+      "failed": 1,
+      "finished_at": "2027-01-01T09:42:30+00:00",
+      "outcome": "failure",
       "planned": null,
       "successful": 0
     },
@@ -80,20 +82,25 @@
       "successful": 0
     },
     "industry": {
-      "date": "2026-12-31",
-      "failed": 16,
+      "date": "2027-01-01",
+      "failed": 1,
+      "finished_at": "2027-01-01T12:50:21+00:00",
+      "outcome": "failure",
       "planned": null,
       "successful": 0
     },
     "partners": {
       "date": "2027-01-01",
       "failed": 0,
+      "finished_at": "2027-01-01T09:26:11.344085+00:00",
       "planned": 2,
       "successful": 2
     },
     "product": {
-      "date": "2026-12-31",
-      "failed": 16,
+      "date": "2027-01-01",
+      "failed": 1,
+      "finished_at": "2027-01-01T11:02:19+00:00",
+      "outcome": "failure",
       "planned": null,
       "successful": 0
     },
@@ -110,10 +117,11 @@
       "successful": 0
     },
     "tunisia": {
-      "date": "2026-12-31",
-      "failed": 2,
-      "planned": null,
-      "successful": 50
+      "date": "2027-01-01",
+      "failed": 1,
+      "finished_at": "2027-01-01T13:46:04.330332+00:00",
+      "planned": 52,
+      "successful": 51
     }
   },
   "total": 8134,

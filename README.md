@@ -61,9 +61,9 @@ Choose a field to browse on GitHub or a count to filter the board. Totals also i
 | [Civil Engineering](jobs/fields/civil-engineering.md) | [11](https://offerlake.github.io/offerlake/?category=Civil+Engineering&level=Internship) | [6](https://offerlake.github.io/offerlake/?category=Civil+Engineering&level=Entry+level) | [18](https://offerlake.github.io/offerlake/?category=Civil+Engineering) |
 | [Environment & Sustainability](jobs/fields/environment-sustainability.md) | [12](https://offerlake.github.io/offerlake/?category=Environment+%26+Sustainability&level=Internship) | [3](https://offerlake.github.io/offerlake/?category=Environment+%26+Sustainability&level=Entry+level) | [16](https://offerlake.github.io/offerlake/?category=Environment+%26+Sustainability) |
 | **Health, education & more** | | | |
-| [Other](jobs/fields/other.md) | [437](https://offerlake.github.io/offerlake/?category=Other&level=Internship) | [229](https://offerlake.github.io/offerlake/?category=Other&level=Entry+level) | [710](https://offerlake.github.io/offerlake/?category=Other) |
+| [Other](jobs/fields/other.md) | [436](https://offerlake.github.io/offerlake/?category=Other&level=Internship) | [229](https://offerlake.github.io/offerlake/?category=Other&level=Entry+level) | [709](https://offerlake.github.io/offerlake/?category=Other) |
 | [Healthcare & Life Sciences](jobs/fields/healthcare-life-sciences.md) | [49](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences&level=Internship) | [19](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences&level=Entry+level) | [74](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences) |
-| [Education & Research](jobs/fields/education-research.md) | [7](https://offerlake.github.io/offerlake/?category=Education+%26+Research&level=Internship) | [1](https://offerlake.github.io/offerlake/?category=Education+%26+Research&level=Entry+level) | [8](https://offerlake.github.io/offerlake/?category=Education+%26+Research) |
+| [Education & Research](jobs/fields/education-research.md) | [8](https://offerlake.github.io/offerlake/?category=Education+%26+Research&level=Internship) | [1](https://offerlake.github.io/offerlake/?category=Education+%26+Research&level=Entry+level) | [9](https://offerlake.github.io/offerlake/?category=Education+%26+Research) |
 
 ## Latest additions
 
