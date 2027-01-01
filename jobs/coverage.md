@@ -43,7 +43,7 @@ A partial run can still add roles. A completed check means the source responded,
 | industry | 2027-01-01 | Failed |
 | partners | 2027-01-01 | Completed · 2 of 2 checks |
 | product | 2027-01-01 | Failed |
-| refresh | 2026-12-31 | Partial |
+| refresh | 2027-01-01 | Partial · 1 of 2 checks |
 | software | 2027-01-01 | Partial |
 | tunisia | 2027-01-01 | Partial · 51 of 52 checks |
 
