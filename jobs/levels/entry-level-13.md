@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-12.md)   ·   13 / 41   ·   [Next](entry-level-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Red Bull** | Sales Trainee · Entry level | St. Louis, MO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166438809) |
+| **Red Bull** | Sales Trainee · Entry level | Irwindale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166298160) |
+| **Red Bull** | Sales Trainee · Entry level | Raleigh, NC, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166286115) |
+| **Red Bull** | Inside Sales Trainee · Entry level | Denver, CO, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166054637) |
+| **Red Bull** | Sales Trainee · Entry level | Tulsa, OK, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166050949) |
+| **Red Bull** | Sales Trainee · Entry level | Eagan, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166044249) |
 | **Red Bull** | Sales Trainee · Entry level | Weston, WI, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166025851) |
 | **Red Bull** | Sales Trainee · Entry level | Worcester, MA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165837870) |
 | **Red Bull** | Sales Trainee · Entry level | Tampa, FL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165827279) |
@@ -75,11 +81,5 @@
 | **Canonical** | Graduate Sales Development Representative - Canada (Remote) · Entry level | Home Based - Americas | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7981854) |
 | **Canonical** | Graduate Sales Development Representative (UK) · Entry level | Office Based - London, UK | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/7661586) |
 | **Canonical** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/8456286) |
-| **Canonical** | Junior Ads Specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6642933) |
-| **Canonical** | Junior Campaign Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6492597) |
-| **Canonical** | Junior Linux Kernel Engineer - Ubuntu · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5370815) |
-| **Canonical** | Junior Product Manager · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6980706) |
-| **Canonical** | Junior Project Manager · Entry level | Home Based - Americas; Home Based - APAC | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5861481) |
-| **Canonical** | Junior Ubuntu Software Engineer · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6707669) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-12.md)   ·   13 / 41   ·   [Next](entry-level-14.md)

@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-4.md)   ·   5 / 14   ·   [Next](germany-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Niebüll, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165200380) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kassel, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176429) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Aurich, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176109) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Leer, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165172302) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Sylt, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165173159) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Flensburg, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165079714) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Minden, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076296) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kaiserslautern, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165076720) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Wilhelmshaven, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165037067) |
@@ -75,11 +81,5 @@
 | **Bosch Group** | Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- &amp; Lenksysteme Vehicle Motion (w/m/div) · Working student | Abstatt, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168226829) |
 | **Bosch Group** | Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168225699) |
 | **Bosch Group** | Praktikum im Bereich Bosch Classic · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168218874) |
-| **Bosch Group** | PreMaster Programm I Produktmanagement Batterie · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168204449) |
-| **Bosch Group** | Pflichtpraktikum im Konzerncontrolling · Internship | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168193939) |
-| **Bosch Group** | Werkstudent im Bereich Ramp-Up und Produktbetreuung (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168185719) |
-| **Bosch Group** | Werkstudent Produktmanagement MEMS-Sensoren (w/m/div.) · Working student | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168181249) |
-| **Bosch Group** | Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168179679) |
-| **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-4.md)   ·   5 / 14   ·   [Next](germany-6.md)

@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-88.md)   ·   89 / 109   ·   [Next](all-90.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sparta Global** | Junior Java Developer · Entry level | Milton Keynes, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498709621) |
+| **Apply4U \| Human-Assisted AI Job &amp; Recruitment Platform** | Junior Software Developer · Entry level | United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500817468) |
 | **Thales** | 2027 Software Engineering Graduate · Entry level | Templecombe, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475533442) |
 | **LSEG** | Engineering Graduate Programme (Edinburgh) · Graduate program | Edinburgh, Scotland, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499717742) |
 | **Free-Work UK** | Junior Mobile Developer · Entry level | City Of Westminster, England, United Kingdom | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498354406) |
@@ -79,7 +81,5 @@
 | **Haeger Consulting GmbH** | Trainee Data Engineering\* · Entry level | Bonn, North Rhine-Westphalia, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497939367) |
 | **SAS** | CareerStart@SAS 2027 -AI and Analytics System Engineer Public-intern · Internship | Frankfurt, Hesse, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500849635) |
 | **ALEX &amp; GROSS GmbH** | Junior Consultant - AI Solutions (m/w/d) für CENTO AI · Entry level | Mannheim, Baden-Württemberg, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499726230) |
-| **Bliro** | Internship - AI GTM (m/f/d) · Internship | Munich, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498749001) |
-| **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung · PFE | Dortmund, NRW, Germany | 2026-12-10 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-88.md)   ·   89 / 109   ·   [Next](all-90.md)

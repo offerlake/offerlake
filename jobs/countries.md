@@ -12,13 +12,13 @@
 - [Canada](countries/canada.md) · 35
 - [Chile](countries/chile.md) · 1
 - [China](countries/china.md) · 10
-- [Colombia](countries/colombia.md) · 3
+- [Colombia](countries/colombia.md) · 2
 - [Costa Rica](countries/costa-rica.md) · 2
 - [Czechia](countries/czechia.md) · 1
 - [Denmark](countries/denmark.md) · 2
 - [Egypt](countries/egypt.md) · 54
-- [France](countries/france.md) · 1,182
-- [Germany](countries/germany.md) · 1,043
+- [France](countries/france.md) · 1,185
+- [Germany](countries/germany.md) · 1,049
 - [Hong Kong](countries/hong-kong.md) · 78
 - [Hungary](countries/hungary.md) · 5
 - [Iceland](countries/iceland.md) · 1
@@ -54,11 +54,11 @@
 - [Switzerland](countries/switzerland.md) · 206
 - [Taiwan](countries/taiwan.md) · 3
 - [Thailand](countries/thailand.md) · 7
-- [Tunisia](countries/tunisia.md) · 60
+- [Tunisia](countries/tunisia.md) · 62
 - [Turkey](countries/turkey.md) · 8
 - [Ukraine](countries/ukraine.md) · 2
 - [United Arab Emirates](countries/united-arab-emirates.md) · 120
 - [United Kingdom](countries/united-kingdom.md) · 720
-- [United States](countries/united-states.md) · 588
-- [Unspecified](countries/unspecified.md) · 121
+- [United States](countries/united-states.md) · 571
+- [Unspecified](countries/unspecified.md) · 130
 - [Vietnam](countries/vietnam.md) · 26

@@ -1,11 +1,14 @@
 # France
 
-1,182 listings   ·   Updated 01 January 2027
+1,185 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france-7.md)   ·   8 / 16   ·   [Next](france-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Parfums Christian Dior** | Stage - Data Scientist - Mars 2027 · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488848444) |
+| **CHANEL** | Stage - Data Scientist - Parfums Beauté - H/F/X - Mars 2027 · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031692) |
+| **Servier France** | Stage Data Scientist (H / F) · Internship | Suresnes, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504846249) |
 | **Yélé Consulting** | Stage - Data scientist IA générative F/H · Internship | Nanterre, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504833354) |
 | **AXA en France** | Data Scientist (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503111764) |
 | **Dassault Systèmes** | STAGE - IA générative et modélisation 3D (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505190450) |
@@ -78,8 +81,5 @@
 | **Hitachi Rail** | Stage Ingénieur DEVSECOPS auto test de patch Cybersécurité · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502875894) |
 | **MBDA** | Stage Logiciel : Intégration de Linux sur plateforme RISC‑V F/H · Internship | Bourges, Centre-Val De Loire, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472019742) |
 | **Extia** | Consultant ingénieur DevOps / Ingénieur système et déploiement Junior (H/F) · Entry level | Rouen, Normandy, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4253224672) |
-| **Thales** | STAGE - Ingénieur IA / Validation logicielle - F/H · Internship | Toulouse, Occitanie, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488402947) |
-| **Hitachi Rail** | Stagiaire Cybersécurité - Algorithmes Post-Quantiques H/F · Internship | Brétigny-Sur-Orge, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502889355) |
-| **MBDA** | Stage Logiciel : Conception d'une IHM d'identification F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472020512) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france-7.md)   ·   8 / 16   ·   [Next](france-9.md)

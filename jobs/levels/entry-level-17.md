@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-16.md)   ·   17 / 41   ·   [Next](entry-level-18.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bitdeer (NASDAQ: BTDR)** | 2027 Information Technology &amp; Cybersecurity Graduate Talent Trainee · Entry level | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480654560) |
+| **Boston Consulting Group (BCG)** | Data Scientist, 新卒, 海外大, 2027 / New Graduate 2027, BCG X, Japan · Entry level | Tokyo, Tokyo, Japan | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464174777) |
+| **Morgan Stanley** | Research Division - Analyst/Associate, Equity Research Analyst, Telecom/Internet coverage (Tokyo) · Entry level | Tokyo, Tokyo, Japan | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472544287) |
+| **Trellix** | Associate Security Researcher · Entry level | Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490598066) |
+| **Goldman Sachs** | Risk - AI Model Validation - Associate - Birmingham · Entry level | West Midlands, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481134553) |
+| **Goldman Sachs** | Risk - AI Model Validation - Associate - London · Entry level | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481123913) |
 | **iPartner Consulting** | Junior Cybersecurity Analyst – Ethical Hacking, Blue Team &amp; Red Team (Entry-Level) · Entry level | United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505251572) |
 | **Checkout.com** | Engineer I, IT Engineering (Network) · Entry level | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496140864) |
 | **CHECK24** | Junior Software Engineer (m/w/d) Fullstack Mietwagen International · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498511666) |
@@ -75,11 +81,5 @@
 | **HICO Group AG** | Junior Consultant Planung &amp; AI (100%) (w/m/d), CH, hybrid · Entry level | Ermatingen, Thurgau, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503811803) |
 | **Octave** | Junior Software Developer - BricsCAD (C++) · Entry level | Ghent, Flemish Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481386670) |
 | **Ypto** | Junior Cyber Security Specialist · Entry level | Brussels, Brussels Region, Belgium | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504220485) |
-| **Tieto** | Junior Software Engineer, C embedded - Tieto Tech Consulting (m/f/d) · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473249932) |
-| **Goldman Sachs** | Engineering - Security Engineering - Warsaw- Associate - VIDM - IAM · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4417179202) |
-| **KPMG Portugal** | Graduates Programme 2027 - Portugal · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505954958) |
-| **DXC Technology** | Graduate Academy – Full Stack &amp; AI Assisted Development · Entry level | Rome, Latium, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480488466) |
-| **SimCorp** | Associate Sofia Developer · Entry level | Pistoia, Tuscany, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489641753) |
-| **TXT GROUP** | Junior Embedded Software Engineer · Entry level | Campi Bisenzio, Tuscany, Italy | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496939654) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-16.md)   ·   17 / 41   ·   [Next](entry-level-18.md)

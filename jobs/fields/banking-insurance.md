@@ -1,6 +1,6 @@
 # Banking & Insurance
 
-94 listings   ·   Updated 01 January 2027
+93 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Banking+%26+Insurance)   ·   1 / 2   ·   [Next](banking-insurance-2.md)
 
@@ -58,7 +58,6 @@
 | **MAZARS** | Actuaire Junior - 2027 (H/F) · Entry level | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000167841949) |
 | **Alan** | Insurance Graduate Program · Graduate program | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/207a6ec4-1831-44a3-af4e-4ec42e7b7528) |
 | **Alan** | Insurance graduate program 🇧🇪 · Graduate program | Anywhere in Belgium | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/d6503250-7e22-45da-bad7-b4c80d8e3401) |
-| **Robinhood** | Capital Markets Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | **SumUp** | Junior Business Analyst, Payments Processing (Acquiring) · Entry level | São Paulo, São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://sumup.com/careers/positions/8978427002?gh_jid=8978427002) |
 | **Natixis in Portugal** | Banking Intern \| Natixis Trainee Program 2027 S1 · Internship | Lisbon, Lisbon, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699077) |
@@ -81,5 +80,6 @@
 | **EY** | Associate - Assurance, Forensic - Cyber Investigations (2027 Graduates) · Entry level | Singapore, Singapore | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501881007) |
 | **Maybank** | Finastra SDK Developer I Technology Business - Global Banking, Group Technology &amp; Digital · Entry level | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503055149) |
 | **Bank Negara Malaysia** | Associate Risk Analyst/Risk Analyst, Tech. Risk Specialist Unit \| Technology &amp; Cyber Supervision Department (TCS) · Entry level | Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501867435) |
+| **Kering** | KERING Risk Analyst and Travel Security Intern (stage) · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501982212) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Banking+%26+Insurance)   ·   1 / 2   ·   [Next](banking-insurance-2.md)

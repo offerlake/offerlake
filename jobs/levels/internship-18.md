@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 63   ·   [Next](internship-19.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 62   ·   [Next](internship-19.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MAZARS** | Stage de fin d'études - Audit SI - Forvis Mazars Collaborative Team Maroc Casablanca - Janvier 2027 H/F · PFE | Casablanca, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156270410) |
+| **MAZARS** | Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155802437) |
+| **MAZARS** | Stage Expertise Comptable - Caen - Janvier/février 2027 H/F · Internship | Bretteville-sur-Odon, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155426929) |
+| **MAZARS** | Stage final élève/avocat - Droit Fiscal - 26/27 - F/H · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000153786144) |
+| **MAZARS** | Stagiaire de fin d'études Ingénieur Analyste Financier Transaction Services -2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000152221119) |
+| **MAZARS** | Stagiaire de Césure en Audit Financier - 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000149897450) |
+| **MAZARS** | Stagiaire chargé de projets RSE – Septembre 2026 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000147468599) |
+| **MAZARS** | Stage de Fin d'Etudes Auditeur Financier Junior - Non Sectorisé - Janvier 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000140647449) |
+| **MAZARS** | Stage de fin d'études - Audit SI - Nantes - Janvier 2027 H/F · PFE | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000132820099) |
+| **MAZARS** | Stagiaire Auditeur financier Ingénieur - Paris - Mars/Avril 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000121192887) |
+| **OECD** | Internship Programme · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000159414159) |
 | **OECD** | Le Programme de stages · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000101643868) |
 | **SQLI** | Stagiaire marketing B2B, support aux activités commerciales · Internship | Rabat, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000168729519) |
 | **SQLI** | Développeur Full-Stack Java / Angular - Stage de fin d'études F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000166015831) |
@@ -63,23 +74,12 @@
 | **MongoDB** | 2027 - Sales Intern, US · Internship | Austin; New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8446166) |
 | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin · Internship | Dublin | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8267099) |
 | **MongoDB** | 2027 - Tax Intern, New York City · Internship | New York City | 2026-12-28 | [Employer ↗](https://www.mongodb.com/careers/job?gh_jid=8462947) |
-| **Robinhood** | Capital Markets Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
-| **Robinhood** | Corporate and Commercial Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
 | **Robinhood** | Corporate Finance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) |
-| **Robinhood** | Corporate Systems Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
-| **Robinhood** | Corporate Treasury Operations Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
-| **Robinhood** | Crypto Compliance Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
-| **Robinhood** | Crypto Legal Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) |
 | **Robinhood** | Crypto Partnership Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) |
 | **Robinhood** | Enterprise Risk Management Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
-| **Robinhood** | Enterprise Security Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | **Robinhood** | External Affairs Intern (Summer 2027) · Internship | New York, NY; Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) |
-| **Robinhood** | Financial Analyst Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
-| **Robinhood** | Financial Reporting Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) |
-| **Robinhood** | Government Affairs Intern (Summer 2027) · Internship | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
-| **Robinhood** | Internal Audit Intern (Summer 2027) · Internship | Chicago, IL; Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
-| **Robinhood** | Internal Communications Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | **Robinhood** | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | **Robinhood** | Investor Relations Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
+| **Robinhood** | People Partner Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 63   ·   [Next](internship-19.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-17.md)   ·   18 / 62   ·   [Next](internship-19.md)

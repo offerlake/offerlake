@@ -1,6 +1,6 @@
 # Rest of Europe
 
-2,153 listings   ·   Updated 01 January 2027
+2,153 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](europe-19.md)   ·   20 / 29   ·   [Next](europe-21.md)
 

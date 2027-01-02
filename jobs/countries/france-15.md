@@ -1,11 +1,14 @@
 # France
 
-1,182 listings   ·   Updated 01 January 2027
+1,185 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   [Previous](france-14.md)   ·   15 / 16   ·   [Next](france-16.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Meta** | Research Scientist Intern - Omnilingual - FAIR · Internship | Paris, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481078356) |
+| **Soitec** | Stage de fin d'études - DevOps (6 mois) · PFE | Bernin, Auvergne-Rhône-Alpes, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496448590) |
+| **Orange** | CDD - Ingénieur DevOps Kubernetes junior F/H · Entry level | Châtillon, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498095785) |
 | **France-BioImaging** | Offre de stage Master – Développement d’une plateforme open source de Challenges en bioimagerie · Internship | Montpellier, Occitanie, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499276566) |
 | **Artelia** | STAGE de Fin d'études - Outils IA pour le bâtiment · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499257967) |
 | **Sopra Steria** | Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France · Internship | Courbevoie, Île-De-France, France | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499234796) |
@@ -78,8 +81,5 @@
 | **Cadence** | Intern: AI for Silicon Test Data Analytics &amp; Failure Analysis · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480441982) |
 | **Bouygues Bâtiment Centre Sud-Ouest** | Stage 6 mois Data Analyst F/H (33) · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495708395) |
 | **NXP Semiconductors** | Stage Ingénieur : Valorisation des données brevets grâce à Power BI (F/H) · Internship | Saclay, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497185619) |
-| **Sopra Steria** | Stage - Data Engineer - Services Financiers - Ile-de-France · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498194361) |
-| **Soeur** | Data Engineer Junior (H/F) - CDI · Entry level | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495711425) |
-| **Harmattan AI** | Machine Learning Engineer Intern - Agentic Drones · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498257802) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   [Previous](france-14.md)   ·   15 / 16   ·   [Next](france-16.md)

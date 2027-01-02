@@ -1,15 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-20.md)   ·   21 / 63   ·   [Next](internship-22.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-20.md)   ·   21 / 62   ·   [Next](internship-22.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Red Bull** | Internship International Off Premise Field Sales · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000167003620) |
-| **Red Bull** | Community Manager Intern · Internship | Buenos Aires, Buenos Aires, Argentina | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166938826) |
-| **Red Bull** | Internship Global Music Marketing · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166633942) |
-| **Red Bull** | Trade Marketing Stage · Internship | Amsterdam, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166440400) |
 | **Red Bull** | Working Student Human Resources · Internship | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000166269319) |
 | **Red Bull** | Internship Manufacturing · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165742979) |
 | **Red Bull** | Internship International Category · Internship | Elsbethen, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000165305179) |
@@ -81,5 +77,9 @@
 | **Ramp** | Risk Strategy Intern · Internship | New York, NY (HQ) | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) |
 | **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
 | **Sierra** | Research Intern · Internship | San Francisco, CA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
+| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
+| **Sierra** | Software Engineer Intern, Agent (London 2027) · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) |
+| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2) |
+| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-20.md)   ·   21 / 63   ·   [Next](internship-22.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-20.md)   ·   21 / 62   ·   [Next](internship-22.md)

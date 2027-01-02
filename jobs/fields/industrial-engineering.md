@@ -1,6 +1,6 @@
 # Industrial Engineering
 
-280 listings   ·   Updated 01 January 2027
+279 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Industrial+Engineering)   ·   1 / 4   ·   [Next](industrial-engineering-2.md)
 

@@ -1,11 +1,12 @@
 # Marketing
 
-146 listings   ·   Updated 01 January 2027
+147 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Marketing)   ·   1 / 2   ·   [Next](marketing-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Dash Sports** | Marketing Intern – Sports Content &amp; Digital Communication,sfax · Internship | Sfax, Sfax, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505741857) |
 | **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
 | **Pigment** | Business Development/Sales &amp; Growth Marketing North America (6-month Internship) · Internship | Paris | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/pigment/business-development-sales-growth-marketing-north-america-6-month-internship-paris-453373) |
 | **Creative Clicks B.V.** | Performance Marketing &amp; AI Automation Intern · Internship | Amsterdam, Noord-Holland, Netherlands | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003) |
@@ -80,6 +81,5 @@
 | **Natchkin** | Marketing Intern · Internship | Chandigarh, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505841542) |
 | **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
 | **Believe** | Assistant.e marketing label - Stage · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
-| **Believe** | Digital Marketing Intern · Internship | Bangkok, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Marketing)   ·   1 / 2   ·   [Next](marketing-2.md)

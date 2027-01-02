@@ -1,13 +1,11 @@
 # Cybersecurity
 
-492 listings   ·   Updated 01 January 2027
+490 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   [Previous](cybersecurity-2.md)   ·   3 / 7   ·   [Next](cybersecurity-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **EY** | Consultant(e) stagiaire Business Analyst (Cybersécurité) F/H · Internship | Paris, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502949521) |
-| **Qualcomm** | FY27 Intern - Product Security - 6 months, Germany · Internship | Berlin, Berlin, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502950808) |
 | **Hunkemöller** | Internship IT - Information Security · Internship | Hilversum, North Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503990202) |
 | **Qualcomm** | FY27 Intern - Product Security - 6 months, Germany · Internship | Amsterdam, North Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502948798) |
 | **BCV - Banque Cantonale Vaudoise** | Stagiaire universitaire 12 mois : Cybersécurité · Internship | Lausanne, Vaud, Switzerland | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502977719) |
@@ -81,5 +79,7 @@
 | **PwC Deutschland** | Praktikum Cyber Security &amp; IT Risk Management (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487925275) |
 | **PwC Deutschland** | Praktikum Cyber Security &amp; IT Risk Management (w/m/d) · Internship | Hamburg, Hamburg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487916406) |
 | **PwC Deutschland** | Praktikum Cyber Security &amp; IT Risk Management (w/m/d) · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487914486) |
+| **PwC Deutschland** | Praktikum Cyber Security &amp; IT Risk Management (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487904668) |
+| **PwC Deutschland** | Praktikum Cyber Security &amp; IT Risk Management (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487905620) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   [Previous](cybersecurity-2.md)   ·   3 / 7   ·   [Next](cybersecurity-4.md)

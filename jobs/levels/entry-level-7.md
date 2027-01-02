@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-6.md)   ·   7 / 41   ·   [Next](entry-level-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Sherwin-Williams** | Junior SC Analyst · Entry level | Rzeszów, Podkarpackie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506671342) |
+| **Motorola Solutions** | Junior Returns Order Management Coordinator (mixed shift) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499274583) |
+| **Amazon** | Graduate Engineering Manager · Entry level | Sosnowiec, Śląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506854083) |
+| **Selvita** | Junior Computerized Systems Validation Specialist (m/f/d)/ Młodszy Specjalista ds. Walidacji Systemów Skomputeryzowanych (m/k/d) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507021649) |
+| **Sport Zone** | Buying Assistant Trainee · Entry level | Maia, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507032274) |
+| **BNP Paribas CIB** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024790) |
 | **Hikma Pharmaceuticals** | Trainee, Engineering - IEFP (6 meses) · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504279044) |
 | **Hikma Pharmaceuticals** | Trainee, Validation - IEFP (6 meses) · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504276155) |
 | **Hikma Pharmaceuticals** | Engineer I, Packaging · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504268548) |
@@ -75,11 +81,5 @@
 | **BNP Paribas CIB** | Relationship Officer Trainee · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506827499) |
 | **Kurppa Hosk** | Junior Creative Team · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490333085) |
 | **go-e** | Junior Sales Assistant - Nordics (m/f/d) · Entry level | Uppsala, Uppsala County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499158665) |
-| **go-e** | Junior Sales Assistant - Nordics (m/f/d) · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499166203) |
-| **Scaffcalc** | Junior Customer Success / Customer Activation Representative · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507007906) |
-| **Trelleborg Sealing Solutions** | AI Enablement Analyst (Early Career) · Entry level | Trelleborg, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497549498) |
-| **ILPRA** | Product Manager Junior · Entry level | Vigevano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504298656) |
-| **leManoosh** | Junior Designer Accessories Alpine (M/F/X) · Entry level | Giavera Del Montello, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816161) |
-| **Soluzioni Differenti** | PROGETTISTA MECCANICO JUNIOR · Entry level | Imola, Emilia-Romagna, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061307) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-6.md)   ·   7 / 41   ·   [Next](entry-level-8.md)

@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-40.md)   ·   41 / 63   ·   [Next](internship-42.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-40.md)   ·   41 / 62   ·   [Next](internship-42.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Samsara** | Software Engineering Internship - London · Internship | Salford, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503076080) |
-| **targetjobs UK** | Network Security - Intern Placement 12 Months - Summer 27 · Internship | London Area, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502319583) |
-| **targetjobs UK** | Software Developer – Year in Industry Placement Year 2027/28 · Internship | London Area, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502333012) |
-| **Samsara** | Software Engineering Internship - London · Internship | Manchester, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503066390) |
-| **QinetiQ** | Cyber Year in Industry Placement - UKI 2027 · Internship | Great Malvern, England, United Kingdom | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502153906) |
-| **Natixis Corporate &amp; Investment Banking** | Stage - 6 mois - Développeur Big Data/Fullstack F/H · Internship | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476434464) |
-| **Wiremind** | Software Engineer (H/F) - Stage - Paris · Internship | Paris, Île-De-France, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502159598) |
 | **Sopra Steria** | Stage - Développeur(se) Java Fullstack – Services Financiers – Le Mans · Internship | Le Mans, Pays De La Loire, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502714116) |
 | **TotalEnergies** | Stage – Software Engineer – AS 24 · Internship | Saint-Herblain, Pays De La Loire, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503466903) |
 | **Technip Energies** | Stage - Data Scientist - Développement de cas d'usages IA pour l'amélioration de la performance de l'établissement - F/H · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502167807) |
@@ -81,5 +74,12 @@
 | **ODDO BHF** | Stagiaire – Digitalisation, Data &amp; IA · Internship | Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502168327) |
 | **Security Accent GmbH** | PFE: Automated Multi-Tenant Kubernetes Environments · PFE | Tunis, Tunis, Tunisia | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502171433) |
 | **FIVE Hotels and Resorts** | Intern - Artificial Intelligence · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502350660) |
+| **Grue &amp; Bleen Technologies Private Limited** | Full Stack Development Intern · Internship | Greater Kolkata Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501667804) |
+| **Grue &amp; Bleen Technologies Private Limited** | Full Stack Developer Intern Role · Internship | Greater Kolkata Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501681321) |
+| **FynTune Solution Private Limited** | Java Development Internship in Thane, Panvel, Navi Mumbai, Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502799635) |
+| **Deckoviz Space Labs** | Full Stack Web Development Intern · Internship | India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501663999) |
+| **Grue &amp; Bleen Technologies Private Limited** | Full Stack Developer Intern Role Bangur · Internship | Greater Kolkata Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501694062) |
+| **Grue &amp; Bleen Technologies Private Limited** | Junior Full Stack Developer Intern · Internship | Greater Kolkata Area, India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501680542) |
+| **College KakshA** | MERN Stack Developer Intern · Internship | India | 2026-12-17 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502319750) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-40.md)   ·   41 / 63   ·   [Next](internship-42.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-40.md)   ·   41 / 62   ·   [Next](internship-42.md)

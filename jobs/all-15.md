@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-14.md)   ·   15 / 109   ·   [Next](all-16.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **De Zorggroep** | Stage bij De Zorggroep · Internship | Venlo, Limburg, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445486505) |
+| **Alrijne Zorggroep** | Stage aanvragen · Internship | Leiderdorp, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296241) |
+| **Kraft Heinz** | Global nutrition intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489257973) |
+| **Danone** | Internship (Medical Affairs): Medical Affairs Intern – Epilepsy · Internship | Hoofddorp, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498209961) |
+| **Elanco** | Discovery Research - Intern · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505082468) |
+| **PepsiCo** | Global Procurement Graduate 2027 · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496146791) |
+| **Analog Devices** | FY27 Intern Opportunities · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461858246) |
+| **Arcadis** | Graduate Semiconductor Process Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502509409) |
+| **Arup** | Graduate Bridge &amp; Civil Structures · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489760112) |
+| **Arup** | Graduate Roads and Streets Engineer · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489742782) |
+| **Stantec** | Graduate Civil Engineer - 2027 (ROI) · Entry level | Galway, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457437131) |
+| **Stantec** | Graduate Environmental Engineer - 2027 · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457415599) |
+| **SLR Consulting** | Graduate Hydrologist · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497563856) |
+| **Arcadis** | Graduate Civil &amp; Structural Rail Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502506511) |
+| **ProPharma** | German Speaking Medical Information Specialist - Graduate Opportunity · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483104340) |
+| **SKLUM** | Planificador/a de aprovisionamiento junior · Entry level | Gandía, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505868802) |
+| **Michael Page** | Administrativo de Logistica Junior con Inglés alto · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786940) |
+| **Ecolab** | Supply Planning Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490366835) |
+| **Empowering Knowledge Automotive S.L.U** | Ingeniero/a Junior - Automoción · Entry level | Martorell, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009841) |
+| **Mondelēz International** | Taste The Future Engineering &amp; Operations Leadership Graduate Program – Viana, Spain – September 2026 · Graduate program | Viana, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420289610) |
 | **Iddtek - Talento al Servicio de la Industria** | Ingeniero/a de Mantenimiento Junior · Entry level | Barakaldo, Basque Country, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502023052) |
 | **Serveo** | Ingeniera/o de Mantenimiento Junior - Madrid · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505881126) |
 | **Amazon** | Graduate Engineering Manager · Entry level | Figueres, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506835876) |
@@ -61,25 +81,5 @@
 | **COMSA Corporación** | Engenheiro/a Júnior de Gestão de Contratos AVAC (M/F) \| Porto · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505880453) |
 | **COMSA Corporación** | Engenheiro/a Júnior de Gestão de Contratos AVAC (M/F) \| Zona Sul de Portugal · Entry level | Faro, Faro, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505865933) |
 | **GE HealthCare** | Apprentice ULS Portugal · Apprenticeship | Coimbra, Coimbra, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489791277) |
-| **Hikma Pharmaceuticals** | Trainee, Health &amp; Safety - IEFP · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504273293) |
-| **AstraZeneca** | Operations Global Graduate Associates Programme · Entry level | Södertälje, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498488544) |
-| **AstraZeneca** | LUMINI Operations Graduate Programme · Graduate program | Södertälje, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498493351) |
-| **Kirby Group Engineering** | Graduate Mechanical Engineer \| Europe · Entry level | Gävle, Gävleborg County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473755934) |
-| **Winthrop Technologies** | Winthrop Technologies: Engineering Graduate Programme 2027 · Graduate program | Gävle, Gävleborg County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481140079) |
-| **BERDIZ CONSULTING AB** | Junior Rörberäkningsing - Teknisk Fysik, Teknisk Matematik, Maskin, VoV · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505531900) |
-| **Norsk Hydro** | Master Thesis at Hydro R&amp;D · PFE | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826719) |
-| **BERDIZ CONSULTING AB** | Radiofysiker/Sjukhusfysiker - Junior · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552077) |
-| **Michael Page** | Junior Buyer · Entry level | Segrate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505012424) |
-| **SEGULA Technologies** | Junior Material Planner · Entry level | Quiliano, Liguria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505975295) |
-| **TECNIMONT** | Material Supply Management Junior Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495792791) |
-| **Regal Rexnord** | Materials Planner Junior · Entry level | Stezzano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496112818) |
-| **Adecco** | Junior Buyer · Entry level | Lomagna, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505011882) |
-| **SEGULA Technologies** | Ingegnere Gestionale Junior · Entry level | Atessa, Abruzzi, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502264386) |
-| **G.Composites Italy** | Junior Engineer – Produzione e Qualità di Processo · Entry level | Adro, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683607) |
-| **Taramelli srl** | Geometra di Cantiere Junior - Settore Edile · Entry level | Bonate Sopra, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505065825) |
-| **Eight Sleep** | New Grad - Engineering (full-time) · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262535) |
-| **Team opportunity** | Operatore/trice Accoglienza Junior \| Laboratorio Medico · Entry level | Genoa, Liguria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588599) |
-| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
-| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-14.md)   ·   15 / 109   ·   [Next](all-16.md)

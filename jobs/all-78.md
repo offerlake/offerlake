@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-77.md)   ·   78 / 109   ·   [Next](all-79.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Confidential** | Data Engineering Intern · Internship | United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501167621) |
+| **targetjobs UK** | Graduate Software Engineer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501874350) |
 | **Reply** | Graduate Cloud and AI Engineer · Entry level | Manchester Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452245340) |
 | **Reply** | Graduate AI &amp; Software Engineer · Entry level | London Area, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501163358) |
 | **QinetiQ** | Embedded Software Engineering Graduate - UKI 2027 · Entry level | Great Malvern, England, United Kingdom | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502112829) |
@@ -79,7 +81,5 @@
 | **Schwarz Digits** | Praktikum Data Science - AI Forecasting (m/w/d) · Internship | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502148418) |
 | **Gerolsteiner Brunnen** | (Junior) IT Data &amp; Analytics Engineer (m/w/d) · Entry level | Gerolstein, Rhineland-Palatinate, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501190147) |
 | **AUMOVIO** | Internship - Digital Business Transformation (AI &amp; Analytics) · Internship | Frankfurt, Hesse, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503070576) |
-| **Deutsche Apotheker- und Ärztebank - apoBank** | Junior Data &amp; BI Specialist (m/w/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503201982) |
-| **PwC Deutschland** | Praktikum Data Analytics Global Transformation Tax (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487918461) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-77.md)   ·   78 / 109   ·   [Next](all-79.md)

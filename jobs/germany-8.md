@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-7.md)   ·   8 / 14   ·   [Next](germany-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TRUMPF** | Praktikum Controlling &amp; Business Analytics EUV (SS 2027) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473989194) |
+| **CHECK24** | (Junior) Softwareentwickler (m/w/d) AI Forge · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498516557) |
+| **McKinsey &amp; Company** | Associate - Tech &amp; AI (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474790531) |
+| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Frankfurt (Main) · Entry level | Frankfurt, Hesse, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490520741) |
+| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Köln · Entry level | Cologne, North Rhine-Westphalia, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490532346) |
+| **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Leipzig · Entry level | Leipzig, Saxony, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490536167) |
 | **Deloitte** | Trainee Cloud &amp; Data - Dein Einstieg in Cloud Consulting &amp; Engineering im April 2027 (m/w/d) in Stuttgart · Entry level | Stuttgart, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490527404) |
 | **Materna** | IT Absolvent / Junior IT Security Berater (m/w/d) · Entry level | Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465696386) |
 | **Webfleet** | Internship - Embedded Software Engineer · Internship | Leipzig, Saxony, Germany | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487814098) |
@@ -75,11 +81,5 @@
 | **Airbus Defence and Space** | Praktikum/Abschlussarbeit: Softwareentwicklung in einer 3D Simulationsengine · PFE | Immenstaad Am Bodensee, Baden-Württemberg, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453013692) |
 | **BMW Group** | Praktikant Generative KI und Algorithmenentwicklung für Fahrzeugfunktionen (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503103712) |
 | **IBM** | Praktikum – Firmware Development, Test Analytics &amp; Firmware Tooling (f/m/x) · Internship | Ehningen, Baden-Württemberg, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477367652) |
-| **Nexperia** | Intern (m/w/d) - AI FMEA · Internship | Hamburg, Hamburg, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503172975) |
-| **Schaeffler** | Praktikum - Prüfstandsbau - Lab VIEW-Prüfstandsoftware &amp; KI (d/m/w) · Internship | Limbach-Oberfrohna, Saxony, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504823410) |
-| **CHECK24** | (Junior) Golang Entwickler (m/w/d) Flug · Entry level | Berlin, Berlin, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505172921) |
-| **conet** | Junior Software Developer Microsoft Dynamics 365 &amp; Power Platform (m/w/d) · Entry level | Bonn, North Rhine-Westphalia, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504036596) |
-| **FinMent** | Junior Web Entwickler (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504858281) |
-| **jobsintown.de GmbH** | Junior Low-Code Developer (m/w/d) · Entry level | Wutha-Farnroda, Thuringia, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504441784) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-7.md)   ·   8 / 14   ·   [Next](germany-9.md)

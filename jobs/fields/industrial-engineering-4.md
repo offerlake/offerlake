@@ -1,12 +1,11 @@
 # Industrial Engineering
 
-280 listings   ·   Updated 01 January 2027
+279 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Industrial+Engineering)   ·   [Previous](industrial-engineering-3.md)   ·   4 / 4
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Boston Consulting Group (BCG)** | LEAP Automation &amp; Platform Engineering Intern · Internship | Munich, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501253668) |
 | **1KOMMA5°** | Praktikant:in (m/w/d) AI &amp; Automation – Operations · Internship | Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499951929) |
 | **Honeywell Technologies** | Intern (Master's Thesis) (m/w/d) – Generative AI in Industrial Automation \| Beckhoff TwinCAT · PFE | Lotte, North Rhine-Westphalia, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501939518) |
 | **FINN** | Support Operations Intern – Automation &amp; AI (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501946553) |

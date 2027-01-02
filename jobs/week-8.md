@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-7.md)   ·   8 / 50   ·   [Next](week-9.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-7.md)   ·   8 / 48   ·   [Next](week-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220980) |
+| **Nestlé** | Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1) · Internship | Orbe, Vaud, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506636675) |
+| **Marriott International** | Stagiaire Ressources Humaines · Internship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593591) |
+| **Gelpell AG** | Praktikum Finanzen &amp; Controlling (6–12 Monate) Vollzeit oder Teilzeit · Internship | Kirchberg, St Gallen, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506836397) |
+| **Deloitte** | Intern – M&amp;A Transaction Services - Zurich · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498212563) |
+| **UBS** | 2027 Internship – Private Wealth - Ticino · Internship | Lugano, Ticino, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506806014) |
+| **Simon-Kucher** | Internship (Associate Consultant) – Financial Services (m/w/d) – french-speaking · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479423418) |
+| **TotalEnergies** | Trade Support Analyst Intern · Internship | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499283982) |
+| **EY** | Praktikum Tax Real Estate Zürich (Graduate) · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471533294) |
+| **JPMorganChase** | 2027 - Firmwide - Switzerland Working Student - Asset Management Sales Support - Geneva · Working student | Geneva, Geneva, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498885798) |
+| **EY** | Tax Consultant in Luzern oder Zug (Graduate) · Entry level | Zug, Zug, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471908127) |
+| **Implenia** | Junior Fachspezialist Bauphysik &amp; Akustik (m/w/d), Opfikon, 80-100% (Glattpark (Opfikon), Zürich, CH, 8152) · Entry level | Opfikon, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481161476) |
+| **Swiss National Bank** | Praktikantin/Praktikant Generalsekretariat, Schwerpunkt Events · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505595668) |
+| **Julius Baer** | IT Working Student – Junior Machine Learning Engineer (6-months internship) 60 - 100% (f/m/d) · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506834466) |
+| **Endress+Hauser Group** | HR stage · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369431425) |
+| **Capgemini Engineering** | Recruiter - Internship 2027 · Internship | Diegem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490539153) |
+| **Capgemini** | Intern Recruitment &amp; Talent Acquisition - February 2027 · Internship | Diegem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498528178) |
+| **Keen** | Training Coordinator Intern · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505271444) |
+| **Deloitte** | Internships Academic Year 2026-2027 · Internship | Zaventem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481097889) |
+| **Equans BeLux** | Stage '26-'27 - Master - AI Recruitment Innovation Officer · Internship | Grimbergen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481150769) |
 | **Luminus** | Internship · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498178703) |
 | **Telenet group** | Recruiter (early career opportunity) · Entry level | Mechelen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495525257) |
 | **Belfius** | Job \| Collaborateur Junior Accountant ARP Support \| Bruxelles · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505050535) |
@@ -61,25 +81,5 @@
 | **Emma – The Sleep Company** | Junior Accounts Receivable Accountant · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497552420) |
 | **PwC Portugal** | Junior Fund Administration Accountant · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4299151907) |
 | **PwC Portugal** | Public Policy Analyst (Junior) - January 2027 · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489964599) |
-| **Inetum** | Junior SAP FI Consultant · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463347496) |
-| **Inetum** | Junior SAP HCM Consultant (German-Speaking) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469740291) |
-| **BNP Paribas** | Cash Management Client Support Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506852700) |
-| **BNP Paribas CIB** | Cash Management Client Support Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506884005) |
-| **Inetum** | Junior Banking Operations (Porto) · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444425576) |
-| **Global Citizen Solutions** | Junior Lawyer · Entry level | Lisbon Metropolitan Area, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506669216) |
-| **Energetix SGPS** | Advogado(a) Júnior · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506810922) |
-| **MultiMind Bemanning AB** | Junior rekryteringskonsult till MultiMind Bemanning · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696156) |
-| **Kurppa Hosk** | Internship Spring 2027, Brand Design, Stockholm · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490746904) |
-| **PostNord** | Junior ESG controller at PostNord, Stockholm · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498214628) |
-| **PostNord Sverige** | Junior ESG controller at PostNord, Stockholm · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498227103) |
-| **Jobgether** | Junior Financial Controller · Entry level | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505533891) |
-| **Peab** | Trainee till Peabs CFO-funktion · Entry level | Solna, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495718141) |
-| **Cushman &amp; Wakefield** | EIC Part-time trainee, Project &amp; Development Services · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498168863) |
-| **BCG X** | Forward Deployed AI Engineer, Internship, Sweden - BCG X · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4389301624) |
-| **J.LINDEBERG** | B2B Digital Wholesale Intern · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482072757) |
-| **Logitech** | Marketing Intern (Young Professional Programme - 12 month contract) · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474364388) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: Solution Developer - Payments \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298464) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: Solution Developer - backend \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491299462) |
-| **Buccellati** | HR Operations Trainee · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489294140) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-7.md)   ·   8 / 50   ·   [Next](week-9.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-7.md)   ·   8 / 48   ·   [Next](week-9.md)

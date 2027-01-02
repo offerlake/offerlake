@@ -1,12 +1,11 @@
 # Banking & Insurance
 
-94 listings   ·   Updated 01 January 2027
+93 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Banking+%26+Insurance)   ·   [Previous](banking-insurance.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Kering** | KERING Risk Analyst and Travel Security Intern (stage) · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501982212) |
 | **Deloitte** | Stage PFE - Optimisation de programmes de réassurance à l’aide de l’IA générative · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250509) |
 | **Deloitte** | Stage PFE - Stratégie d’adoption de l’IA dans les banques · PFE | Tunis, Tunis, Tunisia | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501256178) |
 | **Siemens** | Assurance Associate - AI &amp; Data Innovation Engineer (m/f/d) · Entry level | Valencia, Valencian Community, Spain | 2026-12-13 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492876500) |

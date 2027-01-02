@@ -1,6 +1,6 @@
 # Poland
 
-225 listings   ·   Updated 01 January 2027
+225 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Poland)   ·   [Previous](poland.md)   ·   2 / 3   ·   [Next](poland-3.md)
 

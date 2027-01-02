@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-4.md)   ·   5 / 41   ·   [Next](entry-level-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **KPMG Singapore** | Consulting, Accounting Advisory Services (AAS) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456369083) |
+| **Xftech** | Junior Finance &amp; Tax Specialist · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683036) |
+| **KPMG Singapore** | Consulting, Cyber Strategy &amp; Governance \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362198) |
+| **KPMG Singapore** | Advisory - Consulting, ESG \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456372068) |
+| **Hanwha Ocean EPU** | Junior Legal Counsel \[SGP\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482437431) |
+| **KPMG Singapore** | Advisory - Consulting, Forensic (Non-Tech) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362193) |
 | **Societe Generale** | Credit Analyst Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350029) |
 | **Societe Generale** | Trainee - Financing and Advisory · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474337416) |
 | **Societe Generale** | Finance Control Trainee · Entry level | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474349094) |
@@ -75,11 +81,5 @@
 | **Canonical** | Graduate Recruitment Analyst · Entry level | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498219967) |
 | **Orise** | (Junior) Engineer (m/f/d) · Entry level | Leuven, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481950571) |
 | **Perrigo Company plc** | Junior Sales Analyst · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495709283) |
-| **Nestlé** | Junior Supply Chain Modelling Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506661679) |
-| **NielsenIQ** | Junior Research Analyst · Entry level | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505557639) |
-| **Marsh** | Junior Investments Performance Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490770047) |
-| **BNP Paribas CIB** | Risk Quantitative Analyst Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473907472) |
-| **PrimeIT** | Junior Business Analyst · Entry level | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007999) |
-| **JTA: The Data Scientists** | Junior Analytics Engineer · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586892) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-4.md)   ·   5 / 41   ·   [Next](entry-level-6.md)

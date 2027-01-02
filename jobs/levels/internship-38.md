@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-37.md)   ·   38 / 63   ·   [Next](internship-39.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-37.md)   ·   38 / 62   ·   [Next](internship-39.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **ifm** | Praktikum Controlling (Business Intelligence) (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469749308) |
-| **BMW Group** | Praktikant Projektmanagement und Datenanalyse in der E-Antriebsentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502010532) |
-| **KPMG Deutschland** | Praktikum Fullstack Development (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502971377) |
-| **Qualcomm** | FY27 Intern - Product Security - 6 months, Germany · Internship | Berlin, Berlin, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502950808) |
-| **Element Six** | Schülerpraktikum Fachinformatiker M/W/D · Internship | Burghaun, Hesse, Germany | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4350402045) |
-| **Rabobank** | Internship Software Engineering Payments Cards · Internship | Utrecht, Utrecht, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504133035) |
-| **a.s.r.** | Stagiair Data Science · Internship | Utrecht, Utrecht, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504125199) |
 | **Deloitte** | Thesis Intern Trustworthy AI · PFE | Amsterdam, North Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502957714) |
 | **Signify** | Data Analyst Intern · Internship | Eindhoven, North Brabant, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504138328) |
 | **Flanderijn** | Stage bij Flanderijn \| IT - HBO ADS &amp; AI \| afstudeer- of meewerkstage · Internship | Rotterdam, South Holland, Netherlands | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503996323) |
@@ -81,5 +74,12 @@
 | **DV Trading LLC** | Security Engineer Intern - Summer 2027 · Internship | London, England, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469020513) |
 | **Leonardo** | Industrial Placement Test Software Engineer · Internship | Edinburgh, Scotland, United Kingdom | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479911294) |
 | **Criteo** | Software Engineer Intern - Backend or Fullstack · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4469913914) |
+| **Sopra Steria** | Stage - Développeur(se) Full Stack &amp; IA agentique - Air Traffic Management - Toulouse · Internship | Colomiers, Occitanie, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503740153) |
+| **Avanade** | Stagiaire en Développement Logiciel Fullstack · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487264480) |
+| **MBDA** | Stage Logiciel : Développement de fonctionnalités graphiques dans un moteur 3D F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478774486) |
+| **Orange Business** | Stage - Développeur - Wallets Aliro sur iOS ou Android H/F · Internship | Cesson-Sévigné, Brittany, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489769022) |
+| **Bolloré** | Stage - Développement d'Application &amp; Modernisation Applicative (H/F) · Internship | Puteaux, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494926839) |
+| **ASI ®** | Développeur Web - Stage - (F/H) · Internship | Brest, Brittany, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501662861) |
+| **Talan** | Stage de fin d'études - Développeur Solutions digitales &amp; IA - F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502909858) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-37.md)   ·   38 / 63   ·   [Next](internship-39.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-37.md)   ·   38 / 62   ·   [Next](internship-39.md)

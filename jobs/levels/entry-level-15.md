@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-14.md)   ·   15 / 41   ·   [Next](entry-level-16.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
+| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
+| **Axon** | Android Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7997833003) |
+| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
+| **Axon** | Embedded Software Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7852733003) |
 | **Axon** | Firmware Engineer I · Entry level | Ho Chi Minh City, Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7992162003) |
 | **Axon** | Full Stack Software Engineer I, Marketplace · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal &amp; Admin · Entry level | New York-Office(27th St) | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
@@ -75,11 +81,5 @@
 | **Google** | Accelerated Growth Consultant, Google Customer Solutions (English, Chinese) · Entry level | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/120655791412650694-accelerated-growth-consultant-google-customer-solutions-english-chinese) |
 | **Google** | Data Center Facilities Technician · Entry level | Richmond, VA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/77812276085564102-data-center-facilities-technician) |
 | **Google** | Account Strategist, SMB Sales, Google Customer Solutions (Dutch Market) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/89081098012631750-account-strategist-smb-sales-google-customer-solutions-dutch-market) |
-| **Google** | Data Center Technician, Third-Party Data Center (English) · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/79004967028826822-data-center-technician-thirdparty-data-center-english) |
-| **Google** | Administrative Business Partner, Partnership Solution (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93844409748988614-administrative-business-partner-partnership-solution-japanese) |
-| **Google** | Data Center Technician, System and Network Engineering · Entry level | Nong Yai, Nong Yai District, Chon Buri, Thailand | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125659654872015558-data-center-technician-system-and-network-engineering) |
-| **Google** | Account Strategist, Small Business Sales, Google Customer Solutions · Entry level | Ann Arbor, MI, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions) |
-| **Google** | Data Center Facilities Technician, Mechanical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83562320587825862-data-center-facilities-technician-mechanical) |
-| **Google** | Administrative Business Partner, Consumer Shopping · Entry level | Pittsburgh, PA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/136615231680848582-administrative-business-partner-consumer-shopping) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-14.md)   ·   15 / 41   ·   [Next](entry-level-16.md)

@@ -1,6 +1,6 @@
 # Apprenticeship
 
-181 listings   ·   Updated 01 January 2027
+181 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Apprenticeship)   ·   1 / 3   ·   [Next](apprenticeship-2.md)
 

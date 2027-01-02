@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-39.md)   ·   40 / 41   ·   [Next](entry-level-41.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TikTok** | AI Model Reinforcement Russian Speaking Graduate (Platform Responsibility) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497500014) |
+| **TikTok** | AI Model Reinforcement Turkish Speaking Graduate (Platform Responsibility) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497379871) |
+| **iOptus** | Full Stack Developer (Graduate) · Entry level | United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497676263) |
+| **Raytheon UK** | Graduate Software Engineer · Entry level | Great Malvern, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497682863) |
+| **mthree** | Junior Software Engineer · Entry level | Rochester, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495185872) |
+| **Tewke** | Junior Flutter Front End Software Engineer · Entry level | Southwark, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497007762) |
 | **NCR Atleos** | Junior Software Engineer – Data Analytics &amp; Insights · Entry level | Dundee, Scotland, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444364733) |
 | **Bell Integration** | AI &amp; Data Graduate · Entry level | London Area, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496910917) |
 | **TwentyCi** | Junior Data and Machine Learning Engineer · Entry level | Milton Keynes, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497676046) |
@@ -75,11 +81,5 @@
 | **Why Hiring** | Jr. Data Scientist · Entry level | Saudi Arabia | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495163401) |
 | **Tyler Technologies** | Associate Software Engineering · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496937783) |
 | **Cornerstone OnDemand** | Associate Software Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497819189) |
-| **Orange Business** | Associate Software Engineer · Entry level | Gurgaon, Haryana, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496911309) |
-| **CareerXperts Consulting** | Associate Software Engineer · Entry level | India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495130941) |
-| **TalentRabbit** | Associate Software Engineer · Entry level | Delhi, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495184967) |
-| **Light &amp; Wonder** | Associate Back-End Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497677801) |
-| **Jeppesen ForeFlight** | Software Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495184261) |
-| **UsedBookR.com** | Junior PHP Developer – QA &amp; Technical Operations · Entry level | Coimbatore, Tamil Nadu, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497677674) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-39.md)   ·   40 / 41   ·   [Next](entry-level-41.md)

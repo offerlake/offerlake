@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-22.md)   ·   23 / 50   ·   [Next](week-24.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-22.md)   ·   23 / 48   ·   [Next](week-24.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
+| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
+| **AbbVie** | Junior Production Manager (all genders) - unbefristet, Vollzeit · Entry level | Ludwigshafen, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017554625) |
+| **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
+| **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
+| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
+| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
+| **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
+| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488296) |
+| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
+| **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
+| **Believe** | Assistant.e marketing label - Stage · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
+| **Believe** | Digital Marketing Intern · Internship | Bangkok, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
+| **Continental** | Estágio em Vendas · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
+| **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
+| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
+| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bückeburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168711100) |
+| **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
 | **Continental** | Intern de Automatización - Ingeniería de Procesos en Extrusión - Recetas (estudiante activo) · Internship | San Luis Potosí, S.L.P., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168574089) |
 | **Continental** | HR Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168557553) |
 | **Continental** | Trade Marketing Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168523218) |
@@ -61,25 +81,5 @@
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hildesheim, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642845) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167644320) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Aschaffenburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167644569) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Bad Nauheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642230) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedberg (Hessen), HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643755) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Fulda, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643680) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Wehr, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641732) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Friedrichshafen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642914) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Kaufbeuren, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641234) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642108) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hameln, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640535) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Neunkirchen, SL, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167641000) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Frankfurt am Main, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640891) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Walldorf, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167639731) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167640054) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Schneverdingen, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167638592) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Bad Hersfeld, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637754) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Gießen, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167638271) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637775) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Paderborn, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167638219) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Paderborn, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637849) |
-| **Continental** | Praktikum - HR Ausbildung, Recruiting &amp; Personalentwicklung - REF98048S · Internship | Korbach, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637023) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Memmingen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167637429) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-22.md)   ·   23 / 50   ·   [Next](week-24.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-22.md)   ·   23 / 48   ·   [Next](week-24.md)

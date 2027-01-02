@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-25.md)   ·   26 / 63   ·   [Next](internship-27.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-25.md)   ·   26 / 62   ·   [Next](internship-27.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Thales** | STAGE - Développement Logiciel et IHM pour Simulateurs de vol F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482747315) |
-| **NAVAL GROUP** | STAGE - Developpeur Logiciel - DIGITAL ACADEMIE - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488933386) |
-| **NAVAL GROUP** | STAGE - Concepteur développeur Logiciel Système d'information H/F · Internship | Cherbourg, Normandy, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480072002) |
-| **CEA** | Stage Bac+5 – Développement d'une application de gestion des données scientifiques H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489276091) |
-| **OPmobility** | INTERNSHIP - Validation Engineer: Artificial Intelligence (M/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472603185) |
-| **Esker** | Stagiaire 6 mois F/H – IA agentique et réduction de la dette technique C++ · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497532920) |
-| **Thales** | STAGE – Développement Logiciel pour Simulateur Avionique - F/H · Internship | Cergy, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482148355) |
 | **Betclic Group** | Stage - Data Scientist F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482847707) |
 | **Crédit Agricole** | Stage - Assistant(e) Data Scientist - Routage intelligent des prompts H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474181472) |
 | **GE HealthCare** | Stage - Ingénieur(e) Techniques Avancées en Deep Learning / IA en Imagerie 3D · Internship | Buc, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490741387) |
@@ -81,5 +74,12 @@
 | **Income Insurance Limited** | Summer Internship 2027 - Security Analyst · Internship | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490721010) |
 | **Microsoft** | Research Sciences INTERN · Internship | Tokyo, Tokyo, Japan | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456724275) |
 | **Mercari, Inc.** | 【28卒対象】 Data Analyst / データアナリスト - Mercari Group (Internship) · Internship | Minato, Tokyo, Japan | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4389461593) |
+| **Astro** | Astro Family Internship Programme 2027 – Technology &amp; Data · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472648216) |
+| **DXC Technology** | Hybrid Cloud &amp; Migration Services Intern · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489278174) |
+| **ByteDance** | Datacenter Operations Engineer (DCO-MY) Intern (Infrastructure Engineering)- 2027 Start · Internship | Kulai, Johore, Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475057372) |
+| **targetjobs UK** | Software Engineer - Intern (Europe) · Internship | London Area, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505265774) |
+| **Meta** | Research Intern - Self-Improving Agentic Systems and AI Research Agents · Internship | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479430248) |
+| **Adobe** | 2027 Intern - Research Scientist · Internship | City Of London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489572265) |
+| **NCR Atleos** | Data Analytics Intern - Media Handling · Internship | Dundee, Scotland, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489002954) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-25.md)   ·   26 / 63   ·   [Next](internship-27.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-25.md)   ·   26 / 62   ·   [Next](internship-27.md)

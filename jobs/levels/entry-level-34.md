@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-33.md)   ·   34 / 41   ·   [Next](entry-level-35.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MedTourEasy Bengaluru** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500860025) |
+| **Siemens EDA (Siemens Digital Industries Software)** | Software Engineer Associate · Entry level | Noida, Uttar Pradesh, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499726236) |
+| **Simpro Business Solutions Private Limited** | Junior Software Engineer · Entry level | Cuttack, Odisha, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499675919) |
+| **MilegiJob.com** | Graduate Engineer Trainee – Software Development · Entry level | Pune Division, Maharashtra, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500464466) |
+| **Volga Infosys** | Junior Unity Developer · Entry level | Ludhiana, Punjab, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499761032) |
+| **TalentConnect** | Junior Data Scientist · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500865246) |
 | **JobSPhere** | Junior Data Scientist · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499707580) |
 | **JobSPhere** | Junior Machine Learning Engineer · Entry level | India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500850432) |
 | **Amazon** | Data Engineer I, SPIV Data Engineering · Entry level | Bengaluru, Karnataka, India | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487761167) |
@@ -75,11 +81,5 @@
 | **BC Soft Srl** | Java junior developer Cat. Prot. DL 68/99 · Entry level | Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497948333) |
 | **Blue Reply IT** | Junior Agentic AI Passionate (L.68/99 art.1) · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975427) |
 | **ADHR GROUP** | UN/A IT PROGRAMMATORE JUNIOR · Entry level | Gaiarine, Veneto, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497975396) |
-| **Hays** | Junior Oracle DBA &amp; PL/SQL Developer · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497989479) |
-| **agap2 Italia** | Junior AWS Cloud / Infrastructure Engineer · Entry level | Rome, Latium, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497998219) |
-| **Warp Tech** | Sistemista IT Junior / Junior System Administrator – Neolaureati in Informatica · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500285098) |
-| **Protiviti Italia** | Junior Cybersecurity Consultant · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497979899) |
-| **Randstad Digital Italia** | Operatore NOC/SOC Junior (M/F/NB) · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940473) |
-| **Forterro** | Junior Software Engineer (.net) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500413617) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-33.md)   ·   34 / 41   ·   [Next](entry-level-35.md)

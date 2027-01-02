@@ -1,11 +1,12 @@
 # Data Science & Analytics
 
-826 listings   ·   Updated 01 January 2027
+827 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   [Previous](data-science-analytics-4.md)   ·   5 / 12   ·   [Next](data-science-analytics-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Apple** | Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation · Internship | Cambridge, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504198949) |
 | **targetjobs UK** | Real Estate Data Analyst - Internship Programme 2027 · Internship | London Area, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502422654) |
 | **Criteo** | Product Data Scientist Intern · Internship | Paris, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504143009) |
 | **Safran.AI (ex Preligens)** | Stage - Data Scientist (H/F) - Massy · Internship | Paris, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504143629) |
@@ -80,6 +81,5 @@
 | **Coop Lombardia s.c.** | STAGE IN BUSINESS INTELLIGENCE &amp; DATA ANALYSIS · Internship | Milan, Lombardy, Italy | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503485571) |
 | **Sofrecom Maroc** | Développeur junior en data visualisation (F/H) CDD · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503733448) |
 | **College KakshA** | Data Science Intern – Machine Learning &amp; Advanced Data Analytics · Internship | India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502925579) |
-| **Global Consulting GC.** | DATA ANALYST INTERN - WALKIN INTERVIEW · Internship | Mumbai, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502053205) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   [Previous](data-science-analytics-4.md)   ·   5 / 12   ·   [Next](data-science-analytics-6.md)

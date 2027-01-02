@@ -1,26 +1,11 @@
 # United States
 
-588 listings   ·   Updated 01 January 2027
+571 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   [Previous](united-states-6.md)   ·   7 / 8   ·   [Next](united-states-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Veolia** | Field Service Representative -Apprentice/Intern · Internship | Philadelphia, PA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000167514709) |
-| **Mistral AI** | Applied Scientist (Internship) · Internship | San Francisco | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
-| **Affirm** | Analyst, Early Career (Full Stack) · Entry level | New York, New York, United States; San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
-| **Affirm** | Capital Markets Specialist I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8205833003) |
-| **Affirm** | Compensation Analyst I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
-| **Affirm** | Internal Auditor I, Early Career · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8206173003) |
-| **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
-| **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
-| **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
-| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
-| **Affirm** | Software Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
-| **Axon** | Electrical Component Engineer I (Onsite) · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8220989003) |
-| **Axon** | Mechanical Design Engineer I (Hybrid) · Entry level | Sterling, Virginia, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8196965003) |
-| **Axon** | Technical Software Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/7822062003) |
-| **Axon** | Technical Support Engineer I · Entry level | Scottsdale, Arizona, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/axon/jobs/8011724003) |
 | **Flexport** | Inbound Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/5850324) |
 | **Flexport** | Sales Development Representative - New Grad · Entry level | Chicago, Illinois, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/flexport/jobs/8084127) |
 | **Lucid Motors** | AME Intern - Logistics Engineering · Internship | Phoenix, AZ | 2026-12-28 | [Employer ↗](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
@@ -81,5 +66,20 @@
 | **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Stennis Space Center, MS | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
 | **Rocket Lab Corporation** | Ground Systems Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
 | **Rocket Lab Corporation** | Harness Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) |
+| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
+| **Rocket Lab Corporation** | Indirect Procurement Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) |
+| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
+| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
+| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
+| **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8198332003) |
+| **Rocket Lab Corporation** | Mechanical Engineering Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989904003) |
+| **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
+| **Rocket Lab Corporation** | Propulsion Analyst Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
+| **Rocket Lab Corporation** | Quality Engineer I · Entry level | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8221916003) |
+| **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
+| **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
+| **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   [Previous](united-states-6.md)   ·   7 / 8   ·   [Next](united-states-8.md)

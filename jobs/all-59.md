@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-58.md)   ·   59 / 109   ·   [Next](all-60.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **STMicroelectronics France** | STAGE - Ingénieur software &amp; Inteligence articielle F/H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505188709) |
+| **Talan** | Stagiaire AI Engineer – LLM et systèmes intelligents · Internship | Paris, IDF, France | 2026-12-22 | [Employer ↗](https://jobs.smartrecruiters.com/Talan/744000168267349) |
 | **ALTEN** | Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP · Internship | Sèvres, IDF, France | 2026-12-22 | [Employer ↗](https://jobs.smartrecruiters.com/ALTEN/744000168478253) |
 | **Magellan** | Stage - DevOps / Ingénierie Systèmes : automatisation, monitoring et IA (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505162837) |
 | **Outsight** | Platform Engineering Intern · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505117567) |
@@ -79,7 +81,5 @@
 | **InterSoccer** | Performance Analytics and E-Commerce Intern · Internship | Nyon, Vaud, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505157964) |
 | **Richemont** | Junior Data Scientist - 2 years fixed term contract · Entry level | Plan-Les-Ouates, Geneva, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504466082) |
 | **iPartner Consulting** | Junior Cybersecurity Analyst – Ethical Hacking, Blue Team &amp; Red Team (Entry-Level) · Entry level | Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504439167) |
-| **Baumer Group** | Junior IT Security Engineer (a) · Entry level | Frauenfeld, Thurgau, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503101952) |
-| **Barco** | Internship - Software Engineering: SlideRightQA · Internship | Kortrijk, Flemish Region, Belgium | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470019461) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-58.md)   ·   59 / 109   ·   [Next](all-60.md)

@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-80.md)   ·   81 / 109   ·   [Next](all-82.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NAVAL GROUP** | STAGE - Ingénieur Développeur Software - H/F · Internship | Ollioules, Provence-Alpes-Côte D'Azur, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499972600) |
+| **La Centrale** | Stage - Développeur(se) Fullstack (6 mois) F/H · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501265300) |
 | **WINAMAX** | STAGE Fullstack - Moteur d'agrégation de statistiques joueur (H/F) · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501924941) |
 | **ORIGEEN CAPITAL** | Ingénieur Full Stack - STAGE · Internship | Paris, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495816688) |
 | **CS GROUP** | Stage - Ingénieur /e Développement C# / React - Refonte des outils OVI/OEM2 - Défense &amp; Sécurité - Toulouse · Internship | Toulouse, Occitanie, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501981941) |
@@ -79,7 +81,5 @@
 | **Netlight** | Software Engineering Consultant (2026-2027 Graduate) · Entry level | Amsterdam Area, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499992465) |
 | **Jobster** | Junior PLC/SCADA Software Engineer - jouwtechniekbaan.nl · Entry level | Aalten, Gelderland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500998251) |
 | **RGM Consulting** | Data Analyst Intern (Amsterdam, Jan/Feb 2027 Start) · Internship | Amsterdam, North Holland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496109534) |
-| **Trengo** | Junior Data Analyst · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502202679) |
-| **SBM Offshore N.V.** | Engineering Data Analytics &amp; Digitalization Intern · Internship | Rotterdam, South Holland, Netherlands | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502234506) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-80.md)   ·   81 / 109   ·   [Next](all-82.md)

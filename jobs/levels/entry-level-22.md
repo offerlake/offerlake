@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-21.md)   ·   22 / 41   ·   [Next](entry-level-23.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Intec Select** | Junior Developer · Entry level | Dubai, United Arab Emirates | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503178177) |
+| **MedTourEasy Jaipur** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504456169) |
+| **Oracle** | Application Software Engineer 1 · Entry level | Chennai, Tamil Nadu, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503111639) |
+| **OwnThriveProner** | Junior Java Developer · Entry level | Chennai, Tamil Nadu, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504097991) |
+| **Greendzine Technologies Pvt. Ltd.** | Software Engineer - Product development Trainee Program (PTP) · Entry level | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505194483) |
+| **M2P Fintech** | SDE 1 - Java · Entry level | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503155797) |
 | **YASH Technologies Middle East** | Trainee - AI Job · Entry level | Bengaluru, Karnataka, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502880960) |
 | **MedTourEasy Bengaluru** | Data Analyst Trainee · Entry level | India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503509024) |
 | **Dow** | Associate Data Engineer · Entry level | Navi Mumbai, Maharashtra, India | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503171788) |
@@ -75,11 +81,5 @@
 | **KEYENCE CORPORATION** | Junior IT Developer &amp; Data Analyst · Entry level | Greater Milan Metropolitan Area, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503672021) |
 | **RÖDL Italy** | Junior Digital Transformation Developer · Entry level | Milan, Lombardy, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504569796) |
 | **TalentMatching.org** | Junior Security Analyst · Entry level | Lecce, Apulia, Italy | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504566839) |
-| **Stellantis** | AD Reprocessing DevOps Engineer – Junior H/F · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4328851017) |
-| **MedTourEasy Dubai** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503657080) |
-| **Rylinx - Real Estate Marketplace &amp; CRM For Builders** | Junior Software Engineer · Entry level | Ahmedabad, Gujarat, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499990531) |
-| **Prosperity Wealth Management Pvt. Ltd. (India)** | Junior Full Stack Developer (MERN Stack) · Entry level | Chennai, Tamil Nadu, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503656438) |
-| **Bristol Myers Squibb** | Associate Software Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504572898) |
-| **ConnectWise** | Software Engineer I · Entry level | Mumbai, Maharashtra, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503678029) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-21.md)   ·   22 / 41   ·   [Next](entry-level-23.md)

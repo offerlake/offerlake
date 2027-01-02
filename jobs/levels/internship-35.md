@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-34.md)   ·   35 / 63   ·   [Next](internship-36.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-34.md)   ·   35 / 62   ·   [Next](internship-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **AXA en France** | Data Analyst - Power BI (F/H) - stage · Internship | Nanterre, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502876782) |
-| **ArianeGroup** | STAGE - Ingénieure / Ingénieur en Informatique Industrielle / Automatisme - Data Science et Data Management IA · Internship | St.-Médard-En-Jalles, Nouvelle-Aquitaine, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479961206) |
-| **MBDA** | Stage Traitement d'Images : Détection et Reconnaissance d'objets par IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472018830) |
-| **AEW** | Stage - 6 mois - Data Analyst F/H · Internship | Paris, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502876863) |
-| **The HEINEKEN Company** | Stage - Data analyst H/F - Rueil Malmaison (92) · Internship | Rueil, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470327080) |
-| **Air Liquide** | Stage - Chargé(e) de mission HSE &amp; Data Analytics (H/F) · Internship | Charenton-Le-Pont, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504590248) |
-| **Polène Paris** | Stage - Customer Experience &amp; AI · Internship | Paris, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488065048) |
 | **Equancy \| Groupe EDG** | Stage Data Engineering (Pipelines/Data) – Paris/IDF – Gratification 1 500€ \| M2 - 6 mois · Internship | Paris, Île-De-France, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503065052) |
 | **Thales** | STAGE - Ingénieur - Informatique Industrielle - F/H · Internship | St-Étienne, Auvergne-Rhône-Alpes, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471893847) |
 | **MANITOU Group** | Stagiaire Détection et Segmentation par Deep Learning et Déploiement sur Cible Embarquée · Internship | Ancenis, Pays De La Loire, France | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504586227) |
@@ -81,5 +74,12 @@
 | **SAA** | SQL &amp; Python Developer Intern · Internship | Bhopal, Madhya Pradesh, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502872864) |
 | **College KakshA** | DevOps Engineer Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503677230) |
 | **College KakshA** | Cyber Security Analyst Intern · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503669706) |
+| **Thales** | Software Development and Integration Engineer (Intern) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461105646) |
+| **Tencent** | Backend Engineer Intern · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475594041) |
+| **EY** | Intern - Technology Consulting, AI &amp; Cybersecurity (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503629680) |
+| **Tencent** | WeChat - Data Science Intern (Summer 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503650759) |
+| **EY** | Intern - Technology Consulting, Data and Artificial Intelligence (Offcycle Jan - Jun 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503640210) |
+| **Tencent** | Data Science Intern (Data Analytics &amp; AI) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475584506) |
+| **Tencent** | WeChat - Data &amp; AI Analytics Intern (Summer 2027) · Internship | Singapore, Singapore | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503661466) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-34.md)   ·   35 / 63   ·   [Next](internship-36.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-34.md)   ·   35 / 62   ·   [Next](internship-36.md)

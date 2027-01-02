@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-40.md)   ·   41 / 41
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Orange Business** | Associate Software Engineer · Entry level | Gurgaon, Haryana, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496911309) |
+| **CareerXperts Consulting** | Associate Software Engineer · Entry level | India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495130941) |
+| **TalentRabbit** | Associate Software Engineer · Entry level | Delhi, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495184967) |
+| **Light &amp; Wonder** | Associate Back-End Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497677801) |
+| **Jeppesen ForeFlight** | Software Engineer I · Entry level | Bengaluru, Karnataka, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495184261) |
+| **UsedBookR.com** | Junior PHP Developer – QA &amp; Technical Operations · Entry level | Coimbatore, Tamil Nadu, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497677674) |
 | **Vehere** | Associate Software Engineer · Entry level | Kolkata, West Bengal, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495443989) |
 | **Circle K** | Associate AI Scientist · Entry level | Gurugram, Haryana, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496936227) |
 | **Equifax** | Trainee Data Scientist · Entry level | Mumbai Metropolitan Region, India | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496913562) |

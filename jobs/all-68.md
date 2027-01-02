@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-67.md)   ·   68 / 109   ·   [Next](all-69.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AITG** | AI / Tech Intern · Internship | Bayan Lepas, Penang, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503307709) |
+| **Bybit** | Infrastructure Operations Intern · Internship | Wp. Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502946371) |
 | **Alibaba Cloud** | Data Center Infrastructure Operations Engineer (Graduate Program)-Malaysia · Graduate program | Greater Johor Bahru, Malaysia | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4411700012) |
 | **Bybit** | Java Backend Development Intern - Monitoring Platform · Internship | Hong Kong, Hong Kong | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502933884) |
 | **JCAP** | Intern - Risk Performance &amp; AI Automation · Internship | Hong Kong, Hong Kong | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479765340) |
@@ -79,7 +81,5 @@
 | **Réseau de Transport d'Électricité** | STAGE PFE – Développeur et Data Analyst F/H · PFE | La Chapelle-Sur-Erdre, Pays De La Loire, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502460173) |
 | **Thales** | Stage – Ingénieur Intelligence Artificielle pour la capitalisation des données d'offres- H/F · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482143489) |
 | **Criteo** | Machine Learning Engineer Intern · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4470404407) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Machine Learning Evaluation de la confluence des cultures cellulaires (F/H) · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503477826) |
-| **Sanofi** | internship 3 to 4 months data science and ai · Internship | Gentilly, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503737745) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-67.md)   ·   68 / 109   ·   [Next](all-69.md)

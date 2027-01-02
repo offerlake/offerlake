@@ -1,11 +1,12 @@
 # Data Science & Analytics
 
-826 listings   ·   Updated 01 January 2027
+827 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   1 / 12   ·   [Next](data-science-analytics-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **adjoe** | Working Student - Data Science (f/m/d) · Working student | Hamburg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897) |
 | **Procter &amp; Gamble** | Data Science Intern (Semester 2027) - P&amp;G Management Internship Program - Bachelor's Degree or above · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455268201) |
 | **Monee** | Credit Risk Data Scientist, Monee (2027 Graduate) · Entry level | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444975319) |
 | **NXP Semiconductors** | Entry-Level Data Scientist – Semiconductor Engineering &amp; Automation · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491174884) |
@@ -80,6 +81,5 @@
 | **Crédit Agricole** | Stage - Assistant(e) Data Scientist – Red-team IA/Sécurité des LLMs H/F · Internship | Montrouge, Île-De-France, France | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474197000) |
 | **BMW Group** | Praktikant Webentwicklung und Business Intelligence (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488527896) |
 | **Grainset Data** | Junior BI Developer · Entry level | Leipzig, Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505522305) |
-| **Data Science Jobs UK** | Junior Data Scientist · Entry level | Arm, County Roscommon, Ireland | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505298643) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   1 / 12   ·   [Next](data-science-analytics-2.md)

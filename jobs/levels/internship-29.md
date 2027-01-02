@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-28.md)   ·   29 / 63   ·   [Next](internship-30.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-28.md)   ·   29 / 62   ·   [Next](internship-30.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **LANXESS** | Stage HSE &amp; AI Data Automation (MBO-4 of HBO-5) · Internship | Botlek, South Holland, Netherlands | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480786650) |
-| **Autodesk** | Intern, Software Engineer · Internship | Dublin, County Dublin, Ireland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497313672) |
-| **Monolithic Power Systems** | Software Engineer Intern · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482150344) |
-| **HP** | Business Intelligence &amp; Data Analytics Intern · Internship | Sant Cugat Del Vallès, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506193479) |
-| **Kosmos** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504698011) |
-| **Kings League** | Internship – Branded Content &amp; AI · Internship | Barcelona, Catalonia, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505943821) |
-| **ENGIE España** | GRC Cybersecurity Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490005158) |
 | **Embotech** | Perception Software Internship – ATS (Autonomous Tractor Solution) · Internship | Zürich Metropolitan Area, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506150874) |
 | **Embotech** | Perception Software Internship – AVM (Automated Vehicle Marshalling) · Internship | Zürich Metropolitan Area, Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506168844) |
 | **Universität St.Gallen (HSG)** | Internship: Agentic AI, Digital Transformation &amp; Digital Sovereignty (m/f/d) · Internship | Switzerland | 2026-12-25 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506315523) |
@@ -81,5 +74,12 @@
 | **Louis Vuitton** | Stage - Business Intelligence(F/H) · Internship | Malissard, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505426911) |
 | **Equans France** | STAGE - Ingénieur Data &amp; Business Intelligence H.F - AXIMA Nucléaire · Internship | Courbevoie, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504901365) |
 | **Groupe ADP** | Stage – Data Engineer - F/H · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504912341) |
+| **Aubert &amp; Duval** | Stagiaire - Développement base de données (Forge) (F/H) · Internship | Les Ancizes-Comps, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505961441) |
+| **Artefact** | Stage Software Engineer - Paris - H/F/X · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464393079) |
+| **Mistral** | Applied Scientist (Internship), EMEA · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503864027) |
+| **Dassault Systèmes** | STAGE - Ingenieur R&amp;D Generative IA - Aix-en-Provence (F/H) · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464087414) |
+| **Boccard** | Stagiaire en Développement d’un agent IA (H/F) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505984235) |
+| **Groupe Philippe Marraud** | STAGE PFE - IA Ingénieur H/F · PFE | Boé, Nouvelle-Aquitaine, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505928983) |
+| **VISEO** | Stage - Consultant IA Générative &amp; Automatisation F/H · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506162198) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-28.md)   ·   29 / 63   ·   [Next](internship-30.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-28.md)   ·   29 / 62   ·   [Next](internship-30.md)

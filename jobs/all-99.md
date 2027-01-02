@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-98.md)   ·   99 / 109   ·   [Next](all-100.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Segritech®** | AI Intern · Internship | Hyderabad, Telangana, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496491541) |
+| **Trimble Inc.** | AI Automation Intern · Internship | Chennai, Tamil Nadu, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498492271) |
 | **Smart Data Solutions** | Intern AI Engineer · Internship | Sholinganallur, Tamil Nadu, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498434078) |
 | **Flam** | Artificial Intelligence Intern · Internship | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496402752) |
 | **Arise TechGlobal** | Junior AI Engineer · Entry level | Delhi, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498431972) |
@@ -79,7 +81,5 @@
 | **Schaeffler** | Praktikum - Supply Management, Supplier Sustainability &amp; Analytics (d/m/w) · Internship | Bühl, Baden-Württemberg, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498566114) |
 | **Wavestone** | Junior Consultant Financial Services &amp; AI Transformations (all genders) · Entry level | Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487457731) |
 | **Lane One** | AI Associate - Voice-Agents (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496185653) |
-| **Thales** | Internship / Graduation assignment: Software &amp; Real-Time 3D Visualization · Internship | Hengelo, Overijssel, Netherlands | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498915647) |
-| **ING Nederland** | Internship - Innovation - AI &amp; Automation · Internship | Amsterdam, North Holland, Netherlands | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496168625) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-98.md)   ·   99 / 109   ·   [Next](all-100.md)

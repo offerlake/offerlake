@@ -1,11 +1,12 @@
 # Data Science & Analytics
 
-826 listings   ·   Updated 01 January 2027
+827 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   [Previous](data-science-analytics-3.md)   ·   4 / 12   ·   [Next](data-science-analytics-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Alex AI** | Data Analyst Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503197351) |
 | **Glovo** | Brand Ads Data Analyst Intern Spain · Internship | Madrid, Community Of Madrid, Spain | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504457137) |
 | **Roche** | Internship in Data Science · Internship | Basel, Basel, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504831660) |
 | **InterSoccer** | Performance Analytics and E-Commerce Intern · Internship | Nyon, Vaud, Switzerland | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505157964) |
@@ -80,6 +81,5 @@
 | **College KakshA** | Data Analyst Intern – Business Intelligence &amp; Dashboard Development · Internship | India | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503394888) |
 | **PwC Singapore** | Risk Services - AI Factory Data Scientist Off-Cycle Internship (Jan - Jun 27) · Internship | Marina South, Central Singapore Community Development Council, Singapore | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4440229590) |
 | **targetjobs UK** | International AI &amp; Computer Science Internship – Software Development &amp; Data Analytics · Internship | Greater Tokyo Area, Japan | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503370449) |
-| **Apple** | Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation · Internship | Cambridge, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504198949) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Data+Science+%26+Analytics)   ·   [Previous](data-science-analytics-3.md)   ·   4 / 12   ·   [Next](data-science-analytics-5.md)

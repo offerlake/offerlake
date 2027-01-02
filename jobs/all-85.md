@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-84.md)   ·   85 / 109   ·   [Next](all-86.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Viridien** | AI IT Governance and Compliance Intern · Internship | Massy, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499516161) |
+| **Thales** | Stage – Ingénieur conception et développement d’une solution de pilotage de la cybersécurité F/H · Internship | Issy-Les-Moulineaux, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492974815) |
 | **STMicroelectronics France** | STAGE - Safety &amp; IA pour protection Infrastructure Ips &amp; systèmes embarqués - H/F · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492495940) |
 | **Intrinsec** | Stage de fin d'études – Support IT &amp; Automatisation IA – H/F · PFE | Courbevoie, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499170646) |
 | **Sopra Steria** | Stage - Cybersecurity Alliance &amp; Business Development - Île-De-France · Internship | Courbevoie, Île-De-France, France | 2026-12-12 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501395045) |
@@ -79,7 +81,5 @@
 | **Newmark** | Real Estate Data Analyst - Internship Programme 2027 · Internship | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500170245) |
 | **Haleon** | Biostatistics Industrial Placement · Internship | Weybridge, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500152063) |
 | **Motorola Solutions** | Cybersecurity &amp; AI Analyst Intern - Intern Placement 12 Months - Summer 27 · Internship | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501382456) |
-| **Abbott** | Statistical Programmer Internship - Year in industry placement - start mid-2027 · Internship | Witney, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501333974) |
-| **Quantium** | Graduate Data &amp; AI Analyst (UK) · Entry level | London, England, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501354438) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-84.md)   ·   85 / 109   ·   [Next](all-86.md)

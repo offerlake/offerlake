@@ -1,6 +1,6 @@
 # Human Resources
 
-180 listings   ·   Updated 01 January 2027
+180 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Human+Resources)   ·   [Previous](human-resources.md)   ·   2 / 3   ·   [Next](human-resources-3.md)
 

@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-56.md)   ·   57 / 109   ·   [Next](all-58.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **PwC Italy** | Digital Process &amp; Hyperautomation Intern - Ambito Low Code Developer - Milano - Financial Services · Internship | Milan, Lombardy, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4275268283) |
+| **Deloitte** | Junior – Web Applications Developer · Entry level | Milan, Lombardy, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505426624) |
 | **Deloitte** | Junior – Web Applications Developer · Entry level | Rome, Latium, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505427463) |
 | **Engineering Group** | Data Analyst &amp; Reporting Analyst Intern · Internship | Rome, Latium, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504660758) |
 | **Cannon PU, Elastomer &amp; Composite Technologies** | JUNIOR DATA SCIENTIST / MACHINE LEARNING ENGINEER · Entry level | Caronno Pertusella, Lombardy, Italy | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504479353) |
@@ -79,7 +81,5 @@
 | **AXA Hong Kong and Macau** | (Associate) Data Science Analyst- Fresh Graduates are welcome · Entry level | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494100676) |
 | **WeLab Bank** | WeLab Bank - Intern, GBA Programme · Internship | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504674698) |
 | **FDM Group** | IT Production Engineering Graduate Programme (Feb 2027 Start Date) · Graduate program | Hong Kong, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487675867) |
-| **Hays** | Cybersecurity Specialist (CTI), Open to Fresh Graduates · Entry level | Kowloon, Hong Kong | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505917220) |
-| **Motorola Solutions** | Front End Software Engineer - Intern Placement 12 Months - Summer 27 · Internship | Glasgow, Scotland, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504828295) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-56.md)   ·   57 / 109   ·   [Next](all-58.md)

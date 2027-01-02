@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-13.md)   ·   14 / 50   ·   [Next](week-15.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-13.md)   ·   14 / 48   ·   [Next](week-15.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **JTI** | SALES ANALYST INTERN · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497507558) |
+| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505593732) |
+| **Ericsson** | Data Analytics and AI Engineer Intern · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505803483) |
+| **SEGULA Technologies** | Campagne PFE 2026-2027 · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4485636052) |
+| **Glovo** | Catalog Operations Intern Q-Commerce · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472143840) |
+| **IBM** | AI Engineering Internship · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505034839) |
+| **AtlaCyber** | Stagiaire · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506868004) |
+| **Alexandria Business Association- SME Project)** | Junior Red Team &amp; Penetration Testing Engineer · Entry level | Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803441) |
+| **Alexandria Business Association- SME Project)** | Junior Oracle Database Administrator · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506803510) |
+| **Gaming Laboratories International, LLC** | Math Analyst I - South Africa · Entry level | Midrand, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497308804) |
+| **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480768617) |
+| **BETSoftware** | Junior Product Specialist · Entry level | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495785796) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Ruaraka, Nairobi County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498220883) |
+| **Diageo** | STEM Apprentice · Apprenticeship | Kisumu, Kisumu County, Kenya | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498218861) |
+| **Amana Healthcare** | Junior Financial Analyst · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504798608) |
+| **Parsons Corporation** | Junior AI Specialist (UAE National) · Entry level | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845183) |
+| **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455453875) |
+| **ByteDance** | Solution Architect Intern (BytePlus) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474559221) |
+| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474561047) |
+| **Honeywell Technologies** | Cyber Security Architect/Engineer I - UAE National Only · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490305782) |
 | **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) · Graduate program | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4370329661) |
 | **AMS BAESHEN &amp; CO.** | New Product Development Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504779625) |
 | **ABC Fitness** | Junior BI Developer · Entry level | Greater Hyderabad Area, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505582828) |
@@ -61,25 +81,5 @@
 | **Arcadis** | Junior Engineer Ondergrondse Infra Rail · Entry level | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492311186) |
 | **Sweco** | (Junior) constructeur kunstwerken · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498418427) |
 | **Arup** | Junior Bridge Engineer · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489743622) |
-| **De Zorggroep** | Stage bij De Zorggroep · Internship | Venlo, Limburg, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4445486505) |
-| **Alrijne Zorggroep** | Stage aanvragen · Internship | Leiderdorp, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505296241) |
-| **Kraft Heinz** | Global nutrition intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489257973) |
-| **Danone** | Internship (Medical Affairs): Medical Affairs Intern – Epilepsy · Internship | Hoofddorp, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498209961) |
-| **Elanco** | Discovery Research - Intern · Internship | Zwolle, Overijssel, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505082468) |
-| **PepsiCo** | Global Procurement Graduate 2027 · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496146791) |
-| **Analog Devices** | FY27 Intern Opportunities · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461858246) |
-| **Arcadis** | Graduate Semiconductor Process Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502509409) |
-| **Arup** | Graduate Bridge &amp; Civil Structures · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489760112) |
-| **Arup** | Graduate Roads and Streets Engineer · Entry level | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489742782) |
-| **Stantec** | Graduate Civil Engineer - 2027 (ROI) · Entry level | Galway, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457437131) |
-| **Stantec** | Graduate Environmental Engineer - 2027 · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457415599) |
-| **SLR Consulting** | Graduate Hydrologist · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497563856) |
-| **Arcadis** | Graduate Civil &amp; Structural Rail Engineer · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502506511) |
-| **ProPharma** | German Speaking Medical Information Specialist - Graduate Opportunity · Entry level | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483104340) |
-| **SKLUM** | Planificador/a de aprovisionamiento junior · Entry level | Gandía, Valencian Community, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505868802) |
-| **Michael Page** | Administrativo de Logistica Junior con Inglés alto · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504786940) |
-| **Ecolab** | Supply Planning Trainee · Entry level | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490366835) |
-| **Empowering Knowledge Automotive S.L.U** | Ingeniero/a Junior - Automoción · Entry level | Martorell, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507009841) |
-| **Mondelēz International** | Taste The Future Engineering &amp; Operations Leadership Graduate Program – Viana, Spain – September 2026 · Graduate program | Viana, Chartered Community Of Navarre, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4420289610) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-13.md)   ·   14 / 50   ·   [Next](week-15.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-13.md)   ·   14 / 48   ·   [Next](week-15.md)

@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-38.md)   ·   39 / 41   ·   [Next](entry-level-40.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Avencia Talent Solutions** | Associate Data Engineer · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495488718) |
+| **GIOS Technology** | Junior Snowflake Data Engineer · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498128585) |
+| **Mistral** | Associate AI Deployment Strategist · Entry level | London, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498269173) |
+| **Rolls-Royce** | Associate Cloud Platform Engineer (Terraform) · Entry level | Derby, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498267378) |
+| **Free-Work UK** | Technical Graduate - Cloud Engineer - Belfast - January 2027 start date · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498279552) |
+| **targetjobs UK** | Graduate Cyber Security Analyst · Entry level | London Area, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495767743) |
 | **SmartSearch** | Junior Security Engineer · Entry level | Ilkley, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497345914) |
 | **JPMorganChase** | Global Cybersecurity Education and Awareness Associate · Entry level | Bournemouth, England, United Kingdom | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498500095) |
 | **Thales** | Ingénieur développement logiciel junior · Entry level | Carquefou, Pays De La Loire, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498167037) |
@@ -75,11 +81,5 @@
 | **Mizuho** | Graduate Analyst Program 2027, Risk Management (Risk Infrastructure) · Entry level | Singapore, Singapore | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497622393) |
 | **Rakuten** | 【2028 New Grads】 Software Engineer - Ecosystem Platform Supervisory Department · Entry level | Tokyo, Japan | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486594585) |
 | **Rakuten** | 【2028 New Grads】Data Scientist - Rakuten Bank, Ltd. · Entry level | Tokyo, Japan | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497381428) |
-| **TikTok** | AI Model Reinforcement Russian Speaking Graduate (Platform Responsibility) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497500014) |
-| **TikTok** | AI Model Reinforcement Turkish Speaking Graduate (Platform Responsibility) - 2027 Start · Entry level | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497379871) |
-| **iOptus** | Full Stack Developer (Graduate) · Entry level | United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497676263) |
-| **Raytheon UK** | Graduate Software Engineer · Entry level | Great Malvern, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497682863) |
-| **mthree** | Junior Software Engineer · Entry level | Rochester, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495185872) |
-| **Tewke** | Junior Flutter Front End Software Engineer · Entry level | Southwark, England, United Kingdom | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497007762) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-38.md)   ·   39 / 41   ·   [Next](entry-level-40.md)

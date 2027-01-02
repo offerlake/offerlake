@@ -1,6 +1,6 @@
 # Netherlands
 
-404 listings   ·   Updated 01 January 2027
+404 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Netherlands)   ·   [Previous](netherlands-4.md)   ·   5 / 6   ·   [Next](netherlands-6.md)
 

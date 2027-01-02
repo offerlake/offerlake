@@ -1,11 +1,14 @@
 # France
 
-1,182 listings   ·   Updated 01 January 2027
+1,185 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   [Previous](france-6.md)   ·   7 / 16   ·   [Next](france-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Groupe ADP** | Stage – Data Engineer - F/H · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504912341) |
+| **Aubert &amp; Duval** | Stagiaire - Développement base de données (Forge) (F/H) · Internship | Les Ancizes-Comps, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505961441) |
+| **Artefact** | Stage Software Engineer - Paris - H/F/X · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464393079) |
 | **Mistral** | Applied Scientist (Internship), EMEA · Internship | Paris, Île-De-France, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503864027) |
 | **Dassault Systèmes** | STAGE - Ingenieur R&amp;D Generative IA - Aix-en-Provence (F/H) · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464087414) |
 | **Boccard** | Stagiaire en Développement d’un agent IA (H/F) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505984235) |
@@ -78,8 +81,5 @@
 | **SkillCorner** | Data Science Intern – Basketball Prediction · Internship | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504078405) |
 | **Allphins** | Data Scientist (H/F) - Core platform - Stage 6 mois (stage de fin d'études) · PFE | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504065810) |
 | **Bel** | STAGE - Data Scientist (H/F/X) - ASAP · Internship | Suresnes, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487177491) |
-| **Parfums Christian Dior** | Stage - Data Scientist - Mars 2027 · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488848444) |
-| **CHANEL** | Stage - Data Scientist - Parfums Beauté - H/F/X - Mars 2027 · Internship | Neuilly-Sur-Seine, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504031692) |
-| **Servier France** | Stage Data Scientist (H / F) · Internship | Suresnes, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504846249) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   [Previous](france-6.md)   ·   7 / 16   ·   [Next](france-8.md)

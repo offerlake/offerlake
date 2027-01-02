@@ -1,11 +1,12 @@
 # Software Engineering
 
-1,852 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering.md)   ·   2 / 25   ·   [Next](software-engineering-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Stellantis** | Stage : Programmeur des gammes de téléchargement, télécodage et test des futurs véhicules en projet · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472615577) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech · PFE | Greater Paris Metropolitan Region, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461575934) |
 | **Thales** | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H · Internship | Grenoble, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474726926) |
 | **ZEITGEIST LABS** | Full-Stack Software Engineer (Intern) · Internship | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743469) |
@@ -80,6 +81,5 @@
 | **Notion** | Software Engineer, Early Career (AI) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) |
 | **Notion** | Software Engineer, Growth (Early Career) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
 | **Notion** | Software Engineer Intern (Summer 2027) · Internship | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) |
-| **Notion** | Software Engineer, New Grad (Dec 2026) · Entry level | San Francisco, California | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering.md)   ·   2 / 25   ·   [Next](software-engineering-3.md)

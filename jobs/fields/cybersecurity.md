@@ -1,6 +1,6 @@
 # Cybersecurity
 
-492 listings   ·   Updated 01 January 2027
+490 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   1 / 7   ·   [Next](cybersecurity-2.md)
 
@@ -35,8 +35,6 @@
 | **Alan** | Security Engineer Junior - GRC · Entry level | Anywhere in France | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/41224533-6e1c-45a5-9c18-7b1c3104c92d) |
 | **Alan** | Security Associate - Internship · Internship | Paris | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/alan/a725479a-de87-45d9-afe6-e3273dc6d704) |
 | **Coinbase** | Security Engineer Intern · Internship | Hybrid - New York, NY | 2026-12-28 | [Employer ↗](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
-| **Robinhood** | Enterprise Security Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
-| **Robinhood** | Security Risk Management Intern (Summer 2027) · Internship | Menlo Park, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
 | **SpaceX** | New Graduate Engineer, Security Software (Starshield) · Entry level | Hawthorne, CA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) |
 | **SpaceX** | New Graduate Engineer, Security Software (Starshield) · Entry level | Washington, DC | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002) |
 | **SpaceX** | New Graduate Engineer, Software Security - '26/'27 (Starlink) · Entry level | Redmond, WA | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) |
@@ -81,5 +79,7 @@
 | **College KakshA** | Cyber Security Intern – Network Security &amp; Ethical Hacking · Internship | India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504972888) |
 | **Mitigata™ - Full-Stack Cyber Resilience** | IT Security Associate · Entry level | Bengaluru, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504966604) |
 | **TikTok** | Cybersecurity Engineer Project Intern (TikTok Shop) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504908403) |
+| **Sea** | Security Engineering Intern · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506138677) |
+| **Cyber Security Agency of Singapore (CSA)** | Safer Cyberspace Division Intern, CSA · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487430967) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   1 / 7   ·   [Next](cybersecurity-2.md)

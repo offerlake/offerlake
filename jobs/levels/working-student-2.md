@@ -1,11 +1,14 @@
 # Working student
 
-125 listings   ·   Updated 01 January 2027
+128 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Working+student)   ·   [Previous](working-student.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Darmstadt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959909) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959009) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164808139) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Osnabrück, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164780684) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Lübeck, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164761546) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Schwerin, MV, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757934) |

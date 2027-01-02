@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-36.md)   ·   37 / 41   ·   [Next](entry-level-38.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MedTourEasy Bengaluru** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496479940) |
+| **Sadara Chemical Company** | Information Protection Analyst I · Entry level | Al Jubail, Eastern, Saudi Arabia | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496462206) |
+| **TalentRabbit** | Associate Software Engineer · Entry level | Trivandrum, Kerala, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496468822) |
+| **HARMAN India** | Associate Engineer - Dot Net Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496454636) |
+| **SS&amp;C Technologies** | Associate Software Engineer · Entry level | Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499240732) |
+| **Light &amp; Wonder** | Associate Front-end Software Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499251040) |
 | **Collins Aerospace** | Associate Engineer (C++ Developer,1-3 years,Hyderabad) · Entry level | Greater Hyderabad Area, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499270977) |
 | **Strategy** | Associate AI Engineer · Entry level | Pune/Pimpri-Chinchwad Area, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498484591) |
 | **Arise TechGlobal** | Junior AI Engineer · Entry level | Delhi, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498431972) |
@@ -75,11 +81,5 @@
 | **Inwerk GmbH** | (Junior) Softwareentwickler (m/w/d) – Webshop &amp; KI-gestützte Entwicklung · Entry level | Meerbusch, North Rhine-Westphalia, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495781912) |
 | **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Dresden, Saxony, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4451698526) |
 | **adesso business consulting AG** | Trainee SAP Software Developer (all genders) · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4324865716) |
-| **DZ BANK AG** | Junior Data Analyst - Datenqualität &amp; KI im Risikocontrolling m/w/d · Entry level | Frankfurt Am Main, Hesse, Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498512857) |
-| **mindsquare AG** | Trainee IT Consultant KI / AI (m/w/d) · Entry level | Germany | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497529698) |
-| **UL CyberPark** | Junior iOS Developer · Entry level | Erp, North Brabant, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497736984) |
-| **Rabobank** | Junior DevOps Engineer AI Platform – Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498560359) |
-| **Jobster** | Vacature: Junior Pentester - Utrecht - Jobbird.com · Entry level | Utrecht, Utrecht, Netherlands | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497504165) |
-| **Northern Trust** | Cyber Risk Associate · Entry level | Limerick, County Limerick, Ireland | 2026-12-05 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495788722) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-36.md)   ·   37 / 41   ·   [Next](entry-level-38.md)

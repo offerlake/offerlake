@@ -1,29 +1,11 @@
 # Employer links
 
-1,867 listings   ·   Updated 01 January 2027
+1,849 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-24.md)   ·   25 / 25
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Samsung Semiconductor** | Intern, SSD Firmware Engineer · Internship | San Jose, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
-| **Google** | Associate Partner Solutions Engineer, gTech Ads Sellside · Entry level | San Francisco, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/76400863932752582-associate-partner-solutions-engineer-gtech-ads-sellside) |
-| **Google** | Account Executive, New Business Sales, UKI (English) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/94339189981487814-account-executive-new-business-sales-uki-english) |
-| **Google** | Data Center Technician I · Entry level | Hutto, TX, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/108727308948251334-data-center-technician-i) |
-| **Google** | Account Strategist, Scaled Team, Google Customer Solutions (English, Chinese) · Entry level | Shanghai, China | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/75758916645855942-account-strategist-scaled-team-google-customer-solutions-english-chinese) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions · Entry level | Los Angeles, CA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/143709610341999302-account-strategist-midmarket-sales-google-customer-solutions) |
-| **Google** | Account Strategist, Mid-Market Sales, Google Customer Solutions (English, Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/95064932080329414-account-strategist-midmarket-sales-google-customer-solutions-english-japanese) |
-| **Google** | Account Strategist, Mid-Market Sales, Belgium (English, Dutch) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch) |
-| **Google** | Logistics Operations Specialist · Entry level | Fort Wayne, IN, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93613099990295238-logistics-operations-specialist) |
-| **Google** | Administrative Business Partner Support Assistant, gReach Program (Japanese, English) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88877500188238534-administrative-business-partner-support-assistant-greach-program-japanese-english) |
-| **Google** | Search and PMAX Specialist, LCS India · Entry level | Gurugram, Haryana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/80720527290704582-search-and-pmax-specialist-lcs-india) |
-| **Google** | Data and AI Engineer · Entry level | Hyderabad, Telangana, India | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) |
-| **Google** | Associate Account Strategist, SBS Scaled · Entry level | São Paulo, Brazil | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/110099499459715782-associate-account-strategist-sbs-scaled) |
-| **Google** | Accelerated Growth Consultant, Google Customer Solutions (English, Chinese) · Entry level | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/120655791412650694-accelerated-growth-consultant-google-customer-solutions-english-chinese) |
-| **Google** | Silicon Manufacturing Intern, 2027 · Internship | Taipei, Taiwan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/102906012280726214-silicon-manufacturing-intern-2027) |
-| **Google** | Data Center Facilities Technician · Entry level | Richmond, VA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/77812276085564102-data-center-facilities-technician) |
-| **Google** | Account Strategist, SMB Sales, Google Customer Solutions (Dutch Market) · Entry level | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/89081098012631750-account-strategist-smb-sales-google-customer-solutions-dutch-market) |
-| **Google** | Data Center Technician, Third-Party Data Center (English) · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/79004967028826822-data-center-technician-thirdparty-data-center-english) |
 | **Google** | Administrative Business Partner, Partnership Solution (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93844409748988614-administrative-business-partner-partnership-solution-japanese) |
 | **Google** | Data Center Technician, System and Network Engineering · Entry level | Nong Yai, Nong Yai District, Chon Buri, Thailand | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125659654872015558-data-center-technician-system-and-network-engineering) |
 | **Google** | Account Strategist, Small Business Sales, Google Customer Solutions · Entry level | Ann Arbor, MI, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions) |

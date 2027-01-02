@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,017 listings   ·   Updated 01 January 2027
+1,018 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-3.md)   ·   4 / 14   ·   [Next](ai-machine-learning-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Tecavy** | Forward Deployed Ai Engineer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503866490) |
 | **PwC Acceleration Center India** | Databricks+ AI - Associate · Entry level | Bengaluru East, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4477065744) |
 | **PwC Acceleration Center India** | Convo &amp; Agentic AI Developer-Associate-Bangalore · Entry level | Bengaluru East, Karnataka, India | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494845159) |
 | **TikTok** | Machine Learning Engineer Graduate (Global E-Commerce, User Growth) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504914100) |
@@ -80,6 +81,5 @@
 | **Nexperia** | Intern (m/w/d) - AI FMEA · Internship | Hamburg, Hamburg, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503172975) |
 | **Schaeffler** | Praktikum - Prüfstandsbau - Lab VIEW-Prüfstandsoftware &amp; KI (d/m/w) · Internship | Limbach-Oberfrohna, Saxony, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504823410) |
 | **Universal Music Deutschland** | (Junior) AI Business Enablement &amp; AI Solution Builder (all genders) – Universal Music International x AAA – Universal Music GmbH · Entry level | Berlin, Berlin, Germany | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503185589) |
-| **Republiq** | Junior Data en AI Scientist Vastgoed · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503117692) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-3.md)   ·   4 / 14   ·   [Next](ai-machine-learning-5.md)

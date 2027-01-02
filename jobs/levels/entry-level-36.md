@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-35.md)   ·   36 / 41   ·   [Next](entry-level-37.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Avanade** | Junior Data Engineer · Entry level | Cracow Metropolitan Area, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499412652) |
+| **Speak to Kit** | AI Associate · Entry level | Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499014100) |
+| **Crisil Integral IQ** | Junior AI Automation Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500002753) |
+| **Siemens Healthineers** | Platform Engineering Academy - Trainee (m/f/d) · Entry level | Lisboa, Lisbon, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496821314) |
+| **SHORE** | Junior Oracle Database Administrator (DevOps) · Entry level | Porto, Porto, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498659343) |
+| **Knowit** | Junior Frontendutvecklare med UX kompetens · Entry level | Linköping, Östergötland County, Sweden | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499402067) |
 | **Hunters Group** | Junior Embedded DevOps Engineer · Entry level | Arezzo, Tuscany, Italy | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497412302) |
 | **Oracle** | Application Software Engineer 1 · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495477) |
 | **Oracle** | Application Software Engineer 1 · Entry level | Morocco | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496496455) |
@@ -75,11 +81,5 @@
 | **Network International** | Information Technology Trainee (UAE National) · Entry level | Dubai, United Arab Emirates | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499235307) |
 | **MedTourEasy Mumbai** | Data Analysis Trainee · Entry level | United Arab Emirates | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498073899) |
 | **MedTourEasy Abu Dhabi** | Analytics Trainee · Entry level | United Arab Emirates | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497788843) |
-| **MedTourEasy Bengaluru** | Data Analyst Trainee · Entry level | United Arab Emirates | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496479940) |
-| **Sadara Chemical Company** | Information Protection Analyst I · Entry level | Al Jubail, Eastern, Saudi Arabia | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496462206) |
-| **TalentRabbit** | Associate Software Engineer · Entry level | Trivandrum, Kerala, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496468822) |
-| **HARMAN India** | Associate Engineer - Dot Net Developer · Entry level | Bengaluru, Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496454636) |
-| **SS&amp;C Technologies** | Associate Software Engineer · Entry level | Karnataka, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499240732) |
-| **Light &amp; Wonder** | Associate Front-end Software Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499251040) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-35.md)   ·   36 / 41   ·   [Next](entry-level-37.md)

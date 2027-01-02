@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-16.md)   ·   17 / 63   ·   [Next](internship-18.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-16.md)   ·   17 / 62   ·   [Next](internship-18.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
+| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| **Bosch Group** | Administrative Assistant Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) |
+| **Bosch Group** | Praktikum in der Halbleiterprozessentwicklung – Reinraumprozesse · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168521880) |
+| **Bosch Group** | Praktikum im internationalen Produktmanagement · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
+| **Bosch Group** | Extracurricular Internship: Industrialization Project Management (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168509770) |
+| **Bosch Group** | Pflichtpraktikum Produktmanagement und Digitalstrategie · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
+| **Bosch Group** | Mandatory Internship in Product Management and Digital Strategy · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496043) |
+| **Bosch Group** | Praktikum UX/UI Design (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
+| **Bosch Group** | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
+| **Bosch Group** | Masterarbeit Integrierte Multiskalen-Simulation des Einflusses von Prozessparametern auf die Mikrostruktur von Einsatzstählen · PFE | Renningen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168463969) |
 | **Bosch Group** | Abschlussarbeit im Bereich der Fertigungsplanung mit Fokus auf nachhaltiges Lackierkonzept. · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168461029) |
 | **Bosch Group** | \[EMN\] Hardware Internship for High-Performance Computing Platform (3–6 Months) · Internship | Ho Chi Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
 | **Bosch Group** | \[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain) · Internship | Ho Chi Minh, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
@@ -70,16 +81,5 @@
 | **MAZARS** | Forvis Mazars Avocats - Stage de fin d'études - Mobilité internationale et fiscalité individuelle– Début 2027 - Lyon - H/F · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000158493129) |
 | **MAZARS** | Stage de fin d'études Auditeur Financier non sectorisé (H/F) - Casablanca - Janvier 2027 · PFE | Casablanca, CASABLANCA, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000157168769) |
 | **MAZARS** | Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156346029) |
-| **MAZARS** | Stage de fin d'études - Audit SI - Forvis Mazars Collaborative Team Maroc Casablanca - Janvier 2027 H/F · PFE | Casablanca, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000156270410) |
-| **MAZARS** | Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155802437) |
-| **MAZARS** | Stage Expertise Comptable - Caen - Janvier/février 2027 H/F · Internship | Bretteville-sur-Odon, Normandie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000155426929) |
-| **MAZARS** | Stage final élève/avocat - Droit Fiscal - 26/27 - F/H · Internship | Villeneuve-d'Ascq, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000153786144) |
-| **MAZARS** | Stagiaire de fin d'études Ingénieur Analyste Financier Transaction Services -2027 H/F · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000152221119) |
-| **MAZARS** | Stagiaire de Césure en Audit Financier - 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000149897450) |
-| **MAZARS** | Stagiaire chargé de projets RSE – Septembre 2026 - H/F · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000147468599) |
-| **MAZARS** | Stage de Fin d'Etudes Auditeur Financier Junior - Non Sectorisé - Janvier 2027 (H/F) · PFE | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000140647449) |
-| **MAZARS** | Stage de fin d'études - Audit SI - Nantes - Janvier 2027 H/F · PFE | Saint-Herblain, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000132820099) |
-| **MAZARS** | Stagiaire Auditeur financier Ingénieur - Paris - Mars/Avril 2027 (H/F) · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MAZARS/744000121192887) |
-| **OECD** | Internship Programme · Internship | Paris, Île-de-France Region, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/OECD/744000159414159) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-16.md)   ·   17 / 63   ·   [Next](internship-18.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-16.md)   ·   17 / 62   ·   [Next](internship-18.md)

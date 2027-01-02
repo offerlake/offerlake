@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   1 / 50   ·   [Next](week-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   1 / 48   ·   [Next](week-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deloitte** | Stage PFE - Étude approfondie sur les dispositifs de sortie progressive de la pauvreté · PFE | Tunis, Tunis, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506771975) |
+| **Dash Sports** | Marketing Intern – Sports Content &amp; Digital Communication,sfax · Internship | Sfax, Sfax, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505741857) |
+| **comstruct ICT** | Product Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/product-engineer-intern-munich-179648) |
+| **comstruct ICT** | Entrepreneur in Residence Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/entrepreneur-in-residence-intern-munich-131053) |
+| **NETSHAKE** | (Junior) E-Commerce Manager (w/m/d) · Entry level | Berlin | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netshake/junior-e-commerce-manager-berlin-400343) |
+| **The Exploration Company** | ECLSS V&amp;V Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/the-exploration-company/eclss-vv-engineer-intern-munich-467750) |
+| **adjoe** | Working Student - Data Science (f/m/d) · Working student | Hamburg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fuhrparkleiter (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fuhrparkleiter-furth-145906) |
+| **Roadsurfer** | Braunschweig - Junior Fuhrparkleiter (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fuhrparkleiter-330846) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fleet Care Manager (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fleet-care-manager-furth-274689) |
+| **Roadsurfer** | Braunschweig - Junior Flottenmanagement (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-flottenmanagement-402393) |
+| **Roadsurfer** | Braunschweig - Junior Fleet Care Manager (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fleet-care-manager-271224) |
+| **væridion** | Working Student Battery Testing (all genders) · Working student | EDMO Manufacturing &amp; Testing Facility | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114) |
+| **Stealthrocketrystartup** | Mechanical engineering / Composite Structures internship (m/f/d) · Internship | Germany | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891) |
+| **MACHacademy** | Werkstudentin oder Werkstudent Social Media und Content · Working student | Osnabrück | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908) |
+| **HEMERIA** | Stage: Développeur Logiciel (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpeur-logiciel-f-h-16000-angouleme-73767) |
+| **HEMERIA** | Stage: Évaluation et intégration d’algorithmes de détection et suivi d’objets par deep learning (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-evaluation-et-integration-dalgorithmes-de-detection-et-suivi-dobjets-par-deep-learning-f-h-16000-angouleme-412599) |
+| **AMI PARIS** | Stage - Assistant.e Chef de Produit PAP Maille et Jersey H/F · Internship | Paris, Île-de-France, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-pap-maille-et-jersey-h-f-paris-234359) |
+| **Scoreplay** | People Ops - Intern · Internship | Paris office | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/scoreplay/people-ops-intern-paris-202012) |
+| **Fiducial** | Internship- Mechanical Design &amp; Integration · Internship | Delft | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351) |
 | **Procter &amp; Gamble** | Data Science Intern (Semester 2027) - P&amp;G Management Internship Program - Bachelor's Degree or above · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455268201) |
 | **Procter &amp; Gamble** | IT Commercial Analytics Intern (Semester 2027) - P&amp;G Management Internship Program · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452571366) |
 | **Thales** | Radar CoE Intern · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500434328) |
@@ -61,25 +81,5 @@
 | **Thales** | STAGE - Ingénieur Cloud DevOps &amp; Résilience des Systèmes F/H · Internship | Rennes, Brittany, France | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483724671) |
 | **Y STRATEGIE** | Stagiaire DevSecOps (H/F) – 6 mois (Fin d’études) · PFE | Paris, Île-De-France, France | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506764052) |
 | **Thales** | STAGE – Ingénieur Cybersécurité Cloud &amp; IA Agentique – F/H · Internship | Toulouse, Occitanie, France | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483552932) |
-| **Wavestone** | Cloud Connect : Architecture applicative, intégration et middleware : quels défis pour la modernisation du SI ? (Stage de fin d'études) · PFE | Paris, Île-De-France, France | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505064671) |
-| **Schaeffler** | Praktikum - Softwareentwicklung Automatisierte Mobilität (d/m/w) · Internship | Karlsruhe, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456727502) |
-| **IBM** | Internship - Software Developer (f/m/x) · Internship | Ehningen, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473654506) |
-| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Internship, AWS EC2 · Internship | Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495559561) |
-| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Intern - Germany · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476502779) |
-| **acemate.ai** | Software Engineer (Intern / Working Student) · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061655) |
-| **SIXT** | Praktikum als Applied AI Engineer (m/w/d) · Internship | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438674690) |
-| **Avelios Medical** | Working Student DevOps Engineer (all genders) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491720221) |
-| **ADAC** | Werkstudent DevOps &amp; Software Engineering (w\|m\|d) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490104240) |
-| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Intern - Germany · Internship | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476507539) |
-| **Deutsche Börse Group** | Praktikum - Cash Market Services - AI &amp; Automation (f/m/d) · Internship | Frankfurt, Hesse, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492049097) |
-| **PwC Deutschland** | Praktikant / Werkstudent Cloud Transformation (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494903242) |
-| **PwC Deutschland** | Praktikant / Werkstudent Cloud Transformation (w/m/d) · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494789726) |
-| **greenventory** | Werkstudent:in - Cloud &amp; DevOps Engineer (Azure) · Working student | Freiburg, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505750346) |
-| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Berlin Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487741151) |
-| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Greater Munich Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487735284) |
-| **Rabobank** | Junior DevOps Engineer - Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507378965) |
-| **Deloitte** | (Junior) DevOps Engineer · Entry level | Breda, North Brabant, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505778705) |
-| **Paxon** | Junior Dotnet Developer · Entry level | Greater Madrid Metropolitan Area, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507801711) |
-| **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   1 / 50   ·   [Next](week-2.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   1 / 48   ·   [Next](week-2.md)

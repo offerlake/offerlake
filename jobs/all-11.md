@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-10.md)   ·   11 / 109   ·   [Next](all-12.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **OCBC** | Internship: Global Markets, Asset Liability Management, Central Liability Unit \[Jul to Dec 2026\] · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4388380348) |
+| **Simular** | Finance Operations Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444154110) |
+| **Anradus Pte Ltd** | Junior Accounts Executive #10476 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506883860) |
+| **KPMG Singapore** | Audit - Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456732207) |
+| **KPMG Singapore** | Consulting, Accounting Advisory Services (AAS) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456369083) |
+| **Xftech** | Junior Finance &amp; Tax Specialist · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683036) |
+| **KPMG Singapore** | Consulting, Cyber Strategy &amp; Governance \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362198) |
+| **KPMG Singapore** | Advisory - Consulting, ESG \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456372068) |
+| **UOB** | Private Banking Intern (Mar - Sep 2027) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505574585) |
+| **Deutsche Bank** | KYC Solutions &amp; Change Intern - YTP program · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473916812) |
+| **OCBC** | Internship: Global Markets, Market Connectivity/Global Markets Equities \[Jan 2027 to Jun 2027\] · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471595624) |
+| **AZQORE SA** | Client Service Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489523966) |
+| **UOB** | SG Bancassurance Product Intern (Aug - Dec 2027) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571717) |
+| **PwC Singapore** | Deals - Strategic Capital Solutions Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497791867) |
+| **Noah Holdings** | Operations Intern (Multi-Product Operations) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496255615) |
+| **Hanwha Ocean EPU** | Junior Legal Counsel \[SGP\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482437431) |
+| **KPMG Singapore** | Advisory - Consulting, Forensic (Non-Tech) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362193) |
+| **Syntegon** | Internship - Human Resources · Internship | Shibuya-Ku, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497395423) |
+| **Crédit Agricole CIB** | Intern at Human Resources · Internship | Minato, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495143974) |
+| **BAT** | Impact Internship · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497502844) |
 | **Bosch Japan** | 【BTC】Internship: Bosch Training Center East Asia · Internship | Yokohama, Kanagawa, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495501054) |
 | **Major League Baseball (MLB)** | 2027 Internship - Events &amp; Marketing (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488271864) |
 | **Major League Baseball (MLB)** | 2027 Internship - Sponsorship Sales (Japan) · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488286207) |
@@ -61,25 +81,5 @@
 | **Arcadis** | Arcadis 2027 Graduate Project Manager (Hong Kong) · Entry level | Kowloon, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465531858) |
 | **Natixis Corporate &amp; Investment Banking** | Trainee, Client Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503671423) |
 | **BetterPaymentNetwork** | Client Onboarding Intern - (KYB / KYC / Operations) · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505324) |
-| **Societe Generale** | TRAINEE: COO Team Assistant - Risk Management · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474348160) |
-| **Natixis Corporate &amp; Investment Banking** | Trainee, Global Markets Credit Risk Office · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500967206) |
-| **CHANG &amp; CO.** | Legal Executive / Paralegal / Trainee Solicitor / Assistant Solicitor · Entry level | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505818663) |
-| **Abound** | Graduate Talent Acquisition Partner – Business &amp; Operations · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498851680) |
-| **targetjobs UK** | London Investment Banking Summer Analyst, Fund Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245666) |
-| **targetjobs UK** | 2027 Graham Capital Summer Internship · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505263846) |
-| **Wall Street Oasis** | Equity Research Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504702611) |
-| **Caprae Capital Partners** | Buyside Analyst Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586512) |
-| **Cummins Europe** | Placement Student- Finance, Costing and Inventory · Internship | Daventry, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497588297) |
-| **Brevan Howard** | 2027 Summer Internship Program – Trading, London · Internship | London, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465633350) |
-| **Wealthmax Financial Advisers Limited** | Internship –(Client Advisory)- Financial Services · Internship | Brentford, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666312) |
-| **CooperVision** | Finance Rotational Placement (12 Month FTC) · Internship | Fareham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490764545) |
-| **CooperVision** | Finance Placement CSI (12 Month FTC) · Internship | Fareham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490764372) |
-| **Secret Escapes** | Junior Group Accountant · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505001792) |
-| **Levy** | Junior Location Accountant- NEC · Entry level | Birmingham, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506394208) |
-| **Roxwell Talent** | Junior Accounts Assistant · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499712308) |
-| **PKF Littlejohn** | Audit Associate – Graduate – September 2027 – CCM - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480050407) |
-| **Secret Escapes** | Junior Group Accountant- Finalist · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505020009) |
-| **Menzies LLP** | Graduate Programme 2027 - ACA Audit &amp; Assurance · Graduate program | Crawley, England, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465619957) |
-| **PKF Littlejohn** | Audit Associate - Graduate – September 2027– FS - London · Entry level | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480061092) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-10.md)   ·   11 / 109   ·   [Next](all-12.md)

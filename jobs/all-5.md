@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-4.md)   ·   5 / 109   ·   [Next](all-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SEB** | SEB Tech Trainee Programme 2027-28: Cloud Data Engineer \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491298457) |
+| **Hippocrates Holding S.p.A. \| B Corp** | Junior Medical Retail Operations Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505086765) |
+| **Intesa Sanpaolo** | Junior Machine Learning · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505098325) |
+| **Intesa Sanpaolo** | Junior AI &amp; Automation Engineer · Entry level | Turin, Piedmont, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505088762) |
+| **Breadfast** | Junior Category Manager · Entry level | Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048211) |
+| **IBM** | Data Engineer-Data Platforms-Databricks Internships · Internship | Giza, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505301672) |
+| **Amazon Web Services (AWS)** | Data Center Engineering Operations - 2027 Internship · Internship | Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048075) |
+| **Old Mutual South Africa** | Junior Data Scientist · Entry level | Pinelands, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507083313) |
+| **DHL Express** | IT Security Graduate (12-month FTC) · Entry level | Johannesburg, Gauteng, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507081766) |
+| **LKAB** | Thesis work - Investigation of degradation in refractory materials in LKAB rotary kilns · PFE | Luleå, Norrbotten County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489725973) |
+| **Above** | Industrial Design Internship · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4348941512) |
+| **ASSA ABLOY Group** | Intern Mobility Engineer · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491148944) |
+| **WSP i Sverige** | Junior VVS-konstruktör · Entry level | Dalarna County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474288287) |
+| **Joinrs** | Junior Supply Chain (Logistics, Procurement, Operations) - Da €28k a €80k · Entry level | Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507364023) |
+| **STEF** | GIOVANI NEOLAUREATI/E AD ALTO POTENZIALE (GRADUATE PROGRAM) Fidenza · Graduate program | Fidenza, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601710) |
+| **Rhenus Logistics** | Jr. Supplier Compliance Control Specialist · Entry level | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506512522) |
+| **Röchling Automotive** | Junior Equipment Engineer · Entry level | Laives, Trentino-Alto Adige, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505021198) |
+| **Agenzia regionale per il lavoro Sardegna** | Junior Project Engineer · Entry level | Carbonia, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507353710) |
+| **Archimede - Agenzia per il lavoro -filiale di Udine** | INGEGNERE CIVILE JUNIOR – settore commercio · Entry level | Boara Pisani, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507308127) |
+| **DRD Recruiting** | INGEGNERE EDILE JUNIOR - SETTORE SICUREZZA CANTIERI-30980.09.MT · Entry level | Rimini, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507379033) |
 | **AniCura Italia** | Internship Rotazionale (BO) · Internship | Sasso Marconi, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444584647) |
 | **AniCura Italia** | Internship Specialistico - Neurologia (MS) · Internship | Carrara, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437584474) |
 | **AniCura** | Internship Specialistico - Cardiologia (VA) · Internship | Samarate, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488975833) |
@@ -61,25 +81,5 @@
 | **WhitePress® Deutschland** | Junior Influencer Marketing Specialist · Entry level | Bielsko-Biała, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505307561) |
 | **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506268879) |
 | **Bending Spoons** | Graduate sales &amp; account manager, Warsaw · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506277662) |
-| **Philips** | Services Intern with German (all genders) · Internship | Łódź, Łódzkie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461679690) |
-| **Hikvision Poland** | Sales Support Intern · Internship | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505351879) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior ServiceNow Consultant · Internship | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498636068) |
-| **Flora Food Group** | Customer Service Trainee (f/m/d) · Entry level | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507086654) |
-| **EY** | EY GDS Poland NextGen Talent Internship - Junior SAP Consultant · Internship | Katowice, Śląskie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498614872) |
-| **Avient Corporation** | Export and Import Intern · Internship | Łódzkie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497450917) |
-| **AstraZeneca** | Junior Internal Communications Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506233326) |
-| **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418823867) |
-| **Revolut** | Internship Programme 2027: Product Owner (UX) · Internship | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4418835524) |
-| **BNP Paribas** | COO - BM US Global Markets Trainee Academy · Entry level | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507067133) |
-| **Emma – The Sleep Company** | Marketing Intern · Internship | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505568693) |
-| **Nestlé** | E-Content Account Junior Specialist · Entry level | Linda-A-Velha, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507327202) |
-| **GuestWorld Lda** | Junior Digital Operations · Entry level | Porto Salvo, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506297087) |
-| **LYKO** | Junior Product Manager (1-year temporary position) · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507027089) |
-| **WPP Media** | LIA/Internship within SEO · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4296291310) |
-| **Bird &amp; Bird** | Thesis Trainee på Bird &amp; Bird · PFE | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490296714) |
-| **Making Science** | Junior Programmatic Consultant · Entry level | Padua, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507046834) |
-| **Ceres** | Customer Service Intern · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506682739) |
-| **Cerved** | Customer Support Internship · Internship | San Donato Milanese, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444588166) |
-| **Cerved** | Customer Support Internship · Internship | Rome, Latium, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444565856) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-4.md)   ·   5 / 109   ·   [Next](all-6.md)

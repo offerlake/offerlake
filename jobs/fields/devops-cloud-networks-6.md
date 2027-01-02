@@ -1,6 +1,6 @@
 # DevOps, Cloud & Networks
 
-445 listings   ·   Updated 01 January 2027
+445 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=DevOps%2C+Cloud+%26+Networks)   ·   [Previous](devops-cloud-networks-5.md)   ·   6 / 6
 

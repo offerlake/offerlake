@@ -1,27 +1,11 @@
 # United States
 
-588 listings   ·   Updated 01 January 2027
+571 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+States)   ·   [Previous](united-states-7.md)   ·   8 / 8
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Rocket Lab Corporation** | HITL Engineer I: Development and Test · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) |
-| **Rocket Lab Corporation** | Indirect Procurement Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) |
-| **Rocket Lab Corporation** | Integration &amp; Test Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7524182003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7988835003) |
-| **Rocket Lab Corporation** | Manufacturing Engineering Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) |
-| **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8198332003) |
-| **Rocket Lab Corporation** | Mechanical Engineering Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7989904003) |
-| **Rocket Lab Corporation** | People &amp; Culture Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) |
-| **Rocket Lab Corporation** | Propulsion Analyst Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
-| **Rocket Lab Corporation** | Quality Engineer I · Entry level | Pasadena, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8221916003) |
-| **Rocket Lab Corporation** | Quality Engineering Intern Spring 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
-| **Rocket Lab Corporation** | Radar Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) |
-| **Rocket Lab Corporation** | Radar Systems Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8008866003) |
 | **Rocket Lab Corporation** | RF Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) |
 | **Rocket Lab Corporation** | RF Phased Array Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) |
 | **Rocket Lab Corporation** | RF Radar Design Engineer I · Entry level | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) |
@@ -44,7 +28,6 @@
 | **Rocket Lab Corporation** | Test and Launch Operations Engineer I - Vehicle · Entry level | Wallops Island, VA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8197832003) |
 | **Rocket Lab Corporation** | Test Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) |
 | **Rocket Lab Corporation** | Total Rewards Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) |
-| **Rocket Lab Corporation** | Turbomachinery Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7987208003) |
 | **Rocket Lab Corporation** | Vehicle Integration Engineer I · Entry level | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7561114003) |
 | **Scale AI** | Machine Learning Research Intern (Summer 2027) · Internship | New York, NY; San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
 | **Scale AI** | Software Engineer - New Grad · Entry level | San Francisco, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) |

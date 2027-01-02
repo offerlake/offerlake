@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-59.md)   ·   60 / 63   ·   [Next](internship-61.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-59.md)   ·   60 / 62   ·   [Next](internship-61.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Robeauté** | AI / ML Internship, Brain MRI &amp; Biopsy Planning · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498137979) |
-| **Dassault Systèmes** | STAGE - Exploitation des agents IA, Data Science (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464329511) |
-| **Cadence** | Intern: AI for Silicon Test Data Analytics &amp; Failure Analysis · Internship | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480441982) |
-| **Bouygues Bâtiment Centre Sud-Ouest** | Stage 6 mois Data Analyst F/H (33) · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495708395) |
-| **NXP Semiconductors** | Stage Ingénieur : Valorisation des données brevets grâce à Power BI (F/H) · Internship | Saclay, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497185619) |
-| **Sopra Steria** | Stage - Data Engineer - Services Financiers - Ile-de-France · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498194361) |
-| **Harmattan AI** | Machine Learning Engineer Intern - Agentic Drones · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498257802) |
 | **Mistral** | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498269168) |
 | **Esker** | Stage - Ingénieure IA / Ingénieur IA - SLM &amp; Infrastructure agentique · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497315279) |
 | **Meta** | Research Scientist Intern, AI Core Machine Learning (MSc) · Internship | Paris, Île-De-France, France | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495185373) |
@@ -81,5 +74,12 @@
 | **ComplyJet** | Software Engineer Intern · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495459330) |
 | **Aurum PropTech Limited** | Data Science Intern · Internship | Mumbai Metropolitan Region, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495487478) |
 | **Inspot IT** | Machine Learning Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497115562) |
+| **Inspot IT** | Artificial Intelligence Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497105708) |
+| **Energy Alternatives India** | Data Analytics Internship in Chennai · Internship | Chennai, Tamil Nadu, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495758144) |
+| **ZeroForg** | Computer Vision Intern · Internship | Delhi, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495943270) |
+| **Proofpoint** | AI Research Intern · Internship | Hyderabad, Telangana, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498222478) |
+| **Inspot IT** | Data Analyst Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497109862) |
+| **Detagenix Pvt. Ltd.** | Software Intern · Internship | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495779554) |
+| **Maxgen technologies Pvt. Ltd.** | Data Science Internship in Pune · Internship | Ahmedabad, Gujarat, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497294868) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-59.md)   ·   60 / 63   ·   [Next](internship-61.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-59.md)   ·   60 / 62   ·   [Next](internship-61.md)

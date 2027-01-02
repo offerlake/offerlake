@@ -1,11 +1,12 @@
 # Marketing
 
-146 listings   ·   Updated 01 January 2027
+147 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Marketing)   ·   [Previous](marketing.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Believe** | Digital Marketing Intern · Internship | Bangkok, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
 | **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
 | **Continental** | Trade Marketing Internship · Internship | Milano, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168523218) |
 | **Continental** | Intern - Retail Marketing · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000151981239) |

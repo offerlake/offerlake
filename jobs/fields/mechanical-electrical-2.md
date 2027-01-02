@@ -1,11 +1,13 @@
 # Mechanical & Electrical
 
-222 listings   ·   Updated 01 January 2027
+224 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Mechanical+%26+Electrical)   ·   [Previous](mechanical-electrical.md)   ·   2 / 3   ·   [Next](mechanical-electrical-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Hamm, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167628228) |
+| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167627948) |
 | **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Regensburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167627429) |
 | **Continental** | Berufsausbildung – Verfahrensmechaniker für Kunststoff- und Kautschuktechnik ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166939830) |
 | **Continental** | Berufsausbildung Mechatroniker ab 01.09.2027 (m/w/d) - Tires · Apprenticeship | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000166942019) |
@@ -79,7 +81,5 @@
 | **Google** | Data Center Facilities Technician, Mechanical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83562320587825862-data-center-facilities-technician-mechanical) |
 | **Google** | Data Center Facilities Technician I, Electrical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/82544827266147014-data-center-facilities-technician-i-electrical) |
 | **Arm** | 2027 Master Thesis Projects in ML Hardware Verification Lund · PFE | Lund, Skåne County, Sweden | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481677607) |
-| **Enpal** | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490337518) |
-| **Thales** | STAGE - développement pentest pour systèmes embarqués (H/F) · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481748861) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Mechanical+%26+Electrical)   ·   [Previous](mechanical-electrical.md)   ·   2 / 3   ·   [Next](mechanical-electrical-3.md)

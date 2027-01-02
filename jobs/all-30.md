@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-29.md)   ·   30 / 109   ·   [Next](all-31.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Bosch Group** | Pflichtpraktikum IT-Migration im Engineering · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168729320) |
+| **Bosch Group** | Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168715129) |
+| **Bosch Group** | Masterarbeit Gießereitechnik - Untersuchung &amp; Optimierung der Gussoberflächenqualität · PFE | Lohr am Main, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168714929) |
+| **Bosch Group** | Praktikum im Projekt- &amp; Prozessmanagement bei Bosch eBike Systems · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168699209) |
+| **Bosch Group** | Working Student - Design &amp; Communication · Internship | Timișoara, TM, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168697379) |
+| **Bosch Group** | Power Tools Marketing Smart Start · Internship | İstanbul, Türkiye | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168694379) |
+| **Bosch Group** | Płatny Staż w dziale Service Desk (f/m) · Internship | Łódź, województwo łódzkie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
+| **Bosch Group** | Praktikum - Datenerfassung · Internship | Bamberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |
+| **Bosch Group** | Werkstudent im Bereich Marketing und Kommunikation (w/m/div.) · Working student | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684739) |
+| **Bosch Group** | Praktikum im Bereich User Experience - UX-Design oder User Research · Internship | Stuttgart, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
+| **Bosch Group** | 【GS/PUI-JP】Internship at the GS PUI JP · Internship | Yokohama-shi, Kanagawa, Japan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168680679) |
+| **Bosch Group** | Intern, Sales Excellence Data Analyst · Internship | Singapore, Singapore | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168674009) |
+| **Bosch Group** | ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881) · Internship | Campina Grande do Sul, PR, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) |
+| **Bosch Group** | ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) · Internship | Sorocaba, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) |
+| **Bosch Group** | Płatny staż w dziale IT - Wsparcie w obszarze CAX/PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168594549) |
+| **Bosch Group** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) · Internship | Warszawa, Województwo mazowieckie, Poland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
+| **Bosch Group** | IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES) · Internship | San Francisco, Heredia, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168589749) |
+| **Bosch Group** | Sales &amp; Project Support Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168555689) |
+| **Bosch Group** | Junior Commercial Manager – Temporary (f/m/div.) · Entry level | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551399) |
+| **Bosch Group** | Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168551214) |
 | **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
 | **Bosch Group** | Praktikum im Bereich Halbleitertechnologie - Reinraum &amp; Prozessanalytik · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541949) |
 | **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541289) |
@@ -61,25 +81,5 @@
 | **Endava** | Finance Trainee · Entry level | Cluj-Napoca, CJ, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000166226475) |
 | **Endava** | JUNIOR DEVOPS ENGINEER · Entry level | Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165940049) |
 | **Endava** | Endava Internship Opportunities · Internship | Kuala Lumpur, Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000165217469) |
-| **Endava** | Junior Software Engineer (C/C++, Linux) · Entry level | Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000163611539) |
-| **Endava** | Junior Cloud Native Developer · Entry level | Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000162003605) |
-| **Endava** | Junior C/C++ Software Engineer · Entry level | Ho Chi Minh City, Vietnam | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Endava/744000160785749) |
-| **Intuitive** | Reinforcement Learning Engineer Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
-| **Intuitive** | Computer Vision Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
-| **Intuitive** | Brand and Content Strategy Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168325879) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Mumbai, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168239479) |
-| **Intuitive** | Brand and Creative Studio Editor Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000168004689) |
-| **Intuitive** | Medical Device Biological Safety, Sterilization and Reprocessing Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167741019) |
-| **Intuitive** | Manufacturing Software Engineering Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| **Intuitive** | Student Design Engineering · Internship | Freiburg, GERMANY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000166625309) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Chandigarh, CH, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165945660) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Ahmedabad, GJ, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165724739) |
-| **Intuitive** | Field Service Engineer 1 · Entry level | Kolkata, INDIA, India | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165684569) |
-| **Intuitive** | Junior Import-Export Coordinator · Entry level | Parvomay, BULGARIA, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000165256112) |
-| **Intuitive** | HEOR Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
-| **Intuitive** | Product Management MBA Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
-| **Intuitive** | Learning Experience Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000162406479) |
-| **Intuitive** | Clinical Research Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000161532709) |
-| **Intuitive** | Marketing Events Intern · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Intuitive/744000160748558) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-29.md)   ·   30 / 109   ·   [Next](all-31.md)

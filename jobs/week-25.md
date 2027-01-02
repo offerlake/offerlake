@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-24.md)   ·   25 / 50   ·   [Next](week-26.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-24.md)   ·   25 / 48   ·   [Next](week-26.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | Berufsausbildung Fachinformatiker für Systemintegration (m/w/d) · Apprenticeship | Runding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000140203016) |
+| **Continental** | Berufsausbildung Industriemechaniker (m/w/d) · Apprenticeship | Runding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000139029349) |
+| **Continental** | Intern - IT · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000135412149) |
+| **Continental** | Intern - GTT TVC China · Internship | He Fei Shi, An Hui Sheng, China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000132360769) |
+| **Continental** | Engineering Internship (8h) - Tires · Internship | Timișoara, TM, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000131426259) |
+| **Continental** | Die shop Internship (นักศึกษาฝึกงานแผนกแม่พิมพ์) วุฒิ ปวส · Internship | Pluakdaeng, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000127570379) |
+| **Continental** | Intern for NPM Team · Internship | Yang Pu Qu, Shang Hai Shi, China | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000123840299) |
+| **Continental** | \[Internship\] - SAP Programmer · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000113397097) |
+| **Continental** | Production Internship - Sequencing Department · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000103820035) |
+| **Continental** | Berufsausbildung Industriemechaniker (m/w/d) · Apprenticeship | Runding, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000074465807) |
+| **Egis Group** | Stage 3A - Ingénieur Projet - Suivi Contractuel - Transport H/F · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000169083061) |
+| **Egis Group** | Entry Level Highway Engineer · Entry level | East Hartford, CT, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168771793) |
+| **Egis Group** | Junior Project Controller · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168735999) |
+| **Egis Group** | Stage BAC+5 - Chargé de mission Qualité Environnementale du Bâtiment - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470952) |
+| **Egis Group** | Stagiaire - Contrôleur Interne Junior H/F · Internship | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470412) |
+| **Egis Group** | Stage BAC+5 - Ingénieur Suivi de Travaux - H/F · Internship | Sainte-Marie, \[no name\], Reunion | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168471670) |
+| **Egis Group** | Stage BAC+3 - Maitrise d'œuvre travaux - Infrastructures et Aménagements Urbains - H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168469780) |
+| **Egis Group** | Stage BAC+5 - Infrastructures et Aménagement Urbain, Technique et écoconception – H/F · Internship | Balma, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168470099) |
+| **Egis Group** | Stagiaire en Fiscalité · Internship | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168268524) |
+| **Egis Group** | Stage - Coût du cycle de vie des systèmes de transport - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000168240929) |
 | **Egis Group** | Técnico(a) de Obras Júnior · Entry level | Anápolis, GO, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167882839) |
 | **Egis Group** | Stage Ingénieur Qualité Nucléaire · Internship | Montreuil, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167846719) |
 | **Egis Group** | Stage Bac+5 - Etudes Amont en transports et mobilité - H/F · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/EgisGroup/744000167616979) |
@@ -61,25 +81,5 @@
 | **Lesaffre** | Stage Qualification composé agro-alimentaire (6 mois) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000160257549) |
 | **Lesaffre** | Stage Recherche en biologie cellulaire (6 mois à partir de janvier 2027) - H/F · Internship | Seysses, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000159692176) |
 | **Lesaffre** | Stage Ingénieur – Sécurité industrielle, consignation &amp; performance maintenance – F/H · Internship | Loches, Centre-Val de Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000158748689) |
-| **Lesaffre** | Genome-Scale Metabolic Modelling of Industrial Microbes \[6 Months Internship\] · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000157867139) |
-| **Lesaffre** | Stage - Chargé(e) de Mission Marketing (H/F) · Internship | Beaucouzé, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154418500) |
-| **Lesaffre** | Internship - Strategy and M&amp;A Analyst (6 months starting January 2027) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000154051230) |
-| **Lesaffre** | STAGE ASSISTANT CHEF DE PRODUITS/MARQUES (H/F) - 6 mois · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000153797629) |
-| **Lesaffre** | Stagiaire R&amp;D - Caractérisation fonctionnelle de parois et extraits de levures - 6 mois (H/F) · Internship | Marquette-lez-Lille, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000152858282) |
-| **Lesaffre** | Stage Recherche en Immunologie du porc (6 mois à partir de janvier/février 2027) - H/F · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000151910000) |
-| **Lesaffre** | Alternance Chargé(e) de Produit Marketing – Santé Globale (F/H) · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000149061799) |
-| **Lesaffre** | Data Analyst Internship (M/F) - 6 Months · Internship | Marcq-en-Barœul, Hauts-de-France, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
-| **Lesaffre** | Stagiaire en Marketing · Internship | Khemis El-Khechna, Boumerdès Province, Algeria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133323939) |
-| **Lesaffre** | Health &amp; Safety Digitalization Intern – NextGen Talent Internship Program 2026 · Internship | El Sheikh Zayed City, Giza Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133220428) |
-| **Lesaffre** | Electromechanical Engineering Intern - Equipment Data Management · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000133184393) |
-| **Lesaffre** | Lean Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031778) |
-| **Lesaffre** | Human Resources Intern – NextGen Talent Internship Program 2026 · Internship | An Nubariyah, Beheira Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000128031678) |
-| **Lesaffre** | BOOST 2.0 for Baking Center · Internship | Istanbul, İstanbul, Turkey | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000121220387) |
-| **Lesaffre** | BOOST Internship Program (Amasya) · Internship | Amasya, Amasya, Turkey | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Lesaffre/744000037604026) |
-| **NielsenIQ** | Estagiário de Employee Experience · Internship | Barueri, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168768079) |
-| **NielsenIQ** | Junior, CS Insights Analytics · Entry level | Lisbon, 11, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168315099) |
-| **NielsenIQ** | Junior Customer Success Consultant (with Dutch Language) · Entry level | AMSTELVEEN, NH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168258982) |
-| **NielsenIQ** | Junior Market Data Operations Analyst · Entry level | Sofia, Sofia City Province, Bulgaria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000168232197) |
-| **NielsenIQ** | NIQ Early Career Program: Internship - Retail Vertical Analytic Consultant (6 to 12 months) · Internship | Lisbon, Avenida Fontes Pereira de Melo 32, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/NielsenIQ/744000167823399) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-24.md)   ·   25 / 50   ·   [Next](week-26.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-24.md)   ·   25 / 48   ·   [Next](week-26.md)

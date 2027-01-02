@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-2.md)   ·   3 / 63   ·   [Next](internship-4.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-2.md)   ·   3 / 62   ·   [Next](internship-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **AccorHotel** | Stage Ingénieur Performance Énergétique et Sustainability Maritime (H/F/X) · Internship | Paris, IDF, France | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/AccorHotel/744000169271289) |
+| **Bosch Group** | Praktikum in der Logistikplanung · Internship | Ludwigsburg, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169393519) |
+| **Bosch Group** | Masterarbeit Smart Temperature Estimation in High Performance Brake Systems · PFE | Abstatt, BW, Germany | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169371249) |
+| **Bosch Group** | Sales Admin Intern · Internship | South Jakarta, DKI Jakarta, Indonesia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169362975) |
+| **Bosch Group** | \[SX/EIT-MM\] Data &amp; AI / AI Agent Engineer Intern · Internship | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169357939) |
+| **Bosch Group** | Internship in International Mobility - Digitalization &amp; Analytics · Internship | Bayan Lepas, Pulau Pinang, Malaysia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169352509) |
+| **BlaBlaCar** | Content Associate (6-Month Internship) · Internship | Paris, France | 2026-12-30 | [Employer ↗](https://jobs.lever.co/blablacar/793b1ba4-6f62-4730-88d4-8f9805a35f6b) |
+| **Eurofins** | HR stagiair(e) · Internship | Amersfoort, UT, Netherlands | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000169397855) |
+| **KOSTAL Group** | Estagiário de Validação - Laboratório de Qualidade · Internship | Cravinhos, SP, Brazil | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000169274019) |
+| **SGS** | Internship - Laboratory (Geochemistry) · Internship | Kampung Batu Arang, Labuan, Malaysia | 2026-12-30 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169337079) |
+| **IBM** | Data Engineer-Data Platforms-Databricks Internships · Internship | Giza, Cairo, Egypt | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505301672) |
 | **Amazon Web Services (AWS)** | Data Center Engineering Operations - 2027 Internship · Internship | Cape Town, Western Cape, South Africa | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048075) |
 | **LKAB** | Thesis work - Investigation of degradation in refractory materials in LKAB rotary kilns · PFE | Luleå, Norrbotten County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489725973) |
 | **Above** | Industrial Design Internship · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4348941512) |
@@ -70,16 +81,5 @@
 | **BDO Germany** | Praktikum Wirtschaftsprüfung / Audit (w/m/d) · Internship | Kassel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446803861) |
 | **BDO Germany** | Praktikum Wirtschaftsprüfung / Audit (w/m/d) · Internship | Mainz, Rhineland-Palatinate, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446816208) |
 | **FTI Consulting** | Praktikant (m/w/d), Audit &amp; Forensic Accounting Services · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473998403) |
-| **FTI Consulting** | Praktikant (m/w/d), Audit &amp; Forensic Accounting Services · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473984911) |
-| **Flick Gocke Schaumburg** | Praktikant (m/w/d) Wirtschaftsprüfung · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506676327) |
-| **TRUMPF** | Praktikum Finance Operations (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473979853) |
-| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Automotive · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378348400) |
-| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Life Sciences · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378343427) |
-| **Deutsche Telekom Services Europe SE** | Praktikum Telekom Strategy Consulting · Internship | Cologne Bonn Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809838) |
-| **AlixPartners** | Praktikum im Consulting - Risk Advisory (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463443315) |
-| **Senacor Technologies** | Praktikum im Business Consulting Financial Services (m/w/d) · Internship | Greater Nuremberg Metropolitan Area, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454196361) |
-| **Knorr-Bremse AG** | Praktikant Restructuring &amp; Transformation (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473200387) |
-| **EY-Parthenon** | EY-Parthenon Praktikant Economics &amp; Politics (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378282244) |
-| **EY-Parthenon** | EY-Parthenon Praktikant Sports Industry Group - Strategy and Execution (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378401139) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-2.md)   ·   3 / 63   ·   [Next](internship-4.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-2.md)   ·   3 / 62   ·   [Next](internship-4.md)

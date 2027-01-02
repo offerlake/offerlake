@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-15.md)   ·   16 / 41   ·   [Next](entry-level-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Google** | Data Center Technician, Third-Party Data Center (English) · Entry level | Berlin, Germany | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/79004967028826822-data-center-technician-thirdparty-data-center-english) |
+| **Google** | Administrative Business Partner, Partnership Solution (Japanese) · Entry level | Tokyo, Japan | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93844409748988614-administrative-business-partner-partnership-solution-japanese) |
+| **Google** | Data Center Technician, System and Network Engineering · Entry level | Nong Yai, Nong Yai District, Chon Buri, Thailand | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125659654872015558-data-center-technician-system-and-network-engineering) |
+| **Google** | Account Strategist, Small Business Sales, Google Customer Solutions · Entry level | Ann Arbor, MI, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions) |
+| **Google** | Data Center Facilities Technician, Mechanical · Entry level | Sungai Buloh, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/83562320587825862-data-center-facilities-technician-mechanical) |
+| **Google** | Administrative Business Partner, Consumer Shopping · Entry level | Pittsburgh, PA, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/136615231680848582-administrative-business-partner-consumer-shopping) |
 | **Google** | Data Center Technician · Entry level | Haskell, TX, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/125468988388844230-data-center-technician) |
 | **Google** | Data Center Technician · Entry level | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/127039471903220422-data-center-technician) |
 | **Google** | Junior CAD Engineer, University Graduate, Google Cloud · Entry level | Tel Aviv, Israel | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud) |
@@ -75,11 +81,5 @@
 | **ByteDance** | Machine Learning Backend Engineer Graduate (AML MLdev) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474545738) |
 | **ByteDance** | Site Reliability Engineer Graduate (Video and Edge, CDN Platform) - 2027 Start · Entry level | Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475058378) |
 | **KPMG Singapore** | Consulting, Cyber Defence \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456378028) |
-| **Bitdeer (NASDAQ: BTDR)** | 2027 Information Technology &amp; Cybersecurity Graduate Talent Trainee · Entry level | Singapore, Singapore | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4480654560) |
-| **Boston Consulting Group (BCG)** | Data Scientist, 新卒, 海外大, 2027 / New Graduate 2027, BCG X, Japan · Entry level | Tokyo, Tokyo, Japan | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464174777) |
-| **Morgan Stanley** | Research Division - Analyst/Associate, Equity Research Analyst, Telecom/Internet coverage (Tokyo) · Entry level | Tokyo, Tokyo, Japan | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472544287) |
-| **Trellix** | Associate Security Researcher · Entry level | Malaysia | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490598066) |
-| **Goldman Sachs** | Risk - AI Model Validation - Associate - Birmingham · Entry level | West Midlands, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481134553) |
-| **Goldman Sachs** | Risk - AI Model Validation - Associate - London · Entry level | London, England, United Kingdom | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481123913) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-15.md)   ·   16 / 41   ·   [Next](entry-level-17.md)

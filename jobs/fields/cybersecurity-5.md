@@ -1,13 +1,11 @@
 # Cybersecurity
 
-492 listings   ·   Updated 01 January 2027
+490 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **State Street** | International Security Admin, Associate 2 · Entry level | Edinburgh, Scotland, United Kingdom | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501338886) |
-| **Alstom** | Internship 6 Months - Product Cybersecurity - Cyber Attack Chain (F/M) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499130818) |
 | **Alstom** | Stage 6 mois - Ingénieur.e Cybersécurité Produit - Chaînes d'attaque cyber (F/H) · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499132748) |
 | **CS GROUP** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501384429) |
 | **Reply** | Junior IAM &amp; AI Security Engineer (m/w/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499173392) |
@@ -81,5 +79,7 @@
 | **College KakshA** | Cybersecurity Operations Intern · Internship | India | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499307721) |
 | **Shopee** | Security Engineer Intern - SOC Analyst (Spring 2027) · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499323930) |
 | **Synapxe** | Poly Internship Mar 2027 to Feb 2028 - Cybersecurity Services Internship · Internship | Singapore, Singapore | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500233018) |
+| **targetjobs UK** | Cambridge Internship Program Azure Research, Security and Privacy · Internship | Cambridge, England, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498691847) |
+| **TikTok** | Project - Project Intern (Physical Security) - 2027 Start · Internship | London Area, United Kingdom | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496857341) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Cybersecurity)   ·   [Previous](cybersecurity-4.md)   ·   5 / 7   ·   [Next](cybersecurity-6.md)

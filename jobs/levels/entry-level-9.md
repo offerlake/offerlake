@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-8.md)   ·   9 / 41   ·   [Next](entry-level-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **DHB Bank** | Junior CRM Data Analyst · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505565456) |
+| **Axians NL** | Trainee BI Consultant · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335462709) |
+| **Anduril Industries** | 2027 Early Career Software Development in Test · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482126351) |
+| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461863220) |
+| **Susquehanna International Group** | Software Developer Graduate: September 2027 Dublin · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454665086) |
+| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Cork, County Cork, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461869241) |
 | **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Limerick, County Limerick, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461878231) |
 | **Fitness Tech** | Desarrollador/a de Software Junior \| Backend &amp; Full-Stack · Entry level | Ribarroja, Valencian Community, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505017000) |
 | **PrimeIT España** | Data Engineer Junior · Entry level | Barcelona, Catalonia, Spain | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686664) |
@@ -75,11 +81,5 @@
 | **SIXT** | Trainee (m/w/d) - Start 01.10.2027 · Entry level | Munich, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165724360) |
 | **SIXT** | Trainee Finance Operations (m/w/d) · Entry level | Rostock, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164511712) |
 | **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162116229) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061769) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Paris, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162059610) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Rennes, Brittany, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061051) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Nantes, Pays de la Loire, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061249) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162061099) |
-| **SIXT** | Graduate Management Program (F/H/X) · Entry level | Toulouse, Occitanie, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000162060644) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-8.md)   ·   9 / 41   ·   [Next](entry-level-10.md)

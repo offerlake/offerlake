@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-5.md)   ·   6 / 63   ·   [Next](internship-7.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-5.md)   ·   6 / 62   ·   [Next](internship-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Brevan Howard** | 2027 Summer Internship Program – Trading, Abu Dhabi · Internship | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465636282) |
+| **Hilton** | Finance Intern / Trainee · Internship | United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506358122) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Sharjah Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506636329) |
+| **Tamara** | Merchant Acquisition Intern · Internship | Abu Dhabi Emirate, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506634361) |
+| **Accertify, Inc.** | Early Talent &amp; Internships \| Talent Community · Internship | Global Village, Dubai, United Arab Emirates | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506834484) |
+| **JD.COM** | Talent Acquisition Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505855108) |
+| **JD.COM** | Talent Acquisition (JD YOUNG Internship Program) · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505566965) |
+| **Procter &amp; Gamble** | P&amp;G LEADgen Internship Program 2027 (Jeddah) · Internship | Jiddah, Makkah, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463067987) |
+| **BlackRock** | 2027 Summer Internship Program - EMEA · Internship | Riyadh Region, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482427978) |
+| **Aajil \| عاجل** | Growth &amp; Operations Intern · Internship | Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506845988) |
+| **Bayut KSA - بيوت السعودية** | Legal Coordinator (تدريب تعاوني) · Internship | Riyadh, Riyadh, Saudi Arabia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504730543) |
 | **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Mumbai Metropolitan Region, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506612805) |
 | **Gaurav Gada &amp; Associates** | Accounting &amp; Taxation Internship in Mumbai, Mumbai, Mumbai, Kurla, Wadala, Mumbai, Mumbai, Panvel, Bhayander, Bandra, Vashi, Mira Bhayandar, Thane, Dombivli, Mumbai · Internship | Kurla, Maharashtra, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506616699) |
 | **D Square Consulting Services Pvt Ltd** | Intern - Accountant · Internship | Bengaluru, Karnataka, India | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505072276) |
@@ -70,16 +81,5 @@
 | **Hong Kong Center for Construction Robotics** | HR Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498425397) |
 | **AIA Hong Kong** | Product Pricing, Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4249138954) |
 | **CICC** | Wealth Management-Project Intern- Digital Finance Centre · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505551149) |
-| **Hiwin Financial Consultant Company** | 2027Wealth Management Internship program · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473729860) |
-| **Flow Traders** | Trading Intern · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446611326) |
-| **BlackRock** | 2027 Summer Internship Program - APAC · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482447143) |
-| **Macquarie Group** | Equities Data Analytics Intern – Client Strategy · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505063241) |
-| **AlixPartners** | Risk Advisory Intern · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4404673925) |
-| **ERM** | Intern - ESG Advisory · Internship | Hong Kong, Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504270461) |
-| **BetterPaymentNetwork** | Client Onboarding Intern - (KYB / KYC / Operations) · Internship | Hong Kong | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505505324) |
-| **targetjobs UK** | London Investment Banking Summer Analyst, Fund Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505245666) |
-| **targetjobs UK** | 2027 Graham Capital Summer Internship · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505263846) |
-| **Wall Street Oasis** | Equity Research Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504702611) |
-| **Caprae Capital Partners** | Buyside Analyst Intern · Internship | United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586512) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-5.md)   ·   6 / 63   ·   [Next](internship-7.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-5.md)   ·   6 / 62   ·   [Next](internship-7.md)

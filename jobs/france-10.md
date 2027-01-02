@@ -1,11 +1,14 @@
 # France
 
-1,182 listings   ·   Updated 01 January 2027
+1,185 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france-9.md)   ·   10 / 16   ·   [Next](france-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ASI ®** | Développeur Web - Stage - (F/H) · Internship | Brest, Brittany, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501662861) |
+| **Talan** | Stage de fin d'études - Développeur Solutions digitales &amp; IA - F/H · PFE | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502909858) |
+| **NXP Semiconductors** | Ingénieur Junior : Développement logiciel - IoT (F/M) · Entry level | Sophia Antipolis, Provence-Alpes-Côte D'Azur, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502912450) |
 | **STMicroelectronics France** | STAGE - Développement d'une application Android NFC wallet F/H · Internship | Biot, Provence-Alpes-Côte D'Azur, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503474969) |
 | **SEPHORA** | Stage - Assistant(e) Data Science (F/H/X) · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503494627) |
 | **Free** | Stage - Data Scientist - Paris - H/F · Internship | Paris, Île-De-France, France | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502909774) |
@@ -78,8 +81,5 @@
 | **La Banque Postale** | Stage - Développeur Python F/H · Internship | Gradignan, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502706655) |
 | **Worldline** | Stage - Développement d'applications de paiement inter-bancaires et de signature électronique (F/H) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502744046) |
 | **Atos** | STAGE Développeur C# C++ H/F · Internship | Rennes, Brittany, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500708187) |
-| **Askeal** | Stage - Software Engineer Full-Stack &amp; DevOps · Internship | France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501980171) |
-| **ArianeGroup** | STAGE - Ingénieure / Ingénieur Développement Software - Logiciel de validation · Internship | St.-Médard-En-Jalles, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479958244) |
-| **La Banque Postale** | Stage - Développeur Augmenté par l'IA F/H · Internship | Gradignan, Nouvelle-Aquitaine, France | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502698904) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](france-9.md)   ·   10 / 16   ·   [Next](france-11.md)

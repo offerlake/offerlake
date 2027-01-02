@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-11.md)   ·   12 / 63   ·   [Next](internship-13.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-11.md)   ·   12 / 62   ·   [Next](internship-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **OPmobility** | STAGE - Ingénieur Validation : Intelligence Artificielle (H/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472199342) |
+| **La Banque Postale** | Stage - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484988466) |
+| **CEA** | Stage BAC+5 Matériaux et traitement du signal/ IA H/F · Internship | Saclay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489579640) |
+| **BPCE Solutions informatiques** | STAGE - Développeur BI F/H - NANTES · Internship | Saint-Herblain, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481062094) |
+| **Dassault Systèmes** | STAGE - Ingénieur IA – Reconnaissance 3D par similitude de graphes (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466348182) |
+| **Thales** | STAGE – Ingénieur en développement et démonstration d’une IA de confiance pour drones (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490775362) |
+| **Siemens Digital Industries Software** | Stage - Évaluation d’agents IA pour Simcenter Amesim f/h - Strategic Student Program · Internship | Villeurbanne, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481376618) |
+| **Stellantis** | Stage : Intelligence artificielle, automatisation et développement de "use cases" · Internship | Sochaux, Bourgogne-Franche-Comté, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472948450) |
+| **Thales** | STAGE SEPTEMBRE 2027 - Ingénieur - Développement d’une IA de détection de défauts par analyse Rayons X - F/H · Internship | Valence, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483119896) |
+| **MBDA** | Stage Ingénierie Système : Développement de solutions IA F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474773305) |
+| **GE HealthCare** | Stage: Conception et déploiement d’un assistant IA d’ingénierie · Internship | Buc, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491260837) |
 | **Atos** | Ingénieur IA &amp; DevSecOps - Stage - F/H · Internship | Strasbourg, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473148473) |
 | **BNP Paribas Real Estate** | Stagiaire en cybersécurité (H/F) · Internship | Boulogne-Billancourt, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505000221) |
 | **MBDA** | Stage Informatique : Développement de solution de lecture et d'analyse des schémas électroniques F/H · Internship | Le Plessis-Robinson, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474702940) |
@@ -70,16 +81,5 @@
 | **Woven by Toyota** | Data Engineer, Data and Model Enablement (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504744963) |
 | **Woven by Toyota** | Research Scientist, Foundation Model, Vision AI (FY27 Internship) · Internship | Tokyo, Japan | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504749672) |
 | **NETS** | Software Developer Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505545233) |
-| **International Federation of Red Cross and Red Crescent Societies - IFRC** | Intern, Information Management · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506666842) |
-| **UOB** | UOB Smart Bankers Internship Programme 2027 · Internship | Greater Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4325874776) |
-| **NETS** | Software Tester Intern · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505554026) |
-| **Hewlett Packard Enterprise** | Data Analytics Intern (Mar Intake) · Internship | Sungai Besar, Selangor, Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506693889) |
-| **VisionGroup** | Business Analyst Intern (AI Chatbot &amp; Callbot) · Internship | Malaysia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505561567) |
-| **AbbVie** | Stagiaire Ingénieur Méthodes Maintenance – Fiabilité &amp; Performance Industrielle (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017628559) |
-| **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) |
-| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
-| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
-| **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
-| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-11.md)   ·   12 / 63   ·   [Next](internship-13.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-11.md)   ·   12 / 62   ·   [Next](internship-13.md)

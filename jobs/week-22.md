@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-21.md)   ·   22 / 50   ·   [Next](week-23.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-21.md)   ·   22 / 48   ·   [Next](week-23.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Boston Consulting Group (BCG)** | Delivery AI Data Engineering Intern · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472576969) |
+| **Microsoft** | Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities · Internship | Cairo, Cairo, Egypt | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491089342) |
+| **Network International** | DevOps Infrastructure Intern (Aggregation) · Internship | Cape Town, Western Cape, South Africa | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697546) |
+| **Network International** | DevOps Infrastructure Intern (Gateway) · Internship | Cape Town, Western Cape, South Africa | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506687941) |
+| **TAT IT Technolgies** | IT Associate – AI &amp; Process Automation ,IT Infrastructure &amp; Cybersecurity · Entry level | Dubai, Dubai, United Arab Emirates | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563993) |
+| **Streams Consulting** | Artificial Intelligence Intern · Internship | Jeddah, Makkah, Saudi Arabia | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007007) |
+| **VTAG Software** | Software Development Internship · Internship | Krishna, Andhra Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504743942) |
+| **NXUS** | Full Stack Developer Internship · Internship | Pune Division, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504724979) |
+| **Bildx AI** | Full-Stack AI Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506655273) |
+| **Kovaan** | Software Engineering Intern (AI &amp; Full-Stack) – Remote · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504753445) |
+| **Brick &amp; Bolt** | Intern - Full stack Development · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505580553) |
+| **Merit &amp; Match** | Python Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504794330) |
+| **Brazen Group** | Software Developer Intern · Internship | Bengaluru, Karnataka, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505006323) |
+| **Dexterz Technology** | Frontend Developer Intern · Internship | India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505583425) |
+| **Peacock Wholesale io** | Junior Software Engineer · Entry level | Akola, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504769947) |
+| **BEMI PRIME** | Junior Backend Engineer · Entry level | Delhi, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505570059) |
+| **EXL** | Associate - Business Analyst-Application Development-Backend Development · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446744290) |
+| **Sandal Tree soft** | Internship for Non IT Students in a Software Startup ( Pune Based Candidates ) · Internship | Haveli, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504719256) |
+| **EXL** | Associate Developer - A1 (DE &amp; AI) · Entry level | Noida, Uttar Pradesh, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446747025) |
+| **MacroEdtech™** | Agentic AI Research &amp; Development Intern · Internship | Pune District, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504759226) |
 | **Fully Promoted India** | Artificial Intelligence (AI) Intern · Internship | Greater Chennai Area, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552310) |
 | **GRUNDFOS** | CBS CSU Associate AI Engineer · Entry level | Chennai, Tamil Nadu, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482866225) |
 | **JPMorganChase** | Commercial &amp; Investment Bank - Payments Data Scientist Associate · Entry level | Mumbai, Maharashtra, India | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491070313) |
@@ -61,25 +81,5 @@
 | **The Hong Kong University of Science and Technology** | Associate IT Specialist - Information Technology Services Office · Entry level | Tai Po District, Hong Kong | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505548944) |
 | **AbbVie** | Stagiaire Ingénieur Méthodes Maintenance – Fiabilité &amp; Performance Industrielle (H/F) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017628559) |
 | **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017618406) |
-| **AbbVie** | Stage d’été 2027 pour nouveaux diplômés · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595064) |
-| **AbbVie** | New Graduate Internship Program – Summer 2027 · Internship | Montreal, QC, Canada | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017595316) |
-| **AbbVie** | Junior Production Manager (all genders) - unbefristet, Vollzeit · Entry level | Ludwigshafen, RP, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017554625) |
-| **AbbVie** | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
-| **AbbVie** | Associate Scientist I, Biologics Drug Product Development · Entry level | South San Francisco, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) |
-| **AbbVie** | Calibration Intern · Internship | Heredia, Heredia Province, Costa Rica | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017515245) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502655) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502590) |
-| **AbbVie** | Stagiaire USP - Stage en Bioproduction 6 mois · Internship | Martillac, Nouvelle-Aquitaine, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017502586) |
-| **AbbVie** | 2027 Biologics Analytical Research &amp; Development Intern · Internship | North Chicago, IL, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017490836) |
-| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488296) |
-| **AbbVie** | Werkstudent (all genders) in der Rechtsabteilung · Working student | Wiesbaden, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AbbVie/3743990017488256) |
-| **Believe** | Assistant Editorial Marketing &amp; Partnership - Stage (F/H/N) · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000168488520) |
-| **Believe** | Assistant.e marketing label - Stage · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000165933019) |
-| **Believe** | Digital Marketing Intern · Internship | Bangkok, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Believe/744000163632289) |
-| **Continental** | Estágio em Vendas · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000169104378) |
-| **Continental** | Sales Development Analyst - Junior · Entry level | Jundiaí, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168805170) |
-| **Continental** | Estágio em Trade Marketing · Internship | Jundiaí, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168744399) |
-| **Continental** | Berufsausbildung Kfz-Mechatroniker (m/w/d) Schwerpunkt Pkw-Technik, bei Vergölst im Fachbetrieb · Apprenticeship | Bückeburg, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168711100) |
-| **Continental** | Working Student - Administration &amp; Internal Communications for Quality Management (m/f/d) - REF101393Y · Working student | Hannover, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000168682319) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-21.md)   ·   22 / 50   ·   [Next](week-23.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-21.md)   ·   22 / 48   ·   [Next](week-23.md)

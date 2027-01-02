@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-12.md)   ·   13 / 14   ·   [Next](germany-14.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **BRL BOEGE ROHDE LUEBBEHUESEN** | Praktikant (m/w/d) im Bereich Cyber Security · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501527491) |
+| **Salmon Pharma** | (Junior) Information Security Specialist (m/w/d) · Entry level | Iserlohn, North Rhine-Westphalia, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501321868) |
+| **Houses of KaDeWe** | (Junior) SAP Authorization &amp; Security Specialist (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499143923) |
+| **Munich Re** | AI Engineer Intern (Full Stack Developer) (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500855710) |
+| **Munich Re** | AI Engineer - Operations &amp; Process Intern (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500854744) |
+| **Fabasoft Xpublisher** | Junior Software Engineer (w/m/d) · Entry level | Deggendorf, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500801658) |
 | **Scalable Capital** | Junior Backend Software Engineer (Kotlin / Java) - Banking Platform (m/f/x) · Entry level | Munich, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483543516) |
 | **Scalable Capital** | Junior Kotlin / Java Software Engineer - Custody (m/f/x) · Entry level | Berlin, Berlin, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483552360) |
 | **Sartorius** | Associate Software Engineer (x\|f\|m) · Entry level | Guxhagen, Hesse, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500868594) |
@@ -75,11 +81,5 @@
 | **Reply** | Junior Cloud Strategy &amp; Cost Consultant (m/w/d) · Entry level | Greater Munich Metropolitan Area, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496445463) |
 | **Grainset Data** | Junior Data Warehouse Developer · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498014031) |
 | **Brenntag** | Trainee AI in IT (m/w/d) · Entry level | Essen, North Rhine-Westphalia, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499244222) |
-| **Fraunhofer IOSB** | Abschlussarbeit (Bachelor / Master): LLM-gestützte semantische Validierung / Generierung digitaler · PFE | Karlsruhe, Baden-Württemberg, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498479740) |
-| **Reply** | Junior Cloud Cost &amp; Analytics Engineer (m/w/d) · Entry level | Greater Munich Metropolitan Area, Germany | 2026-12-07 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496457130) |
-| **Labrigart.Design GmbH** | Praktikum Künstliche Intelligenz &amp; Automatisierung \| AI Innovation · Internship | Biberach An Der Riß, Baden-Württemberg, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496195297) |
-| **Hyra** | Junior Software Engineer · Entry level | Saxony, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498960810) |
-| **FERCHAU** | (Junior) Embedded Software Entwickler (m/w/d) · Entry level | Heilbronn, Baden-Württemberg, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438570798) |
-| **Schaeffler** | Praktikum - Supply Management, Supplier Sustainability &amp; Analytics (d/m/w) · Internship | Bühl, Baden-Württemberg, Germany | 2026-12-06 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498566114) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Germany)   ·   [Previous](germany-12.md)   ·   13 / 14   ·   [Next](germany-14.md)

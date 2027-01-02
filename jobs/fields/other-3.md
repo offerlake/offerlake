@@ -1,11 +1,22 @@
 # Other
 
-702 listings   ·   Updated 01 January 2027
+710 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Other)   ·   [Previous](other-2.md)   ·   3 / 10   ·   [Next](other-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Elanco** | O2C Credit &amp; Collections Intern with Dutch · Internship | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474090181) |
+| **Societe Generale** | Trainee in Credit Analysis Department (Onshore Warsaw) · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506862777) |
+| **TMF Group** | Junior Regulatory Services Officer · Entry level | Katowice, Śląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494143732) |
+| **Bank of China (Europe) S.A. - Lisbon Branch** | Internship · Internship | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506811613) |
+| **Salsa Jeans** | Invoicing Specialist – Estágio +Talento IEFP com foco em Faturação SAPHANA! · Internship | Trofa, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505010281) |
+| **BNP Paribas** | Relationship Officer Trainee · Entry level | Porto, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506823414) |
+| **Iberdrola** | Estágio \| Regulação e Mercados · Internship | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506829462) |
+| **Zumub** | 2026 Work-Integrated Curricular Internships – University Protocol Required · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505819437) |
+| **PwC Portugal** | Public Policy Analyst (Junior) - January 2027 · Entry level | Matosinhos, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489964599) |
+| **BNP Paribas** | Cash Management Client Support Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506852700) |
+| **BNP Paribas CIB** | Cash Management Client Support Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506884005) |
 | **Energetix SGPS** | Advogado(a) Júnior · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506810922) |
 | **MultiMind Bemanning AB** | Junior rekryteringskonsult till MultiMind Bemanning · Entry level | Greater Stockholm Metropolitan Area, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506696156) |
 | **Kurppa Hosk** | Internship Spring 2027, Brand Design, Stockholm · Internship | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490746904) |
@@ -70,16 +81,5 @@
 | **targetjobs UK** | MBO Assistant - Placement · Internship | London Area, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505577981) |
 | **Citi** | Technology - Application Development, Placement Analyst, Belfast 2027 · Internship | Belfast, Northern Ireland, United Kingdom | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486921409) |
 | **Lucid Motors** | Jr. Sealer Manual Application Technician - Paint · Entry level | Saudi Arabia | 2026-12-29 | [Employer ↗](https://lucidmotors.com/careers/search/5300338007?gh_jid=5300338007) |
-| **Metso** | Internship - Implementation of Digital Solutions in process industry (m/w/d) · Internship | Oberursel, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505501583) |
-| **ErasmusTalent** | Junior Data Analist · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697615) |
-| **Lely** | Graduation Internship: Automated Feeding in Dairy Cattle · Internship | Maassluis, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498165731) |
-| **Arcadis** | Stage - Digitale transformatie van infra kostendata · Internship | Amersfoort, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478995515) |
-| **Damen** | (Graduation) Internship Digital Ship Structural Hull Monitoring · Internship | Vlissingen, Zeeland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472152996) |
-| **Tower Research Capital** | Intern · Internship | Bandon, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464355666) |
-| **Valeo** | R&amp;D System Test - Student Placement · Internship | Tuam, County Galway, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498210971) |
-| **Arcadis** | Summer Intern - Instrumentation Engineer APM · Internship | Cork, County Cork, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4462210534) |
-| **Mitsui Chemicals Group** | Internship Analyst Automated Driving (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478470094) |
-| **Mitsui Chemicals Group** | Internship Data Tooling Engineer (m/f/x) · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478448949) |
-| **Ericsson** | Change Maker Internship · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408688187) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Other)   ·   [Previous](other-2.md)   ·   3 / 10   ·   [Next](other-4.md)

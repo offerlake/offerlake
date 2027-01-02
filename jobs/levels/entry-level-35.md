@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-34.md)   ·   35 / 41   ·   [Next](entry-level-36.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Hays** | Junior Oracle DBA &amp; PL/SQL Developer · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497989479) |
+| **agap2 Italia** | Junior AWS Cloud / Infrastructure Engineer · Entry level | Rome, Latium, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497998219) |
+| **Warp Tech** | Sistemista IT Junior / Junior System Administrator – Neolaureati in Informatica · Entry level | Turin, Piedmont, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500285098) |
+| **Protiviti Italia** | Junior Cybersecurity Consultant · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497979899) |
+| **Randstad Digital Italia** | Operatore NOC/SOC Junior (M/F/NB) · Entry level | Milan, Lombardy, Italy | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497940473) |
+| **Forterro** | Junior Software Engineer (.net) · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500413617) |
 | **QuantumBlack, AI by McKinsey** | Software Engineer I - QuantumBlack · Entry level | Cairo, Cairo, Egypt | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500041138) |
 | **QuantumBlack, AI by McKinsey** | Data Scientist I - QuantumBlack · Entry level | Cairo, Cairo, Egypt | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500042118) |
 | **Jendamark Automation** | Graduate in Training: Software Developer · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500230954) |
@@ -75,11 +81,5 @@
 | **Techland** | Junior Audio Programmer · Entry level | Wrocław, Dolnośląskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498689096) |
 | **Visa** | Data Science Graduate · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499867249) |
 | **OEC** | Junior Data Analyst (Catalogue Compiler) · Entry level | Cracow, Małopolskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497421155) |
-| **Avanade** | Junior Data Engineer · Entry level | Cracow Metropolitan Area, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499412652) |
-| **Speak to Kit** | AI Associate · Entry level | Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499014100) |
-| **Crisil Integral IQ** | Junior AI Automation Analyst · Entry level | Cracow, Małopolskie, Poland | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500002753) |
-| **Siemens Healthineers** | Platform Engineering Academy - Trainee (m/f/d) · Entry level | Lisboa, Lisbon, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496821314) |
-| **SHORE** | Junior Oracle Database Administrator (DevOps) · Entry level | Porto, Porto, Portugal | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498659343) |
-| **Knowit** | Junior Frontendutvecklare med UX kompetens · Entry level | Linköping, Östergötland County, Sweden | 2026-12-08 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499402067) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-34.md)   ·   35 / 41   ·   [Next](entry-level-36.md)

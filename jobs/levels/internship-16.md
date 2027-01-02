@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-15.md)   ·   16 / 63   ·   [Next](internship-17.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-15.md)   ·   16 / 62   ·   [Next](internship-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
+| **Lyft** | Data Science Intern, Algorithms (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
+| **Lyft** | Hardware Field Quality Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
+| **Lyft** | Industrialization Engineer Intern (Summer 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
+| **Lyft** | Software Engineer Intern, Frontend (Summer 2027) · Internship | Mexico City, Mexico | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002) |
+| **Lyft** | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
+| **Lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
+| **Lyft** | Stagiaire en ingénierie de la qualité terrain, matériel (été 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) |
+| **Lyft** | Stagiaire en ingénierie d'industrialisation (été 2027) · Internship | Longueuil, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) |
+| **Lyft** | UX Research Intern (Summer 2027) · Internship | Toronto, Canada | 2026-12-28 | [Employer ↗](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
+| **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) · Internship | Singapore, Central, Singapore | 2026-12-28 | [Employer ↗](https://motional.com/open-positions?gh_jid=8223062003) |
 | **Pinterest** | Machine Learning Intern 2027 (Dublin) · Internship | Dublin, IE | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8244922) |
 | **Pinterest** | Master's Data Science Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138097) |
 | **Pinterest** | Master's Machine Learning Internship 2027 (USA) · Internship | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 2026-12-28 | [Employer ↗](https://www.pinterestcareers.com/jobs?gh_jid=8138090) |
@@ -70,16 +81,5 @@
 | **Bosch Group** | Extracurricular Internship: Test Management (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168543134) |
 | **Bosch Group** | Praktikum im Bereich Halbleitertechnologie - Reinraum &amp; Prozessanalytik · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541949) |
 | **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168541289) |
-| **Bosch Group** | Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service · Internship | Karlsruhe, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168536169) |
-| **Bosch Group** | Software Engineering Intern – Agentic AI Platform · Internship | Sunnyvale, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| **Bosch Group** | Administrative Assistant Internship · Internship | Torino, Piemonte, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) |
-| **Bosch Group** | Praktikum in der Halbleiterprozessentwicklung – Reinraumprozesse · Internship | Reutlingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168521880) |
-| **Bosch Group** | Praktikum im internationalen Produktmanagement · Internship | Leinfelden-Echterdingen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
-| **Bosch Group** | Extracurricular Internship: Industrialization Project Management (f/m/div.) · Internship | Aveiro, Portugal | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168509770) |
-| **Bosch Group** | Pflichtpraktikum Produktmanagement und Digitalstrategie · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
-| **Bosch Group** | Mandatory Internship in Product Management and Digital Strategy · Internship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168496043) |
-| **Bosch Group** | Praktikum UX/UI Design (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
-| **Bosch Group** | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) · Internship | Wien, Wien, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
-| **Bosch Group** | Masterarbeit Integrierte Multiskalen-Simulation des Einflusses von Prozessparametern auf die Mikrostruktur von Einsatzstählen · PFE | Renningen, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168463969) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-15.md)   ·   16 / 63   ·   [Next](internship-17.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-15.md)   ·   16 / 62   ·   [Next](internship-17.md)

@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-8.md)   ·   9 / 63   ·   [Next](internship-10.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-8.md)   ·   9 / 62   ·   [Next](internship-10.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Westinghouse Electric Company** | GNFE Poland Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498498570) |
+| **Air Liquide** | Estágio em Engenharia – Gestão de Ativos e Normas (F/M) · Internship | Arruda Dos Vinhos, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456309359) |
+| **Universia Portugal** | Facilities Engineering &amp; Workplace Intern \| Brisa · Internship | São Domingos De Rana, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504477945) |
+| **The Manitowoc Company** | Intern - Safety, Energy, Envirement · Internship | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482141745) |
+| **astara** | Estágio Logística De Frotas Automóveis · Internship | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506651258) |
+| **Norsk Hydro** | Master Thesis at Hydro R&amp;D · PFE | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826719) |
+| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
+| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
+| **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
+| **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
+| **SEGULA Technologies** | Stagiaire Qualité · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4467277120) |
 | **SEGULA Technologies** | Pilote Fonction Élémentaire (PFE) – Pédalier et Frein de Parc · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502636941) |
 | **SEGULA Technologies** | Stage PFE – Ingénieur en génie mécanique (H/F) · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505424391) |
 | **SEGULA Technologies** | Stage technique pré-embauche · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455296877) |
@@ -70,16 +81,5 @@
 | **MediaMarkt Benelux** | Internship Customer Experience &amp; AI Insights · Internship | Rotterdam, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496138327) |
 | **Coty** | E-commerce intern · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489269457) |
 | **Bartimeus** | Stage Accessibility (Expertise en Adviesbureau) · Internship | Zeist, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4426417080) |
-| **TUI** | Stage Reisbureau - Regio 7 Utrecht · Internship | Utrecht, Utrecht, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378844499) |
-| **TUI** | Stage Reisbureau - Regio 1 Groningen · Internship | Groningen, Groningen, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4466482662) |
-| **Nestlé** | Stagiair(e) Consumer Services · Internship | Amstelveen, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506660737) |
-| **Voltiris** | Internship: Business Analyst (NL) · Internship | The Hague, South Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586766) |
-| **Etos** | Stage Customer Product Innovation · Internship | Zaandam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4377872838) |
-| **Enterprise** | Summer Management Placement / Internship – Dublin · Internship | Dublin, County Dublin, Ireland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481791328) |
-| **Blent** | Marketing &amp; Growth Intern · Internship | Madrid, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507031124) |
-| **Opella** | Marketing Intern Iberia · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498522135) |
-| **ARKANA - La empresa de las Apps** | Prácticas en MUAK (Publicidad) · Internship | Region Of León, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506806969) |
-| **Airbus Defence and Space** | #Discover I 2027-2028 PRODUCT MARKETING INTERN. #Discover I 2026-2027 · Internship | Getafe, Community Of Madrid, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488904445) |
-| **Fencia** | Becario de marketing · Internship | Barcelona, Catalonia, Spain | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507015919) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-8.md)   ·   9 / 63   ·   [Next](internship-10.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-8.md)   ·   9 / 62   ·   [Next](internship-10.md)

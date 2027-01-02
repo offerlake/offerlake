@@ -1,6 +1,6 @@
 # Graduate program
 
-148 listings   ·   Updated 01 January 2027
+148 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Graduate+program)   ·   1 / 2   ·   [Next](graduate-program-2.md)
 

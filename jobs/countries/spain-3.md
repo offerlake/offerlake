@@ -1,6 +1,6 @@
 # Spain
 
-288 listings   ·   Updated 01 January 2027
+288 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Spain)   ·   [Previous](spain-2.md)   ·   3 / 4   ·   [Next](spain-4.md)
 

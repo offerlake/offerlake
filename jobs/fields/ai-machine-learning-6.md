@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,017 listings   ·   Updated 01 January 2027
+1,018 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-5.md)   ·   6 / 14   ·   [Next](ai-machine-learning-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **CATIE (Centre Aquitain des Technologies de l'Information et Électroniques)** | Stage : Intelligence artificielle fiable : de la prédiction à la décision H/F · Internship | Talence, Nouvelle-Aquitaine, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504329390) |
 | **Thales** | STAGE – Ingénieur en intelligence artificielle - Application de l'IA générative vidéo et des modèles de monde (World Models) à la compréhension de scènes complexes (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504306240) |
 | **Thales** | STAGE – Ingénieur en intelligence artificielle – Modèle de type Vision-Language-Action (VLA) capable de piloter la navigation d’un robot terrestre à partir d’une vue aérienne (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504195529) |
 | **Thales** | STAGE – Ingénieur en IA Générative – LLM/VLMs et graphes de connaissances pour la fusion et l’exploitation de données multi-modales (H/F) – 6 mois · Internship | Palaiseau, Île-De-France, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504189893) |
@@ -80,6 +81,5 @@
 | **MSD** | Associate Specialist, Data Science - AI Engineer, Agentic Products - FDE · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503735473) |
 | **Sankar Group** | AI Agent Development Internship in Gurgaon · Internship | Gurgaon, Haryana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503287854) |
 | **Konecranes** | Trainee, AI &amp; PLM Development · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502513547) |
-| **MSD** | Associate Specialist - AI Engineer, Agentic Products-FDE · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503724782) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-5.md)   ·   6 / 14   ·   [Next](ai-machine-learning-7.md)

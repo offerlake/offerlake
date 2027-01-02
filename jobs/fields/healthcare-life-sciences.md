@@ -1,6 +1,6 @@
 # Healthcare & Life Sciences
 
-74 listings   ·   Updated 01 January 2027
+74 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Healthcare+%26+Life+Sciences)   ·   1 / 1
 

@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-2.md)   ·   3 / 14   ·   [Next](germany-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Europa-Park Resort** | Praktikum im Bereich Unternehmenskommunikation (m\|w\|d) · Internship | Rust, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260628) |
+| **Universal Music Deutschland** | Praktikant:in Promotion Coordination (all genders) – Universal Music Domestic – Universal Music GmbH · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504749166) |
+| **FERCHAU** | (Junior) Softwareentwickler C# / .Net (m/w/d) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438581367) |
+| **ResolveOps** | Junior Software Developer, Integrations · Entry level | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505839722) |
+| **CARIAD** | Internship - App Store &amp; Companion App Development (m/f/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488510437) |
+| **Emerson** | Internship: High-Performance Data Movement for 6G Wireless Systems · Internship | Dresden, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498527888) |
 | **MB Energy** | Working Student (m/w/d) Data Engineering &amp; DevOps · Working student | Hamburg, Hamburg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506821754) |
 | **CHAPTERS Group AG** | AI Platform Working Student (German speaking) · Working student | Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504713056) |
 | **revel8** | Working Student Software Engineering (all genders) · Working student | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453073916) |
@@ -75,11 +81,5 @@
 | **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Traunstein, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167651819) |
 | **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Freilassing, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167650409) |
 | **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Bischofswiesen, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167647049) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Pocking, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646869) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Bad Driburg, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646728) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kassel, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646459) |
-| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kempten (Allgäu), BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643685) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167645559) |
-| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hildesheim, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642845) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-2.md)   ·   3 / 14   ·   [Next](germany-4.md)

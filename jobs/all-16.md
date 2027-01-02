@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-15.md)   ·   16 / 109   ·   [Next](all-17.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Hikma Pharmaceuticals** | Trainee, Health &amp; Safety - IEFP · Entry level | Sintra, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504273293) |
+| **AstraZeneca** | Operations Global Graduate Associates Programme · Entry level | Södertälje, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498488544) |
+| **AstraZeneca** | LUMINI Operations Graduate Programme · Graduate program | Södertälje, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498493351) |
+| **Kirby Group Engineering** | Graduate Mechanical Engineer \| Europe · Entry level | Gävle, Gävleborg County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473755934) |
+| **Winthrop Technologies** | Winthrop Technologies: Engineering Graduate Programme 2027 · Graduate program | Gävle, Gävleborg County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481140079) |
+| **BERDIZ CONSULTING AB** | Junior Rörberäkningsing - Teknisk Fysik, Teknisk Matematik, Maskin, VoV · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505531900) |
+| **Norsk Hydro** | Master Thesis at Hydro R&amp;D · PFE | Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506826719) |
+| **BERDIZ CONSULTING AB** | Radiofysiker/Sjukhusfysiker - Junior · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505552077) |
+| **Michael Page** | Junior Buyer · Entry level | Segrate, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505012424) |
+| **SEGULA Technologies** | Junior Material Planner · Entry level | Quiliano, Liguria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505975295) |
+| **TECNIMONT** | Material Supply Management Junior Engineer · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495792791) |
+| **Regal Rexnord** | Materials Planner Junior · Entry level | Stezzano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496112818) |
+| **Adecco** | Junior Buyer · Entry level | Lomagna, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505011882) |
+| **SEGULA Technologies** | Ingegnere Gestionale Junior · Entry level | Atessa, Abruzzi, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502264386) |
+| **G.Composites Italy** | Junior Engineer – Produzione e Qualità di Processo · Entry level | Adro, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683607) |
+| **Taramelli srl** | Geometra di Cantiere Junior - Settore Edile · Entry level | Bonate Sopra, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505065825) |
+| **Eight Sleep** | New Grad - Engineering (full-time) · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505262535) |
+| **Team opportunity** | Operatore/trice Accoglienza Junior \| Laboratorio Medico · Entry level | Genoa, Liguria, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505588599) |
+| **TAJIROX** | Stagiaire · Internship | Laayoune Province, Laâyoune-Sakia El Hamra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507048098) |
+| **Expleo Group** | PFE PMEX 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496495910) |
 | **Procter &amp; Gamble** | Sales Key Account Manager Winter Internship Summit · Internship | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461181233) |
 | **SEGULA Technologies** | Stage - Technicien industriel junior · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495885689) |
 | **SEGULA Technologies** | Ingénieur Junior – Génie Industriel / Génie Mécanique · Entry level | Kenitra, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496382083) |
@@ -61,25 +81,5 @@
 | **MeisterPfad** | GTM - Founder's Associate Intern, Vertical AI Startup · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504296326) |
 | **Mammotion Tech** | After-Sales Operations Intern · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505550554) |
 | **TRUMPF** | Praktikum Business Development Technical Sales und Global Key Account Management (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473980884) |
-| **WMF** | Praktikant (m/w/d) E-Commerce / Key Account Management · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490353981) |
-| **TRUMPF** | Praktikum Global Customer Center (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473986417) |
-| **A. Lange &amp; Söhne** | Praktikant / Werksstudent im Bereich Business Operations &amp; Customer Care (m/w/d) · Internship | Glashütte, Saxony, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489556852) |
-| **SAP** | Working Student (f/m/d) - Customer Success Management - SAP Finance &amp; Spend Management MEE · Working student | Walldorf, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463522503) |
-| **Implify** | Praktikum im Start-up Operations Management · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504249930) |
-| **Daimler Buses Solutions GmbH** | Praktikant (m/w/d) Public Charging und Operations – Fokus Business, Strategie und Projekte - hybrid · Internship | Mannheim, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504791894) |
-| **FGS Global** | Praktikant (m/w/d) strategische Unternehmenskommunikation (Fokus Krisenkommunikation) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499819992) |
-| **FGS Global** | Praktikant (all genders) Kommunikationsberatung, Campaigning · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497516897) |
-| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473997432) |
-| **FTI Consulting** | Praktikant (m/w/d), Special Situations, Strategic Communications · Internship | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473988845) |
-| **M+C Saatchi Group** | PraktikantIn im PR-Bereich (m/w/d) - BERLIN · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490712215) |
-| **BMW Group** | Praktikant Presse- und Öffentlichkeitsarbeit Werk Dingolfing (w/m/x) · Internship | Dingolfing, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488953429) |
-| **RIMOWA** | Intern PR EMEA (m/f/d) · Internship | Cologne, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498586201) |
-| **BMW Group** | Praktikant Interne Kommunikation Produktion Antriebsmaschinen (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496136151) |
-| **Europa-Park Resort** | Praktikum im Bereich Unternehmenskommunikation (m\|w\|d) · Internship | Rust, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505260628) |
-| **Universal Music Deutschland** | Praktikant:in Promotion Coordination (all genders) – Universal Music Domestic – Universal Music GmbH · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504749166) |
-| **Picnic Technologies** | Graduate Product Manager - Picnic App · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4331347194) |
-| **Supermicro** | Associate Product Manager - Key Components · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446870413) |
-| **Picnic Technologies** | Intern - Visual Design · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4298221406) |
-| **Vedder &amp; Vedder** | STAGE - Graphic Designer · Internship | Amsterdam, North Holland, Netherlands | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505052335) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-15.md)   ·   16 / 109   ·   [Next](all-17.md)

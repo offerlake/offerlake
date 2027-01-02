@@ -1,6 +1,6 @@
 # Singapore
 
-380 listings   ·   Updated 01 January 2027
+380 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Singapore)   ·   [Previous](singapore-4.md)   ·   5 / 6   ·   [Next](singapore-6.md)
 

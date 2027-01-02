@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-11.md)   ·   12 / 14   ·   [Next](germany-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **PwC Deutschland** | Praktikum Forensic Investigations, Crisis &amp; Corporate Security (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479365047) |
+| **PwC Deutschland** | Praktikum Forensic - Data Analytics (w/m/d) · Internship | Berlin, Berlin, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479349610) |
+| **Bosch** | Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501250830) |
+| **Bosch** | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML &amp; Python · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501249801) |
+| **AUDI AG** | Praktikum – Softwareentwicklung im Bereich KI für Produktion (w/m/d) · Internship | Neckarsulm, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500301797) |
+| **Boston Consulting Group (BCG)** | LEAP Automation &amp; Platform Engineering Intern · Internship | Munich, Bavaria, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501253668) |
 | **Porsche AG** | Praktikum Motorsport Software &amp; Applikation · Internship | Weissach, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499974288) |
 | **Porsche AG** | Praktikum Performance-Software Entwicklung Formel E · Internship | Weissach, Baden-Württemberg, Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499977158) |
 | **1KOMMA5°** | Praktikant:in (m/w/d) AI &amp; Automation – Operations · Internship | Germany | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499951929) |
@@ -75,11 +81,5 @@
 | **Mercedes-Benz AG** | Praktikant\*in Qualitätsmanagement Digitale Dienste zu AI &amp; Projektsteuerung · Internship | Sindelfingen, Baden-Württemberg, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499104166) |
 | **Reply** | Junior IAM &amp; AI Security Engineer (m/w/d) · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499173392) |
 | **BMW Group** | Praktikant Digitalisierung und Prozessautomatisierung in der Fahrzeugentwicklung (w/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499144549) |
-| **BRL BOEGE ROHDE LUEBBEHUESEN** | Praktikant (m/w/d) im Bereich Cyber Security · Internship | Munich, Bavaria, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501527491) |
-| **Salmon Pharma** | (Junior) Information Security Specialist (m/w/d) · Entry level | Iserlohn, North Rhine-Westphalia, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501321868) |
-| **Houses of KaDeWe** | (Junior) SAP Authorization &amp; Security Specialist (m/w/d) · Entry level | Berlin, Berlin, Germany | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499143923) |
-| **Munich Re** | AI Engineer Intern (Full Stack Developer) (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500855710) |
-| **Munich Re** | AI Engineer - Operations &amp; Process Intern (m/f/d)\* · Internship | Greater Munich Metropolitan Area, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500854744) |
-| **Fabasoft Xpublisher** | Junior Software Engineer (w/m/d) · Entry level | Deggendorf, Bavaria, Germany | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500801658) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-11.md)   ·   12 / 14   ·   [Next](germany-13.md)

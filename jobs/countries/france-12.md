@@ -1,11 +1,14 @@
 # France
 
-1,182 listings   ·   Updated 01 January 2027
+1,185 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   [Previous](france-11.md)   ·   12 / 16   ·   [Next](france-13.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Free-Work** | Ingénieur développement IA embarquée junior - Computer Vision &amp; Robotics (F/H) · Entry level | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500311468) |
+| **Free-Work** | Ingénieur développement IA embarquée junior - UWB &amp; Sensor Fusion (F/H) · Entry level | Valbonne, Provence-Alpes-Côte D'Azur, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500315321) |
+| **Sopra Steria** | Stage - Développeur(se) JAVA - Transport - Nantes · Internship | Nantes, Pays De La Loire, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501985852) |
 | **SOCOTEC** | \[STAGE\] AI Engineer H/F · Internship | Palaiseau, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486121879) |
 | **Cdiscount** | STAGE DATA SCIENTIST - R&amp;D F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500324293) |
 | **Renault Group** | CS27 BAC+5 - Stage - Data Scientist (H/F) · Internship | Guyancourt, Île-De-France, France | 2026-12-14 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501260134) |
@@ -78,8 +81,5 @@
 | **Atos** | Stage - Développeur Java / Angular F/H · Internship | Aix-En-Provence, Provence-Alpes-Côte D'Azur, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499182245) |
 | **Thales** | Stage – Ingénieur Développement Web et Applications -F/H · Internship | Toulouse, Occitanie, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484467378) |
 | **Exail** | Stage - Développement informatique industrielle - H/F · Internship | Gradignan, Nouvelle-Aquitaine, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499141944) |
-| **Sogeti** | Développeuse / Développeur fullstack - Stage · Internship | Nancy, Grand Est, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4458143077) |
-| **Capgemini** | Développeuse / Développeur logiciel - Stage · Internship | Clermont-Ferrand, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500811453) |
-| **Avery Dennison** | Data Science Internship - 6 months (H/F) · Internship | Champ-Sur-Drac, Auvergne-Rhône-Alpes, France | 2026-12-11 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501330385) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   [Previous](france-11.md)   ·   12 / 16   ·   [Next](france-13.md)

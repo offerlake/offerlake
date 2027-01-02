@@ -1,6 +1,6 @@
 # Sales & Business Development
 
-369 listings   ·   Updated 01 January 2027
+368 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development)   ·   [Previous](sales-business-development-4.md)   ·   5 / 5
 
@@ -28,7 +28,6 @@
 | **Canonical** | Ubuntu Sales Engineer (Entry-Level) · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5643282) |
 | **Rubrik Job Board** | Sales Development Representative Internship, Summer 2027 · Internship | Austin, TX | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
 | **Rubrik Job Board** | Sales Engineering Intern (London), Summer 2027 · Internship | London, England, UK | 2026-12-28 | [Employer ↗](https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223) |
-| **Avery Dennison** | Aprendiz de Soporte Técnico · Internship | Medellín, Antioquia, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167943049) |
 | **Avery Dennison** | Junior Technical Sales Specialist · Entry level | Cadorago, Lombardia, Italy | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000164818166) |
 | **Avery Dennison** | Sales Early Career Program (ECP) Associate · Entry level | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000164387649) |
 | **Avery Dennison** | Sales Excellence Intern - Summer 2027 · Internship | Mentor, OH, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000156046639) |

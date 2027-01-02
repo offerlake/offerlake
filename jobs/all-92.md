@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-91.md)   ·   92 / 109   ·   [Next](all-93.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **iMotorbike** | AI Automation Intern · Internship | Shah Alam, Selangor, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498723005) |
+| **Nokia** | Technical Support &amp; Tools Engineering Intern (Fixed Networks) · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498714721) |
 | **Prudential BSN Takaful Berhad** | PBTB \| Intern IT Security · Internship | Kuala Lumpur, Federal Territory Of Kuala Lumpur, Malaysia | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498703909) |
 | **Johnson Electric** | Intern - Data Engineer · Internship | Hong Kong, Hong Kong | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498338888) |
 | **Goldman Sachs** | Global Banking &amp; Markets, Securities Lending Software Engineer, Analyst/ Associate, Hong Kong · Entry level | Hong Kong | 2026-12-10 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499649406) |
@@ -79,7 +81,5 @@
 | **L-Acoustics** | Software Development Engineer, Trainee · Entry level | Marcoussis, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500431387) |
 | **OVHcloud** | STAGE - Détection et filtrage des menaces côté client : WAF, analyse de logs et IA H/F/N · Internship | Paris, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499385373) |
 | **CA Immobilier** | Stage de fin d'études - Analyste Cybersécurité / SSI H/F · PFE | Montrouge, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499033141) |
-| **PERISCOPE \| Agence Digitale Responsable** | Stage Sécurité Informatique · Internship | Cournon-D’Auvergne, Auvergne-Rhône-Alpes, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497955763) |
-| **Technip Energies** | Internship - Cybersecurity - Vulnerability Management - F/M · Internship | Paris, Île-De-France, France | 2026-12-09 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499609018) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-91.md)   ·   92 / 109   ·   [Next](all-93.md)

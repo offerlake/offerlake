@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-7.md)   ·   8 / 41   ·   [Next](entry-level-9.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **go-e** | Junior Sales Assistant - Nordics (m/f/d) · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499166203) |
+| **Scaffcalc** | Junior Customer Success / Customer Activation Representative · Entry level | Gothenburg, Västra Götaland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507007906) |
+| **Trelleborg Sealing Solutions** | AI Enablement Analyst (Early Career) · Entry level | Trelleborg, Skåne County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497549498) |
+| **ILPRA** | Product Manager Junior · Entry level | Vigevano, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504298656) |
+| **leManoosh** | Junior Designer Accessories Alpine (M/F/X) · Entry level | Giavera Del Montello, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506816161) |
+| **Soluzioni Differenti** | PROGETTISTA MECCANICO JUNIOR · Entry level | Imola, Emilia-Romagna, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061307) |
 | **DRD Recruiting** | PROGETTISTA MECCANICO JUNIOR-16456.02.GS · Entry level | Zevio, Veneto, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489440332) |
 | **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505842726) |
 | **Bending Spoons** | Graduate sales &amp; account manager · Entry level | Milan, Lombardy, Italy | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505853370) |
@@ -75,11 +81,5 @@
 | **KAYAK** | Associate Security Engineer · Entry level | Berlin, Berlin, Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474747200) |
 | **SICODA GmbH** | Informationssicherheit - Berater - Junior (m/w/d) · Entry level | Germany | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505002312) |
 | **TenneT** | Junior Data Engineer · Entry level | Arnhem, Gelderland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506695271) |
-| **DHB Bank** | Junior CRM Data Analyst · Entry level | Rotterdam, South Holland, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505565456) |
-| **Axians NL** | Trainee BI Consultant · Entry level | Eindhoven, North Brabant, Netherlands | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4335462709) |
-| **Anduril Industries** | 2027 Early Career Software Development in Test · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482126351) |
-| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461863220) |
-| **Susquehanna International Group** | Software Developer Graduate: September 2027 Dublin · Entry level | Dublin, County Dublin, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454665086) |
-| **Analog Devices** | FY27 Software Engineering Graduate Opportunities · Entry level | Cork, County Cork, Ireland | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461869241) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-7.md)   ·   8 / 41   ·   [Next](entry-level-9.md)

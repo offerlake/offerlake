@@ -2,7 +2,7 @@
 
 [← Browse listings](../README.md)
 
-Edition of 01 January 2027. We run scheduled searches each day. Some sources limit the number of results or temporarily stop responding.
+Edition of 02 January 2027. We run scheduled searches each day. Some sources limit the number of results or temporarily stop responding.
 
 ## Reading a listing
 
@@ -16,10 +16,10 @@ Edition of 01 January 2027. We run scheduled searches each day. Some sources lim
 
 | Primary source | Listings |
 |---|---:|
-| LinkedIn | 6,118 |
-| SmartRecruiters | 1,163 |
-| Greenhouse | 486 |
-| Arbeitnow | 134 |
+| LinkedIn | 6,120 |
+| SmartRecruiters | 1,162 |
+| Greenhouse | 469 |
+| Arbeitnow | 152 |
 | Lever | 125 |
 | Ashby | 57 |
 | Google Careers | 33 |
@@ -34,18 +34,18 @@ A partial run can still add roles. A completed check means the source responded,
 
 | Collection | Last result (UTC) | Coverage |
 |---|---|---|
-| business | 2027-01-01 | Failed |
-| careers-a | 2027-01-01 | Completed · 62 of 62 checks |
-| careers-b | 2027-01-01 | Completed · 62 of 62 checks |
-| careers-c | 2027-01-01 | Completed · 62 of 62 checks |
-| careers-d | 2027-01-01 | Completed · 63 of 63 checks |
-| data | 2027-01-01 | Partial |
-| industry | 2027-01-01 | Failed |
-| partners | 2027-01-01 | Completed · 2 of 2 checks |
-| product | 2027-01-01 | Failed |
+| business | 2027-01-02 | Failed |
+| careers-a | 2027-01-02 | Completed · 62 of 62 checks |
+| careers-b | 2027-01-02 | Completed · 62 of 62 checks |
+| careers-c | 2027-01-02 | Completed · 62 of 62 checks |
+| careers-d | 2027-01-02 | Completed · 63 of 63 checks |
+| data | 2027-01-02 | Partial · 2 of 155 checks |
+| industry | 2027-01-02 | Failed |
+| partners | 2027-01-02 | Completed · 2 of 2 checks |
+| product | 2027-01-02 | Failed |
 | refresh | 2027-01-01 | Partial · 1 of 2 checks |
-| software | 2027-01-01 | Partial |
-| tunisia | 2027-01-01 | Partial · 51 of 52 checks |
+| software | 2027-01-02 | Partial · 2 of 124 checks |
+| tunisia | 2027-01-02 | Partial · 50 of 52 checks |
 
 ## Corrections and safety
 

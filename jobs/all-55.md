@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-54.md)   ·   55 / 109   ·   [Next](all-56.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **TikTok** | Data Warehouse Engineer Intern (Data Platform, TikTok LIVE) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504901637) |
+| **TikTok** | Data Warehouse Engineer Intern (Data Platform, TikTok PGC) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504695882) |
 | **Jurong Port** | Intern, AI Engineer · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4294452285) |
 | **TikTok** | Data Engineer Graduate (Monetization Data) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504908366) |
 | **TikTok** | Data Warehouse Engineer Graduate (Data Platform, TikTok PGC) - 2027 Start · Entry level | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504904547) |
@@ -79,7 +81,5 @@
 | **La Banque Postale** | STAGE- Data Analyste - F/H · Internship | Toulouse, Occitanie, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505415678) |
 | **Electra** | Operations Tools &amp; Analytics Intern · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504601829) |
 | **Equancy \| Groupe EDG** | Stage Analytics Engineering (BI/Data) – Paris/IDF – Gratification 1100-1500€ \| 6 mois · Internship | Paris, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505445970) |
-| **EDF** | Stage - IA et optimisation du supportage des tuyauteries nucléaires par machine learning et calcul F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505629138) |
-| **Dassault Systèmes** | STAGE - Ingénieur.e Recherche – Deep learning et 3D (F/H) · Internship | Vélizy-Villacoublay, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464096105) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-54.md)   ·   55 / 109   ·   [Next](all-56.md)

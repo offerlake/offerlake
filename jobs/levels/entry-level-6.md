@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-5.md)   ·   6 / 41   ·   [Next](entry-level-7.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Nestlé** | Junior Supply Chain Modelling Specialist · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506661679) |
+| **NielsenIQ** | Junior Research Analyst · Entry level | Warsaw Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505557639) |
+| **Marsh** | Junior Investments Performance Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490770047) |
+| **BNP Paribas CIB** | Risk Quantitative Analyst Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473907472) |
+| **PrimeIT** | Junior Business Analyst · Entry level | Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505007999) |
+| **JTA: The Data Scientists** | Junior Analytics Engineer · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505586892) |
 | **InnoWave** | Junior SOC Analyst · Entry level | Lisbon, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505827134) |
 | **act digital** | Junior Data Loss Prevention Analyst · Entry level | Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505816102) |
 | **Väderstad AB** | Väderstad Junior Engineering Team · Entry level | Väderstad, Östergötland County, Sweden | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4486062713) |
@@ -75,11 +81,5 @@
 | **IQVIA** | Junior Medisch Afgevaardigde, Voedingsproducten - Oost-Vlaanderen &amp; Vlaams-Brabant · Entry level | Zaventem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505281924) |
 | **Pauwels Consulting** | Junior MBR Qualification Engineer - CAR-T Cell Therapy · Entry level | Ghent, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495837752) |
 | **TalentQuest BeNeLux** | Apotheker/Junior Life Sciences Consultant · Entry level | Limburg, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504783890) |
-| **Sherwin-Williams** | Junior SC Analyst · Entry level | Rzeszów, Podkarpackie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506671342) |
-| **Motorola Solutions** | Junior Returns Order Management Coordinator (mixed shift) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499274583) |
-| **Amazon** | Graduate Engineering Manager · Entry level | Sosnowiec, Śląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506854083) |
-| **Selvita** | Junior Computerized Systems Validation Specialist (m/f/d)/ Młodszy Specjalista ds. Walidacji Systemów Skomputeryzowanych (m/k/d) · Entry level | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507021649) |
-| **Sport Zone** | Buying Assistant Trainee · Entry level | Maia, Porto, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507032274) |
-| **BNP Paribas CIB** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisboa, Lisbon, Portugal | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507024790) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-5.md)   ·   6 / 41   ·   [Next](entry-level-7.md)

@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,017 listings   ·   Updated 01 January 2027
+1,018 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 14   ·   [Next](ai-machine-learning-8.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MSD** | Associate Specialist - AI Engineer, Agentic Products-FDE · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503724782) |
 | **MSD** | Associate Specialist, - AI Engineer Agentic Products-FDE · Entry level | Hyderabad, Telangana, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503741393) |
 | **PwC Acceleration Center India** | TOT- AI Build Associate · Entry level | Bengaluru East, Karnataka, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502032720) |
 | **NextWave Consulting** | Junior AI Engineer · Entry level | Pune Division, Maharashtra, India | 2026-12-18 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502434671) |
@@ -80,6 +81,5 @@
 | **Infineon Technologies** | Praktikum - AI Applications for Engineering Project Management (w/m/div) · Internship | Regensburg, Bavaria, Germany | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502656115) |
 | **Hi Tech-IT** | Junior AI engineer · Entry level | 'S-Hertogenbosch, North Brabant, Netherlands | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501481495) |
 | **Sherpa Tribe** | Junior AI Engineer (full Stack) · Entry level | Málaga, Andalusia, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502698826) |
-| **Grupo TECDATA Engineering** | AI Engineer Junior · Entry level | Madrid, Community Of Madrid, Spain | 2026-12-16 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4501448769) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-6.md)   ·   7 / 14   ·   [Next](ai-machine-learning-8.md)

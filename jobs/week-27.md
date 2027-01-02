@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-26.md)   ·   27 / 50   ·   [Next](week-28.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-26.md)   ·   27 / 48   ·   [Next](week-28.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Leipzig, SN, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164969996) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Chemnitz, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164967209) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164966309) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164961374) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bochum, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164960310) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Darmstadt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959909) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959009) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164808139) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Osnabrück, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164780684) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Lübeck, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164761546) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Schwerin, MV, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757934) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Cottbus, BB, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164757970) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164753324) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Jena, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164751927) |
+| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Gütersloh, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164743947) |
+| **SIXT** | Management Trainee - Scotland · Graduate program | Edinburgh, Scotland, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522380) |
+| **SIXT** | Management Trainee - North West · Graduate program | Manchester, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164523329) |
+| **SIXT** | Management Trainee - East London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522795) |
+| **SIXT** | Management Trainee - London · Graduate program | London, England, United Kingdom | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164522599) |
+| **SIXT** | Trainee Finance Operations (m/w/d) · Entry level | Rostock, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164511712) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Essen, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164487119) |
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Frankfurt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164348459) |
 | **SIXT** | Management Trainee Filiale (m/w/d) Region Nord · Graduate program | Hanover, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164325850) |
@@ -61,25 +81,5 @@
 | **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813459) |
 | **Western Digital** | Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree) · Internship | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166813359) |
 | **Western Digital** | Research Intern, Hardware Development Engineering (Studying Master's Degree) · Internship | Phra Nakhon Si Ayutthaya, BangPa-in, Thailand | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000166809988) |
-| **Western Digital** | Summer 2027 Intern - Global Supply Chain &amp; Procurement · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165141479) |
-| **Western Digital** | Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR) · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
-| **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer · Internship | Fremont, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
-| **Western Digital** | Internship - Test Equipment Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000164960570) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620259) |
-| **Western Digital** | Intern - Data Analytics · Internship | Biñan City, LAGUNA, Philippines | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000162620199) |
-| **Western Digital** | Internship - Software Development (Embedded) · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161997959) |
-| **Western Digital** | Junior IT Developer · Entry level | Bayan Lepas, Penang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000161258190) |
-| **Western Digital** | Summer 2027 Intern - Hardware Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
-| **Western Digital** | Summer 2027 Intern - Software Engineering · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
-| **Western Digital** | Winter 2027 Intern/Co-op Development Engineer · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
-| **Western Digital** | Summer/Fall 2027 Co-Op: Channel Integration · Internship | Rochester, MN, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) |
-| **Western Digital** | Summer 2027 Intern - Sales &amp; Marketing · Internship | Irvine, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148618930) |
-| **Western Digital** | Summer 2027 Intern - Financial Analyst - Undergraduate &amp; MBA · Internship | San Jose, CA, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000148348049) |
-| **Western Digital** | Intern - Process Engineer · Internship | Pasir Gudang, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000145431699) |
-| **Western Digital** | Intern - Manufacturing Engineer · Internship | Kuching, Sarawak, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141402859) |
-| **Western Digital** | Intern Firmware Engineering · Internship | Petaling Jaya, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000141227773) |
-| **Western Digital** | Werkstudent (m/w/d) im Bereich Wafermessplätze · Internship | Ulm, BW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/WesternDigital/744000120610097) |
-| **Ciandt** | \[Job 32917\] - Advogado de Contratos Júnior · Entry level | Campinas, SP | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/f22899d7-ad9a-40a1-b62e-dbbbc4412de7) |
-| **Ciandt** | \[Job 32948\] Analista Administrativo de Facilities Júnior · Entry level | Belo Horizonte, MG | 2026-12-28 | [Employer ↗](https://jobs.lever.co/ciandt/7b20ecd1-acf0-4c67-9cc0-362bc3ee54bf) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-26.md)   ·   27 / 50   ·   [Next](week-28.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-26.md)   ·   27 / 48   ·   [Next](week-28.md)

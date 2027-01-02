@@ -1,6 +1,6 @@
 # Software Engineering
 
-1,852 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   [Previous](software-engineering-3.md)   ·   4 / 25   ·   [Next](software-engineering-5.md)
 

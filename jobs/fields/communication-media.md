@@ -1,11 +1,12 @@
 # Communication & Media
 
-48 listings   ·   Updated 01 January 2027
+48 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Communication+%26+Media)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **MACHacademy** | Werkstudentin oder Werkstudent Social Media und Content · Working student | Osnabrück | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908) |
 | **Rausgegangen GmbH** | Werkstudent:in Content Creation Rausgegangen Events (M/W/D) · Working student | Köln | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/werkstudentin-content-creation-rausgegangen-events-koln-187757) |
 | **Binance** | Events &amp; Community Intern(Brazil) · Internship | Brazil | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172674-events-community-intern-brazil) |
 | **Veolia** | Communications Intern · Internship | Cary, NC, United States | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/Veolia/744000169432019) |
@@ -39,7 +40,6 @@
 | **Airbnb** | Communications Intern, France · Internship | Paris, France | 2026-12-28 | [Employer ↗](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
 | **Bosch Group** | Working Student - Design &amp; Communication · Internship | Timișoara, TM, Romania | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000168697379) |
 | **SQLI** | Stage Communication &amp; change project manager · Internship | Levallois-Perret, IDF, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SQLI1/744000158101539) |
-| **Robinhood** | Internal Communications Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | **CERN** | Junior Editorial Officer (OSI-SIS-OS-2026-276-GRAE) · Entry level | Geneva, GENEVA, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000167601399) |
 | **CERN** | Short Term Internship 2027 - Communication &amp; Stakeholder Engagement · Internship | Geneva, GE, Switzerland | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/CERN/744000159636610) |
 | **Red Bull** | Praktikum Kommunikation Red Bull Österreich · Internship | Fuschl, Salzburg, Austria | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/RedBull/744000168209430) |

@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-3.md)   ·   4 / 63   ·   [Next](internship-5.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-3.md)   ·   4 / 62   ·   [Next](internship-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **FTI Consulting** | Praktikant (m/w/d), Audit &amp; Forensic Accounting Services · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473984911) |
+| **Flick Gocke Schaumburg** | Praktikant (m/w/d) Wirtschaftsprüfung · Internship | Bonn, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506676327) |
+| **TRUMPF** | Praktikum Finance Operations (SS27) · Internship | Ditzingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473979853) |
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Automotive · Internship | Stuttgart, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378348400) |
+| **Porsche Consulting** | Praktikant (all genders) in der Managementberatung - Life Sciences · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378343427) |
+| **Deutsche Telekom Services Europe SE** | Praktikum Telekom Strategy Consulting · Internship | Cologne Bonn Region, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506809838) |
+| **AlixPartners** | Praktikum im Consulting - Risk Advisory (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463443315) |
+| **Senacor Technologies** | Praktikum im Business Consulting Financial Services (m/w/d) · Internship | Greater Nuremberg Metropolitan Area, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4454196361) |
+| **Knorr-Bremse AG** | Praktikant Restructuring &amp; Transformation (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473200387) |
+| **EY-Parthenon** | EY-Parthenon Praktikant Economics &amp; Politics (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378282244) |
+| **EY-Parthenon** | EY-Parthenon Praktikant Sports Industry Group - Strategy and Execution (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378401139) |
 | **Siemens** | Strategy Consulting Intern (f/m/d) - Start dates: March-June · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4429247906) |
 | **RÖDL** | Praktikum Consultant Energie- und Wärmewirtschaft (m/w/d) · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4249510641) |
 | **Deutsche Bank** | Deutsche Bank Internship (f/m/x) in Investment Bank – Central: Transformation, Global Process &amp; Resilience Management, Chief Operating Office for Global Markets (FIC) 2027 · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463480308) |
@@ -70,16 +81,5 @@
 | **Julius Baer** | IT Working Student – Junior Machine Learning Engineer (6-months internship) 60 - 100% (f/m/d) · Internship | Zurich, Zurich, Switzerland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506834466) |
 | **Endress+Hauser Group** | HR stage · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369431425) |
 | **Capgemini Engineering** | Recruiter - Internship 2027 · Internship | Diegem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490539153) |
-| **Capgemini** | Intern Recruitment &amp; Talent Acquisition - February 2027 · Internship | Diegem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498528178) |
-| **Keen** | Training Coordinator Intern · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505271444) |
-| **Deloitte** | Internships Academic Year 2026-2027 · Internship | Zaventem, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481097889) |
-| **Equans BeLux** | Stage '26-'27 - Master - AI Recruitment Innovation Officer · Internship | Grimbergen, Flemish Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481150769) |
-| **Luminus** | Internship · Internship | Brussels, Brussels Region, Belgium | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498178703) |
-| **MKS Inc.** | General Ledger Intern (6 months) · Internship | Poznan Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504789585) |
-| **Primient** | Summer Internship at Primient 2027, Lodz · Internship | Łódź, Łódzkie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479436112) |
-| **ABB** | Tax &amp; Financial Reporting Intern · Internship | Cracow, Małopolskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498554539) |
-| **ABB** | Tax &amp; Financial Reporting Intern · Internship | Cracow Metropolitan Area, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498554565) |
-| **Schaeffler** | Travel &amp; Expenses Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498511508) |
-| **Schaeffler** | Indirect Tax Intern (All Genders) · Internship | Wrocław, Dolnośląskie, Poland | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498515385) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-3.md)   ·   4 / 63   ·   [Next](internship-5.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-3.md)   ·   4 / 62   ·   [Next](internship-5.md)

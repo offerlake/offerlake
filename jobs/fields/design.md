@@ -1,6 +1,6 @@
 # Design
 
-50 listings   ·   Updated 01 January 2027
+49 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Design)   ·   1 / 1
 
@@ -38,7 +38,6 @@
 | **Databricks** | Product Design Intern (2027 Start) · Internship | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) |
 | **Databricks** | Product Design New Grad (2027 Start) · Entry level | San Francisco, California; Seattle, Washington | 2026-12-28 | [Employer ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002) |
 | **Deliveroo** | Graduate Product Designer 2027 (London) · Entry level | London, United Kingdom - Deliveroo | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8331619) |
-| **Robinhood** | Product Design Intern (Summer 2027) · Internship | New York, NY | 2026-12-28 | [Employer ↗](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
 | **Ubisoft** | UI Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000167239737) |
 | **Ubisoft** | Game Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB) · Internship | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000166453320) |
 | **Ubisoft** | Stage - 6 mois - Level Designer (F/H/NB) \[AAA Project\] - Janvier 2027 · Internship | Annecy, Auvergne-Rhône-Alpes, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Ubisoft2/744000163855239) |

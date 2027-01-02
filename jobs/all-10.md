@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-9.md)   ·   10 / 109   ·   [Next](all-11.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **HESTIM** | Offre de Stage PFE – Génie Civil- · PFE | Casablanca Metropolitan Area, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506386588) |
+| **Scalian** | PFE Internship - Quality Management · PFE | Casablanca, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506349894) |
+| **Deloitte** | Billing Junior Analyst F/H · Entry level | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489509066) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Alexandria, Alexandria, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498590424) |
+| **dubizzle Egypt** | Junior Talent Acquisition Specialist · Entry level | Cairo, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473799103) |
+| **eyouth** | Junior Treasury Specialist · Entry level | El Maadi El Gadida, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507010865) |
+| **Guardian Industries** | GIU Semester Internship 2027 · Internship | 10Th Of Ramadan, Sharkia, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505800115) |
+| **Mercedes-Benz Egypt** | Trainer Intern (1 Year) · Internship | 6Th Of October, Al Jizah, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504729728) |
+| **IBM** | Package Consultant-SAP HANA SCM SD Internship · Internship | Giza, Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504731563) |
+| **Raya Holding for Financial Investments** | HR Graduate Intern · Internship | Cairo, Egypt | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505015241) |
+| **ReWorks Solutions** | Junior Recruiter · Entry level | South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504987352) |
+| **Canonical** | Graduate Recruitment Analyst · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498578693) |
+| **Smollan** | HR Graduate - 2027 · Entry level | Gauteng, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474350730) |
+| **Network International** | Delivery and Portfolio Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697545) |
+| **BDO South Africa** | 2027 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840748408) |
+| **BDO South Africa** | 2029 SAICA Trainee Accountant - Audit - Port Elizabeth · Entry level | Port Elizabeth, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/3840904411) |
+| **Authority for Info-communications Technology Industry of Brunei Darussalam (AITI)** | Apprentice, Internal Audit Unit (1 Post) · Apprenticeship | Durban, Kwazulu-Natal, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506686276) |
+| **TMF Group** | Junior Fund Accountant · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498710331) |
+| **TMF Group** | Junior Accounting Officer · Entry level | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506691340) |
+| **Genesys** | (Junior) Solution Consultant · Entry level | Hamburg, Eastern Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505563699) |
 | **Network International** | Application Support Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506621026) |
 | **Jaza** | Talent Acquisition Intern (Ikeja, Lagos) · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506849064) |
 | **Choice Talents LTD** | NYSC Intern · Internship | Lagos, Lagos State, Nigeria | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507005942) |
@@ -61,25 +81,5 @@
 | **PwC Singapore** | Deals - Corporate Finance Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497789842) |
 | **Bloomsbury Capital Investment Pte. Ltd.** | Financial &amp; Investment Analyst Internship (Property) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505555715) |
 | **Deutsche Bank** | Investment Banking intern - YTP program · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473933311) |
-| **OCBC** | Internship: Global Markets, Asset Liability Management, Central Liability Unit \[Jul to Dec 2026\] · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4388380348) |
-| **Simular** | Finance Operations Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444154110) |
-| **Anradus Pte Ltd** | Junior Accounts Executive #10476 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506883860) |
-| **KPMG Singapore** | Audit - Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456732207) |
-| **KPMG Singapore** | Consulting, Accounting Advisory Services (AAS) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456369083) |
-| **Xftech** | Junior Finance &amp; Tax Specialist · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506683036) |
-| **KPMG Singapore** | Consulting, Cyber Strategy &amp; Governance \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362198) |
-| **KPMG Singapore** | Advisory - Consulting, ESG \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456372068) |
-| **UOB** | Private Banking Intern (Mar - Sep 2027) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505574585) |
-| **Deutsche Bank** | KYC Solutions &amp; Change Intern - YTP program · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473916812) |
-| **OCBC** | Internship: Global Markets, Market Connectivity/Global Markets Equities \[Jan 2027 to Jun 2027\] · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4471595624) |
-| **AZQORE SA** | Client Service Intern · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489523966) |
-| **UOB** | SG Bancassurance Product Intern (Aug - Dec 2027) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505571717) |
-| **PwC Singapore** | Deals - Strategic Capital Solutions Off-Cycle Internship (Jul - Dec 27) · Internship | Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497791867) |
-| **Noah Holdings** | Operations Intern (Multi-Product Operations) · Internship | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496255615) |
-| **Hanwha Ocean EPU** | Junior Legal Counsel \[SGP\] · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482437431) |
-| **KPMG Singapore** | Advisory - Consulting, Forensic (Non-Tech) \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456362193) |
-| **Syntegon** | Internship - Human Resources · Internship | Shibuya-Ku, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497395423) |
-| **Crédit Agricole CIB** | Intern at Human Resources · Internship | Minato, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495143974) |
-| **BAT** | Impact Internship · Internship | Tokyo, Tokyo, Japan | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497502844) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-9.md)   ·   10 / 109   ·   [Next](all-11.md)

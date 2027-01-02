@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-48.md)   ·   49 / 109   ·   [Next](all-50.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **ifm** | Praktikant, Bachelorand oder Masterand in der technischen Entwicklung (m/w/d) · Internship | Tettnang, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4355003081) |
+| **TRUMPF** | Praktikum oder Abschlussarbeit KI &amp; Datenfusion in der Laserapplikationsentwicklung (SS27) · PFE | Ditzingen, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473971975) |
 | **Liebherr Group** | Praktikum im Bereich Digital Analytics &amp; Business Intelligence · Internship | Ulm, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489272811) |
 | **Würth Deutschland** | Praktikum Forschung &amp; Entwicklung - Produktentwicklung Befestigungstechnik (m/w/d) · Internship | Künzelsau, Baden-Württemberg, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4479395072) |
 | **Kiteback** | Junior Data Scientist · Entry level | Münster, North Rhine-Westphalia, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505275818) |
@@ -79,7 +81,5 @@
 | **ByteDance** | Site Reliability Engineer System Graduate (System Service Global (Infrastructure Engineering)) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474563019) |
 | **ByteDance** | Backend Software Engineer Graduate (Foundational Technology) - 2027 Start · Entry level | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473973955) |
 | **ByteDance** | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start · Internship | Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474544792) |
-| **Marina Bay Sands** | Intern, Cyber Security · Internship | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482458497) |
-| **KPMG Singapore** | Consulting, Cyber Response \| Graduate Associate 2027 · Entry level | Singapore, Singapore | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456368120) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-48.md)   ·   49 / 109   ·   [Next](all-50.md)

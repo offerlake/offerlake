@@ -1,11 +1,13 @@
 # Mechanical & Electrical
 
-222 listings   ·   Updated 01 January 2027
+224 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Mechanical+%26+Electrical)   ·   [Previous](mechanical-electrical-2.md)   ·   3 / 3
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Enpal** | Praktikum KI-Lösungen &amp; Automatisierung im Energiemarkt (m/w/d) · Internship | Berlin, Berlin, Germany | 2026-12-26 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490337518) |
+| **Thales** | STAGE - développement pentest pour systèmes embarqués (H/F) · Internship | La Ferté-St.-Aubin, Centre-Val De Loire, France | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481748861) |
 | **EDF** | Stage - IA et optimisation mécanique des supports points fixes nucléaires par Machine Learning F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505616943) |
 | **Framatome** | Stage - IA et optimisation mécanique des supports points fixes nucléaires par Machine Learning F/H · Internship | Montrouge, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504483776) |
 | **Schwarz Corporate Solutions** | Praktikant Engineering - Agentic AI &amp; Robotics (m/w/d) · Internship | Heilbronn, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505414315) |

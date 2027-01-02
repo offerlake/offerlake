@@ -1,11 +1,13 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-62.md)   ·   63 / 109   ·   [Next](all-64.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Stellantis** | AD Reprocessing DevOps Engineer – Junior H/F · Entry level | Casablanca, Casablanca-Settat, Morocco | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4328851017) |
+| **MedTourEasy Dubai** | Data Analytics Trainee · Entry level | United Arab Emirates | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503657080) |
 | **Jumeirah** | Intern - Information Technology - Jumeirah Mina Al Salam · Internship | Dubai, United Arab Emirates | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502874625) |
 | **Spartis** | Full Stack Engineer Intern · Internship | Pune Division, Maharashtra, India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502863115) |
 | **PearlThoughts** | 🚀 Fullstack Developer Internship \| PearlThoughts \| Remote · Internship | India | 2026-12-21 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502875886) |
@@ -79,7 +81,5 @@
 | **SharkNinja** | AI/Sharks Applied AI &amp; Analytics (Early Careers) · Entry level | London, England, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504333946) |
 | **targetjobs UK** | Summer 2027 AI Engineering Internship · Internship | London Area, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503387773) |
 | **LSA : London Success Academy** | AI &amp; Machine Learning Work Placement (Remote) · Internship | United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504374244) |
-| **Archer** | AI and Automation Solutions Associate (AI Controls Enablement) · Entry level | London, England, United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4481684586) |
-| **Staffline Solutions** | Cyber Security Intern · Internship | United Kingdom | 2026-12-20 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4502590921) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-62.md)   ·   63 / 109   ·   [Next](all-64.md)

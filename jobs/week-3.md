@@ -1,11 +1,31 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-2.md)   ·   3 / 50   ·   [Next](week-4.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-2.md)   ·   3 / 48   ·   [Next](week-4.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Teampicnic** | (Junior) Talent Acquisition Specialist (m/w/d) · Entry level | Hamburg, Hamburg | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-hamburg-hamburg-453029) |
+| **Gusti Leder GmbH** | Werkstudent (m/w/d) - Human Resources · Working student | Rostock, Mecklenburg-Vorpommern, Deutschland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876) |
+| **bekumoo** | Junior Consultant &amp; Trainer After Sales Autohaus (m/w/d) · Entry level | Ibbenbüren | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bekumoo/junior-consultant-trainer-after-sales-autohaus-ibbenburen-107982) |
+| **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
+| **Flip GmbH** | Praktikum Strategy und M&amp;A (m/w/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128) |
+| **Flip GmbH** | Internship Strategy M&amp;A (m/f/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347) |
+| **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
+| **Dryft** | Founders Associate Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807) |
+| **Dryft** | Talent &amp; Growth Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875) |
+| **Acturis** | Graduate Technical Business Analyst, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-london-2026-419884) |
+| **Acturis** | Graduate Technical Business Analyst, Birmingham, 2026 · Entry level | Birmingham , England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-birmingham-2026-birmingham-494893) |
+| **Acturis** | Graduate Technical Business Analyst, Insurance Products, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661) |
+| **Acturis** | Graduate Technical Business Analyst, Application Development, London · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-application-development-london-426123) |
+| **Karl Lagerfeld** | Stage de Vente - Paris Saint Germain · Internship | Paris, Île-de-France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-paris-saint-germain-paris-ile-de-france-101428) |
+| **Karl Lagerfeld** | Stage de Vente - GL Carré Sénart · Internship | Carré Sénart, Lieusaint, Île-de-France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-gl-carre-senart-carre-senart-lieusaint-ile-de-france-402741) |
+| **Karl Lagerfeld** | Stage de Vente - Avignon Galeries Lafayette · Internship | Avignon, Provence-Alpes-Côte d'Azur | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-avignon-galeries-lafayette-avignon-provence-alpes-cote-dazur-228076) |
+| **Pigment** | Business Development/Sales &amp; Growth Marketing North America (6-month Internship) · Internship | Paris | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/pigment/business-development-sales-growth-marketing-north-america-6-month-internship-paris-453373) |
+| **JACQUEMUS** | STAGE - ASSISTANT(E) VIP (H/F) - JANVIER 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-vip-h-f-janvier-2027-paris-hq-ile-de-france-315683) |
+| **JACQUEMUS** | Stage - Assistant(E) Coordination Studio (H/F) - Janvier 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-coordination-studio-h-f-janvier-2027-paris-hq-ile-de-france-287286) |
+| **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
 | **Teampicnic** | Graduate Product Manager - Supply Chain · Entry level | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806) |
 | **The Trainee Company** | Junior Financieel Adviseur - Publieke Sector · Entry level | Oldenzaal, Overijssel, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778) |
 | **The Trainee Company** | Junior Data Engineer · Entry level | Drachten, Friesland, Nederland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131) |
@@ -61,25 +81,5 @@
 | **QUANTEAM - Portugal (RAINBOW PARTNERS Group)** | Talent Acquisition - Internship IEFP · Internship | Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504706616) |
 | **Boston Consulting Group (BCG)** | HR Shared Services Intern - Spanish Speaker · Internship | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490606273) |
 | **BNP Paribas** | Recruitment and Talent Sourcing Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694559) |
-| **Laboratórios Atral, S.A.** | Estágio Curricular Recursos Humanos - Comunicação Interna e Cultura Organizacional M/F · Internship | Vila Franca De Xira, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504299884) |
-| **Marriott International** | HR Trainee - Estágio Curricular · Internship | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506253960) |
-| **BNP Paribas CIB** | Finance Capital Markets Products Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507069513) |
-| **Ytech** | Junior - Técnico/a de Tesouraria · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083230) |
-| **Oliveira, Reis &amp; Associados, SROC, Lda.** | Auditor Júnior - Lisboa · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507025768) |
-| **BNP Paribas CIB** | COO - BM US Global Markets Trainee Academy · Entry level | Porto, Porto, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507067539) |
-| **BNP Paribas** | TR2S GMAT Global Markets Trainee Academy · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507055711) |
-| **DNB** | Full-time Internship within LCI at DNB (Aug-Dec 2027) · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499406386) |
-| **Praktikertjänst AB** | Verksamhetsutvecklare/rådgivare till Praktikertjänst. · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506619522) |
-| **Incluso** | Junior Product Safety &amp; Compliance Specialist · Entry level | Jönköping, Jönköping County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506697073) |
-| **SEB** | SEB Tech Trainee Programme 2027-28: Full Stack Developer – Financial Crime Prevention \| SEB, Stockholm · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491292779) |
-| **Snellman** | Thesis Trainee till Public M&amp;A · PFE | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506805021) |
-| **Bird &amp; Bird** | Junior Trainee · Entry level | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4499403131) |
-| **Sharp Recruitment &amp; Consultants AB** | Paralegal / Junior jurist med inriktning mot kommersiella avtal · Entry level | Solna, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495156933) |
-| **Handelsbanken** | Spontanansökan för examensarbete, praktik &amp; internship hos Handelsbanken · Internship | Malmo, Skåne County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4464222133) |
-| **All consulting srl** | Addetto/a Risorse Umane junior per retail · Entry level | Misterbianco, Sicily, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506224714) |
-| **Pirola Pennuto Zei &amp; Associati** | HR Consultancy &amp; Payroll - Trainee - Roma · Entry level | Rome, Latium, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4446799326) |
-| **Campari Group** | Group FP&amp;A Reporting Intern · Internship | Sesto San Giovanni, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507011481) |
-| **Fiditalia** | STAGE AREA CREDITI - Corporate Credit Analyst Interno - sede di lavoro Milano · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4483125959) |
-| **Bosch Italia** | Junior Controller Internship · Internship | Milan, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507351626) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-2.md)   ·   3 / 50   ·   [Next](week-4.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-2.md)   ·   3 / 48   ·   [Next](week-4.md)

@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 14   ·   [Next](germany-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **comstruct ICT** | Product Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/product-engineer-intern-munich-179648) |
+| **comstruct ICT** | Entrepreneur in Residence Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/entrepreneur-in-residence-intern-munich-131053) |
+| **NETSHAKE** | (Junior) E-Commerce Manager (w/m/d) · Entry level | Berlin | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netshake/junior-e-commerce-manager-berlin-400343) |
+| **The Exploration Company** | ECLSS V&amp;V Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/the-exploration-company/eclss-vv-engineer-intern-munich-467750) |
+| **adjoe** | Working Student - Data Science (f/m/d) · Working student | Hamburg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897) |
+| **Stealthrocketrystartup** | Mechanical engineering / Composite Structures internship (m/f/d) · Internship | Germany | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891) |
 | **FINN** | Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d) · Working student | Munich | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053) |
 | **Netlight** | Working Student Business Development / Pre-Sales Support (m/f/d) · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010) |
 | **Netlight** | Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d) · Entry level | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537) |
@@ -75,11 +81,5 @@
 | **Baader Bank AG** | Junior Securities Operations Analyst – Corporate Actions (m/w/d) · Entry level | Frankfurt, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490360422) |
 | **Baader Bank AG** | Junior Mitarbeiter Regulatorisches Meldewesen (m/w/d) · Entry level | Unterschleißheim, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490357470) |
 | **Deutsche Bundesbank** | Traineeprogramm für Bachelorabsolventinnen und -absolventen (m/w/d) im Bereich Zahlungsverkehr und Abwicklungssysteme · Entry level | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504789649) |
-| **Deutsche Bank** | Deutsche Bank Internship (f/m/x) in Investment Bank – Central: Transformation, Global Process &amp; Resilience Management, Chief Operating Office for Global Markets (FIC) 2027 · Internship | Frankfurt Am Main, Hesse, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4463480308) |
-| **Stifel Europe** | Investment Banking - Analyst Intern January 2027 (Growth Fundraising and Secondaries) - Munich · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472834148) |
-| **Commerzbank AG** | Praktikant\*in im Bereich Unternehmerkunden Premium · Internship | Berlin, Berlin, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505008787) |
-| **UBS** | Business Management Internship –Global Family and Institutional Wealth · Internship | Munich, Bavaria, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498185852) |
-| **EY** | Praktikant Wirtschaftsprüfung im Bereich Banken - Assurance (Financial Services) (w/m/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4378290190) |
-| **Porsche Financial Services GmbH** | Praktikum Kreditabteilung · Internship | Bietigheim-Bissingen, Baden-Württemberg, Germany | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496136315) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 14   ·   [Next](germany-2.md)

@@ -1,15 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-21.md)   ·   22 / 63   ·   [Next](internship-23.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-21.md)   ·   22 / 62   ·   [Next](internship-23.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Sierra** | Software Engineer Intern, Agent (Summer 2027) · Internship | Singapore | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
-| **Sierra** | Software Engineer Intern, Agent (London 2027) · Internship | London | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2) |
-| **Vanta** | Account Executive, Early Stage - UK&amp;I · Internship | London, UK | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
 | **Vanta** | Account Executive, Early Stage - DACH · Internship | Dublin, Ireland | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2) |
 | **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
 | **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
@@ -46,7 +42,6 @@
 | **Waymo** | 2027 Summer Intern, MBA, Strategic Finance · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://careers.withwaymo.com/jobs?gh_jid=8197014) |
 | **Samsara** | Software Engineering Internship - London · Internship | London - UK2 | 2026-12-28 | [Employer ↗](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
 | **Avery Dennison** | Stage Qualité - Champ-sur-Drac - 3 mois (H/F) · Internship | CHAMP SUR DRAC, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000168757285) |
-| **Avery Dennison** | Aprendiz de Soporte Técnico · Internship | Medellín, Antioquia, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167943049) |
 | **Avery Dennison** | Internship: Financial Controlling · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167822689) |
 | **Avery Dennison** | Internship: Product Stewardship/Compliance · Internship | Oegstgeest, ZH, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167217289) |
 | **Avery Dennison** | Stage Qualité - 1 à 3 mois (H/F) · Internship | Champ-sur-Drac, France | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/AveryDennison/744000167098459) |
@@ -81,5 +76,10 @@
 | **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168804152) |
 | **KOSTAL Group** | Estagiário de Engenharia Mecânica · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000168805240) |
 | **KOSTAL Group** | Practicante de Ingenieria Industrial - Area de Compras · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167711319) |
+| **KOSTAL Group** | Abschlussarbeit mit vorgeschaltetem Praktikum im Bereich "Entwicklung smarter Konzepte für Montage- und Prüfanlagen" · PFE | Lüdenscheid, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167102599) |
+| **KOSTAL Group** | Practicante de Nuevos Proyectos Logisticos · Internship | Santiago de Querétaro, Qro., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000167033199) |
+| **KOSTAL Group** | Estagiário em Qualidade de Fornecedores · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165243564) |
+| **KOSTAL Group** | Estagiário de Logística · Internship | Cravinhos, SP, Brazil | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000165116259) |
+| **KOSTAL Group** | Finance Trainee (Accounts Receivable) · Internship | Budapest, Hungary | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/KOSTALGroup/744000164772155) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-21.md)   ·   22 / 63   ·   [Next](internship-23.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-21.md)   ·   22 / 62   ·   [Next](internship-23.md)

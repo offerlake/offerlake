@@ -1,11 +1,31 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all.md)   ·   2 / 109   ·   [Next](all-3.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Wavestone** | Cloud Connect : Architecture applicative, intégration et middleware : quels défis pour la modernisation du SI ? (Stage de fin d'études) · PFE | Paris, Île-De-France, France | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505064671) |
+| **Schaeffler** | Praktikum - Softwareentwicklung Automatisierte Mobilität (d/m/w) · Internship | Karlsruhe, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4456727502) |
+| **IBM** | Internship - Software Developer (f/m/x) · Internship | Ehningen, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473654506) |
+| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Internship, AWS EC2 · Internship | Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495559561) |
+| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Intern - Germany · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476502779) |
+| **acemate.ai** | Software Engineer (Intern / Working Student) · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505061655) |
+| **SIXT** | Praktikum als Applied AI Engineer (m/w/d) · Internship | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4438674690) |
+| **Avelios Medical** | Working Student DevOps Engineer (all genders) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491720221) |
+| **ADAC** | Werkstudent DevOps &amp; Software Engineering (w\|m\|d) · Working student | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490104240) |
+| **Amazon Web Services (AWS)** | 2027 Software Dev Engineer Intern - Germany · Internship | Munich, Bavaria, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4476507539) |
+| **Deutsche Börse Group** | Praktikum - Cash Market Services - AI &amp; Automation (f/m/d) · Internship | Frankfurt, Hesse, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492049097) |
+| **PwC Deutschland** | Praktikant / Werkstudent Cloud Transformation (w/m/d) · Internship | Frankfurt, Hesse, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494903242) |
+| **PwC Deutschland** | Praktikant / Werkstudent Cloud Transformation (w/m/d) · Internship | Berlin, Berlin, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494789726) |
+| **greenventory** | Werkstudent:in - Cloud &amp; DevOps Engineer (Azure) · Working student | Freiburg, Baden-Württemberg, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505750346) |
+| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Berlin Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487741151) |
+| **Computacenter** | Trainee IT Consulting w/m/d - Datacenter · Entry level | Greater Munich Metropolitan Area, Germany | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487735284) |
+| **Rabobank** | Junior DevOps Engineer - Early Career Program IT · Entry level | Utrecht, Utrecht, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507378965) |
+| **Deloitte** | (Junior) DevOps Engineer · Entry level | Breda, North Brabant, Netherlands | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505778705) |
+| **Paxon** | Junior Dotnet Developer · Entry level | Greater Madrid Metropolitan Area, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507801711) |
+| **HELPHONE** | Programador/a Júnior · Entry level | Pamplona, Chartered Community Of Navarre, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372083) |
 | **MOBA SPAIN** | Programador/a Junior · Entry level | Castellar Del Vallès, Catalonia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505735199) |
 | **JV CODE LAB** | Desarrollador/a Junior Calypso · Entry level | Andalusia, Spain | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505728791) |
 | **Bosch Group** | Werkstudent Assistenz der Teamleitung (w/m/div.) · Internship | Walldorf, Germany | 2027-01-01 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169531709) |
@@ -61,25 +81,5 @@
 | **Amazon** | 2027 Retail Vendor Manager Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482749080) |
 | **Zutari** | Junior Mechanical Engineer \| Bulk Water Conveyance &amp; Distribution · Entry level | Pretoria, Gauteng, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484011564) |
 | **SafiCare Integrated Solutions** | Administrative and HR Interns · Internship | Uyo, Akwa Ibom State, Nigeria | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507545706) |
-| **Teampicnic** | (Junior) Talent Acquisition Specialist (m/w/d) · Entry level | Hamburg, Hamburg | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-hamburg-hamburg-453029) |
-| **Gusti Leder GmbH** | Werkstudent (m/w/d) - Human Resources · Working student | Rostock, Mecklenburg-Vorpommern, Deutschland | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudent-human-resources-rostock-206876) |
-| **bekumoo** | Junior Consultant &amp; Trainer After Sales Autohaus (m/w/d) · Entry level | Ibbenbüren | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/bekumoo/junior-consultant-trainer-after-sales-autohaus-ibbenburen-107982) |
-| **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
-| **Flip GmbH** | Praktikum Strategy und M&amp;A (m/w/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128) |
-| **Flip GmbH** | Internship Strategy M&amp;A (m/f/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347) |
-| **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
-| **Dryft** | Founders Associate Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807) |
-| **Dryft** | Talent &amp; Growth Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875) |
-| **Acturis** | Graduate Technical Business Analyst, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-london-2026-419884) |
-| **Acturis** | Graduate Technical Business Analyst, Birmingham, 2026 · Entry level | Birmingham , England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-birmingham-2026-birmingham-494893) |
-| **Acturis** | Graduate Technical Business Analyst, Insurance Products, London, 2026 · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-insurance-products-london-2026-292661) |
-| **Acturis** | Graduate Technical Business Analyst, Application Development, London · Entry level | London, England, United Kingdom | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/acturis/graduate-technical-business-analyst-application-development-london-426123) |
-| **Karl Lagerfeld** | Stage de Vente - Paris Saint Germain · Internship | Paris, Île-de-France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-paris-saint-germain-paris-ile-de-france-101428) |
-| **Karl Lagerfeld** | Stage de Vente - GL Carré Sénart · Internship | Carré Sénart, Lieusaint, Île-de-France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-gl-carre-senart-carre-senart-lieusaint-ile-de-france-402741) |
-| **Karl Lagerfeld** | Stage de Vente - Avignon Galeries Lafayette · Internship | Avignon, Provence-Alpes-Côte d'Azur | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/karl-lagerfeld/stage-de-vente-avignon-galeries-lafayette-avignon-provence-alpes-cote-dazur-228076) |
-| **Pigment** | Business Development/Sales &amp; Growth Marketing North America (6-month Internship) · Internship | Paris | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/pigment/business-development-sales-growth-marketing-north-america-6-month-internship-paris-453373) |
-| **JACQUEMUS** | STAGE - ASSISTANT(E) VIP (H/F) - JANVIER 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-vip-h-f-janvier-2027-paris-hq-ile-de-france-315683) |
-| **JACQUEMUS** | Stage - Assistant(E) Coordination Studio (H/F) - Janvier 2027 · Internship | Paris HQ, Île de France | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/jacquemus/stage-assistante-coordination-studio-h-f-janvier-2027-paris-hq-ile-de-france-287286) |
-| **Teampicnic** | Working Student Content Creator · Working student | Amsterdam | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-content-creator-amsterdam-466631) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all.md)   ·   2 / 109   ·   [Next](all-3.md)

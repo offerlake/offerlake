@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-19.md)   ·   20 / 41   ·   [Next](entry-level-21.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SCC France** | Junior Agentic AI Engineer (H/F) · Entry level | Nanterre, Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503503742) |
+| **Eurofeu** | Data Scientist Junior - H/F · Entry level | Chartres, Centre-Val De Loire, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504475864) |
+| **Extia** | Consultant ingénieur DevOps / Ingénieur système et déploiement Junior (H/F) · Entry level | Nantes, Pays De La Loire, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4382204259) |
+| **INFOGENE** | Ingénieur DevOps / Cloud junior (H/F) · Entry level | Île-De-France, France | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503807192) |
+| **Reply** | Junior Software Developer – Java, Cloud &amp; Enterprise Solutions (m/w/d) · Entry level | Munich, Bavaria, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503199730) |
+| **Eurofins** | Junior Software Developer (with German and English) · Entry level | Dresden, SN, Germany | 2026-12-23 | [Employer ↗](https://jobs.smartrecruiters.com/Eurofins/744000168744309) |
 | **STACKIT** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505412633) |
 | **Schwarz Digits** | Junior Fullstack Softwareentwickler Go &amp; Angular - Cloud Solutions (m/w/d) · Entry level | Bad Friedrichshall, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504648065) |
 | **Tipico** | (Junior) Full Stack Developer (m/f/x) · Entry level | Karlsruhe, Baden-Württemberg, Germany | 2026-12-23 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505913271) |
@@ -75,11 +81,5 @@
 | **Nominal** | Graduate Software Engineer/Mission Dev Engineer - London · Entry level | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487123482) |
 | **Quant Capital** | Junior Java Engineer · Entry level | London Area, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4453875460) |
 | **Archer** | Graduate Software Engineer · Entry level | Gloucester, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504432252) |
-| **Zurich Insurance** | Associate Software Engineer · Entry level | Bristol, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504050116) |
-| **ClearScore** | Backend Engineer (Junior-Mid Level) · Entry level | London, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505183659) |
-| **Hyra** | Junior AI Engineer · Entry level | United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505178022) |
-| **iPartner Consulting** | Entry Level Data Engineer · Entry level | United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504430611) |
-| **National Grid** | Graduate System &amp; Cyber, Interconnectors, Kent · Entry level | Sellindge, England, United Kingdom | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4487154540) |
-| **Dashdoc** | Junior Software Engineer - Shippers Team - Paris · Entry level | Paris, Île-De-France, France | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504072001) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   [Previous](entry-level-19.md)   ·   20 / 41   ·   [Next](entry-level-21.md)

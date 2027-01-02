@@ -1,11 +1,12 @@
 # Software Engineering
 
-1,852 listings   ·   Updated 01 January 2027
+1,852 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   1 / 25   ·   [Next](software-engineering-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **HEMERIA** | Stage: Développeur Logiciel (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpeur-logiciel-f-h-16000-angouleme-73767) |
 | **HKSTP - Hong Kong Science and Technology Parks Corporation** | HKSTP Summer Internship Programme 2027 · Internship | Hong Kong | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495261522) |
 | **Voodoo** | Game Developer - Junior profile (0-2 years experience) · Entry level | Paris | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066) |
 | **Doctolib** | Software Engineering Intern - Fullstack (x/f/m) - Paris · Internship | Paris | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/doctolib/software-engineering-intern-fullstack-paris-levallois-perret-421587) |
@@ -80,6 +81,5 @@
 | **Criteo** | Software Engineer Intern - Front-End or Fullstack · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4390813722) |
 | **Dassault Systèmes** | STAGE – Développeur Full Stack – Refonte d’une plateforme de services clients (F/H) · Internship | Plouzané, Brittany, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465872923) |
 | **Atos** | Développeur PHP full stack - Stage - F/H · Internship | Metz, Grand Est, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473141707) |
-| **Stellantis** | Stage : Programmeur des gammes de téléchargement, télécodage et test des futurs véhicules en projet · Internship | Poissy, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472615577) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Software+Engineering)   ·   1 / 25   ·   [Next](software-engineering-2.md)

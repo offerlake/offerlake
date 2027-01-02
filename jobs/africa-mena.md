@@ -1,11 +1,13 @@
 # Africa & Middle East
 
-506 listings   ·   Updated 01 January 2027
+508 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 7   ·   [Next](africa-mena-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deloitte** | Stage PFE - Étude approfondie sur les dispositifs de sortie progressive de la pauvreté · PFE | Tunis, Tunis, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506771975) |
+| **Dash Sports** | Marketing Intern – Sports Content &amp; Digital Communication,sfax · Internship | Sfax, Sfax, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505741857) |
 | **NGBS** | Stagiaire Assistant Administratif et Financier (H/F) · Internship | Fez, Fès-Meknès, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507386906) |
 | **SGS** | Finance Intern – Tax · Internship | Dubai, Dubai, United Arab Emirates | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169505263) |
 | **Btechnologie** | Offre de stage PFE – Data Engineer / Product Owner (F/H) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507093214) |
@@ -79,7 +81,5 @@
 | **Deloitte** | Stage PFE chargé(e) de formation · PFE | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489004792) |
 | **Inetum** | Stagiaire Support Administratif RH &amp; ADV (H/F) · Internship | Mechouar, Casablanca-Settat, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4492056415) |
 | **Sofrecom Maroc** | Campagne de Stage PFE 2027 · PFE | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506359362) |
-| **BIOCODEX** | Stagiaire des Affaires Réglementaires · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4465819345) |
-| **Games Station Commercial Brokers** | Localization &amp; Community Operations Intern · Internship | Morocco | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505064377) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 7   ·   [Next](africa-mena-2.md)

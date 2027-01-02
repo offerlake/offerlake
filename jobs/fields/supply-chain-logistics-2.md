@@ -1,11 +1,12 @@
 # Supply Chain & Logistics
 
-93 listings   ·   Updated 01 January 2027
+94 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Supply+Chain+%26+Logistics)   ·   [Previous](supply-chain-logistics.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) |
 | **Google** | Logistics Operations Specialist · Entry level | Fort Wayne, IN, USA | 2026-12-28 | [Employer ↗](https://www.google.com/about/careers/applications/jobs/results/93613099990295238-logistics-operations-specialist) |
 | **TikTok** | Data Warehouse Engineer Intern (Data Platform, TikTok LIVE) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504901637) |
 | **TikTok** | Data Warehouse Engineer Intern (Data Platform, TikTok PGC) - 2027 Start · Internship | Singapore, Singapore | 2026-12-24 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504695882) |

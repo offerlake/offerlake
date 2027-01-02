@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-60.md)   ·   61 / 63   ·   [Next](internship-62.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-60.md)   ·   61 / 62   ·   [Next](internship-62.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **Inspot IT** | Artificial Intelligence Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497105708) |
-| **Energy Alternatives India** | Data Analytics Internship in Chennai · Internship | Chennai, Tamil Nadu, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495758144) |
-| **ZeroForg** | Computer Vision Intern · Internship | Delhi, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495943270) |
-| **Proofpoint** | AI Research Intern · Internship | Hyderabad, Telangana, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4498222478) |
-| **Inspot IT** | Data Analyst Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497109862) |
-| **Detagenix Pvt. Ltd.** | Software Intern · Internship | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495779554) |
-| **Maxgen technologies Pvt. Ltd.** | Data Science Internship in Pune · Internship | Ahmedabad, Gujarat, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497294868) |
 | **Maxgen technologies Pvt. Ltd.** | Data Science Internship in Ahmedabad · Internship | Patan, Gujarat, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497610471) |
 | **Anaxee Digital Runners Private Limited** | Agentic AI Engineer Intern · Internship | Indore, Madhya Pradesh, India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497302867) |
 | **Inspot IT** | Agentic AI Intern (Freshers &amp; College Students) · Internship | India | 2026-12-04 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497119210) |
@@ -81,5 +74,12 @@
 | **SAS** | CareerStart@SAS 2027 -AI and Analytics intern · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497639081) |
 | **SAS** | AI and Analytics Intern-Telco/Utilities - CareerStart@SAS 2027 · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497688376) |
 | **AUDI AG** | Praktikum - Machine Learning für humanoide Roboter (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495441972) |
+| **TKMS ATLAS ELEKTRONIK GmbH** | Abschlussarbeit/Pflichtpraktikum im A-LAB im Bereich: Deep-Learning Performance Analyse eines KI-Systems (m/w/d) · PFE | Bremen, Bremen, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495409376) |
+| **AUDI AG** | Praktikum - Data Analytics, Insights und strategische Kommunikationsplanung (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495408443) |
+| **ERGO** | Praktikant Business Analytics Bankenkooperation (m/w/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496591330) |
+| **Lufthansa** | Praktikum im Bereich Network Management Praktikumsstart: März 2027, Dauer: 6 Monate · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494856492) |
+| **Lufthansa** | Internship Network Management Internship start: March 2027; duration: 6 months · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494847726) |
+| **AUDI AG** | Praktikum - Software-Testing und datengetriebene Prozessoptimierung (m/w/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495189020) |
+| **BMW Group** | Intern AI &amp; Digital Transformation (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494871688) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-60.md)   ·   61 / 63   ·   [Next](internship-62.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-60.md)   ·   61 / 62   ·   [Next](internship-62.md)

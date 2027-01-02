@@ -1,11 +1,17 @@
 # Germany
 
-1,043 listings   ·   Updated 01 January 2027
+1,049 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-3.md)   ·   4 / 14   ·   [Next](germany-5.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Pocking, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646869) |
+| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Bad Driburg, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646728) |
+| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kassel, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167646459) |
+| **Continental** | Berufsausbildung Kaufmann im Einzelhandel (m/w/d), bei Vergölst im Fachbetrieb · Apprenticeship | Kempten (Allgäu), BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167643685) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | München, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167645559) |
+| **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Hildesheim, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642845) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167644320) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Aschaffenburg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167644569) |
 | **Continental** | Berufsausbildung Kaufmann für Groß- und Außenhandelsmanagement (m/w/d), Schwerpunkt Großhandel, bei Vergölst im Fachbetrieb · Apprenticeship | Bad Nauheim, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/Continental/744000167642230) |
@@ -75,11 +81,5 @@
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Düsseldorf, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165251888) |
 | **SIXT** | Werkstudent Autovermietung Van &amp; Truck (m/w/d) · Working student | Nuremberg, BY, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165250525) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Siegburg, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165203609) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Niebüll, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165200380) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Kassel, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176429) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Aurich, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165176109) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Leer, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165172302) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Sylt, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165173159) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Flensburg, SH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000165079714) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](germany-3.md)   ·   4 / 14   ·   [Next](germany-5.md)

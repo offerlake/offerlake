@@ -1,6 +1,6 @@
 # Hong Kong
 
-78 listings   ·   Updated 01 January 2027
+78 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Hong+Kong)   ·   [Previous](hong-kong.md)   ·   2 / 2
 

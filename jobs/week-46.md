@@ -1,11 +1,13 @@
 # Added in the past week
 
-3,681 listings   ·   Updated 01 January 2027
+3,543 listings   ·   Updated 02 January 2027
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-45.md)   ·   46 / 50   ·   [Next](week-47.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-45.md)   ·   46 / 48   ·   [Next](week-47.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Lionflence** | Junior Artist Manager / Influencer Manager (m/w/d) · Entry level | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-167270) |
+| **Lionflence** | Junior Artist Manager / Influencer Manager (m/w/d) · Entry level | Mülheim | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-17869) |
 | **docunest GmbH** | Werkstudent:in Marketing &amp; Content (m/w/d) · Working student | Berlin | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559) |
 | **Fix Solutions GmbH (BidFix)** | Founders Associate Growth Marketing, Praktikum (m/w/d) · Internship | Munich | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092) |
 | **LawAdvisor Ventures Ltd.** | Associate Product Manager \| London · Entry level | London, England, United Kingdom | 2026-12-28 | [Arbeitnow ↗](https://www.arbeitnow.co.uk/jobs/companies/lawadvisor-ventures-ltd/associate-product-manager-london-158741) |
@@ -79,7 +81,5 @@
 | **Avelios Medical** | Intern Machine Learning (all genders) · Internship | Munich, Bavaria, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444527141) |
 | **BASF** | Praktikum Automatisierungs- und Informationstechnik (m/w/d) · Internship | Ludwigshafen Am Rhein, Rhineland-Palatinate, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473129794) |
 | **Endress+Hauser Group** | Schülerpraktikum als Fachinformatiker für Anwendungsentwicklung (w/m/d) · Internship | Maulburg, Baden-Württemberg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4369442229) |
-| **CHECK24** | Junior Software Engineer (m/w/d) Fullstack · Entry level | Hamburg, Hamburg, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490540089) |
-| **Comarch** | Junior Systementwickler (m/w/d) · Entry level | Hannover, Lower Saxony, Germany | 2026-12-27 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4408103085) |
 
-[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-45.md)   ·   46 / 50   ·   [Next](week-47.md)
+[← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?age=7)   ·   [Previous](week-45.md)   ·   46 / 48   ·   [Next](week-47.md)

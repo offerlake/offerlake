@@ -1,18 +1,11 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-61.md)   ·   62 / 63   ·   [Next](internship-63.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-61.md)   ·   62 / 62
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
-| **TKMS ATLAS ELEKTRONIK GmbH** | Abschlussarbeit/Pflichtpraktikum im A-LAB im Bereich: Deep-Learning Performance Analyse eines KI-Systems (m/w/d) · PFE | Bremen, Bremen, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495409376) |
-| **AUDI AG** | Praktikum - Data Analytics, Insights und strategische Kommunikationsplanung (w/m/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495408443) |
-| **ERGO** | Praktikant Business Analytics Bankenkooperation (m/w/d) · Internship | Düsseldorf, North Rhine-Westphalia, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496591330) |
-| **Lufthansa** | Praktikum im Bereich Network Management Praktikumsstart: März 2027, Dauer: 6 Monate · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494856492) |
-| **Lufthansa** | Internship Network Management Internship start: March 2027; duration: 6 months · Internship | Frankfurt, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494847726) |
-| **AUDI AG** | Praktikum - Software-Testing und datengetriebene Prozessoptimierung (m/w/d) · Internship | Ingolstadt, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495189020) |
-| **BMW Group** | Intern AI &amp; Digital Transformation (f/m/x) · Internship | Munich, Bavaria, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4494871688) |
 | **GIZ Viet Nam** | Praktikant\*in im Informationssicherheitsrisikomanagement · Internship | Eschborn, Hesse, Germany | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497265255) |
 | **TomTom** | Software &amp; Data Engineer Internship · Internship | Amsterdam, North Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496961784) |
 | **P1 Travel** | Stage Backend Developer · Internship | Leiden, South Holland, Netherlands | 2026-12-03 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497685274) |
@@ -81,5 +74,7 @@
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo · PFE | Greater Paris Metropolitan Region, France | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4461562914) |
 | **HR Plus** | AI Intern · Internship | Hong Kong, Hong Kong | 2026-11-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496304803) |
 | **Baker Hughes** | Intern - Modelling and Data Analytics - 2027 · Internship | Farnborough, England, United Kingdom | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495834494) |
+| **FDI** | Stage de fin d'études - 6 mois - Contrôle d’accès connecté de demain : conception d’une plateforme Cloud / SaaS de pilotage et de valorisation des usages en temps réel - (BAC+5) · PFE | Cholet, Pays De La Loire, France | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4495860104) |
+| **Internshala** | Software Development Engineering (App) Internship in Gurgaon · Internship | Gurgaon, Haryana, India | 2026-11-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4496003162) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-61.md)   ·   62 / 63   ·   [Next](internship-63.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   [Previous](internship-61.md)   ·   62 / 62

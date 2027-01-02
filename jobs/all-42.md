@@ -1,11 +1,15 @@
 # All opportunities
 
-8,138 listings   ·   Updated 01 January 2027
+8,140 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-41.md)   ·   42 / 109   ·   [Next](all-43.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **SGS** | Ausbildung Kaufmann / Kauffrau für Büromanagement (m/w/d) - Start 2027 · Apprenticeship | Emstek, NDS, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167670849) |
+| **SGS** | IT Intern - IT Helpdesk · Internship | Shah Alam, Selangor, Malaysia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167598929) |
+| **SGS** | Operator Trainee, MPR · Entry level | Alvin, TX, United States | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167513880) |
+| **SGS** | Marketing Intern-Six Months Project · Internship | Maadi, Cairo Governorate, Egypt | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167381920) |
 | **SGS** | Junior Analist Microbiologie · Entry level | Oosterhout, NB, Netherlands | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167379931) |
 | **SGS** | Aprendiz - Recursos Humanos y Gestión Humana (Para estudiantes de Sena en Etapa Practica) · Internship | Bogotá, Bogotá, Colombia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167303069) |
 | **SGS** | Mensajero/ Ayudante en general · Internship | Naucalpan de Juárez, Méx., Mexico | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000167279395) |
@@ -77,9 +81,5 @@
 | **Affirm** | IT Engineer Intern (Summer 2027), Early Career · Internship | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8011375003) |
 | **Affirm** | Social Media Specialist - Community, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8228810003) |
 | **Affirm** | Software Engineer, Early Career (NYC) · Entry level | New York, New York, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8008649003) |
-| **Affirm** | Software Engineer, Early Career (SF) · Entry level | San Francisco, California, United States | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8010617003) |
-| **Affirm** | Software Engineer I, Backend · Entry level | Remote US | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| **Affirm** | Software Engineer I, Backend · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
-| **Affirm** | Software Engineer I, Backend (Edge Traffic) · Entry level | Remote Canada | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](all-41.md)   ·   42 / 109   ·   [Next](all-43.md)

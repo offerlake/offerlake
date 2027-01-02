@@ -1,11 +1,12 @@
 # AI & Machine Learning
 
-1,017 listings   ·   Updated 01 January 2027
+1,018 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-4.md)   ·   5 / 14   ·   [Next](ai-machine-learning-6.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Republiq** | Junior Data en AI Scientist Vastgoed · Entry level | ’S-Hertogenbosch, North Brabant, Netherlands | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503117692) |
 | **NLR - Netherlands Aerospace Centre** | Junior R&amp;D Engineer AI · Entry level | Amsterdam, North Holland, Netherlands | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4503100560) |
 | **ING Nederland** | Internship - Generative AI Product Testing · Internship | Amsterdam, North Holland, Netherlands | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504465136) |
 | **ING Wholesale Banking** | Internship - Generative AI Product Testing · Internship | Amsterdam, North Holland, Netherlands | 2026-12-22 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504413893) |
@@ -80,6 +81,5 @@
 | **Microsoft** | Cambridge Research Intern - Systems for efficient LLM inference · Internship | Cambridge, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504115301) |
 | **SharkNinja France** | AI/SHARKS APPLIED AI &amp; ANALYTICS (EARLY CAREERS) · Entry level | London, England, United Kingdom | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504189336) |
 | **Thales** | STAGE - Ingénieur Développement de code par IA - F/H · Internship | Toulouse, Occitanie, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4478579243) |
-| **CATIE (Centre Aquitain des Technologies de l'Information et Électroniques)** | Stage : Intelligence artificielle fiable : de la prédiction à la décision H/F · Internship | Talence, Nouvelle-Aquitaine, France | 2026-12-19 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4504329390) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=AI+%26+Machine+Learning)   ·   [Previous](ai-machine-learning-4.md)   ·   5 / 14   ·   [Next](ai-machine-learning-6.md)

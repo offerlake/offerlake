@@ -1,11 +1,22 @@
 # Other
 
-702 listings   ·   Updated 01 January 2027
+710 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Other)   ·   1 / 10   ·   [Next](other-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deloitte** | Stage PFE - Étude approfondie sur les dispositifs de sortie progressive de la pauvreté · PFE | Tunis, Tunis, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506771975) |
+| **comstruct ICT** | Product Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/product-engineer-intern-munich-179648) |
+| **comstruct ICT** | Entrepreneur in Residence Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/entrepreneur-in-residence-intern-munich-131053) |
+| **NETSHAKE** | (Junior) E-Commerce Manager (w/m/d) · Entry level | Berlin | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netshake/junior-e-commerce-manager-berlin-400343) |
+| **The Exploration Company** | ECLSS V&amp;V Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/the-exploration-company/eclss-vv-engineer-intern-munich-467750) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fuhrparkleiter (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fuhrparkleiter-furth-145906) |
+| **Roadsurfer** | Braunschweig - Junior Fuhrparkleiter (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fuhrparkleiter-330846) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fleet Care Manager (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fleet-care-manager-furth-274689) |
+| **Roadsurfer** | Braunschweig - Junior Fleet Care Manager (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fleet-care-manager-271224) |
+| **væridion** | Working Student Battery Testing (all genders) · Working student | EDMO Manufacturing &amp; Testing Facility | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114) |
+| **Scoreplay** | People Ops - Intern · Internship | Paris office | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/scoreplay/people-ops-intern-paris-202012) |
 | **Thales** | Radar CoE Intern · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500434328) |
 | **Micron Technology** | Intern - MSH PEE BOND · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491887130) |
 | **Micron Technology** | Intern - Process &amp; Equipment Engineering (PEE) · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506717558) |
@@ -70,16 +81,5 @@
 | **ASSA ABLOY Group** | Intern Mobility Engineer · Internship | Stockholm, Stockholm County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4491148944) |
 | **WSP i Sverige** | Junior VVS-konstruktör · Entry level | Dalarna County, Sweden | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4474288287) |
 | **STEF** | GIOVANI NEOLAUREATI/E AD ALTO POTENZIALE (GRADUATE PROGRAM) Fidenza · Graduate program | Fidenza, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506601710) |
-| **Röchling Automotive** | Junior Equipment Engineer · Entry level | Laives, Trentino-Alto Adige, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505021198) |
-| **Agenzia regionale per il lavoro Sardegna** | Junior Project Engineer · Entry level | Carbonia, Sardinia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507353710) |
-| **Archimede - Agenzia per il lavoro -filiale di Udine** | INGEGNERE CIVILE JUNIOR – settore commercio · Entry level | Boara Pisani, Veneto, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507308127) |
-| **DRD Recruiting** | INGEGNERE EDILE JUNIOR - SETTORE SICUREZZA CANTIERI-30980.09.MT · Entry level | Rimini, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507379033) |
-| **AniCura Italia** | Internship Rotazionale (BO) · Internship | Sasso Marconi, Emilia-Romagna, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444584647) |
-| **AniCura Italia** | Internship Specialistico - Neurologia (MS) · Internship | Carrara, Tuscany, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4437584474) |
-| **AniCura** | Internship Specialistico - Cardiologia (VA) · Internship | Samarate, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488975833) |
-| **AniCura** | Internship Rotazionale (UD) · Internship | Visco, Friuli-Venezia Giulia, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4488978730) |
-| **Medi-Market Italia** | Stage Addetto/a alle vendite -Monza · Internship | Monza, Lombardy, Italy | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506519336) |
-| **Hertz Maroc** | 📣 OFFRES DE STAGE \| Hertz Maroc 📣 · Internship | Casablanca Metropolitan Area, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507360765) |
-| **AWLERS** | Architecte en bâtiment H/F junior – Rabat · Entry level | Rabat, Rabat-Salé-Kénitra, Morocco | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507372000) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Other)   ·   1 / 10   ·   [Next](other-2.md)

@@ -1,11 +1,17 @@
 # Entry level
 
-3,032 listings   ·   Updated 01 January 2027
+3,038 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   1 / 41   ·   [Next](entry-level-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NETSHAKE** | (Junior) E-Commerce Manager (w/m/d) · Entry level | Berlin | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netshake/junior-e-commerce-manager-berlin-400343) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fuhrparkleiter (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fuhrparkleiter-furth-145906) |
+| **Roadsurfer** | Braunschweig - Junior Fuhrparkleiter (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fuhrparkleiter-330846) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fleet Care Manager (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fleet-care-manager-furth-274689) |
+| **Roadsurfer** | Braunschweig - Junior Flottenmanagement (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-flottenmanagement-402393) |
+| **Roadsurfer** | Braunschweig - Junior Fleet Care Manager (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fleet-care-manager-271224) |
 | **ByteDance** | Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start · Entry level | Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475522252) |
 | **Monee** | Credit Risk Data Scientist, Monee (2027 Graduate) · Entry level | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4444975319) |
 | **ByteDance** | Applied Machine Learning Orchestration Graduate (AML) - 2027 Start · Entry level | Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4457318639) |
@@ -75,11 +81,5 @@
 | **Thales** | 2027 Software Engineering Graduate · Entry level | Glasgow, Scotland, United Kingdom | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475523754) |
 | **Techary** | Graduate Developer · Entry level | Orpington, England, United Kingdom | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506207764) |
 | **Robert Walters** | Junior Software &amp; Data Engineer · Entry level | Manchester, England, United Kingdom | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506534182) |
-| **Thales** | 2027 Software Engineering Graduate · Entry level | Belfast, Northern Ireland, United Kingdom | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4475525759) |
-| **NCR Atleos** | Junior Software Engineer · Entry level | Dundee, Scotland, United Kingdom | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489739693) |
-| **ERGO** | Junior Accountant with German (Travel Expenses) \| f/m/d · Entry level | Warsaw, Mazowieckie, Poland | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507028927) |
-| **BNP Paribas** | Recruitment and Talent Sourcing Trainee · Entry level | Lisbon, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506694559) |
-| **BNP Paribas CIB** | Finance Capital Markets Products Trainee · Entry level | Lisboa, Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507069513) |
-| **Ytech** | Junior - Técnico/a de Tesouraria · Entry level | Lisbon, Portugal | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505083230) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Entry+level)   ·   1 / 41   ·   [Next](entry-level-2.md)

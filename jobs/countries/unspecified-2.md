@@ -1,11 +1,20 @@
 # Unspecified
 
-121 listings   ·   Updated 01 January 2027
+130 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Unspecified)   ·   [Previous](unspecified.md)   ·   2 / 2
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Kpler** | Contract Analyst (Junior Paralegal) · Entry level | Houston | 2026-12-28 | [Employer ↗](https://jobs.lever.co/kpler/01b41ab1-7860-43b2-a0be-bc2c974b1686) |
+| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) |
+| **Perplexity** | Internship - Search Backend Infra Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) |
+| **PointClickCare** | Canada- Jr Software Engineer (SRE) · Entry level | Remote or Mississauga | 2026-12-28 | [Employer ↗](https://jobs.lever.co/pointclickcare/e56d6df3-16fb-4652-9d97-c6140700d2e0) |
+| **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
+| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
+| **Wayve** | Intern, Spatial AI · Internship | Office - Sunnyvale USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) |
+| **Asana** | Software Engineer Intern · Internship | Vancouver, BC | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
+| **Asana** | Software Engineer Intern · Internship | Reykjavík | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |
 | **Asana** | Software Engineer Intern · Internship | Warsaw | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | **Canonical** | Entry-level communications specialist · Entry level | Home based - EMEA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/5152303) |
 | **Canonical** | Graduate Customer Success Manager · Entry level | Home based - Worldwide | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/canonical/jobs/6103331) |

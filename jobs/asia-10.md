@@ -1,6 +1,6 @@
 # Asia
 
-1,692 listings   ·   Updated 01 January 2027
+1,692 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](asia-9.md)   ·   10 / 23   ·   [Next](asia-11.md)
 

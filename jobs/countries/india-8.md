@@ -1,6 +1,6 @@
 # India
 
-877 listings   ·   Updated 01 January 2027
+877 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=India)   ·   [Previous](india-7.md)   ·   8 / 12   ·   [Next](india-9.md)
 

@@ -1,6 +1,6 @@
 # Americas
 
-714 listings   ·   Updated 01 January 2027
+696 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   1 / 10   ·   [Next](americas-2.md)
 

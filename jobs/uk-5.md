@@ -1,6 +1,6 @@
 # United Kingdom
 
-720 listings   ·   Updated 01 January 2027
+720 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?)   ·   [Previous](uk-4.md)   ·   5 / 10   ·   [Next](uk-6.md)
 

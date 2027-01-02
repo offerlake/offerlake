@@ -1,6 +1,6 @@
 # Employer links
 
-1,867 listings   ·   Updated 01 January 2027
+1,849 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?direct=1)   ·   [Previous](direct-5.md)   ·   6 / 25   ·   [Next](direct-7.md)
 

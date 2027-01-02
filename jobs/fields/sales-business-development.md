@@ -1,6 +1,6 @@
 # Sales & Business Development
 
-369 listings   ·   Updated 01 January 2027
+368 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Sales+%26+Business+Development)   ·   1 / 5   ·   [Next](sales-business-development-2.md)
 

@@ -1,6 +1,6 @@
 # Portugal
 
-203 listings   ·   Updated 01 January 2027
+203 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Portugal)   ·   [Previous](portugal-2.md)   ·   3 / 3
 

@@ -1,11 +1,12 @@
 # PFE in Tunisia
 
-31 listings   ·   Updated 01 January 2027
+32 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?pfe=1&country=Tunisia)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deloitte** | Stage PFE - Étude approfondie sur les dispositifs de sortie progressive de la pauvreté · PFE | Tunis, Tunis, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506771975) |
 | **Replica 3D Fabrication** | Stage PFE · PFE | Mahdia, Tunisia | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505365826) |
 | **TinkerView** | Offre de stage PFE – Marketing digital · PFE | Midoun, Médenine, Tunisia | 2026-12-30 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507042297) |
 | **TUI** | Process Engineering End-of-Studies Internship Process Excellence O2C · PFE | Sousse Metropolitan Area, Tunisia | 2026-12-29 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4490316798) |

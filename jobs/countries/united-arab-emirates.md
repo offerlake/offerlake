@@ -1,6 +1,6 @@
 # United Arab Emirates
 
-120 listings   ·   Updated 01 January 2027
+120 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=United+Arab+Emirates)   ·   1 / 2   ·   [Next](united-arab-emirates-2.md)
 

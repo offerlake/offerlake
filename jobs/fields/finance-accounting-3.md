@@ -1,6 +1,6 @@
 # Finance & Accounting
 
-294 listings   ·   Updated 01 January 2027
+290 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Finance+%26+Accounting)   ·   [Previous](finance-accounting-2.md)   ·   3 / 4   ·   [Next](finance-accounting-4.md)
 

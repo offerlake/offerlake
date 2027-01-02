@@ -1,6 +1,6 @@
 # Italy
 
-368 listings   ·   Updated 01 January 2027
+368 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Italy)   ·   [Previous](italy-4.md)   ·   5 / 5
 

@@ -1,11 +1,22 @@
 # Internship
 
-4,652 listings   ·   Updated 01 January 2027
+4,645 listings   ·   Updated 02 January 2027
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   1 / 63   ·   [Next](internship-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   1 / 62   ·   [Next](internship-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Deloitte** | Stage PFE - Étude approfondie sur les dispositifs de sortie progressive de la pauvreté · PFE | Tunis, Tunis, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4506771975) |
+| **Dash Sports** | Marketing Intern – Sports Content &amp; Digital Communication,sfax · Internship | Sfax, Sfax, Tunisia | 2027-01-02 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4505741857) |
+| **comstruct ICT** | Product Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/product-engineer-intern-munich-179648) |
+| **comstruct ICT** | Entrepreneur in Residence Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/comstruct-ict/entrepreneur-in-residence-intern-munich-131053) |
+| **The Exploration Company** | ECLSS V&amp;V Engineer Intern · Internship | Munich | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/the-exploration-company/eclss-vv-engineer-intern-munich-467750) |
+| **Stealthrocketrystartup** | Mechanical engineering / Composite Structures internship (m/f/d) · Internship | Germany | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891) |
+| **HEMERIA** | Stage: Développeur Logiciel (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpeur-logiciel-f-h-16000-angouleme-73767) |
+| **HEMERIA** | Stage: Évaluation et intégration d’algorithmes de détection et suivi d’objets par deep learning (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-evaluation-et-integration-dalgorithmes-de-detection-et-suivi-dobjets-par-deep-learning-f-h-16000-angouleme-412599) |
+| **AMI PARIS** | Stage - Assistant.e Chef de Produit PAP Maille et Jersey H/F · Internship | Paris, Île-de-France, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-pap-maille-et-jersey-h-f-paris-234359) |
+| **Scoreplay** | People Ops - Intern · Internship | Paris office | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/scoreplay/people-ops-intern-paris-202012) |
+| **Fiducial** | Internship- Mechanical Design &amp; Integration · Internship | Delft | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351) |
 | **Procter &amp; Gamble** | Data Science Intern (Semester 2027) - P&amp;G Management Internship Program - Bachelor's Degree or above · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455268201) |
 | **Procter &amp; Gamble** | IT Commercial Analytics Intern (Semester 2027) - P&amp;G Management Internship Program · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4452571366) |
 | **Thales** | Radar CoE Intern · Internship | Singapore, Singapore | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4500434328) |
@@ -70,16 +81,5 @@
 | **Rocket Lab Corporation** | Information Systems Intern Summer 2027 · Internship | Albuquerque, NM | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
 | **Rocket Lab Corporation** | Spacecraft Operations Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
 | **Rocket Lab Corporation** | Spacecraft Operations Intern Summer 2027 · Internship | Littleton, CO | 2026-12-31 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) |
-| **Btechnologie** | Offre de stage PFE – Data Engineer / Product Owner (F/H) · PFE | Rabat Metropolitan Area, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507093214) |
-| **Expleo Group** | PFE Projet 2027 · PFE | Tangier, Tanger-Tetouan-Al Hoceima, Morocco | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4497457057) |
-| **Amazon** | 2027 Area Manager Intern, Amazon Operations · Internship | Cape Town, Western Cape, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4455909810) |
-| **Amazon** | 2027 Retail Vendor Manager Intern · Internship | Cape Town, Western Cape, South Africa | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482749080) |
-| **SafiCare Integrated Solutions** | Administrative and HR Interns · Internship | Uyo, Akwa Ibom State, Nigeria | 2026-12-31 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4507545706) |
-| **IndieKidz GmbH** | Graphic Design Intern (Unpaid)- SaaS, Branding &amp; Marketing - fully remote · Internship | Berlin | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497) |
-| **Flip GmbH** | Praktikum Strategy und M&amp;A (m/w/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128) |
-| **Flip GmbH** | Internship Strategy M&amp;A (m/f/d) · Internship | Stuttgart &amp; Remote | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347) |
-| **Amperecloud GmbH** | Praktikant\*in Brand &amp; Product Marketing (m/w/d) · Internship | Berlin , Berlin, Germany | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089) |
-| **Dryft** | Founders Associate Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807) |
-| **Dryft** | Talent &amp; Growth Intern - Germany · Internship | Munich | 2026-12-31 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875) |
 
-[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   1 / 63   ·   [Next](internship-2.md)
+[← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Internship)   ·   1 / 62   ·   [Next](internship-2.md)

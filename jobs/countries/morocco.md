@@ -1,6 +1,6 @@
 # Morocco
 
-124 listings   ·   Updated 01 January 2027
+124 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Morocco)   ·   1 / 2   ·   [Next](morocco-2.md)
 

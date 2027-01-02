@@ -1,11 +1,14 @@
 # France
 
-1,182 listings   ·   Updated 01 January 2027
+1,185 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   1 / 16   ·   [Next](france-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **HEMERIA** | Stage: Développeur Logiciel (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpeur-logiciel-f-h-16000-angouleme-73767) |
+| **HEMERIA** | Stage: Évaluation et intégration d’algorithmes de détection et suivi d’objets par deep learning (F/H) · Internship | 16000 Angoulême, Nouvelle-Aquitaine, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/hemeria/stage-evaluation-et-integration-dalgorithmes-de-detection-et-suivi-dobjets-par-deep-learning-f-h-16000-angouleme-412599) |
+| **AMI PARIS** | Stage - Assistant.e Chef de Produit PAP Maille et Jersey H/F · Internship | Paris, Île-de-France, France | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-pap-maille-et-jersey-h-f-paris-234359) |
 | **Voodoo** | Game Developer - Junior profile (0-2 years experience) · Entry level | Paris | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066) |
 | **Doctolib** | Stage - Strategy &amp; Operations (x/f/m) - mars 2027 · Internship | Paris | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/doctolib/stage-strategy-operations-mars-2027-levallois-perret-274603) |
 | **Doctolib** | Machine Learning Engineer Intern (x/f/m) · Internship | Paris | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/doctolib/machine-learning-engineer-intern-levallois-perret-127935) |
@@ -78,8 +81,5 @@
 | **Euro Information Developpements / EID** | Stagiaire école (F/H) - Machine Learning et détection de la fraude à la carte bancaire · Internship | Nantes, Pays De La Loire, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4473348744) |
 | **Betclic Group** | Stage - Data Analytics F/H · Internship | Bordeaux, Nouvelle-Aquitaine, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482761697) |
 | **InterDigital, Inc.** | Intern, Deep Learning for Perceptual and Color-Aware Energy-Efficient Images · Internship | Greater Rennes Metropolitan Area, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4482763192) |
-| **OPmobility** | STAGE - Ingénieur Validation : Intelligence Artificielle (H/F) · Internship | Sainte-Julie, Auvergne-Rhône-Alpes, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4472199342) |
-| **La Banque Postale** | Stage - Data Scientist - F/H · Internship | Paris, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4484988466) |
-| **CEA** | Stage BAC+5 Matériaux et traitement du signal/ IA H/F · Internship | Saclay, Île-De-France, France | 2026-12-28 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489579640) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=France)   ·   1 / 16   ·   [Next](france-2.md)

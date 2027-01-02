@@ -1,11 +1,14 @@
 # Working student
 
-125 listings   ·   Updated 01 January 2027
+128 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Working+student)   ·   1 / 2   ·   [Next](working-student-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **adjoe** | Working Student - Data Science (f/m/d) · Working student | Hamburg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/adjoe/working-student-data-science-hamburg-267897) |
+| **væridion** | Working Student Battery Testing (all genders) · Working student | EDMO Manufacturing &amp; Testing Facility | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114) |
+| **MACHacademy** | Werkstudentin oder Werkstudent Social Media und Content · Working student | Osnabrück | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908) |
 | **FINN** | Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d) · Working student | Munich | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/finn/werkstudent-fahrzeugpflege-aufbereitung-finn-station-munchen-munich-181053) |
 | **Netlight** | Working Student Business Development / Pre-Sales Support (m/f/d) · Working student | Hamburg | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010) |
 | **reos** | Werkstudent Vermietung (m/w/d) - Köln / Düsseldorf · Working student | Köln | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/reos/werkstudent-vermietung-koln-dusseldorf-334882) |
@@ -78,8 +81,5 @@
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Erfurt, TH, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164966309) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Hanau, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164961374) |
 | **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bochum, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164960310) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Darmstadt, HE, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959909) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Bielefeld, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164959009) |
-| **SIXT** | Werkstudent Autovermietung (m/w/d) · Working student | Dortmund, NRW, Germany | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/SIXT/744000164808139) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?level=Working+student)   ·   1 / 2   ·   [Next](working-student-2.md)

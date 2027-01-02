@@ -1,11 +1,12 @@
 # Remote roles
 
-38 listings   ·   Updated 01 January 2027
+39 listings   ·   Updated 02 January 2027
 
 [← Home](../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?mode=Remote)   ·   1 / 1
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **NETSHAKE** | (Junior) E-Commerce Manager (w/m/d) · Entry level | Berlin | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/netshake/junior-e-commerce-manager-berlin-400343) |
 | **MKS2 Technologies** | Junior DataOps Engineer · Entry level | USA | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/173634-junior-dataops-engineer) |
 | **Binance** | Events &amp; Community Intern(Brazil) · Internship | Brazil | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172674-events-community-intern-brazil) |
 | **Nivoda** | Junior Financial Controller · Entry level | Spain, Sweden, UK | 2027-01-01 | [Jobicy ↗](https://jobicy.com/jobs/172067-junior-financial-controller) |

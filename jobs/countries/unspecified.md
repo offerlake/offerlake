@@ -1,11 +1,20 @@
 # Unspecified
 
-121 listings   ·   Updated 01 January 2027
+130 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Unspecified)   ·   1 / 2   ·   [Next](unspecified-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Roadsurfer** | NÜRNBERG - (Junior) Fuhrparkleiter (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fuhrparkleiter-furth-145906) |
+| **Roadsurfer** | Braunschweig - Junior Fuhrparkleiter (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fuhrparkleiter-330846) |
+| **Roadsurfer** | NÜRNBERG - (Junior) Fleet Care Manager (m/w/d) · Entry level | Nürnberg | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fleet-care-manager-furth-274689) |
+| **Roadsurfer** | Braunschweig - Junior Flottenmanagement (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-flottenmanagement-402393) |
+| **Roadsurfer** | Braunschweig - Junior Fleet Care Manager (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fleet-care-manager-271224) |
+| **væridion** | Working Student Battery Testing (all genders) · Working student | EDMO Manufacturing &amp; Testing Facility | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114) |
+| **MACHacademy** | Werkstudentin oder Werkstudent Social Media und Content · Working student | Osnabrück | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908) |
+| **Scoreplay** | People Ops - Intern · Internship | Paris office | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.fr/jobs/companies/scoreplay/people-ops-intern-paris-202012) |
+| **Fiducial** | Internship- Mechanical Design &amp; Integration · Internship | Delft | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351) |
 | **PraxisEins** | Ausbildung zur Medizinischen Fachangestellten (m/w/d) · Apprenticeship | Bottrop-Eigen | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/praxiseins/ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881) |
 | **VanSprint GmbH** | Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit · Entry level | Darmstadt | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249) |
 | **reos** | Werkstudent Vermietung (m/w/d) - Köln / Düsseldorf · Working student | Köln | 2027-01-01 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/reos/werkstudent-vermietung-koln-dusseldorf-334882) |
@@ -72,14 +81,5 @@
 | **Delivery Hero** | Q-Commerce Intern · Internship | Bishkek, Kyrgyzstan | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000168499248) |
 | **Delivery Hero** | Intern, Workplace · Internship | Phnom Penh, Phnom Penh, Cambodia | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/DeliveryHero/744000164291270) |
 | **MicroStrategy** | Associate Sales Engineer Intern · Internship | Seoul, Seoul, Korea, republic of | 2026-12-28 | [Employer ↗](https://jobs.smartrecruiters.com/MicroStrategy1/744000155813838) |
-| **Kpler** | Contract Analyst (Junior Paralegal) · Entry level | Houston | 2026-12-28 | [Employer ↗](https://jobs.lever.co/kpler/01b41ab1-7860-43b2-a0be-bc2c974b1686) |
-| **Perplexity** | Internship - Search Machine Learning Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) |
-| **Perplexity** | Internship - Search Backend Infra Engineer · Internship | Belgrade | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) |
-| **PointClickCare** | Canada- Jr Software Engineer (SRE) · Entry level | Remote or Mississauga | 2026-12-28 | [Employer ↗](https://jobs.lever.co/pointclickcare/e56d6df3-16fb-4652-9d97-c6140700d2e0) |
-| **Vanta** | Account Executive, Early Stage · Internship | Remote U.S. | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81) |
-| **Wayve** | Intern, MEGA · Internship | Sunnyvale, California USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
-| **Wayve** | Intern, Spatial AI · Internship | Office - Sunnyvale USA | 2026-12-28 | [Employer ↗](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) |
-| **Asana** | Software Engineer Intern · Internship | Vancouver, BC | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| **Asana** | Software Engineer Intern · Internship | Reykjavík | 2026-12-28 | [Employer ↗](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Unspecified)   ·   1 / 2   ·   [Next](unspecified-2.md)

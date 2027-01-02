@@ -1,6 +1,6 @@
 # Egypt
 
-54 listings   ·   Updated 01 January 2027
+54 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?country=Egypt)   ·   1 / 1
 

@@ -1,11 +1,12 @@
 # Supply Chain & Logistics
 
-93 listings   ·   Updated 01 January 2027
+94 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Supply+Chain+%26+Logistics)   ·   1 / 2   ·   [Next](supply-chain-logistics-2.md)
 
 | Company | Opportunity | Location | Found | Apply |
 |:---|:---|:---|:---|:---|
+| **Roadsurfer** | Braunschweig - Junior Flottenmanagement (M/W/D) · Entry level | Braunschweig | 2027-01-02 | [Arbeitnow ↗](https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-flottenmanagement-402393) |
 | **Arup** | Graduate Transport Planner (2027 Intake) · Entry level | Hong Kong | 2027-01-01 | [LinkedIn ↗](https://www.linkedin.com/jobs/view/4489762068) |
 | **Bosch Group** | \[CTG\] Logistics Intern · Internship | Ho Chi Minh, Vietnam | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/BoschGroup/744000169494829) |
 | **SGS** | Junior Procurement Officer · Entry level | Hyderabad, India | 2026-12-31 | [Employer ↗](https://jobs.smartrecruiters.com/SGS/744000169491478) |
@@ -80,6 +81,5 @@
 | **Rocket Lab Corporation** | Supply Chain Intern Spring 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) |
 | **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Silver Spring, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
 | **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Middle River, MD | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7990063003) |
-| **Rocket Lab Corporation** | Supply Chain Intern Summer 2027 · Internship | Long Beach, CA | 2026-12-28 | [Employer ↗](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) |
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Supply+Chain+%26+Logistics)   ·   1 / 2   ·   [Next](supply-chain-logistics-2.md)

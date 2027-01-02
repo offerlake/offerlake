@@ -1,6 +1,6 @@
 # Consulting & Strategy
 
-390 listings   ·   Updated 01 January 2027
+390 listings   ·   Updated 02 January 2027
 
 [← Home](../../README.md)   ·   [Filter on the board](https://offerlake.github.io/offerlake/?category=Consulting+%26+Strategy)   ·   [Previous](consulting-strategy.md)   ·   2 / 6   ·   [Next](consulting-strategy-3.md)
 
